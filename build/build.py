@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile le contenu Markdown de content/ en www/data/content.js.
+"""Compile le contenu Markdown de content/ en www/data/content.js, et écrit www/sitemap.xml.
 
 Le site reste un fichier statique qui s'ouvre en file:// : les données sont chargées par
 <script src>, sous la forme `const SITE = {...}`, et non par fetch. Chaque section y porte son HTML
@@ -25,7 +25,11 @@ from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
-OUTPUT = ROOT / "www" / "data" / "content.js"
+WWW = ROOT / "www"
+OUTPUT = WWW / "data" / "content.js"
+SITEMAP = WWW / "sitemap.xml"
+# URL publique de www/ (GitHub Pages, domaine tekio.org, projet servi sous /memoria/)
+BASE_URL = "https://tekio.org/memoria/"
 
 DEFAULT_COLUMNS = {"Objectif": "col-objectif", "Syntaxe": "col-syntaxe", "Résultat": "col-resultat"}
 # Colonnes affichées en police code : les crochets y sont du code, pas des liens
@@ -696,16 +700,37 @@ def check(site, sections, lexique, renderer):
 
 def last_updated():
     """Date du dernier commit touchant content/, sinon date du jour."""
+    return git_date("content", fmt="%d/%m/%Y")
+
+
+def git_date(*paths, fmt="%Y-%m-%d"):
+    """Date du dernier commit touchant `paths`, sinon date du jour."""
     try:
-        out = subprocess.run(["git", "log", "-1", "--format=%cd", "--date=format:%d/%m/%Y", "--", "content"],
+        out = subprocess.run(["git", "log", "-1", "--format=%cd", f"--date=format:{fmt}", "--", *paths],
                              cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
     except (OSError, subprocess.CalledProcessError):
         out = ""
-    return out or datetime.datetime.now().astimezone().strftime("%d/%m/%Y")
+    return out or datetime.datetime.now().astimezone().strftime(fmt)
+
+
+def write_sitemap():
+    """sitemap.xml : chaque page HTML de www/, en URL absolue, avec la date de son dernier commit
+    (ou de content/ pour index.html, dont le contenu vient du build)."""
+    urls = []
+    for page in sorted(WWW.rglob("*.html")):
+        rel = page.relative_to(WWW).as_posix()
+        loc = BASE_URL + (rel[:-len("index.html")] if rel.endswith("index.html") else rel)
+        sources = [str(page.relative_to(ROOT))] + (["content"] if rel == "index.html" else [])
+        urls.append(f"  <url>\n    <loc>{html.escape(loc)}</loc>\n"
+                    f"    <lastmod>{git_date(*sources)}</lastmod>\n  </url>\n")
+    SITEMAP.write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+                       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                       + "".join(urls) + "</urlset>\n", encoding="utf-8")
+    return len(urls)
 
 
 def main():
-    """Compile content/ et écrit www/data/content.js."""
+    """Compile content/, écrit www/data/content.js et www/sitemap.xml."""
     site = yaml.safe_load((CONTENT / "site.yml").read_text(encoding="utf-8"))
     renderer = Renderer()
     sections = load_sections(site, renderer)
@@ -719,6 +744,7 @@ def main():
     OUTPUT.write_text("// Généré par build/build.py depuis content/ : ne pas éditer à la main.\n"
                       "const SITE = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
     print(f"{OUTPUT.relative_to(ROOT)} : {len(sections)} sections, {len(lexique)} termes")
+    print(f"{SITEMAP.relative_to(ROOT)} : {write_sitemap()} page(s)")
 
 
 if __name__ == "__main__":
