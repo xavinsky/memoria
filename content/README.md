@@ -22,6 +22,7 @@ content/
   site.yml                          onglets, et groupes de chaque onglet dans l'ordre du menu
   <onglet>/<groupe>/<NNN>-<id>.md   une section
   diagrams/<nom>.svg|html           schémas insérés dans les sections
+  accueil.md                        page d'accueil (carte concept, titres ## autorisés)
   lexique.md                        glossaire
 ```
 

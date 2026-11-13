@@ -678,6 +678,16 @@ def load_lexique(renderer):
             for term, body in zip(parts[1::2], parts[2::2])]
 
 
+def load_accueil(renderer):
+    """Page d'accueil (content/accueil.md) : une carte concept hors de toute section."""
+    path = CONTENT / "accueil.md"
+    meta, body = split_front_matter(path.read_text(encoding="utf-8"), path)
+    rel = path.relative_to(ROOT)
+    if "title" not in meta:
+        raise BuildError(f"{rel}: `title` manquant dans le front matter")
+    return {"title": meta["title"], "html": render_section(meta, body, rel, renderer)}
+
+
 def check(site, sections, lexique, renderer):
     """Ids en double et liens internes vers une cible inexistante."""
     known = {p["key"]: "page" for p in site["pages"]}
@@ -735,11 +745,12 @@ def main():
     renderer = Renderer()
     sections = load_sections(site, renderer)
     lexique = load_lexique(renderer)
+    accueil = load_accueil(renderer)
     check(site, sections, lexique, renderer)
     for sec in sections:
         del sec["source"]
     data = {"title": site["title"], "updated": last_updated(), "pages": site["pages"],
-            "sections": sections, "lexique": lexique}
+            "accueil": accueil, "projets": site.get("projets", []), "sections": sections, "lexique": lexique}
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text("// Généré par build/build.py depuis content/ : ne pas éditer à la main.\n"
                       "const SITE = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
