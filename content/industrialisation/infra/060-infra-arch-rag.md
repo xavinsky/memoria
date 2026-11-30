@@ -1,6 +1,6 @@
 ---
 title: Schéma d'infrastructure — RAG
-subgroup: Local
+subgroup: Architectures de référence
 ---
 
 Exemple d'architecture LOCALE pour du RAG — deux flux distincts partagent la même Vector Database : l'**indexation** des documents (hors ligne, en haut) et la **requête** utilisateur (à la demande, en bas).

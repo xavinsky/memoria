@@ -1,6 +1,6 @@
 ---
 title: Schéma d'infrastructure — Plateforme d'agents IA
-subgroup: Local
+subgroup: Architectures de référence
 ---
 
 Exemple d'architecture LOCALE pour une **plateforme d'agents IA** — plusieurs agents spécialisés collaborent via un orchestrateur et un état partagé, exposée comme un service unique derrière des Guardrails.

@@ -1,6 +1,6 @@
 ---
 title: Format d'inférence & moteurs — ONNX, TensorRT, vLLM
-subgroup: Déploiement & Optimisation Hardware
+subgroup: Servir un modèle
 ---
 
 Pour l'exposer à une application, cf. [Servir un modèle](#mlops-model-serving). Un modèle brut sorti d'un script PyTorch de Data Scientist est souvent une horreur en termes de performance pure pour de la prod à grande échelle — trop lent, trop gourmand en mémoire.

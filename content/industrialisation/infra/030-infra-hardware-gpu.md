@@ -1,6 +1,6 @@
 ---
 title: Configuration Hardware — GPU NVIDIA vs AMD
-subgroup: Local
+subgroup: Matériel
 ---
 
 Entraîner ou faire tourner un modèle DL/LLM en local dépend fortement du GPU disponible — la **VRAM** (mémoire vidéo) est souvent le facteur limitant AVANT la puissance de calcul pure : charger un modèle + ses activations doit tenir en VRAM.

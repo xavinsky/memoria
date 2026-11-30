@@ -1,6 +1,6 @@
 ---
 title: Servir un modèle — API, moteur, formats
-subgroup: Déploiement & Optimisation Hardware
+subgroup: Servir un modèle
 ---
 
 **Servir** un modèle : l'exposer à une application, le plus souvent par une API HTTP, avec une latence et un débit tenables (cf. [Latence & débit](#infra-observability-perf)).

@@ -1,6 +1,6 @@
 ---
 title: Compresser un modèle — Quantization & Distillation
-subgroup: Déploiement & Optimisation Hardware
+subgroup: Servir un modèle
 ---
 
 Un LLM entier pèse souvent des dizaines/centaines de Go — trop lourd et lent pour un déploiement offline, mobile, ou sur du matériel limité. Deux techniques réduisent sa taille sans repartir de zéro.
