@@ -10,7 +10,7 @@ type: refs
 - [Pandas](https://pandas.pydata.org/docs/reference/index.html)
 - [Matplotlib](https://matplotlib.org/stable/gallery/index.html)
 - [Seaborn](https://seaborn.pydata.org/)
-- [StatsModels](https://devdocs.io/statsmodels/)
+- [StatsModels](https://www.statsmodels.org/stable/index.html)
 - [Patsy](https://patsy.readthedocs.io/en/latest/formulas.html)
 - [Keras](https://keras.io/api/)
 - [TensorFlow](https://www.tensorflow.org/api_docs/python/tf)
@@ -19,7 +19,14 @@ type: refs
 - [Dash](https://dash.plotly.com/)
 - [Dash Bootstrap Components](https://www.dash-bootstrap-components.com/)
 - [Scikit-learn](https://scikit-learn.org/stable/)
-- [TPOT (AutoML)](http://epistasislab.github.io/tpot/latest/)
+- [TPOT (AutoML)](https://epistasislab.github.io/tpot/latest/)
+- [PyTorch](https://pytorch.org/docs/stable/index.html)
+- [Hugging Face](https://huggingface.co/docs)
+- [LangChain & LangGraph](https://docs.langchain.com/)
+- [Ollama](https://docs.ollama.com/)
+- [vLLM](https://docs.vllm.ai/)
+- [Qdrant](https://qdrant.tech/documentation/)
+- [MLflow](https://mlflow.org/docs/latest/)
 
 ### Cheat sheets
 
