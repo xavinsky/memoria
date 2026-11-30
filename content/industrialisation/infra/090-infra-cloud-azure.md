@@ -8,7 +8,7 @@ stocker, interroger et gouverner la donnée EN AMONT d'un modèle.
 :::
 
 :::compare
-- **Microsoft Fabric** : plateforme d'analytics unifiée (SaaS) — Data Warehouse, Lakehouse, Data Factory et Power BI autour d'un stockage commun (OneLake) — remplace stratégiquement **Azure Synapse Analytics** (fin de vie prévue en 2026) ; équivalent Azure de BigQuery/Lakehouse combinés — [doc officielle](https://learn.microsoft.com/en-us/fabric/)
+- **Microsoft Fabric** : plateforme d'analytics unifiée (SaaS) — Data Warehouse, Lakehouse, Data Factory et Power BI autour d'un stockage commun (OneLake) — plateforme vers laquelle Microsoft oriente les utilisateurs d'**Azure Synapse Analytics** ; équivalent Azure de BigQuery/Lakehouse combinés — [doc officielle](https://learn.microsoft.com/en-us/fabric/)
 - **Azure Databricks** : plateforme Spark/lakehouse managée (partenariat Microsoft-Databricks) — équivalent Azure de Managed Service for Apache Spark/EMR, très utilisée sur Azure spécifiquement — [doc officielle](https://learn.microsoft.com/en-us/azure/databricks/)
 - **Azure Data Factory** : ETL managé + orchestration de pipelines (aussi intégré à Fabric) — équivalent Azure de Dataflow/Glue ET de Managed Service for Apache Airflow/MWAA côté orchestration — [doc officielle](https://learn.microsoft.com/en-us/azure/data-factory/)
 - **Microsoft Purview** : gouvernance de données unifiée — catalogue, qualité, lignée, intégré nativement à Fabric — équivalent Azure de Knowledge Catalog/Lake Formation — [doc officielle](https://learn.microsoft.com/en-us/purview/)
