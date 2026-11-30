@@ -27,7 +27,7 @@ D(x) = d_{tree\,1}(x) + d_{tree\,2}(x) + ... + d_{tree\,n}(x)
 ```
 
 > [!TIP]
-> 👉 **XGBoost** — implémentation dédiée et très optimisée du gradient boosting (inspirée de certaines idées du Deep Learning), avec early stopping via un jeu de validation dédié.
+> 👉 **XGBoost** — implémentation dédiée et très optimisée du gradient boosting : approximation au second ordre de la loss, régularisation des feuilles, gestion native des valeurs manquantes, recherche des seuils par histogramme ; early stopping via un jeu de validation dédié.
 
 :::compare
 - **Avantages Bagging** : réduit la variance/overfitting, applicable à n'importe quel modèle
