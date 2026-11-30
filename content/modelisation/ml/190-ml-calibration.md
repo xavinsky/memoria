@@ -12,4 +12,4 @@ subgroup: Métriques
 2. Si le modèle est mal calibré, le RECALIBRER : entraîner un mapping supplémentaire (souvent une régression logistique ou une régression isotonique) qui corrige les probabilités brutes vers de vraies fréquences observées
 
 > [!TIP]
-> 👉 Important seulement quand la VALEUR de la probabilité compte (ex: risque de défaut de paiement, probabilité météo) — si seule la classe prédite (via un seuil) importe, la calibration ne change rien à l'accuracy/au F1.
+> 👉 Important seulement quand la VALEUR de la probabilité compte (ex: risque de défaut de paiement, probabilité météo) — une recalibration monotone ne change pas le CLASSEMENT des observations (AUC), mais à seuil fixe (0.5) elle peut changer les classes prédites, donc l'accuracy et le F1. Le **score de Brier** (écart quadratique entre probabilité et réalité, plus bas = mieux) chiffre la qualité des probabilités ; sklearn fournit `CalibratedClassifierCV`.

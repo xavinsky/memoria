@@ -36,4 +36,4 @@ calibrated.fit(X_train, y_train)
 calibrated.predict_proba(X_new)
 ```
 Params: -
-Explication: entraîne des clones du modèle sur des sous-folds puis recalibre leurs probabilités — les prédictions de classe (predict()) ne changent pas, seules les probabilités sont corrigées
+Explication: entraîne des clones du modèle sur des sous-folds puis recalibre leurs probabilités — predict() renvoie la classe la plus probable APRÈS calibration : les classes prédites peuvent donc changer
