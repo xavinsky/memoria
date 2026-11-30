@@ -5,6 +5,9 @@ subgroup: Concepts Modèles
 
 ![](../../diagrams/ml-model-selection-1.svg)
 
+> [!TIP]
+> 👉 Les tableaux suivent la [carte de choix de scikit-learn](https://scikit-learn.org/stable/machine_learning_map.html). **Sur données tabulaires**, un gradient boosting (`HistGradientBoosting*`, LightGBM, XGBoost — cf. [Ensemble Methods](#ml-ensemble-methods)) est un choix fort à essayer d'emblée, après le modèle linéaire de référence.
+
 :::category Classification {#cat-classification}
 prédire une catégorie parmi un nombre fini de classes connues : target discrète, labels disponibles.
 :::
