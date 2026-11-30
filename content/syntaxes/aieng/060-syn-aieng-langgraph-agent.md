@@ -8,7 +8,7 @@ type: syntax
 Syntaxe:
 ```
 from langchain.agents import create_agent
-agent_executor = **create_agent**(model, tools)
+agent = **create_agent**(model, tools)
 ```
 Résultat: tools = liste d'objets Tool (cf. [Tool Calling](#syn-aieng-tool-calling)) — combine le cerveau (model) et la boîte à outils ; contrairement au tool calling seul, l'agent EXÉCUTE lui-même les tools nécessaires
 
@@ -16,7 +16,7 @@ Résultat: tools = liste d'objets Tool (cf. [Tool Calling](#syn-aieng-tool-calli
 Syntaxe:
 ```
 from langchain_core.messages import HumanMessage
-response = agent_executor.**invoke**({"messages": [HumanMessage(content=query)]})
+response = agent.**invoke**({"messages": [HumanMessage(content=query)]})
 response["messages"][-1].content
 ```
 Résultat: l'état de l'agent est une liste de messages ; le dernier contient la réponse finale, après tous les appels de tools intermédiaires
@@ -24,7 +24,7 @@ Résultat: l'état de l'agent est une liste de messages ; le dernier contient la
 ## Suivre les étapes intermédiaires en streaming
 Syntaxe:
 ```
-for step in agent_executor.**stream**(
+for step in agent.**stream**(
     {"messages": [HumanMessage(content=query)]}, stream_mode="values",
 ):
     step["messages"][-1].pretty_print()
@@ -43,7 +43,7 @@ def handle_tool_errors(request, handler):
     except Exception as e:
         return ToolMessage(content=f"Tool error: {e}", tool_call_id=request.tool_call["id"])
 
-agent_executor = create_agent(model, tools, middleware=[handle_tool_errors])
+agent = create_agent(model, tools, middleware=[handle_tool_errors])
 ```
 Résultat: middleware = intercepte les appels de tool ; sans ça, une erreur d'un tool (ex: accès API refusé) fait planter tout l'agent au lieu de laisser le LLM s'adapter
 
@@ -52,7 +52,7 @@ Syntaxe:
 ```
 from langgraph.checkpoint.memory import MemorySaver
 memory = MemorySaver()
-agent_executor = create_agent(model, tools, **checkpointer**=memory)
+agent = create_agent(model, tools, **checkpointer**=memory)
 ```
 Résultat: sans checkpointer, chaque .invoke() repart de zéro — avec, l'historique de conversation est conservé automatiquement, identifié par un thread_id (ligne suivante)
 
@@ -60,14 +60,14 @@ Résultat: sans checkpointer, chaque .invoke() repart de zéro — avec, l'histo
 Syntaxe:
 ```
 config = {"configurable": {"**thread_id**": "abc123"}}
-agent_executor.invoke({"messages": [...]}, config=config)
+agent.invoke({"messages": [...]}, config=config)
 ```
 Résultat: même thread_id = même fil de conversation (mémoire partagée) ; changer de thread_id démarre une conversation vierge
 
 ## Orienter le comportement de l'agent
 Syntaxe:
 ```
-agent_executor = create_agent(
+agent = create_agent(
     model, tools, **system_prompt**="...instructions de comportement...",
 )
 ```
