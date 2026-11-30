@@ -20,4 +20,4 @@ Contrairement au workflow Scikit-learn (cf. [Workflow ML](#ml-lifecycle), groupe
 11. **Prédire** sur une donnée nouvelle une fois le modèle validé
 
 > [!TIP]
-> 👉 Déploiement (API de prédiction, monitoring en production, outils comme MLflow) : pas encore couvert dans ce mémo — hors périmètre tant que ce n'est pas vu en cours.
+> 👉 **Déploiement** : [suivi d'expériences et registry](#aieng-experiment-tracking), [optimisation de l'inférence](#aieng-inference-optimization), [monitoring d'un LLM](#aieng-llm-monitoring), [dérive en production](#infra-drift) (onglet Industrialisation).
