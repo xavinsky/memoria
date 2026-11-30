@@ -65,7 +65,7 @@ Estime la performance avant de toucher au test set.
 > 👉 **Choisir K** : compromis fiabilité / temps de calcul — règle empirique : K=5 ou K=10.
 
 > [!WARNING]
-> ⚠️ **Ce que `cross_validate` ne fait pas** : elle ne renvoie pas un modèle entraîné, elle ne fait que scorer un modèle hypothétique entraîné sur tout le dataset — pour obtenir un modèle utilisable, il faut ensuite le fit sur l'ensemble des données.
+> ⚠️ **Ce que `cross_validate` ne fait pas** : elle entraîne K modèles, chacun sur K−1 folds, et ne renvoie que leurs scores — pour obtenir un modèle utilisable, il faut ensuite le fit sur l'ensemble des données.
 
 ```
 cv_results = **cross_validate**(model, X_train, y_train, cv=5)
