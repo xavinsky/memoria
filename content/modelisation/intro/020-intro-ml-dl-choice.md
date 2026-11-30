@@ -20,3 +20,6 @@ title: ML, DL ou RL ?
 
 > [!TIP]
 > 👉 Le manque de données pour du DL peut être contourné par le **Transfer Learning** — repartir d'un modèle déjà entraîné sur un gros dataset, plutôt que d'entraîner from scratch.
+
+> [!TIP]
+> 👉 **Quatrième option, ne rien entraîner** : interroger un modèle de fondation (zero-shot, ou few-shot avec quelques exemples dans le prompt), surtout pour du texte ou des images. À mesurer contre le ML classique : [ExemplIA ▸ Tri de tickets](https://tekio.org/exemplia/tri-tickets.html) compare les deux ; [AmeliorIA ▸ Fine-tuning supervisé](https://tekio.org/amelioria/fine-tuning-supervise.html) montre l'étape suivante.
