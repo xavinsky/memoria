@@ -10,13 +10,16 @@ columns:
 ---
 
 ## FunctionTransformer — encapsuler une fonction
+Incorrect: FunctionTransformer(**lambda** x: np.round(x, decimals=2))
 Syntaxe:
 ```
 from sklearn.preprocessing import FunctionTransformer
-rounder = **FunctionTransformer**(lambda x: np.round(x, decimals=2))
+def arrondir(x):
+    return np.round(x, decimals=2)
+rounder = **FunctionTransformer**(arrondir)
 ```
 Params: -
-Explication: encapsule une fonction Python en Transformer Sklearn, utilisable en Pipeline/ColumnTransformer — uniquement pour des transformations stateless (qui n'apprennent rien pendant .fit(), ex: log(X))
+Explication: encapsule une fonction Python en Transformer Sklearn, pour des transformations stateless (qui n'apprennent rien pendant .fit()). Fonction nommée au niveau du module : une lambda ne se sérialise pas, le pipeline ne pourrait pas être sauvegardé
 
 ## Classe custom — transformation stateful
 Syntaxe:
