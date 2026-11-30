@@ -16,3 +16,6 @@ Un projet ML/LLM accumule vite des paramètres épars (hyperparamètres, chemins
 
 > [!TIP]
 > 👉 Les deux familles se combinent : une config Hydra versionnée par git détermine QUELS paramètres ont produit un modèle, DVC garantit que les données/poids correspondant à ce commit précis sont retrouvables plus tard.
+
+> [!TIP]
+> 🔗 **Voir en pratique** : [AmeliorIA ▸ Structure commune](https://github.com/xavinsky/amelioria/blob/main/docs/structure-commune.md) (une même ligne de commande et les mêmes clés de configuration, surchargées par `--set`, pour tous les exemples)
