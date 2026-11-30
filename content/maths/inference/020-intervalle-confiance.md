@@ -23,7 +23,7 @@ upper = mu_estim.**ppf**((1 + confidence) / 2)
 - **90%** : "very likely"
 - **2σ (95%)** : "extremely likely"
 - **3σ (99.7%)** : "virtually certain"
-- **5σ** : seuil de "preuve" en physique théorique
+- **5σ** : seuil de "découverte" en physique des particules expérimentale
 :::
 
 **Taille d'échantillon n suffisante pour appliquer le TCL** : n > 30 → le TCL s'applique, on peut utiliser l'écart-type d'échantillon s pour approximer σ. n > 10 ET données non skewed / sans outliers → le TCL s'applique encore. Population déjà connue comme normale → le TCL s'applique quel que soit n, même très petit (à part : n < 10% × N pour considérer les tirages indépendants même sans remise).
