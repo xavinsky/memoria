@@ -15,7 +15,7 @@ H_0 : \text{la série n'est PAS stationnaire}
 :::compare
 - **Décomposition** : retirer trend + seasonal, ne garder/prédire que les résidus (cf. [Décomposition](#ml-ts-decomposition))
 - **Differencing** : $Y_{diff} = Y_t - Y_{t-1}$ — souvent suffisant en un seul ordre ; répéter (2nd ordre, etc.) jusqu'à stationnarité, sans sur-différencier
-- **Transformation** : log, exp... — utile quand la série a un comportement exponentiel plutôt qu'un simple décalage de niveau
+- **Transformation** : log ou Box-Cox — stabilise la variance, utile quand la série a un comportement exponentiel plutôt qu'un simple décalage de niveau
 :::
 
 > [!TIP]
