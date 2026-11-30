@@ -448,7 +448,7 @@ algorithme de clustering non supervisé : assigne chaque point au centroïde le 
 
 ## Keras
 
-API Deep Learning de haut niveau, exécutée au-dessus de TensorFlow, pour définir et entraîner des réseaux de neurones. [Modélisation ▸ Neurone, Layer, Réseau de neurones](#dl-neuron-network)
+API Deep Learning de haut niveau pour définir et entraîner des réseaux de neurones ; Keras 3 s'exécute sur TensorFlow, JAX ou PyTorch. [Modélisation ▸ Neurone, Layer, Réseau de neurones](#dl-neuron-network)
 
 ## Kernel (CNN)
 
@@ -484,7 +484,7 @@ taille du pas de la descente de gradient à chaque itération — trop petit : c
 
 ## Lemmatisation
 
-ramène chaque mot à sa racine ("running" → "run") pour regrouper les mots par sens plutôt que par forme exacte. [Modélisation ▸ Text Preprocessing](#ml-nlp-preprocessing)
+ramène chaque mot à son lemme, la forme du dictionnaire ("meilleurs" → "bon") ; le stemming, plus brutal, coupe à la racine. [Modélisation ▸ Text Preprocessing](#ml-nlp-preprocessing)
 
 ## Log Loss (Cross-Entropy)
 
@@ -532,7 +532,7 @@ couche récurrente introduite pour corriger le vanishing gradient d'un SimpleRNN
 
 ## Machine Learning
 
-modèles statistiques/algorithmiques sur données structurées (régression, arbres, SVM, clustering, PCA...) — par opposition au Deep Learning, réservé aux données non-structurées. [Modélisation ▸ Qu'est-ce que la Modélisation](#intro-overview)
+modèles statistiques et algorithmiques (régression, arbres, SVM, clustering, PCA...), surtout employés sur des données tabulaires ; le Deep Learning domine sur les images, le texte et l'audio. [Modélisation ▸ Qu'est-ce que la Modélisation](#intro-overview)
 
 ## MAE (Mean Absolute Error)
 
@@ -760,7 +760,7 @@ récupère les documents pertinents pour une question (Information Retrieval) pu
 
 ## Random Forest
 
-bagging d'arbres de décision — cas particulier du Bagging optimisé spécifiquement pour les arbres. [Modélisation ▸ Ensemble Methods](#ml-ensemble-methods)
+bagging d'arbres de décision qui tire en plus un sous-ensemble de features à chaque coupure, ce qui décorrèle les arbres. [Modélisation ▸ Ensemble Methods](#ml-ensemble-methods)
 
 ## Random Search
 
