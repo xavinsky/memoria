@@ -30,7 +30,8 @@ df['price'] = pd.**to_numeric**(df['price'].str.replace(',', '.'), errors='coerc
 
 ```
 imputer = SimpleImputer(strategy="median")
-df[['col']] = imputer.**fit_transform**(df[['col']])
+X_train[['col']] = imputer.**fit_transform**(X_train[['col']])
+X_test[['col']] = imputer.**transform**(X_test[['col']])
 
 scaler = StandardScaler()
 X_train = scaler.**fit_transform**(X_train)
