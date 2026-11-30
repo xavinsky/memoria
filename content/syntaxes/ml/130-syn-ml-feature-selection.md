@@ -29,17 +29,19 @@ Résultat: sans abs(), une corrélation négative forte (-0.9) passerait après 
 Syntaxe:
 ```
 from sklearn.inspection import permutation_importance
-model.fit(X, y)
-result = **permutation_importance**(model, X, y, n_repeats=10)
+model.fit(X_train, y_train)
+result = **permutation_importance**(model, X_val, y_val, n_repeats=10)
 result.importances_mean
 ```
-Résultat: n_repeats (nombre de mélanges aléatoires par feature) : mélange aléatoirement une feature et mesure la chute de score — grosse chute = feature importante, chute nulle/négative = feature peu utile
+Résultat: mélange une feature et mesure la chute de score — grosse chute = feature importante. À calculer sur un jeu TENU À L'ÉCART : sur le train, une feature de bruit apprise par cœur paraît importante
 
 ## Éliminer les features faibles et re-valider
+Incorrect: choisir les features sur tout X, puis cross_validate sur ce même X
 Syntaxe:
 ```
-weak = importance_df[importance_df['importance_mean'] <= 0]['feature']
-X_reduced = X.**drop**(columns=weak)
-cross_validate(model, X_reduced, y, cv=5)['test_score'].mean()
+from sklearn.feature_selection import SelectFromModel
+from sklearn.pipeline import make_pipeline
+pipe = make_pipeline(**SelectFromModel**(RandomForestClassifier()), model)
+cross_validate(pipe, X, y, cv=5)['test_score'].mean()
 ```
-Résultat: seuil ≤ 0 : une importance nulle/négative signifie que mélanger la feature n'a pas dégradé (voire a amélioré) le score — comparer au score de base pour vérifier qu'il ne chute pas significativement
+Résultat: la sélection est refaite dans chaque pli, sur ses seules données d'entraînement ; sinon le score est optimiste, même sur du bruit pur. RFECV choisit en plus le nombre de features par validation croisée
