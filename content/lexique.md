@@ -298,6 +298,10 @@ remplace la Q-table par un réseau de neurones qui prédit les Q-values à parti
 
 loi du nombre d'événements indépendants survenant à taux moyen constant sur un intervalle. [Maths ▸ Loi de Poisson, lois continues & variances](#proba-lois-continues)
 
+## Model card
+
+fiche d'un modèle : usage prévu, données, métriques, limites et licence. [Industrialisation ▸ Model cards & licences des modèles](#aisec-model-cards-licences)
+
 ## Écart interquartile (IQR)
 
 Q3-Q1 ; un point est considéré outlier hors de [Q1-1.5·IQR, Q3+1.5·IQR] — règle utilisée par les moustaches d'un boxplot. [Maths ▸ Statistiques descriptives](#stats-desc-descriptives)
