@@ -26,12 +26,26 @@ response = client.models.generate_content(
 Résultat: le LLM choisit d'appeler (ou non) la fonction décrite
 
 ## Récupérer les arguments extraits
+Incorrect: response.candidates[0].content.parts[0].function_call.args
 Syntaxe:
 ```
-args = response.candidates[0].content.parts[0].function_call.args
-my_function(**args)
+for appel in response.**function_calls** or []:
+    appel.name, appel.args
 ```
-Résultat: le LLM ne fait qu'EXTRAIRE les arguments — c'est votre code qui appelle réellement la fonction
+Résultat: l'appel n'est pas forcément la première partie de la réponse (un texte peut le précéder), et il peut y en avoir plusieurs. Le LLM ne fait qu'EXTRAIRE les arguments — c'est votre code qui appelle la fonction
+
+## Valider les arguments avant d'appeler
+Incorrect: my_function(**args)
+Syntaxe:
+```
+from pydantic import BaseModel, Field
+class Args(BaseModel, extra="forbid"):
+    equipe: str
+    limite: int = Field(10, ge=1, le=50)
+valides = Args.**model_validate**(appel.args)
+my_function(**dict(valides))
+```
+Résultat: les arguments produits par le modèle sont des données NON FIABLES (cf. [Prompt Injection](#aisec-prompt-injection)) : types, bornes et liste blanche vérifiés par le code ; une action sensible demande en plus une confirmation
 
 ## Convertir une fonction Python en tool (LangChain)
 Syntaxe:
