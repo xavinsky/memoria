@@ -20,6 +20,7 @@ On classe les modèles en 3 familles — Machine Learning classique / Deep Learn
 :::compare
 - **Apprentissage supervisé** : chaque exemple d'entraînement a une bonne réponse connue (label) — le modèle apprend à la reproduire (ex: régression, classification)
 - **Apprentissage non supervisé** : aucun label fourni — le modèle trouve des structures/patterns dans les données seules (ex: clustering, réduction de dimension)
+- **Apprentissage auto-supervisé** : la bonne réponse est tirée de la donnée elle-même (mot masqué, mot suivant) — mode de pré-entraînement des LLM et des modèles d'embedding
 - **Apprentissage semi-supervisé** : un petit nombre d'exemples labellisés + beaucoup de données non labellisées — utile quand labelliser coûte cher, le modèle généralise à partir des deux
 - **Apprentissage par essai-erreur (récompense)** : pas de label — seulement une récompense reçue après une séquence d'actions, l'agent apprend par essai-erreur — propre au Reinforcement Learning
 :::
