@@ -11,7 +11,14 @@ Un modèle brut sorti d'un script PyTorch de Data Scientist est souvent une horr
 :::
 
 > [!WARNING]
-> ⚠️ Faire tourner un LLM en prod avec du code PyTorch classique est intenable en mémoire. Les **moteurs d'inférence LLM** (**vLLM**, **TGI** — Text Generation Inference) gèrent l'optimisation de la mémoire VRAM (via le **PagedAttention**) pour multiplier le débit par 2 à 4.
+> ⚠️ Servir un LLM avec une boucle PyTorch simple gaspille le GPU. Les **moteurs d'inférence LLM** combinent le [**continuous batching**](#infra-observability-perf) et une gestion fine du KV-cache (**PagedAttention** dans vLLM). L'[article de vLLM](https://arxiv.org/abs/2309.06180) mesure un débit 2 à 4 fois supérieur à latence égale face à des moteurs déjà optimisés (FasterTransformer, Orca).
+
+:::compare
+- **Servir à plusieurs utilisateurs** : **vLLM**, **SGLang**
+- **Faire tourner en local** : **llama.cpp** (format **GGUF**, CPU ou GPU), **Ollama**
+:::
+
+**TGI** (Text Generation Inference, Hugging Face) est en [mode maintenance](https://github.com/huggingface/text-generation-inference) : Hugging Face recommande vLLM, SGLang ou llama.cpp.
 
 > [!TIP]
 > 👉 Combinable avec la [Quantization/Distillation](#mlops-model-compression) : un modèle déjà quantizé exporté en ONNX/TensorRT cumule les deux gains.
