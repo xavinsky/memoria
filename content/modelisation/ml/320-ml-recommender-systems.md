@@ -3,7 +3,7 @@ title: Systèmes de recommandation
 subgroup: Modèles
 ---
 
-Méthode **memory-based** : pas de modèle qui "apprend" au sens classique — on précalcule une matrice de similarités entre items (ou entre utilisateurs), réutilisée directement pour recommander.
+Deux familles : les méthodes **memory-based** (décrites ici : on précalcule des similarités entre items ou entre utilisateurs, réutilisées directement) et les méthodes **model-based**, surtout la **factorisation de matrice** (SVD, ALS), qui apprend un vecteur par utilisateur et par item à partir des seules notes observées.
 
 :::compare
 - **Content-based** : similarité calculée à partir des ATTRIBUTS des items (ex: genres/tags d'un film) — recommande des items similaires par leur contenu, même sans aucune interaction utilisateur
@@ -11,7 +11,10 @@ Méthode **memory-based** : pas de modèle qui "apprend" au sens classique — o
 - **Hybrid** : combine les deux (ex: moyenne des deux similarités) — plus robuste que chacune seule : le contenu ancre la recommandation dans la thématique, le collaboratif ajoute la popularité/le goût réel des utilisateurs
 :::
 
-1. Construire une matrice **item × features** (content-based : Bag-of-Words sur du texte, cf. NLP) ou **item × utilisateurs** (collaborative : pivot des notes, 0 pour une note manquante)
-2. Réduire sa dimension si elle est grande/creuse (cf. `TruncatedSVD`, page Syntaxes)
+1. Construire une matrice **item × features** (content-based : Bag-of-Words sur du texte, cf. NLP) ou **item × utilisateurs** (collaborative : pivot des notes)
+2. Réduire sa dimension si elle est grande/creuse (cf. `TruncatedSVD`, page Syntaxes) — sur du texte ou des attributs
 3. Calculer la **similarité cosinus** entre un item cible et tous les autres (cf. page Syntaxes) — ou utiliser `NearestNeighbors` (cf. Unsupervised Learning, page Syntaxes) pour ne récupérer que les k plus proches
 4. Recommander les items les plus similaires (hors l'item cible lui-même)
+
+> [!WARNING]
+> ⚠️ **Une note manquante n'est pas un 0** : la remplir par 0 revient à dire « n'a pas aimé » et fausse les similarités. Centrer les notes par utilisateur (l'absence vaut alors « sa moyenne ») ou ne calculer que sur les notes observées.
