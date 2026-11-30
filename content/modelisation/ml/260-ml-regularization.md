@@ -26,7 +26,10 @@ ElasticNet: L = \|y-\hat y\|^2 + \alpha\big(\lambda|\beta| + (1-\lambda)\|\beta\
 > ⚠️ L'intercept β₀ n'est **jamais** régularisé — seuls β₁...βₚ (les coefficients associés à une feature) le sont. Toujours scaler les features avant de régulariser, pour pénaliser chaque βᵢ équitablement (cf. Feature Scaling, page Syntaxes).
 
 > [!TIP]
-> 👉 **α (alpha)** contrôle la force de la régularisation — α grand : modèle plus simple, ⤵ variance, ⤴ bias ; α → 0 : revient à une régression non régularisée. Ridge/Lasso tendent à pénaliser davantage les features les moins statistiquement significatives (cf. p-values, page Maths ▸ Régression).
+> 👉 **α (alpha)** contrôle la force de la régularisation — α grand : modèle plus simple, ⤵ variance, ⤴ bias ; α → 0 : revient à une régression non régularisée.
 
 > [!TIP]
-> 💡 **Repère pratique** : Ridge quand on pense que tous les coefficients ont un impact ; Lasso comme outil de sélection de features (meilleure interprétabilité) ; la régularisation est presque toujours pertinente — Ridge est souvent activé par défaut dans les modèles Sklearn.
+> 💡 **Repère pratique** : Ridge quand on pense que tous les coefficients ont un impact ; Lasso comme outil de sélection de features (meilleure interprétabilité) ; la régularisation est presque toujours pertinente.
+
+> [!WARNING]
+> ⚠️ **`LogisticRegression` régularise par défaut** (pénalité L2, `C=1.0`, avec C = 1/α) : sans features mises à l'échelle, les coefficients sont pénalisés inégalement. `LinearRegression`, elle, n'a aucune pénalité.
