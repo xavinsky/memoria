@@ -1,32 +1,39 @@
 ---
-title: Data Augmentation — ImageDataGenerator
+title: Data Augmentation — couches Keras
 subgroup: Modèles de base
 subsubgroup: CNN
 type: syntax
 ---
 
 ## Définir les transformations
+Incorrect: from keras.preprocessing.image import ImageDataGenerator
 Syntaxe:
 ```
-from keras.preprocessing.image import ImageDataGenerator
-datagen = **ImageDataGenerator**(rotation_range=20, width_shift_range=0.1, zoom_range=0.1, horizontal_flip=True)
-datagen.fit(X_train)
+augmentation = keras.Sequential([
+    layers.**RandomFlip**('horizontal'),
+    layers.**RandomRotation**(0.1),
+    layers.**RandomTranslation**(0.1, 0.1),
+    layers.**RandomZoom**(0.1),
+])
 ```
-Résultat: chaque paramètre active un type de variation aléatoire ; .fit() calcule les stats nécessaires (ex: pour un centrage) sur X_train
+Résultat: chaque couche active un type de variation aléatoire (ImageDataGenerator n'est plus importable depuis keras)
 
-## Entraîner sur le flux augmenté
+## Intégrer au modèle
 Syntaxe:
 ```
-train_flow = datagen.**flow**(X_train, y_train, batch_size=64)
-model.fit(train_flow, validation_data=(X_val, y_val), epochs=50)
+model = keras.Sequential([
+    keras.Input(shape=(32, 32, 3)),
+    **augmentation**,
+    layers.Rescaling(1./255),
+    # ... convolutions, sortie
+])
 ```
-Résultat: validation_data OBLIGATOIRE ici (validation_split impossible avec un flow) — cf. page Modélisation ▸ [Data Augmentation](#dl-cnn-data-augmentation) ; le split train/val doit être fait AVANT d'appeler flow()
+Résultat: actives UNIQUEMENT pendant model.fit() (comme Dropout), inactives à la validation et à l'inférence — pas de logique séparée à maintenir
 
-## Alternative — augmentation intégrée au modèle (couches)
-Syntaxe:
-```
-model.add(layers.**RandomFlip**('horizontal'))
-model.add(layers.**RandomZoom**(0.1))
-model.add(layers.**RandomRotation**(0.1))
-```
-Résultat: ajoutées juste après Rescaling ; actives UNIQUEMENT pendant model.fit() (comme Dropout), inactives à l'inférence — mêmes avantages que Normalization intégrée (cf. page Syntaxes ▸ Preprocessing intégré au modèle) : pas de logique séparée à maintenir
+## Entraîner
+Syntaxe: model.**fit**(X_train, y_train, validation_data=(X_val, y_val), epochs=50)
+Résultat: cf. page Modélisation ▸ [Data Augmentation](#dl-cnn-data-augmentation) ; les images de validation ne sont pas augmentées
+
+## Visualiser des images augmentées
+Syntaxe: augmentation(images, **training=True**)
+Résultat: sans training=True, les couches renvoient les images inchangées
