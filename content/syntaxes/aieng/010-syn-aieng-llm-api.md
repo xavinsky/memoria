@@ -8,15 +8,16 @@ type: syntax
 Syntaxe:
 ```
 from google import genai
+MODELE = "gemini-3.5-flash-lite"
 client = genai.**Client**()
 ```
-Résultat: nécessite une clé API (variable d'environnement, ex: GOOGLE_API_KEY)
+Résultat: Gemini Developer API, avec une clé (variable d'environnement GOOGLE_API_KEY). Sur Google Cloud : genai.Client(enterprise=True, project=…, location=…) avec les identifiants ADC — cf. [MemorIA GCP ▸ Appeler Gemini](https://tekio.org/memoria-gcp/appeler-gemini.html). Les noms de modèles changent vite : les garder dans une variable
 
 ## Générer du texte
 Syntaxe:
 ```
 response = client.models.**generate_content**(
-    model="gemini-2.5-flash-lite",
+    model=MODELE,
     contents=prompt,
 )
 response.text
