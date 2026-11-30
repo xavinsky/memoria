@@ -6,7 +6,7 @@ subsubgroup: Autoencoder
 
 :::compare
 - **Compression** : l'espace latent EST une version compressée de l'input (ex: une image de 784 pixels réduite à 2 valeurs) — bien plus compact, au prix d'une perte d'information
-- **Génération** : le décodeur SEUL devient un générateur — n'importe quel point de l'espace latent (même jamais vu à l'entraînement) produit une nouvelle image plausible
+- **Génération** : le décodeur SEUL peut servir de générateur, mais l'espace latent d'un autoencodeur classique n'est pas régularisé — un point pris au hasard peut ne rien donner de plausible. Le **VAE** (Variational Autoencoder) encode chaque entrée en une distribution, rapprochée d'une loi normale pendant l'entraînement : on peut alors tirer des points de cet espace pour générer
 - **Débruitage (Denoising)** : entraîner avec une entrée BRUITÉE mais une target PROPRE — le modèle apprend à retirer le bruit plutôt qu'à le reproduire
 :::
 

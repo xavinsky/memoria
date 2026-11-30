@@ -72,7 +72,7 @@ aire sous la courbe ROC — mesure la capacité d'un classifieur à distinguer l
 
 ## Autoencoder
 
-réseau encodeur+décodeur entraîné à reconstruire son propre input via un espace latent compressé — compression, génération, débruitage. [Modélisation ▸ Autoencoder — encoder, décodeur, espace latent](#dl-autoencoder)
+réseau encodeur+décodeur entraîné à reconstruire son propre input via un espace latent compressé — compression, débruitage ; la génération demande une variante à espace latent régularisé, le VAE. [Modélisation ▸ Autoencoder — encoder, décodeur, espace latent](#dl-autoencoder)
 
 ## AutoTokenizer
 
