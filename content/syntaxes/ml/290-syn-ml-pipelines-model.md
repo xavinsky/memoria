@@ -51,9 +51,9 @@ Explication: accède à chaque étape par son nom pour inspecter un résultat in
 ## Exporter / recharger un pipeline entraîné
 Syntaxe:
 ```
-import pickle
-pickle.**dump**(pipeline_tuned, open('pipeline.pkl','wb'))
-my_pipeline = pickle.**load**(open('pipeline.pkl','rb'))
+import joblib
+joblib.**dump**(pipeline_tuned, 'pipeline.joblib')
+my_pipeline = joblib.**load**('pipeline.joblib')
 ```
 Params: -
-Explication: sauvegarde preprocessing + modèle entraînés pour les recharger sans réentraîner — utile pour le déploiement (module ML Ops)
+Explication: sauvegarde preprocessing + modèle entraînés. Format basé sur pickle : charger un fichier EXÉCUTE du code, ne jamais charger un fichier d'origine inconnue (skops est une alternative plus sûre) ; recharger avec la MÊME version de scikit-learn
