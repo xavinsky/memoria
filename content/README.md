@@ -228,6 +228,9 @@ titres, c'est l'ordre d'affichage.
 
 ## Pièges
 
+- **Renvois** : vers une autre carte, toujours un lien, jamais « ci-dessus », « ci-dessous » ou
+  « page suivante » (le build les refuse après un lien, après un nom de groupe et pour « page »).
+  « ci-dessus » reste correct à l'intérieur d'une même carte.
 - **`---` juste sous un paragraphe** en fait un titre : toujours une ligne vide avant.
 - **Caractères Markdown dans le texte** : un `*` ou un `_` isolé, un `<` suivi d'une lettre
   (`<PAD>`), une ligne qui commence par `1.` ou `-` doivent être précédés de `\` pour rester du
