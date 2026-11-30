@@ -24,6 +24,8 @@ Trouver les meilleurs **hyperparamètres** (ex: alpha) — à ne pas confondre a
 :::compare
 - **Grid Search** : teste TOUTES les combinaisons de la grille — exhaustif mais coûteux, peut manquer l'optimum entre deux valeurs testées, risque de surapprendre les hyperparamètres sur un petit dataset si trop de combinaisons essayées
 - **Random Search** : tire aléatoirement N combinaisons dans un espace de valeurs — moins de code, contrôle direct du temps de calcul (n_iter), utile quand certains hyperparamètres comptent plus que d'autres
+- **Recherche bayésienne (Optuna)** : choisit chaque essai d'après les résultats des précédents — rentable quand un entraînement coûte cher
+- **Successive halving (HalvingGridSearchCV, expérimental)** : évalue beaucoup de combinaisons avec peu de données, puis ne garde que les meilleures avec davantage
 :::
 
 > [!TIP]
