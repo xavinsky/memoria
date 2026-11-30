@@ -29,5 +29,13 @@ precision = \dfrac{TP}{TP+FP}
 F_1 = 2\cdot\dfrac{precision \times recall}{precision + recall}
 ```
 
+**Plus de deux classes** — precision, recall et F1 se calculent classe par classe puis se moyennent (`average=`, et les lignes de `classification_report`) :
+
+:::compare
+- **macro** : moyenne simple des classes ; une classe rare compte autant qu'une classe fréquente (c'est le F1 suivi par le [tri de tickets d'ExemplIA](https://tekio.org/exemplia/tri-tickets.html))
+- **weighted** : moyenne pondérée par l'effectif de chaque classe
+- **micro** : TP, FP et FN cumulés sur toutes les classes ; en classification à une seule étiquette, égale à l'accuracy
+:::
+
 > [!TIP]
 > 👉 Implémentation Sklearn de chacune, matrice de confusion et `classification_report` (cf. page Syntaxes ▸ [Métriques de classification](#syn-ml-metrics-classification)).
