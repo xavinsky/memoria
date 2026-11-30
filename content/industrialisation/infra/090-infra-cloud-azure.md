@@ -8,10 +8,10 @@ stocker, interroger et gouverner la donnée EN AMONT d'un modèle.
 :::
 
 :::compare
-- **Microsoft Fabric** : plateforme d'analytics unifiée (SaaS) — Data Warehouse, Lakehouse, Data Factory et Power BI autour d'un stockage commun (OneLake) — remplace stratégiquement **Azure Synapse Analytics** (fin de vie prévue en 2026) ; équivalent Azure de BigQuery/BigLake combinés — [doc officielle](https://learn.microsoft.com/en-us/fabric/)
-- **Azure Databricks** : plateforme Spark/lakehouse managée (partenariat Microsoft-Databricks) — équivalent Azure de Dataproc/EMR, très utilisée sur Azure spécifiquement — [doc officielle](https://learn.microsoft.com/en-us/azure/databricks/)
-- **Azure Data Factory** : ETL managé + orchestration de pipelines (aussi intégré à Fabric) — équivalent Azure de Dataflow/Glue ET de Cloud Composer/MWAA côté orchestration — [doc officielle](https://learn.microsoft.com/en-us/azure/data-factory/)
-- **Microsoft Purview** : gouvernance de données unifiée — catalogue, qualité, lignée, intégré nativement à Fabric — équivalent Azure de Dataplex/Lake Formation — [doc officielle](https://learn.microsoft.com/en-us/purview/)
+- **Microsoft Fabric** : plateforme d'analytics unifiée (SaaS) — Data Warehouse, Lakehouse, Data Factory et Power BI autour d'un stockage commun (OneLake) — remplace stratégiquement **Azure Synapse Analytics** (fin de vie prévue en 2026) ; équivalent Azure de BigQuery/Lakehouse combinés — [doc officielle](https://learn.microsoft.com/en-us/fabric/)
+- **Azure Databricks** : plateforme Spark/lakehouse managée (partenariat Microsoft-Databricks) — équivalent Azure de Managed Service for Apache Spark/EMR, très utilisée sur Azure spécifiquement — [doc officielle](https://learn.microsoft.com/en-us/azure/databricks/)
+- **Azure Data Factory** : ETL managé + orchestration de pipelines (aussi intégré à Fabric) — équivalent Azure de Dataflow/Glue ET de Managed Service for Apache Airflow/MWAA côté orchestration — [doc officielle](https://learn.microsoft.com/en-us/azure/data-factory/)
+- **Microsoft Purview** : gouvernance de données unifiée — catalogue, qualité, lignée, intégré nativement à Fabric — équivalent Azure de Knowledge Catalog/Lake Formation — [doc officielle](https://learn.microsoft.com/en-us/purview/)
 :::
 
 > [!TIP]
@@ -24,7 +24,7 @@ entraîner, déployer et monitorer VOS modèles.
 :::
 
 :::compare
-- **Azure Machine Learning** : plateforme managée pour entraîner/déployer/monitorer VOS modèles — training, hosting/serving, Model Registry, pipelines, notebooks intégrés (studio) — équivalent Azure de la partie "MLOps classique" de Vertex AI/SageMaker AI — [doc officielle](https://learn.microsoft.com/en-us/azure/machine-learning/)
+- **Azure Machine Learning** : plateforme managée pour entraîner/déployer/monitorer VOS modèles — training, hosting/serving, Model Registry, pipelines, notebooks intégrés (studio) — équivalent Azure de la partie "MLOps classique" de Gemini Enterprise Agent Platform/SageMaker AI — [doc officielle](https://learn.microsoft.com/en-us/azure/machine-learning/)
 :::
 
 👉 Compute :
@@ -39,7 +39,7 @@ entraîner, déployer et monitorer VOS modèles.
 
 :::compare
 - **Azure AI Search** : moteur de recherche + base vectorielle managée — équivalent Azure de Vector Search/OpenSearch Service, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://learn.microsoft.com/en-us/azure/search/)
-- **Azure ML managed feature store** : feature store managé de la plateforme — équivalent Azure de Vertex AI Feature Store/Feast (cf. [Feature Store](#aieng-feature-store), page MLOps) — [doc officielle](https://learn.microsoft.com/en-us/azure/machine-learning/concept-what-is-managed-feature-store)
+- **Azure ML managed feature store** : feature store managé de la plateforme — équivalent Azure d'Agent Platform Feature Store/Feast (cf. [Feature Store](#aieng-feature-store), page MLOps) — [doc officielle](https://learn.microsoft.com/en-us/azure/machine-learning/concept-what-is-managed-feature-store)
 :::
 
 ---

@@ -11,13 +11,13 @@ stocker, interroger et gouverner la donnée EN AMONT d'un modèle.
 - **Amazon Redshift** : data warehouse managé interrogé en SQL — équivalent AWS de BigQuery — [doc officielle](https://docs.aws.amazon.com/redshift/)
 - **Redshift ML** : entraîne un modèle ML DIRECTEMENT en SQL sur des données déjà dans Redshift — équivalent AWS de BigQuery ML — [doc officielle](https://docs.aws.amazon.com/redshift/latest/dg/machine_learning.html)
 - **Amazon Athena** : requêtage SQL serverless directement sur des fichiers S3, sans charger dans un warehouse — complète Redshift ; pas d'équivalent GCP aussi net (le plus proche : BigQuery en mode tables externes) — [doc officielle](https://docs.aws.amazon.com/athena/)
-- **Amazon EMR** : clusters Spark/Hadoop managés — équivalent AWS de Dataproc — [doc officielle](https://docs.aws.amazon.com/emr/)
-- **AWS Glue** : ETL managé (jobs Spark serverless) + Glue Data Catalog (métadonnées) — équivalent AWS combiné de Dataflow (ETL) et d'une partie de Dataplex (catalogue) — [doc officielle](https://docs.aws.amazon.com/glue/)
-- **AWS Lake Formation** : gouvernance et permissions fines sur un data lake S3/Glue Catalog — équivalent AWS de Dataplex côté gouvernance — [doc officielle](https://docs.aws.amazon.com/lake-formation/)
+- **Amazon EMR** : clusters Spark/Hadoop managés — équivalent AWS de Managed Service for Apache Spark — [doc officielle](https://docs.aws.amazon.com/emr/)
+- **AWS Glue** : ETL managé (jobs Spark serverless) + Glue Data Catalog (métadonnées) — équivalent AWS combiné de Dataflow (ETL) et d'une partie de Knowledge Catalog (catalogue) — [doc officielle](https://docs.aws.amazon.com/glue/)
+- **AWS Lake Formation** : gouvernance et permissions fines sur un data lake S3/Glue Catalog — équivalent AWS de Knowledge Catalog côté gouvernance — [doc officielle](https://docs.aws.amazon.com/lake-formation/)
 :::
 
 > [!TIP]
-> 👉 **[Amazon MWAA](https://docs.aws.amazon.com/mwaa/)** (Managed Workflows for Apache Airflow) orchestre ces briques entre elles — équivalent AWS de Cloud Composer.
+> 👉 **[Amazon MWAA](https://docs.aws.amazon.com/mwaa/)** (Managed Workflows for Apache Airflow) orchestre ces briques entre elles — équivalent AWS de Managed Service for Apache Airflow.
 
 ---
 
@@ -26,7 +26,7 @@ entraîner, déployer et monitorer VOS modèles.
 :::
 
 :::compare
-- **Amazon SageMaker AI** : plateforme managée qui centralise tout le cycle de vie ML — training, hosting/serving, Model Registry, pipelines — équivalent AWS de [Gemini Enterprise Agent Platform/ex-Vertex AI](#infra-cloud-gcp) ; renommée depuis "Amazon SageMaker" en décembre 2024 pour libérer ce nom (cf. ci-dessous) — [doc officielle](https://docs.aws.amazon.com/sagemaker/)
+- **Amazon SageMaker AI** : plateforme managée qui centralise tout le cycle de vie ML — training, hosting/serving, Model Registry, pipelines — équivalent AWS de [Gemini Enterprise Agent Platform](#infra-cloud-gcp) ; renommée depuis "Amazon SageMaker" en décembre 2024 pour libérer ce nom (cf. ci-dessous) — [doc officielle](https://docs.aws.amazon.com/sagemaker/)
 - **Amazon SageMaker (Unified Studio)** : environnement de développement UNIFIÉ qui regroupe Redshift/Athena/EMR/Glue/MWAA/Bedrock/SageMaker AI dans UNE seule interface — porte maintenant le nom "SageMaker" tout court ; pas d'équivalent GCP aussi intégré (le plus proche : BigQuery Studio, plus limité) — [doc officielle](https://docs.aws.amazon.com/sagemaker-unified-studio/latest/userguide/what-is-sagemaker-unified-studio.html)
 :::
 
@@ -43,7 +43,7 @@ entraîner, déployer et monitorer VOS modèles.
 
 :::compare
 - **Amazon OpenSearch Service (moteur vectoriel)** : base vectorielle managée — équivalent AWS de Vector Search, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://docs.aws.amazon.com/opensearch-service/)
-- **SageMaker Feature Store** : feature store managé — équivalent AWS de Vertex AI Feature Store/Feast (cf. [Feature Store](#aieng-feature-store), page MLOps) — [doc officielle](https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store.html)
+- **SageMaker Feature Store** : feature store managé — équivalent AWS d'Agent Platform Feature Store/Feast (cf. [Feature Store](#aieng-feature-store), page MLOps) — [doc officielle](https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store.html)
 :::
 
 ---

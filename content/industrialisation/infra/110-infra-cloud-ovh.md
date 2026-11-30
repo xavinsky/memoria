@@ -10,14 +10,14 @@ stocker, interroger et gouverner la donnée EN AMONT d'un modèle.
 :::
 
 :::compare
-- **Data Platform** : lakehouse construit sur Object Storage + Apache Iceberg + Trino (stack open-source) — équivalent PARTIEL de BigQuery/BigLake, sur une base ouverte plutôt qu'un moteur propriétaire — [doc officielle](https://docs.ovhcloud.com/en/guides/public-cloud/data-platform/general-what-is-the-data-platform)
+- **Data Platform** : lakehouse construit sur Object Storage + Apache Iceberg + Trino (stack open-source) — équivalent PARTIEL de BigQuery/Lakehouse, sur une base ouverte plutôt qu'un moteur propriétaire — [doc officielle](https://docs.ovhcloud.com/en/guides/public-cloud/data-platform/general-what-is-the-data-platform)
 - **Analytics Manager** : requêtage SQL + dashboards (compatible Power BI/Tableau) sur le Data Platform — équivalent PARTIEL de BigQuery côté requêtage/visualisation — [doc officielle](https://www.ovhcloud.com/en/public-cloud/analytics-manager/)
-- **Data Processing** : traitement Apache Spark managé — équivalent OVHcloud de Dataproc/EMR — [doc officielle](https://www.ovhcloud.com/en/public-cloud/data-processing-engine/)
-- **Managed Databases** : catalogue de bases managées (Kafka, PostgreSQL, MySQL, Cassandra, OpenSearch...) — briques individuelles, pas un service de gouvernance unifié comme Dataplex/Lake Formation — [doc officielle](https://www.ovhcloud.com/en/public-cloud/databases/)
+- **Data Processing** : traitement Apache Spark managé — équivalent OVHcloud de Managed Service for Apache Spark/EMR — [doc officielle](https://www.ovhcloud.com/en/public-cloud/data-processing-engine/)
+- **Managed Databases** : catalogue de bases managées (Kafka, PostgreSQL, MySQL, Cassandra, OpenSearch...) — briques individuelles, pas un service de gouvernance unifié comme Knowledge Catalog/Lake Formation — [doc officielle](https://www.ovhcloud.com/en/public-cloud/databases/)
 :::
 
 > [!TIP]
-> 👉 Pas d'équivalent trouvé chez OVHcloud pour **BigQuery ML** (entraîner un modèle directement en SQL) ni pour **Cloud Composer/MWAA** (orchestration de pipelines managée) — à combiner soi-même (Airflow auto-hébergé, ou orchestration via le Managed Kubernetes ci-dessous).
+> 👉 Pas d'équivalent trouvé chez OVHcloud pour **BigQuery ML** (entraîner un modèle directement en SQL) ni pour **Managed Service for Apache Airflow/MWAA** (orchestration de pipelines managée) — à combiner soi-même (Airflow auto-hébergé, ou orchestration via le Managed Kubernetes ci-dessous).
 
 ---
 
@@ -28,7 +28,7 @@ entraîner, déployer et monitorer VOS modèles.
 :::compare
 - **AI Training** : entraîne un modèle sur un ou plusieurs nœuds CPU/GPU (PyTorch, TensorFlow, Scikit-learn) — équivalent PARTIEL (côté training) de la plateforme MLOps de GCP/AWS — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-training/)
 - **AI Deploy** : déploie un modèle en production avec un point d'accès API — équivalent PARTIEL (côté hosting/serving) de la plateforme MLOps de GCP/AWS — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-deploy/)
-- **AI Notebooks** : notebooks Jupyter/VS Code managés, démarrage instantané — équivalent OVHcloud de Vertex AI Workbench/SageMaker Studio — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-notebooks/)
+- **AI Notebooks** : notebooks Jupyter/VS Code managés, démarrage instantané — équivalent OVHcloud d'Agent Platform Workbench/SageMaker Studio — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-notebooks/)
 :::
 
 👉 Compute :
