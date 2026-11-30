@@ -49,7 +49,7 @@ partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
 :::
 
 :::compare
-- **Microsoft Foundry** : plateforme pour CONSOMMER des modèles et construire des applications/agents — **Foundry Models** (catalogue de 10 000+ modèles : Azure OpenAI, Anthropic Claude, Meta, Mistral, Cohere...) + **Foundry Agent Service** (construction d'agents) — équivalent Azure de Model Garden/Bedrock ET d'Agent Studio-ADK/Bedrock AgentCore réunis ; renommée 2 fois en 1 an (Azure AI Studio → Azure AI Foundry, nov. 2024 → Microsoft Foundry, nov. 2025) — [doc officielle](https://learn.microsoft.com/en-us/azure/foundry/)
+- **Microsoft Foundry** : plateforme pour CONSOMMER des modèles et construire des applications/agents — **Foundry Models** (catalogue de 10 000+ modèles : Azure OpenAI, Anthropic Claude, Meta, Mistral, Cohere...) + **Foundry Agent Service** (construction d'agents) — équivalent Azure de Model Garden/Bedrock ET d'Agent Studio-ADK/Bedrock AgentCore réunis ; anciennement Azure AI Studio puis Azure AI Foundry — [doc officielle](https://learn.microsoft.com/en-us/azure/foundry/)
 :::
 
 > [!TIP]
