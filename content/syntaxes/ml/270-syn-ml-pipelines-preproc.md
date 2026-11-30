@@ -56,7 +56,7 @@ Explication: équivalents de Pipeline/ColumnTransformer/FeatureUnion sans nommer
 Syntaxe:
 ```
 from sklearn.compose import make_column_selector
-num_col = **make_column_selector**(dtype_include=['float64'])
+num_col = **make_column_selector**(dtype_include=np.number)  # int et float
 cat_col = make_column_selector(dtype_include=['object','bool'])
 ```
 Params: dtype_include / dtype_exclude
