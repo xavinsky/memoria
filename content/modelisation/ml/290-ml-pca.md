@@ -10,7 +10,7 @@ subgroup: Modèles
 > [!WARNING]
 > ⚠️ Les features doivent être **centrées-réduites** (StandardScaler) avant la PCA — sinon une feature à grande échelle domine artificiellement la variance. En interne, `PCA.transform()` ne fait que CENTRER (soustraire la moyenne), jamais réduire — d'où l'importance de scaler soi-même en amont.
 
-Chaque **Principal Component (PC)** est une combinaison linéaire des features d'origine, orthogonale aux autres (0 multicolinéarité entre PCs), rangée par ordre décroissant de variance expliquée.
+Elle se calcule par [SVD](#algebre-svd). Chaque **Principal Component (PC)** est une combinaison linéaire des features d'origine, orthogonale aux autres (0 multicolinéarité entre PCs), rangée par ordre décroissant de variance expliquée.
 
 ```math
 Z_1 = a_{11}X_1 + a_{12}X_2 + a_{13}X_3

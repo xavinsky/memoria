@@ -125,7 +125,7 @@ y=1 \Rightarrow LogLoss = -\log(\hat y) \qquad y=0 \Rightarrow LogLoss = -\log(1
 
 :::step D'où vient le nom « Cross-Entropy »
 
-En théorie de l'information (Shannon), l'**entropie** d'une distribution de probabilité mesure son imprévisibilité. La **cross-entropie** entre une distribution "vraie" et une distribution "prédite" mesure l'écart entre les deux — exactement ce que fait notre formule entre y (la vraie distribution, 0 ou 1) et ŷ (la distribution prédite par le modèle). Le Log Loss d'un classifieur binaire est un cas particulier de cross-entropie, ce qui explique pourquoi les deux noms désignent la même formule.
+En théorie de l'information (Shannon), l'**entropie** d'une distribution de probabilité mesure son imprévisibilité. La **cross-entropie** entre une distribution "vraie" et une distribution "prédite" mesure l'écart entre les deux — exactement ce que fait notre formule entre y (la vraie distribution, 0 ou 1) et ŷ (la distribution prédite par le modèle). Le Log Loss d'un classifieur binaire est un cas particulier de cross-entropie, ce qui explique pourquoi les deux noms désignent la même formule (cf. [Entropie, cross-entropy & divergence KL](#proba-entropie-kl)).
 
 :::
 
