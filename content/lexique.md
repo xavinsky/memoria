@@ -1002,6 +1002,10 @@ la moyenne d'échantillons tend vers une loi normale quand la taille d'échantil
 
 suite d'observations prises à intervalles de temps réguliers — deux objectifs : comprendre (décomposer) ou prévoir (forecaster). [Modélisation ▸ Modèles ▸ Time Series ▸ Décomposition](#ml-ts-decomposition)
 
+## Tokenizer
+
+composant qui découpe le texte en tokens et les convertit en identifiants numériques. [Modélisation ▸ Tokenization — du texte aux entiers](#dl-tokenization)
+
 ## Tokenizer (Keras)
 
 ancienne classe Keras de vectorisation mot→entier (`fit_on_texts`, `texts_to_sequences`), dépréciée au profit de `TextVectorization`. [Modélisation ▸ Tokenization — du texte aux entiers](#dl-tokenization)
