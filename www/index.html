@@ -185,6 +185,10 @@ var stockage = {
     --shadow-card: 0 0 0 1px var(--line), 0 5px 16px rgba(0,0,0,0.6);
     --shadow-bar: 0 0 0 1px var(--line);
   }
+  /* Liens du contenu en thème sombre : le bleu par défaut du navigateur y est illisible.
+     Spécificité minimale (:where), les liens déjà stylés gardent leur couleur. */
+  @media (prefers-color-scheme: dark){ :where(:root:not([data-theme="light"])) a{color:var(--tone-bright);} }
+  :where(:root[data-theme="dark"]) a{color:var(--tone-bright);}
   html{scroll-behavior:smooth;}
   *{box-sizing:border-box;}
   html,body{margin:0;padding:0;height:100%;}
