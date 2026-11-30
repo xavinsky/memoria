@@ -5,16 +5,20 @@ subsubgroup: CNN
 ---
 
 :::compare
-- **Premières couches de convolution** : capturent des features spatiales générales (contours, formes) — kernels plus grands (ex: 5×5), peu de filtres (32, 64...)
-- **Dernières couches de convolution** : capturent des détails plus fins et abstraits — kernels plus petits (ex: 3×3), plus de filtres (128, 256...)
+- **Premières couches de convolution** : capturent des motifs locaux et généraux (contours, textures) — peu de filtres (32, 64...)
+- **Dernières couches de convolution** : voient une zone plus large de l'image (champ récepteur) et capturent des motifs plus globaux et abstraits (parties d'objets) — plus de filtres (128, 256...)
 :::
 
-Ré-entraîner depuis zéro un réseau au niveau des architectures SOTA (AlexNet, VGG16...) est coûteux en temps de calcul et demande énormément de données. Le **Transfer Learning** réutilise à la place les couches de convolution d'un modèle déjà entraîné sur un très grand dataset d'images (ex: ImageNet) — ces couches savent déjà extraire des patterns visuels génériques.
+Ré-entraîner depuis zéro un réseau au niveau des architectures de référence (ResNet, EfficientNet, ConvNeXt, Vision Transformer) est coûteux en temps de calcul et demande énormément de données. Le **Transfer Learning** réutilise à la place les couches de convolution d'un modèle déjà entraîné sur un très grand dataset d'images (ex: ImageNet) — ces couches savent déjà extraire des patterns visuels génériques.
 
-1. Charger un modèle SOTA pré-entraîné (ex: VGG16) et **freezer** (geler) ses couches de convolution — leurs poids ne sont plus mis à jour pendant `model.fit()`
+1. Charger un modèle pré-entraîné (ex: EfficientNet, ResNet50) et **freezer** (geler) ses couches de convolution — leurs poids ne sont plus mis à jour pendant `model.fit()`
 2. Retirer ses couches Dense d'origine (entraînées pour SA tâche de classification)
 3. Ajouter de nouvelles couches Dense adaptées à la tâche courante
 4. N'entraîner (forward/backward propagation) QUE ces nouvelles couches Dense
+5. **Fine-tuning** : dégeler ensuite les dernières couches de convolution et poursuivre avec un **learning rate faible** (les couches BatchNormalization restent en mode inférence)
 
 > [!TIP]
-> 👉 Plusieurs modèles pré-entraînés sont disponibles directement dans Keras (`keras.applications` — VGG16, VGG19, ResNet50...), avec leurs poids ImageNet.
+> 👉 Plusieurs modèles pré-entraînés sont disponibles directement dans Keras (`keras.applications` — ResNet50, EfficientNet, ConvNeXt, VGG16...), avec leurs poids ImageNet.
+
+> [!TIP]
+> 🔗 **Voir en pratique** : [AmeliorIA ▸ Fine-tuning supervisé](https://tekio.org/amelioria/fine-tuning-supervise.html) (dont un Vision Transformer)
