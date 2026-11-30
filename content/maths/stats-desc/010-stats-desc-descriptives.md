@@ -42,6 +42,12 @@ outliers = data[(data < q1 - 1.5*iqr) | (data > q3 + 1.5*iqr)]
 **Écart interquartile (IQR)** — un point est un outlier s'il sort de $[Q_1 - 1.5\,IQR,\ Q_3 + 1.5\,IQR]$ : c'est la règle utilisée par les moustaches d'un boxplot (`sns.boxplot`).
 
 ```math
+Cov(X,Y) = \dfrac{1}{n-1}\sum_{i=1}^n (x_i-\bar x)(y_i-\bar y)
+```
+
+**Covariance** (`np.cov(x, y)`, ddof=1) : positive si les deux variables montent ensemble, mais dépend de leurs unités ; la corrélation est la covariance divisée par les écarts-types. La **matrice de covariance** de plusieurs variables a les variances sur la diagonale et les covariances ailleurs : c'est elle que la [PCA](#ml-pca) décompose.
+
+```math
 r = Corr(X,Y) = \dfrac{\sum_{i=1}^n (x_i-\bar x)(y_i-\bar y)}{n\,\sigma_x\,\sigma_y}
 ```
 

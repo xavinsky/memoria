@@ -286,6 +286,10 @@ remplace la Q-table par un réseau de neurones qui prédit les Q-values à parti
 
 à chaque itération d'entraînement, désactive aléatoirement une fraction des neurones d'une couche — empêche le réseau de sur-dépendre d'un neurone particulier, améliore la généralisation. [Modélisation ▸ Dropout](#dl-dropout)
 
+## Loi de Poisson
+
+loi du nombre d'événements indépendants survenant à taux moyen constant sur un intervalle. [Maths ▸ Loi de Poisson, lois continues & variances](#proba-lois-continues)
+
 ## Écart interquartile (IQR)
 
 Q3-Q1 ; un point est considéré outlier hors de [Q1-1.5·IQR, Q3+1.5·IQR] — règle utilisée par les moustaches d'un boxplot. [Maths ▸ Statistiques descriptives](#stats-desc-descriptives)
