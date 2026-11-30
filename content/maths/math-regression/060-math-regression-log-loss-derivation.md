@@ -48,7 +48,7 @@ Idée : si les observations sont indépendantes, on peut multiplier entre elles 
 un grand produit de nombres entre 0 et 1, un par observation. Ce produit s'appelle la **vraisemblance** (likelihood) : la probabilité, sous l'hypothèse du modèle h, d'observer exactement les y réels qu'on a dans les données. Plus il est proche de 1, meilleur est le modèle — on veut donc le **maximiser**.
 
 > [!TIP]
-> 💡 C'est exactement le même principe que le Maximum de Vraisemblance vu en régression logistique (cf. Théorème de Bayes — MLE vs MAP, groupe Maths) — ici on l'exprime juste en fonction de β via ŷ = h(X,β).
+> 💡 C'est exactement le même principe que le Maximum de Vraisemblance vu en régression logistique (cf. Théorème de Bayes — MLE vs MAP) — ici on l'exprime juste en fonction de β via ŷ = h(X,β).
 
 :::
 

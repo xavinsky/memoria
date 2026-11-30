@@ -50,4 +50,4 @@ une phrase = une séquence de tokens, cf. [Tokenization](#dl-tokenization) — m
 | Génération de texte / usage conversationnel | \- | LLM via API, ou modèle ouvert servi en local (Ollama, vLLM), plutôt qu'un entraînement — cf. [Moteurs d'inférence](#mlops-inference-optimization) |
 
 > [!TIP]
-> 👉 **Cas spécifiques déjà couverts** : LDA (topic modeling, une forme de clustering de documents par thème) reste un modèle Machine Learning classique, pas Deep Learning — cf. groupe Machine Learning ▸ Modèles ▸ NLP ▸ LDA.
+> 👉 **Cas spécifiques déjà couverts** : LDA (topic modeling, une forme de clustering de documents par thème) reste un modèle Machine Learning classique, pas Deep Learning — cf. [LDA](#ml-nlp-lda).
