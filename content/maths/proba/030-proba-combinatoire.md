@@ -2,10 +2,6 @@
 title: Combinatoire (factorielle, combinaisons)
 ---
 
-```
-import **math**
-```
-
 ```math
 n! = 1\times2\times...\times n
 ```
@@ -22,7 +18,7 @@ A_n^k = \dfrac{n!}{(n-k)!}
 \dbinom{n}{k} = \dfrac{A_n^k}{k!} = \dfrac{n!}{k!\,(n-k)!}
 ```
 
-**Combinaisons de k parmi n** (`math.comb(n, k)`, choix non ordonné) — Arrangement = Permutation × Combinaison.
+**Combinaisons de k parmi n** (`math.comb(n, k)`, choix non ordonné) — d'où $A_n^k = k!\,\dbinom{n}{k}$ : choisir les k éléments, puis les ordonner.
 
 ```math
 2^n
