@@ -352,7 +352,7 @@ ensemble de kernels (1 par channel de l'input) dont les sorties sont sommées po
 
 ## Fine-tuning
 
-repart d'un modèle pré-entraîné et l'ajuste pour le spécialiser — moins coûteux qu'un entraînement from scratch, mais redevient obsolète dès que les données changent. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
+poursuit l'entraînement d'un modèle existant sur des données choisies pour l'adapter à une tâche ou un comportement ; complet quand tous les poids bougent, efficace (PEFT) quand seule une petite partie apprend. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
 
 ## from_logits
 

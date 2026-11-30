@@ -4,7 +4,7 @@ title: Adapter un LLM — Training, Fine-tuning, Grounding
 
 :::compare
 - **Training** : construire un modèle DEPUIS ZÉRO sur un dataset massif — très coûteux, réservé aux grands labs
-- **Fine-tuning** : repartir d'un modèle pré-entraîné et l'AJUSTER pour le spécialiser — moins coûteux, mais devient obsolète dès que les données changent
+- **Fine-tuning** : repartir d'un modèle pré-entraîné et l'AJUSTER pour le spécialiser (comportement, format, tâche) — moins coûteux ; peu adapté pour injecter des connaissances qui changent souvent, c'est le rôle du grounding
 - **Grounding** : connecter le modèle à des données externes AU MOMENT DE L'USAGE (typiquement via RAG, ci-dessous) — pas de ré-entraînement du tout
 :::
 
