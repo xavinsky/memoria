@@ -25,7 +25,9 @@ sous_df["nouvelle_col"] = 1
 Résultat:
 ```
 avec .copy() : sous_df devient un objet à part entière, le modifier ne touche jamais df
-sans .copy() : ambigu -> SettingWithCopyWarning, pandas ne sait pas si tu voulais modifier df ou créer un objet séparé
+sans .copy(), pandas 2 : ambigu -> SettingWithCopyWarning
+sans .copy(), pandas 3 (Copy-on-Write) : pas d'avertissement, df n'est jamais modifié ;
+  df[cond]["col"] = ... n'a aucun effet (ChainedAssignmentError) : écrire df.loc[cond, "col"] = ...
 ```
 Incorrect:
 ```
