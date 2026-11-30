@@ -26,7 +26,7 @@ Syntaxe:
 from stable_baselines3 import **PPO**
 model = PPO("MlpPolicy", env)
 ```
-Résultat: même API que DQN (.learn/.save/.predict) — ajuste la policy directement plutôt qu'une Q-table/Q-network ; seul algorithme adapté à des actions CONTINUES — cf. page Modélisation ▸ Deep Q-Network (DQN)
+Résultat: même API que DQN (.learn/.save/.predict) — ajuste la policy directement plutôt qu'une Q-table/Q-network ; gère les actions discrètes et CONTINUES (comme A2C ; SAC, TD3 et DDPG sont réservés aux continues) — cf. page Modélisation ▸ Deep Q-Network (DQN)
 
 ## Entraîner l'agent
 Syntaxe: model.**learn**(total_timesteps=10_000, progress_bar=True)

@@ -14,6 +14,6 @@ Le **DQN** remplace la Q-table par un RÉSEAU DE NEURONES : au lieu de stocker u
 > 👉 Au-delà du DQN, d'autres familles d'algorithmes existent (Policy Gradient, PPO, A2C...) — cf. bibliothèques Gymnasium (environnements) et Stable Baselines3 (algorithmes), page Syntaxes.
 
 :::compare
-- **DQN — value-based** : apprend la Q-value de chaque action puis en déduit la policy (toujours la meilleure) — fiable et efficace en données (experience replay, target network), mais limité aux espaces d'ACTIONS DISCRÈTES (un nombre fini de choix)
-- **PPO — policy-based (Policy Gradient)** : ajuste la policy DIRECTEMENT et progressivement (avec un clipping qui limite l'ampleur des mises à jour) — seul choix pour des actions CONTINUES (ex: angle de direction, force appliquée), et progresse plus régulièrement dès le début sur des tâches complexes
+- **DQN — value-based** : apprend la Q-value de chaque action puis en déduit la policy (toujours la meilleure) — efficace en données car il réutilise ses expériences passées (off-policy), mais limité aux espaces d'ACTIONS DISCRÈTES (un nombre fini de choix) ; son entraînement est instable, ce qu'atténuent l'experience replay et le target network
+- **PPO — policy-based (Policy Gradient)** : ajuste la policy DIRECTEMENT et progressivement (avec un clipping qui limite l'ampleur des mises à jour) — accepte des actions discrètes comme CONTINUES (ex: angle de direction, force appliquée) et progresse régulièrement, mais demande plus d'interactions (on-policy). Pour des actions continues, **SAC**, **TD3** et **DDPG** (off-policy) sont les autres options
 :::

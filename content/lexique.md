@@ -704,7 +704,7 @@ ajouté à l'embedding de chaque token pour réintroduire l'information de posit
 
 ## PPO (Proximal Policy Optimization)
 
-algorithme RL policy-based — ajuste directement la policy (au lieu d'une Q-table/Q-network), seul choix pour des actions continues, avec un clipping qui limite l'ampleur de chaque mise à jour. [Modélisation ▸ Deep Q-Network (DQN) — dépasser la Q-table](#dl-rl-dqn)
+algorithme RL policy-based — ajuste directement la policy (au lieu d'une Q-table/Q-network), pour des actions discrètes ou continues, avec un clipping qui limite l'ampleur de chaque mise à jour. [Modélisation ▸ Deep Q-Network (DQN) — dépasser la Q-table](#dl-rl-dqn)
 
 ## Precision
 
