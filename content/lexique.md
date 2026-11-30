@@ -38,6 +38,10 @@ le décideur qui interagit avec un environnement — observe un état, choisit u
 
 règlement européen (2024/1689) qui encadre les systèmes d'IA selon leur niveau de risque. [Industrialisation ▸ AI Act & RGPD](#aisec-ai-act-rgpd)
 
+## Aim
+
+outil open-source de suivi d'expériences d'entraînement. [Industrialisation ▸ Schéma d'infrastructure — Entraînement de modèle](#infra-arch-training)
+
 ## Apprentissage non supervisé (Unsupervised Learning)
 
 aucun label fourni — le modèle trouve des structures/patterns dans les données seules (ex: clustering, réduction de dimension). [Modélisation ▸ Qu'est-ce que la Modélisation](#intro-overview)
@@ -202,6 +206,10 @@ mesure la dépendance LINÉAIRE entre deux variables (r∈[-1,1]) — r=0 n'impl
 
 mesure la similarité entre deux vecteurs via l'angle qui les sépare — métrique la plus utilisée pour la recherche de documents en RAG. [Maths ▸ Produit scalaire, normes & similarité cosinus](#algebre-produit-scalaire)
 
+## CrewAI
+
+framework d'agents organisés en équipe, chacun avec un rôle. [Industrialisation ▸ Schéma d'infrastructure — Agents](#infra-arch-agents)
+
 ## Cross-Attention
 
 dans le décodeur d'un Transformer : la query vient du décodeur, mais les keys/values viennent de la sortie de l'encodeur — relie les deux blocs. [Modélisation ▸ Architecture — Positional Encoding, blocs, masquage](#dl-transformer-architecture)
@@ -241,6 +249,10 @@ sépare une série en Trend + Seasonal + Résidus (additive) ou Trend × Seasona
 ## Deep Learning
 
 réseau de neurones avec BEAUCOUP de layers — pas pertinent sur toute donnée : voir quand le choisir plutôt qu'un modèle ML classique. [Modélisation ▸ ML, DL ou RL ?](#intro-ml-dl-choice)
+
+## Delta Lake
+
+format de table open-source sur fichiers Parquet, avec transactions et historique des versions. [Industrialisation ▸ Schéma d'infrastructure — Entraînement de modèle](#infra-arch-training)
 
 ## Dendrogramme
 
@@ -478,6 +490,10 @@ modèle non-paramétrique qui prédit à partir des K plus proches voisins d'un 
 
 framework Python qui fournit une interface commune pour appeler différents LLM (Google, OpenAI, Anthropic...), plus des briques pour du RAG, des agents, des chaînes de prompts. [Industrialisation ▸ Agents LLM — de répondeur à exécutant](#aieng-agents)
 
+## Langfuse
+
+plateforme open-source d'observabilité pour applications LLM : traces, coûts, évaluations. [Industrialisation ▸ Schéma d'infrastructure — Inférence](#infra-arch-inference)
+
 ## Lasso
 
 régularisation L1 — peut ramener des coefficients exactement à 0, ce qui en fait un outil de sélection de features. [Modélisation ▸ Régularisation](#ml-regularization)
@@ -497,6 +513,10 @@ taille du pas de la descente de gradient à chaque itération — trop petit : c
 ## Lemmatisation
 
 ramène chaque mot à son lemme, la forme du dictionnaire ("meilleurs" → "bon") ; le stemming, plus brutal, coupe à la racine. [Modélisation ▸ Text Preprocessing](#ml-nlp-preprocessing)
+
+## LlamaIndex
+
+bibliothèque orientée indexation et recherche de documents pour des applications LLM. [Industrialisation ▸ Schéma d'infrastructure — RAG](#infra-arch-rag)
 
 ## Log Loss (Cross-Entropy)
 
@@ -574,9 +594,17 @@ protocole standard (Anthropic) pour exposer un outil/une source de données à N
 
 sépare les données triées en deux moitiés égales — contrairement à la moyenne, robuste aux outliers. [Maths ▸ Statistiques descriptives](#stats-desc-descriptives)
 
+## Milvus
+
+base de données vectorielle open-source pensée pour de gros volumes. [Industrialisation ▸ Schéma d'infrastructure — RAG](#infra-arch-rag)
+
 ## Minimum local / global
 
 un minimum local minimise une fonction au voisinage d'un point, sans être forcément le minimum absolu (global) sur tout le domaine — un optimiseur parti d'un mauvais point de départ peut y rester bloqué si la fonction n'est pas convexe. [Modélisation ▸ Gradient Descent](#ml-gradient-descent)
+
+## MinIO
+
+stockage objet compatible avec l'API S3, hébergeable chez soi. [Industrialisation ▸ Schéma d'infrastructure — Entraînement de modèle](#infra-arch-training)
 
 ## MLE (Maximum Likelihood Estimation)
 
@@ -641,6 +669,10 @@ aucun modèle n'est optimal pour tous les problèmes — le choix dépend des hy
 ## Non-paramétrique (modèle)
 
 modèle dont le nombre de paramètres appris dépend des données elles-mêmes (ex: KNN, kernel-SVM) — aucune hypothèse a priori sur leur structure. [Modélisation ▸ Choisir sa famille de modèle](#ml-model-selection)
+
+## Ollama
+
+serveur local de modèles de langage, avec une API compatible OpenAI. [Industrialisation ▸ Schéma d'infrastructure — Inférence](#infra-arch-inference)
 
 ## One-Hot Encoding
 
@@ -729,6 +761,10 @@ compromis entre precision et recall selon le seuil de décision choisi. [Modéli
 ## Probabilité conditionnelle
 
 restreint l'univers à B, puis regarde la part de A dedans : P(A|B) = P(A∩B)/P(B). [Maths ▸ Théorie des ensembles & probabilités](#proba-ensembles-base)
+
+## Prometheus
+
+collecte et interroge des métriques de séries temporelles ; sert à surveiller latence et débit. [Industrialisation ▸ Schéma d'infrastructure — Inférence](#infra-arch-inference)
 
 ## Prompt Engineering
 
