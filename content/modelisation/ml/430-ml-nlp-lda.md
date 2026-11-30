@@ -10,6 +10,8 @@ subsubgroup: NLP
 
 Un document = mélange de topics ; un topic = mélange de mots (distribution de type Dirichlet pour les deux).
 
+Les étapes ci-dessous en donnent l'intuition, proche de l'échantillonnage de Gibbs ; scikit-learn estime le modèle par **inférence variationnelle**.
+
 1. Choisir le nombre de topics à détecter (n_components)
 2. Assigner aléatoirement chaque mot de chaque document à un topic
 3. Pour chaque document : calculer p(topic t | document d) — le "document mixture"
@@ -17,7 +19,7 @@ Un document = mélange de topics ; un topic = mélange de mots (distribution de 
 5. Mettre à jour p(mot w avec topic t) = p(t|d) × p(w|t), répéter sur plusieurs itérations
 
 > [!TIP]
-> 👉 Les topics obtenus peuvent s'interpréter comme des "composantes principales non-linéaires" des documents du corpus (cf. PCA, groupe ml) — sortie utilisable pour explorer un corpus sans labels préexistants.
+> 👉 LDA est un modèle **génératif probabiliste** : chaque document reçoit une distribution sur les topics, utilisable pour explorer un corpus sans labels. L'équivalent par factorisation de matrice est la **NMF**.
 
 > [!WARNING]
-> ⚠️ Vectoriser avec `CountVectorizer`, PAS `TfidfVectorizer` — LDA modélise des COMPTAGES bruts (loi multinomiale) ; passer du Tf-idf casse cette hypothèse (perplexité nettement dégradée, vérifié empiriquement).
+> ⚠️ Vectoriser avec `CountVectorizer`, PAS `TfidfVectorizer` — LDA modélise des COMPTAGES bruts (loi multinomiale) ; passer du Tf-idf casse cette hypothèse.
