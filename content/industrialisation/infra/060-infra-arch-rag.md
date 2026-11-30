@@ -8,4 +8,4 @@ Exemple d'architecture LOCALE pour du RAG — deux flux distincts partagent la m
 ![](../../diagrams/infra-arch-rag-1.svg)
 
 > [!TIP]
-> 👉 Le Moteur d'inférence reçoit la question + le contexte récupéré (cf. [Pipeline RAG](#aieng-rag-pipeline)) — la réponse générée revient ensuite au Client (flux retour non représenté ici).
+> 👉 Le Moteur d'inférence reçoit la question + le contexte récupéré (cf. [Pipeline RAG](#aieng-rag-pipeline)) — la réponse générée revient ensuite au Client (flux retour non représenté sur le schéma).
