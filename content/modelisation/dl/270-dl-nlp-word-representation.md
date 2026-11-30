@@ -11,7 +11,7 @@ Une phrase est une séquence de mots (une observation à chaque pas de temps, cf
 - **❌ One-Hot Encoding** : un corpus dépasse facilement 10 000 mots uniques — vecteur beaucoup trop grand et creux (sparse) pour être exploitable
 :::
 
-✅ Un **Embedding** représente chaque mot par un vecteur DENSE de dimension choisie (typiquement 30 à 300) — deux mots proches sémantiquement ("chat"/"chien") sont proches mathématiquement dans cet espace.
+✅ Un **Embedding** représente chaque mot par un vecteur DENSE de dimension choisie (typiquement 30 à 300 quand il est appris sur une tâche) — deux mots proches sémantiquement ("chat"/"chien") sont proches mathématiquement dans cet espace. Les embeddings de **textes entiers**, utilisés en [RAG](#aieng-rag-pipeline), ont plutôt de 384 à quelques milliers de dimensions.
 
 ```math
 V(\text{Reine}) - V(\text{Roi}) \approx V(\text{Femme}) - V(\text{Homme})

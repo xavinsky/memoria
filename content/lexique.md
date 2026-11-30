@@ -284,7 +284,7 @@ régularisation combinant Ridge (L2) et Lasso (L1), pondérée par l'hyperparam�
 
 ## Embedding
 
-représentation d'un mot par un vecteur dense (30 à 300 dimensions typiquement) — deux mots proches sémantiquement sont proches mathématiquement dans cet espace. [Modélisation ▸ Représenter les mots — pourquoi un Embedding](#dl-nlp-word-representation)
+vecteur dense qui représente un mot, un token ou un texte ; deux éléments proches par le sens ont des vecteurs proches. De 30 à 300 dimensions pour des mots appris sur une tâche, plusieurs centaines à quelques milliers pour des embeddings de textes (RAG). [Modélisation ▸ Représenter les mots — pourquoi un Embedding](#dl-nlp-word-representation)
 
 ## Encodage cyclique (sin/cos)
 
