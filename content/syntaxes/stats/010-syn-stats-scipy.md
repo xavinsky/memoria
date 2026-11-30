@@ -21,7 +21,7 @@ Explication: 0 si symétrique, >0 asymétrie à droite, <0 à gauche
 ## Aplatissement d'une distribution (kurtosis)
 Formule: **kurtosis**(array)
 Params: -
-Explication: proche de 0 pour une gaussienne
+Explication: excès de kurtosis (fisher=True, le défaut) : proche de 0 pour une gaussienne ; avec fisher=False, proche de 3
 
 ## Créer une loi Normale N(µ,σ²)
 Formule: **norm**(mu, sigma)
