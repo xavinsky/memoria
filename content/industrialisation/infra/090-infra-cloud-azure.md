@@ -35,7 +35,7 @@ entraîner, déployer et monitorer VOS modèles.
 :::
 
 > [!TIP]
-> 👉 Pas d'accélérateur IA propriétaire disponible en libre-service côté Azure pour l'instant — Microsoft développe ses propres puces (**Maia**, déployées en interne pour Copilot/Microsoft Foundry) mais pas encore un SKU Azure public sélectionnable, contrairement au TPU (GCP) ou Trainium/Inferentia (AWS). Azure reste donc 100% GPU NVIDIA côté client.
+> 👉 Côté location, Azure repose sur des GPU : NVIDIA surtout, et AMD (série [ND MI300X v5](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/ndmi300xv5-series)). Microsoft conçoit ses propres puces (**Maia**) pour ses services ; contrairement au TPU (GCP) ou à Trainium/Inferentia (AWS), elles ne se louent pas comme une série de VM (au 30 novembre 2026).
 
 :::compare
 - **Azure AI Search** : moteur de recherche + base vectorielle managée — équivalent Azure de Vector Search/OpenSearch Service, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://learn.microsoft.com/en-us/azure/search/)
