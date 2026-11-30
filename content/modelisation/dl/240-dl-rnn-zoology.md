@@ -15,4 +15,4 @@ Un RNN simple souffre du vanishing gradient (cf. Forward & Backward Propagation,
 :::
 
 > [!TIP]
-> 👉 `activation='tanh'` est le choix par défaut (quasi systématique) pour une couche récurrente — sa dérivée seconde reste non nulle sur une plage plus large que sigmoid/ReLU, ce qui limite le vanishing gradient.
+> 👉 `activation='tanh'` est le choix par défaut (quasi systématique) pour une couche récurrente — sa sortie bornée entre −1 et 1 empêche l'état caché d'exploser au fil de la récurrence (ce que ReLU ne garantit pas), elle est centrée sur 0, et sa dérivée monte jusqu'à 1 (contre 0,25 pour sigmoid). tanh sature quand même : contre le vanishing gradient, ce sont les portes du LSTM/GRU qui agissent.
