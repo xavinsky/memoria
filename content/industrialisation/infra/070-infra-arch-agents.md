@@ -9,3 +9,6 @@ Exemple d'architecture LOCALE pour une **plateforme d'agents IA** — plusieurs 
 
 > [!TIP]
 > 👉 Ce pattern (orchestrateur + agents spécialisés + état partagé) correspond à un graphe LangGraph multi-agents avec `checkpointer` — cf. [Agents LLM](#aieng-agents) (onglet Industrialisation) pour le détail du Multi-Agent System.
+
+> [!TIP]
+> 🔗 **Voir en pratique** : [ExemplIA ▸ Workflow d'agents](https://tekio.org/exemplia/workflow-agents.html) (une réalisation exécutable, avec une partie de ces outils)
