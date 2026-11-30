@@ -3,6 +3,16 @@ title: Industrialisation
 type: refs
 ---
 
+### Articles fondateurs et spécifications
+
+- [Attention Is All You Need (Vaswani et al., 2017)](https://arxiv.org/abs/1706.03762) : le Transformer
+- [RAG (Lewis et al., 2020)](https://arxiv.org/abs/2005.11401) : génération augmentée par la recherche
+- [LoRA (Hu et al., 2021)](https://arxiv.org/abs/2106.09685) : adaptation de bas rang
+- [DPO (Rafailov et al., 2023)](https://arxiv.org/abs/2305.18290) : optimisation directe des préférences
+- [PagedAttention (Kwon et al., 2023)](https://arxiv.org/abs/2309.06180) : la gestion mémoire de vLLM
+- [Spécification MCP](https://modelcontextprotocol.io/specification)
+- [Les papiers par méthode d'adaptation (AmeliorIA)](https://github.com/xavinsky/amelioria/blob/main/docs/references.md)
+
 ### AI Engineering
 
 - [Comment fonctionnent les RAG en IA ? (La Revue IA)](https://larevueia.fr/comment-fonctionne-les-rag-retrieval-augmented-generation-en-intelligence-artificielle/)
