@@ -685,6 +685,8 @@
     font-size:12px;
     color:var(--ink);
   }
+  /* Deux colonnes de code (ex: Keras et PyTorch) : la colonne Résultat garde une largeur lisible */
+  @media (min-width: 900px){ .syntax-table td.col-syntaxe + td.col-syntaxe + td.col-resultat{min-width:18em;} }
   td.col-resultat{
     background:var(--result-tint);
     color:var(--sec4-dark);
