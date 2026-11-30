@@ -676,7 +676,7 @@ méthodes de fine-tuning qui n'entraînent qu'une petite partie des paramètres 
 
 ## Perplexité
 
-mesure à quel point un modèle de langage est "surpris" par les données — probabilité qu'il assigne à chaque token suivant, utilisée surtout pendant l'entraînement. [Modélisation ▸ Évaluer un LLM — BLEU, ROUGE, Perplexité](#dl-transformer-evaluation)
+mesure de la surprise d'un modèle de langage face à un texte : exponentielle de la log-vraisemblance négative moyenne par token ; plus elle est basse, mieux le texte est prédit. [Modélisation ▸ Évaluer un LLM — BLEU, ROUGE, Perplexité](#dl-transformer-evaluation)
 
 ## Pipeline
 

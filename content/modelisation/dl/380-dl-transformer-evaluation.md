@@ -9,8 +9,14 @@ Les métriques de classification classiques (Accuracy, Precision, Recall, F1 —
 :::compare
 - **BLEU** : proportion des n-grammes du texte généré qui apparaissent dans la référence (proche d'une precision), pénalise les textes trop courts — utilisé en traduction
 - **ROUGE** : proportion de l'information de la référence retrouvée dans le texte généré (proche d'un recall) — utilisé en résumé
-- **Perplexité** : mesure à quel point le modèle est "surpris" par les données (probabilité qu'il assigne à chaque token suivant) — utilisée surtout pendant l'entraînement
+- **Perplexité** : mesure à quel point le modèle est "surpris" par un texte, à partir de la probabilité qu'il assigne à chaque token suivant (plus c'est bas, mieux c'est) — utilisée surtout pendant l'entraînement
 :::
+
+```math
+\text{Perplexité} = \exp\Big(-\dfrac1N\sum_{i=1}^N \log p(w_i \mid w_{<i})\Big)
+```
+
+C'est l'exponentielle de la [log-loss](#ml-log-loss) moyenne par token.
 
 > [!TIP]
 > 👉 Pour des tâches ouvertes (génération libre), on complète souvent par de l'évaluation humaine (fluidité, pertinence, cohérence) ou du **LLM-as-a-judge** (un autre LLM évalue la sortie).
