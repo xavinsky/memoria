@@ -11,3 +11,6 @@ Empêche un neurone de se sur-spécialiser sur un pattern particulier de l'input
 
 > [!TIP]
 > 👉 Le Dropout n'est actif que PENDANT l'entraînement, jamais lors de `.predict()`/`.evaluate()` — et il n'ajoute lui non plus aucun paramètre entraînable (`rate` = pourcentage de neurones tués, ex: 0.2).
+
+> [!TIP]
+> 👉 Rien à corriger à la prédiction : Keras applique le **dropout inversé**, les activations conservées sont multipliées par 1/(1−rate) pendant l'entraînement.
