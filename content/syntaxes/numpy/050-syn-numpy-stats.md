@@ -36,8 +36,8 @@ Syntaxe: **np.concatenate**([a, b])
 Résultat: tableau fusionné
 
 ## Produit matriciel
-Syntaxe: **np.dot**(a, b)
-Résultat: matrice ou scalaire selon dimensions
+Syntaxe: a **@** b
+Résultat: np.matmul : matrice ou vecteur selon les dimensions, par paquets au-delà de 2 dimensions (np.dot s'y comporte autrement)
 
 ## Opération élément par élément
 Syntaxe: **a + b**
