@@ -3,6 +3,20 @@ title: Modélisation
 type: refs
 ---
 
+### Références de fond
+
+- [Guide utilisateur de scikit-learn](https://scikit-learn.org/stable/user_guide.html)
+- [Dive into Deep Learning](https://d2l.ai/) : livre libre, avec le code (en anglais)
+- [Cours LLM de Hugging Face](https://huggingface.co/learn/llm-course/fr/chapter1/1) (en français)
+- [Reinforcement Learning: An Introduction (Sutton & Barto)](http://incompleteideas.net/book/the-book-2nd.html) (en anglais)
+- [Spinning Up (OpenAI)](https://spinningup.openai.com/en/latest/) : introduction au RL profond (en anglais)
+
+### Sites compagnons
+
+- [AmeliorIA](https://tekio.org/amelioria/) : adapter un modèle, avec des exemples mesurés
+- [ExemplIA](https://tekio.org/exemplia/) : cas d'usage des LLM en entreprise
+- [MemorIA GCP](https://tekio.org/memoria-gcp/) : data, IA et DevOps sur Google Cloud
+
 ### Machine Learning
 
 - [Machine Learnia — Tout savoir sur le SVM (vidéo)](https://www.youtube.com/watch?v=c5V7gSTxS_0)
