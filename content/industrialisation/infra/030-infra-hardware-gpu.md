@@ -11,4 +11,9 @@ Entraîner ou faire tourner un modèle DL/LLM en local dépend fortement du GPU 
 :::
 
 > [!WARNING]
-> ⚠️ Pour un LLM en local, la taille du modèle (nombre de paramètres × précision, cf. [Quantization](#mlops-model-compression), page MLOps) doit tenir en VRAM — ex: un modèle 7B en 16-bit demande environ 14 Go, réductible via la quantization (8-bit ≈ 7 Go, 4-bit ≈ 3.5 Go).
+> ⚠️ Pour un LLM en local, la taille du modèle (nombre de paramètres × précision, cf. [Quantization](#mlops-model-compression), page MLOps) doit tenir en VRAM — ex: les **poids** d'un modèle 7B en 16-bit occupent environ 14 Go, réductibles via la quantization (8-bit ≈ 7 Go, 4-bit ≈ 3.5 Go).
+
+:::compare
+- **En inférence** : poids + **KV-cache**, qui croît avec la longueur du contexte et le nombre de requêtes simultanées (Llama 2 7B en 16-bit : environ 0,5 Mo par token, soit 2 Go pour une requête de 4 096 tokens)
+- **En entraînement** : poids + gradients + états de l'optimiseur (AdamW en garde deux par paramètre) + activations, soit plusieurs fois la taille des poids
+:::
