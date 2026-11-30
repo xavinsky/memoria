@@ -1,41 +1,39 @@
 ---
-title: Tokenizer — mots vers entiers
+title: TextVectorization — mots vers entiers
 subgroup: LLM
 subsubgroup: NLP
 type: syntax
 ---
 
 ## Construire le vocabulaire (mots → entiers)
-Syntaxe:
-```
-from tensorflow.keras.preprocessing.text import Tokenizer
-tk = Tokenizer()
-tk.**fit_on_texts**(X)
-```
-Résultat: équivalent d'un .fit() Sklearn — construit le dictionnaire mot→entier à partir du corpus
-
-## Convertir les phrases en séquences d'entiers
-Syntaxe: X_token = tk.**texts_to_sequences**(X)
-Résultat: équivalent d'un .transform() — remplace chaque mot par son entier
-
-## Uniformiser la longueur des séquences
-Syntaxe:
-```
-from tensorflow.keras.preprocessing.sequence import pad_sequences
-X_pad = **pad_sequences**(X_token, padding='post')
-```
-Résultat: même logique que pour un RNN classique — cf. page Modélisation ▸ Séquences de longueurs différentes (groupe RNN)
-
-## Plafonner la longueur (accélère l'entraînement)
-Syntaxe: X_pad = pad_sequences(X_token, padding='post', **maxlen**=200)
-Résultat: sans maxlen, TOUTES les séquences sont paddées à la longueur de la plus longue phrase du corpus — souvent démesurée à cause de quelques outliers ; tronquer à une longueur raisonnable réduit fortement le temps d'entraînement, pour une perte de performance généralement négligeable
-
-## Alternative — tokenisation intégrée au modèle
+Incorrect: from tensorflow.keras.preprocessing.text import Tokenizer
 Syntaxe:
 ```
 from keras.layers import TextVectorization
-vec = **TextVectorization**(standardize='lower', output_mode='int', output_sequence_length=200)
-vec.adapt(X)
-model.add(vec)
+vec = **TextVectorization**(output_mode='int', output_sequence_length=200)
+vec.**adapt**(X)
 ```
-Résultat: même logique que Normalization/Rescaling intégrées (cf. page Syntaxes ▸ Preprocessing intégré au modèle) : combine Tokenizer + pad_sequences en UNE couche, fait partie du modèle sauvegardé
+Résultat: équivalent d'un .fit() Sklearn — construit le vocabulaire à partir du corpus, après passage en minuscules et retrait de la ponctuation (Tokenizer est déprécié et absent du paquet keras)
+
+## Convertir les phrases en séquences d'entiers
+Syntaxe: X_token = **vec**(X)
+Résultat: équivalent d'un .transform() — un entier par mot, complété par des 0 à la FIN jusqu'à output_sequence_length
+
+## Consulter le vocabulaire
+Syntaxe: vec.**get_vocabulary**()
+Résultat: l'indice d'un mot est son entier ; 0 = '' (padding), 1 = '[UNK]' (mot inconnu)
+
+## Plafonner la longueur (accélère l'entraînement)
+Syntaxe: TextVectorization(**output_sequence_length**=200)
+Résultat: tronque les phrases plus longues et complète les plus courtes ; sans ce paramètre, la longueur est celle de la plus longue phrase du batch — souvent démesurée à cause de quelques outliers
+
+## Intégrer la tokenisation au modèle
+Syntaxe:
+```
+model = keras.Sequential([
+    keras.Input(shape=(), dtype="string"),
+    **vec**,
+    layers.Embedding(input_dim=vec.vocabulary_size(), output_dim=50, mask_zero=True),
+])
+```
+Résultat: le modèle prend du texte brut et la vectorisation est sauvegardée avec lui ; à .fit(), passer les textes en tf.constant(X) (un tableau NumPy de chaînes est refusé)

@@ -928,7 +928,7 @@ librairie de calcul sur tensors développée par Google, sur laquelle Keras s'ap
 
 ## TextVectorization
 
-couche Keras qui combine Tokenizer + pad_sequences en une seule étape intégrée au modèle — même logique que Normalization pour du numérique. [Modélisation ▸ Tokenization — du texte aux entiers](#dl-tokenization)
+couche Keras qui convertit du texte en séquences d'entiers de même longueur, en une seule étape intégrée au modèle — même logique que Normalization pour du numérique. [Modélisation ▸ Tokenization — du texte aux entiers](#dl-tokenization)
 
 ## Tf-idf
 
@@ -948,7 +948,7 @@ suite d'observations prises à intervalles de temps réguliers — deux objectif
 
 ## Tokenizer (Keras)
 
-construit un dictionnaire mot→entier à partir d'un corpus (`fit_on_texts`), puis convertit des phrases en séquences d'entiers (`texts_to_sequences`). [Modélisation ▸ Tokenization — du texte aux entiers](#dl-tokenization)
+ancienne classe Keras de vectorisation mot→entier (`fit_on_texts`, `texts_to_sequences`), dépréciée au profit de `TextVectorization`. [Modélisation ▸ Tokenization — du texte aux entiers](#dl-tokenization)
 
 ## Tool Calling (Function Calling)
 

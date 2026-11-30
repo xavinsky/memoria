@@ -13,7 +13,7 @@ Avant même de choisir COMMENT représenter un mot (cf. Embedding, ci-dessous), 
 3. **Uniformiser la longueur** (padding) : les phrases n'ont pas toutes le même nombre de mots, or un batch doit être un tableau rectangulaire — compléter les séquences courtes avec un token `<PAD>` (cf. Séquences de longueurs différentes, groupe RNN)
 
 :::compare
-- **Vocabulaire construit sur SON PROPRE corpus** : Tokenizer / TextVectorization (Keras) — le vocabulaire dépend entièrement des données d'entraînement fournies
+- **Vocabulaire construit sur SON PROPRE corpus** : TextVectorization (Keras) — le vocabulaire dépend entièrement des données d'entraînement fournies
 - **Vocabulaire figé du modèle pré-entraîné** : AutoTokenizer (Hugging Face) — DOIT correspondre exactement au modèle choisi (même vocabulaire, même découpage) ; en changer casse le modèle, les entiers ne veulent plus rien dire pour lui
 :::
 
