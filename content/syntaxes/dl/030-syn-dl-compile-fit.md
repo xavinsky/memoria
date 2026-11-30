@@ -4,9 +4,13 @@ subgroup: Keras
 type: syntax
 ---
 
-## Compiler (loss + optimizer)
-Syntaxe: model.**compile**(loss='mse', optimizer='adam', metrics=['accuracy'])
-Résultat: loss='binary_crossentropy' en classification binaire — cf. page Modélisation ▸ Entraînement
+## Compiler une régression (loss + optimizer)
+Syntaxe: model.**compile**(loss='mse', optimizer='adam', metrics=['mae'])
+Résultat: metrics est affiché à chaque epoch ; l'accuracy n'a pas de sens sur une cible continue — cf. page Modélisation ▸ Entraînement
+
+## Compiler une classification binaire
+Syntaxe: model.**compile**(loss='binary_crossentropy', optimizer='adam', metrics=['accuracy'])
+Résultat: dernière couche Dense(1, activation='sigmoid')
 
 ## Compiler — régression sur target positive étalée
 Syntaxe: model.compile(loss='**msle**', optimizer='adam')
@@ -24,15 +28,15 @@ Résultat: instancier l'optimizer plutôt qu'un string ('adam') permet de régle
 Syntaxe:
 ```
 from keras.optimizers.schedules import ExponentialDecay
-lr_schedule = **ExponentialDecay**(initial_learning_rate=0.1, decay_steps=200, decay_rate=0.5)
+lr_schedule = **ExponentialDecay**(initial_learning_rate=0.001, decay_steps=200, decay_rate=0.5)
 model.compile(optimizer=Adam(learning_rate=lr_schedule), loss='mse')
 ```
-Résultat: decay_steps = nb d'iterations (mises à jour, pas epochs) avant chaque décroissance ; decay_rate = facteur multiplicatif appliqué
+Résultat: decay_steps = nb d'iterations (mises à jour, pas epochs) avant chaque décroissance ; decay_rate = facteur multiplicatif appliqué ; partir d'un taux proche du défaut d'Adam (0.001), 100 fois plus fait souvent échouer l'entraînement
 
 ## Compiler quand la dernière couche n'a PAS de softmax
 Syntaxe:
 ```
-loss = tf.keras.losses.SparseCategoricalCrossentropy(**from_logits**=True)
+loss = keras.losses.SparseCategoricalCrossentropy(**from_logits**=True)
 model.compile(optimizer='adam', loss=loss)
 ```
 Résultat: si la couche de sortie renvoie des logits bruts (pas d'activation), la loss doit le savoir (from_logits=True) pour appliquer elle-même le softmax en interne — sinon elle traite des logits comme des probabilités déjà normalisées et la loss est FAUSSÉE dès le départ
