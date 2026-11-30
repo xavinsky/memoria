@@ -61,8 +61,9 @@ Explication: trouve directement les paramètres qui minimisent l'erreur quadrati
 Formule / Syntaxe:
 ```
 from scipy import interpolate
-f_interp = interpolate.**interp1d**(x, y, kind="cubic")
+f_interp = interpolate.**CubicSpline**(x, y)
 y_dense = f_interp(x_dense)
 ```
-Params: kind : "linear" (défaut, coudes aux points connus), "quadratic", "cubic" (plus lisse)
+Incorrect: interpolate.interp1d(x, y, kind="cubic")
+Params: make_interp_spline(x, y, k=1) : linéaire (coudes aux points connus) ; k=3 : cubique (plus lisse)
 Explication: renvoie une fonction continue calée exactement sur les points connus (x,y) — appelable sur n'importe quelle grille dense (x_dense) pour combler les blancs entre eux
