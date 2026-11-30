@@ -13,4 +13,4 @@ T = \dfrac{\bar X - \mu}{s/\sqrt n} \sim T_{n-1}
 **Loi de Student $T_\nu$** — queues plus "épaisses" que la loi Normale (plus de chances d'observer une valeur extrême) ; $T_\nu \to \mathcal N(0,1)$ quand $\nu\to\infty$ : avec beaucoup de données, t-test et z-test convergent (accessible via `scipy.stats.t`).
 
 > [!TIP]
-> 👉 Une fois $T$ à la place de $Z$, tout le reste fonctionne pareil : intervalle de confiance via la cdf de Student, p-value et décision du test — il faut juste bien choisir le nombre de degrés de liberté ($n-1$).
+> 👉 Une fois $T$ à la place de $Z$, tout le reste fonctionne pareil : intervalle de confiance via la cdf de Student, p-value et décision du test — il faut juste bien choisir le nombre de degrés de liberté ($n-1$). Syntaxes : [tests avec SciPy](#syn-stats-tests).

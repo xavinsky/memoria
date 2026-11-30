@@ -42,4 +42,4 @@ n_{par\ groupe} \approx \dfrac{2\,(z_{1-\alpha/2} + z_{1-\beta})^2\,\sigma^2}{\d
 **Taille d'échantillon d'un A/B test** (comparaison de deux moyennes, bilatéral), à calculer **avant** : δ = plus petit écart qu'on veut détecter. Ex: α=0.05, puissance 80 %, δ=0.5σ → environ 63 par groupe.
 
 > [!WARNING]
-> ⚠️ **Comparaisons multiples** : avec 20 tests à 5 % où rien ne change, on attend un faux positif. Corriger le seuil (**Bonferroni** : α / nombre de tests) ou contrôler le taux de fausses découvertes (**FDR**, Benjamini-Hochberg).
+> ⚠️ **Comparaisons multiples** : avec 20 tests à 5 % où rien ne change, on attend un faux positif. Corriger le seuil (**Bonferroni** : α / nombre de tests) ou contrôler le taux de fausses découvertes (**FDR**, Benjamini-Hochberg). Syntaxes : [tests avec SciPy](#syn-stats-tests).
