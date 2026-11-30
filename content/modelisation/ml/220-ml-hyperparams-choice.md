@@ -13,7 +13,7 @@ Tous les hyperparamètres des modèles vus jusqu'ici, regroupés au même endroi
 :::compare
 - **n_neighbors (K)** : nombre de voisins pris en compte — K petit → overfitting (sensible au bruit d'un seul point) ; K grand → underfitting (signal dilué parmi trop de voisins).
 - **weights** : uniform (défaut) : chaque voisin compte pareil, stable mais un voisin proche peut être noyé par des voisins lointains ; distance : les voisins proches comptent plus, plus réactif mais plus sensible à une exception proche.
-- **p (distance)** : 2 (défaut) : distance euclidienne, frontières de décision lisses ; 1 : distance de Manhattan, frontières plus anguleuses mais plus rapide en grande dimension.
+- **p (distance)** : 2 (défaut) : distance euclidienne, frontières de décision lisses ; 1 : distance de Manhattan, frontières plus anguleuses, souvent plus discriminante en grande dimension.
 :::
 
 **LogisticRegression**
@@ -83,7 +83,7 @@ Tous les hyperparamètres des modèles vus jusqu'ici, regroupés au même endroi
 
 :::compare
 - **n_clusters (K)** : nombre de clusters — choisi via la méthode du coude sur `inertia_` (cf. Syntaxes ▸ K-Means).
-- **n_init** : nombre d'initialisations aléatoires des centroïdes essayées — K-Means peut converger vers un optimum local selon le tirage de départ ; n_init garde le meilleur résultat parmi plusieurs essais.
+- **n_init** : nombre d'initialisations essayées, la meilleure étant gardée — K-Means peut converger vers un optimum local selon le départ. Par défaut `"auto"` : un seul essai avec l'initialisation **k-means++**, 10 avec `init="random"`.
 :::
 
 **ARIMA / SARIMA** (cf. [ARMA, ARIMA & SARIMA](#ml-ts-arima) pour le mécanisme complet)
