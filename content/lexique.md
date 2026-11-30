@@ -196,7 +196,7 @@ mesure la dépendance LINÉAIRE entre deux variables (r∈[-1,1]) — r=0 n'impl
 
 ## Cosine Similarity
 
-mesure la similarité entre deux vecteurs via l'angle qui les sépare — métrique la plus utilisée pour la recherche de documents en RAG. [Industrialisation ▸ Pipeline RAG — Embedding, Vector Database, Retrieval](#aieng-rag-pipeline)
+mesure la similarité entre deux vecteurs via l'angle qui les sépare — métrique la plus utilisée pour la recherche de documents en RAG. [Maths ▸ Produit scalaire, normes & similarité cosinus](#algebre-produit-scalaire)
 
 ## Cross-Attention
 
@@ -258,6 +258,10 @@ transformer une variable continue en catégories (ex: prix → Low/High), pour p
 
 entraîne un petit modèle "élève" à imiter la distribution de probabilité d'un grand modèle "professeur" — pas seulement ses labels finaux. [Industrialisation ▸ Compresser un modèle — Quantization & Distillation](#mlops-model-compression)
 
+## Divergence KL (Kullback-Leibler)
+
+mesure, toujours positive et non symétrique, de l'écart d'une distribution de probabilité à une autre. [Maths ▸ Entropie, cross-entropy & divergence KL](#proba-entropie-kl)
+
 ## DQN (Deep Q-Network)
 
 remplace la Q-table par un réseau de neurones qui prédit les Q-values à partir d'un état — passe à l'échelle sur des espaces d'états grands ou continus. [Modélisation ▸ Deep Q-Network (DQN) — dépasser la Q-table](#rl-dqn)
@@ -293,6 +297,10 @@ transforme une variable cyclique (angle, heure, jour de l'année) en deux colonn
 ## Ensemble Learning
 
 combine plusieurs modèles de base (souvent des arbres de décision) pour obtenir une prédiction plus robuste qu'un seul modèle. [Modélisation ▸ Ensemble Methods](#ml-ensemble-methods)
+
+## Entropie
+
+imprévisibilité moyenne d'une distribution de probabilité : nulle si une issue est certaine, maximale quand toutes sont équiprobables. [Maths ▸ Entropie, cross-entropy & divergence KL](#proba-entropie-kl)
 
 ## Epoch
 
@@ -901,6 +909,10 @@ modèle qui cherche l'hyperplan maximisant la marge entre les classes. [Modélis
 ## Support Vectors
 
 points d'entraînement situés sur la frontière de la marge d'un SVM — ce sont eux qui déterminent l'hyperplan. [Modélisation ▸ SVM — marge maximale](#ml-svm-margin)
+
+## SVD (Singular Value Decomposition)
+
+décomposition de toute matrice en $U\Sigma V^\top$, base de la PCA et de l'approximation de rang faible. [Maths ▸ Valeurs propres, SVD & rang faible](#algebre-svd)
 
 ## Système linéaire (Xθ=y)
 
