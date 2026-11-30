@@ -34,6 +34,10 @@ utilise un LLM pour prendre des actions vers un objectif (boucle Observe → Thi
 
 le décideur qui interagit avec un environnement — observe un état, choisit une action, reçoit une récompense, et met à jour sa stratégie. [Modélisation ▸ Reinforcement Learning — composants & boucle](#rl-foundations)
 
+## AI Act
+
+règlement européen (2024/1689) qui encadre les systèmes d'IA selon leur niveau de risque. [Industrialisation ▸ AI Act & RGPD](#aisec-ai-act-rgpd)
+
 ## Apprentissage non supervisé (Unsupervised Learning)
 
 aucun label fourni — le modèle trouve des structures/patterns dans les données seules (ex: clustering, réduction de dimension). [Modélisation ▸ Qu'est-ce que la Modélisation](#intro-overview)
@@ -757,6 +761,10 @@ stocke les poids sur moins de bits (16, 8 ou 4) — modèle plus petit et souven
 ## Query/Key/Value (Q/K/V)
 
 les 3 vecteurs projetés à partir de chaque token pour calculer l'attention — query = "que cherche-t-il ?", key = "qui est-il ?", value = "quelle info apporte-t-il ?". [Modélisation ▸ Self-Attention — Query, Key, Value](#dl-transformer-attention)
+
+## RGPD
+
+règlement général sur la protection des données (2016/679) : encadre tout traitement de données personnelles dans l'Union européenne. [Industrialisation ▸ AI Act & RGPD](#aisec-ai-act-rgpd)
 
 ## R² (coefficient de détermination)
 
