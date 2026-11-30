@@ -46,7 +46,7 @@ Syntaxe:
 g = sns.**FacetGrid**(df, hue="dimension", col="dimension")
 g.map(sns.kdeplot, "variable")
 ```
-Résultat: une grille de courbes de densité (kde), une par valeur de dimension — pattern utilisé dans olist/utils.py::plot_kde_plot
+Résultat: une grille de courbes de densité (kde), une par valeur de dimension
 
 ## Compter les occurrences par catégorie
 Syntaxe: sns.**countplot**(data=df, x="categorie", hue="autre_categorie", stat="percent")

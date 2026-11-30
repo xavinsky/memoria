@@ -140,9 +140,9 @@ En écriture vectorielle, les deux dérivées ci-dessus (et celles de tous les a
 
 :::
 
-:::step Vérification avec l'exemple numérique du cours
+:::step Vérification sur un exemple numérique
 
-Le cours reprend cette formule sur l'exemple taille/poids, avec β₁ fixé à 0.64 et β₀ initialisé à 0 :
+Sur un exemple taille/poids, avec β₁ fixé à 0.64 et β₀ initialisé à 0 :
 
 ```
 b1 = 0.64
