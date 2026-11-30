@@ -21,8 +21,8 @@ p(H \mid \text{data}) \propto p(\text{data} \mid H)\,p(H)
 **Inférence bayésienne** : mettre à jour une croyance (prior → posterior). Ex : on lance une pièce n=10 fois pour estimer sa probabilité de faire face H — on observe $\bar x = 0.7$.
 
 :::compare
-- **Sans prior informatif (ou prior uniforme)** : la vraisemblance domine, posterior ≈ $\mathcal N(0.7,\, s/\sqrt n)$ — 0.7 est le MLE (Maximum Likelihood Estimate)
-- **Avec un prior informatif** : ex: on pense la pièce probablement équilibrée, $p(H)=\mathcal N(0.5, 0.3)$ — Bayes combine prior et vraisemblance pour un posterior entre les deux ; plus on a de données, moins le prior pèse face à la vraisemblance
+- **Sans prior informatif (ou prior uniforme)** : la vraisemblance domine, posterior ≈ $\mathcal N(0.7,\, s^2/n)$ — 0.7 est le MLE (Maximum Likelihood Estimate)
+- **Avec un prior informatif** : ex: on pense la pièce probablement équilibrée, $p(H)=\mathcal N(0.5,\, 0.3^2)$ — Bayes combine prior et vraisemblance pour un posterior entre les deux ; plus on a de données, moins le prior pèse face à la vraisemblance
 :::
 
 ```math

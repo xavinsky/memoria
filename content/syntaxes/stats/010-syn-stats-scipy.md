@@ -23,14 +23,14 @@ Formule: **kurtosis**(array)
 Params: -
 Explication: proche de 0 pour une gaussienne
 
-## Créer une loi Normale N(µ,σ)
+## Créer une loi Normale N(µ,σ²)
 Formule: **norm**(mu, sigma)
 Params:
 ```
 $\mu$ : moyenne
 $\sigma$ : écart-type
 ```
-Explication: objet distribution, réutilisable avec .pdf / .cdf
+Explication: objet distribution, réutilisable avec .pdf / .cdf ; scipy prend l'écart-type σ, pas la variance σ²
 
 ## Densité de probabilité (pdf) en un point x
 Formule: norm(mu, sigma).**pdf**(x)
@@ -46,7 +46,7 @@ norm(mu, sigma).**cdf**(x)
 Params:
 ```
 $x$ : valeur seuil
-$X \sim \mathcal{N}(\mu,\sigma)$
+$X \sim \mathcal{N}(\mu,\sigma^2)$
 ```
 Explication: -
 
@@ -59,7 +59,7 @@ $$P(X>v) = 1 - F(v)$$
 Params:
 ```
 $v$ : valeur seuil
-$X \sim \mathcal{N}(\mu,\sigma)$
+$X \sim \mathcal{N}(\mu,\sigma^2)$
 ```
 Explication: -
 

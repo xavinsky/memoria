@@ -3,10 +3,10 @@ title: Loi normale, LGN & Théorème Central Limite
 ---
 
 ```math
-\mathcal{N}(\mu,\sigma) := f_{\mu,\sigma}(x) = \dfrac{1}{\sigma\sqrt{2\pi}}\,e^{-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^2}
+\mathcal{N}(\mu,\sigma^2) := f_{\mu,\sigma}(x) = \dfrac{1}{\sigma\sqrt{2\pi}}\,e^{-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^2}
 ```
 
-**Densité de probabilité (pdf)** d'une loi Normale N(µ,σ) (`norm(mu, sigma).pdf(x)`) — sert à tracer la courbe en cloche et calculer sa hauteur en un point x (ce n'est pas directement une probabilité). On note $X\sim\mathcal N(\mu,\sigma)$ pour dire que X suit cette loi, càd que sa densité est $f(x)$.
+**Densité de probabilité (pdf)** d'une loi Normale N(µ,σ²), notée par sa moyenne et sa **variance** (scipy, lui, prend l'écart-type : `norm(mu, sigma).pdf(x)`) — sert à tracer la courbe en cloche et calculer sa hauteur en un point x (ce n'est pas directement une probabilité). On note $X\sim\mathcal N(\mu,\sigma^2)$ pour dire que X suit cette loi, càd que sa densité est $f(x)$.
 
 ```math
 \bar X = \dfrac{1}{n}\sum_{i=1}^{n} X_i \qquad \bar X \xrightarrow[n\to\infty]{} \mathbb{E}[X]
@@ -15,7 +15,7 @@ title: Loi normale, LGN & Théorème Central Limite
 **Moyenne d'échantillon** (`samples.mean()`) et **Loi des Grands Nombres (LGN)** — garantit que $\bar X$ se rapproche de la vraie espérance théorique $\mathbb E[X]$ quand on multiplie les observations (espérance et variance doivent être finies).
 
 ```math
-\bar X \approx_{n\to\infty} \mathcal{N}\!\left(\mu, \dfrac{\sigma}{\sqrt{n}}\right)
+\bar X \approx_{n\to\infty} \mathcal{N}\!\left(\mu, \dfrac{\sigma^2}{n}\right)
 ```
 
 **Théorème Central Limite (TCL)** — quelle que soit la loi des $X_i$, l'approximation de $\bar X$ par une loi Normale s'affine quand n augmente (écart-type $\sigma/\sqrt n$ de plus en plus petit). $\sigma$ doit être fini.
