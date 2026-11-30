@@ -7,7 +7,7 @@ Une réponse enchaîne recherche, appels au modèle et outils : la **trace** enr
 
 :::compare
 - **Outils** : [MLflow Tracing](https://mlflow.org/docs/latest/genai/tracing/), [Langfuse](https://langfuse.com/docs)
-- **Standard** : [conventions OpenTelemetry pour l'IA générative](https://opentelemetry.io/docs/specs/semconv/gen-ai/), pour ne pas dépendre d'un outil
+- **Standard** : [conventions OpenTelemetry pour l'IA générative](https://github.com/open-telemetry/semantic-conventions-genai), pour ne pas dépendre d'un outil
 :::
 
 ```math

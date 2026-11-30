@@ -8,7 +8,7 @@ subgroup: Servir un modèle
 :::compare
 - **Modèle ML classique** : une API écrite avec [FastAPI](https://fastapi.tiangolo.com/), le modèle chargé une fois au démarrage
 - **Plateforme de serving** : [BentoML](https://github.com/bentoml/BentoML), [KServe](https://kserve.github.io/website/) (Kubernetes), [Triton](https://docs.nvidia.com/triton-inference-server/) — batching, versions, montée en charge
-- **LLM** : un [moteur d'inférence](#mlops-inference-optimization) (vLLM, SGLang, Ollama) qui expose une [API compatible OpenAI](https://docs.vllm.ai/en/latest/serving/openai_compatible_server.html) : l'application change d'adresse, pas de code
+- **LLM** : un [moteur d'inférence](#mlops-inference-optimization) (vLLM, SGLang, Ollama) qui expose une [API compatible OpenAI](https://docs.vllm.ai/en/latest/serving/online_serving/) : l'application change d'adresse, pas de code
 :::
 
 :::compare
