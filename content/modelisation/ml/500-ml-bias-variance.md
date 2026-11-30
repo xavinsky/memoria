@@ -31,4 +31,4 @@ test_scores.mean(axis=1)   # score moyen test par taille
 **Lecture des courbes** : convergence + plateau haut = idéal ; convergence + plateau bas = underfitting (plus de données n'aidera pas) ; écart persistant train ≫ test = overfitting (plus de données peut aider).
 
 > [!TIP]
-> 👉 **Repère chiffré** : écart de 0-5% entre cross-val et test set = normal ; 5-10% = ok mais limite ; +10% = overfitting (le modèle a mémorisé le train plutôt que généralisé) — à ajuster selon le contexte, mais donne un premier seuil d'alerte rapide.
+> 👉 **Repère chiffré** (heuristique : les seuils dépendent de la métrique et du bruit des données) : écart de 0-5% entre cross-val et test set = normal ; 5-10% = ok mais limite ; +10% = overfitting (le modèle a mémorisé le train plutôt que généralisé).
