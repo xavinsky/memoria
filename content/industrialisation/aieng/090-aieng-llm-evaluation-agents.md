@@ -14,3 +14,6 @@ Les métriques vues précédemment (Accuracy/F1, BLEU/ROUGE, Perplexité — cf.
 
 > [!TIP]
 > 👉 Des benchmarks standardisés existent pour comparer les LLM entre eux (GLUE/MMLU pour la compréhension, HumanEval pour le code, ToolBench/AgentBench pour les agents...) — souvent disponibles sur Hugging Face.
+
+> [!TIP]
+> 🔗 **Voir en pratique** : [ExemplIA ▸ LLMOps](https://tekio.org/exemplia/llmops.html) (jeux de test, scorers, juges) · [MemorIA GCP ▸ Évaluer et sécuriser](https://tekio.org/memoria-gcp/evaluer-et-securiser.html) (rubriques, biais et validation du juge)

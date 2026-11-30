@@ -10,3 +10,6 @@ subgroup: RAG
 
 > [!TIP]
 > 👉 "Retrieval-Augmented Generation" = Information Retrieval (étapes 1-3) + Text Generation (étape 4) — le LLM ne génère qu'APRÈS avoir reçu le contexte pertinent.
+
+> [!TIP]
+> 🔗 **Voir en pratique** : [ExemplIA ▸ RAG ▸ fonctionnement](https://tekio.org/exemplia/rag-fonctionnement.html) (recherche hybride, reclassement, droits d'accès, citations) · [MemorIA GCP ▸ RAG](https://tekio.org/memoria-gcp/rag.html) (la version Google Cloud)

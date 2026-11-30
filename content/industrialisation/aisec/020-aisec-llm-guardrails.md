@@ -17,3 +17,6 @@ Les **LLM Guardrails** sont des briques logicielles intermédiaires — des "fir
 
 > [!TIP]
 > 👉 Les guardrails recoupent le monitoring des LLMs en prod (cf. [Monitorer un LLM en prod](#mlops-llm-monitoring), plus bas) : les mêmes détections (hallucination, contenu toxique) alimentent à la fois un blocage temps réel (guardrail) et un suivi de qualité dans le temps (monitoring).
+
+> [!TIP]
+> 🔗 **Voir en pratique** : [ExemplIA ▸ Garde](https://tekio.org/exemplia/garde.html) (règles, Presidio, Llama Guard, LLM juge) · [MemorIA GCP ▸ Évaluer et sécuriser](https://tekio.org/memoria-gcp/evaluer-et-securiser.html) (Model Armor et filtres)

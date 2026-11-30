@@ -15,3 +15,6 @@ Un modèle brut sorti d'un script PyTorch de Data Scientist est souvent une horr
 
 > [!TIP]
 > 👉 Combinable avec la Quantization/Distillation ci-dessus : un modèle déjà quantizé exporté en ONNX/TensorRT cumule les deux gains.
+
+> [!TIP]
+> 🔗 **Voir en pratique** : [AmeliorIA ▸ Calcul à l'inférence](https://tekio.org/amelioria/calcul-inference.html) (méthode et exemple) · [ExemplIA ▸ Installation](https://tekio.org/exemplia/installation.html) (modèles servis en local et VRAM)

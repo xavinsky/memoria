@@ -19,3 +19,6 @@ Un **Multi-Agent System** répartit une tâche complexe entre plusieurs agents s
 
 > [!TIP]
 > 👉 En pratique (LangChain/LangGraph) : `create_agent(model, tools)` construit l'agent, `.invoke()`/`.stream()` l'exécute, un `checkpointer` lui donne une mémoire persistante par conversation (`thread_id`), et un `system_prompt` oriente son comportement — cf. page Syntaxes ▸ LangGraph — construire un agent. **LlamaIndex** est une alternative/complément à LangChain, plutôt orientée indexation/retrieval (RAG) mais propose aussi ses propres design patterns d'agents autonomes.
+
+> [!TIP]
+> 🔗 **Voir en pratique** : [ExemplIA ▸ Workflow d'agents](https://tekio.org/exemplia/workflow-agents.html) (workflow déterministe contre orchestrateur) · [AmeliorIA ▸ Outils et agents](https://tekio.org/amelioria/outils-agents.html) (méthode et exemple) · [MemorIA GCP ▸ Construire un agent](https://tekio.org/memoria-gcp/construire-un-agent.html) (ADK et offre Google)

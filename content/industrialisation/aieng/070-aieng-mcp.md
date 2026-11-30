@@ -12,3 +12,6 @@ Avant MCP, connecter un agent à N outils/sources de données demandait autant d
 
 > [!TIP]
 > 👉 MCP ne remplace pas le Tool Calling — il en standardise le CÂBLAGE. Le Tool Calling reste la capacité du LLM à choisir quelle fonction appeler ; MCP est le protocole qui permet à cette fonction d'être exposée une seule fois et réutilisée par n'importe quel agent, plutôt que réécrite pour chacun — un peu comme un port USB-C plutôt qu'un câble propriétaire par paire modèle/outil. Devenu un standard de facto adopté au-delà d'Anthropic (OpenAI, Google, Microsoft).
+
+> [!TIP]
+> 🔗 **Voir en pratique** : [MemorIA GCP ▸ Protocoles MCP et A2A](https://tekio.org/memoria-gcp/protocoles-mcp-a2a.html) (transports, authentification, sécurité)

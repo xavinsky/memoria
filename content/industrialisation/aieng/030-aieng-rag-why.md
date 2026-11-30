@@ -11,3 +11,6 @@ Un LLM ne connaît QUE ce qui était dans ses données d'entraînement — ses c
 > ⚠️ Mais la fenêtre de contexte (context window) d'un Transformer reste limitée en pratique — même à 128k-2M tokens (GPT-4/Claude/Gemini), on ne peut pas y faire tenir TOUTE une base documentaire, et le coût d'inférence croît avec sa taille (cf. [Self-Attention](#dl-transformer-attention), coût quadratique).
 
 👉 Le **RAG** (Retrieval-Augmented Generation) répond à ce compromis : ne récupérer QUE les documents (ou passages) pertinents pour la question posée, et les injecter dans le prompt — au lieu de tout injecter, ou de fine-tuner.
+
+> [!TIP]
+> 🔗 **Voir en pratique** : [ExemplIA ▸ RAG](https://tekio.org/exemplia/rag.html) (une chaîne complète sur modèles locaux) · [AmeliorIA ▸ RAG](https://tekio.org/amelioria/rag.html) (face à l'adaptation du modèle)

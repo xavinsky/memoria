@@ -14,3 +14,6 @@ Une fois en prod, un LLM peut se dégrader SILENCIEUSEMENT — pas d'erreur expl
 
 > [!TIP]
 > 👉 Sécurité et robustesse (gardes-fous / guardrails) font aussi partie du monitoring — cf. [LLM Guardrails](#aisec-llm-guardrails), plus haut, mêmes détections réutilisées en blocage temps réel ET en suivi de qualité dans le temps.
+
+> [!TIP]
+> 🔗 **Voir en pratique** : [ExemplIA ▸ LLMOps](https://tekio.org/exemplia/llmops.html) (traces et surveillance par des juges)
