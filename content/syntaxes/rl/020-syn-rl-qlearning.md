@@ -28,5 +28,5 @@ q[state, action] += learning_rate * (
 Résultat: traduction directe de la formule Q(s,a) ← Q(s,a) + α[R + γ·maxQ(s',a') − Q(s,a)] — cf. page Modélisation ▸ Q-Learning
 
 ## Décroître epsilon au fil des épisodes
-Syntaxe: epsilon = max(epsilon - epsilon_decay, 0)
-Résultat: explore moins et exploite davantage à mesure que l'agent apprend — jamais en dessous de 0
+Syntaxe: epsilon = max(epsilon - epsilon_decay, **epsilon_min**)
+Résultat: explore moins et exploite davantage à mesure que l'agent apprend ; un plancher (epsilon_min, 0.01 à 0.05) évite de cesser tout à fait d'explorer
