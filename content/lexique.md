@@ -744,7 +744,7 @@ estime à quel point il est bon de prendre l'action a dans l'état s — le Q-Le
 
 ## Quantization
 
-remplace les poids d'un modèle par une précision plus faible (16-bit float, 8-bit int...) — modèle plus petit et plus rapide, perte de précision minime. [Industrialisation ▸ Compresser un modèle — Quantization & Distillation](#mlops-model-compression)
+stocke les poids sur moins de bits (16, 8 ou 4) — modèle plus petit et souvent plus rapide ; la perte de précision dépend de la méthode et du nombre de bits. [Industrialisation ▸ Compresser un modèle — Quantization & Distillation](#mlops-model-compression)
 
 ## Query/Key/Value (Q/K/V)
 
