@@ -30,7 +30,8 @@ type: refs
 ### Statsmodels & Régression — Régression logistique
 
 - [Régression logistique (Wikipédia)](https://fr.wikipedia.org/wiki/R%C3%A9gression_logistique)
-- [Log Loss — entropie croisée binaire, la fonction de coût](https://savagerose.org/fr/entropie-crois%C3%A9e-binaire-aka-log-loss-la-fonction-de-co%C3%BBt-utilis%C3%A9e-dans-la-r%C3%A9gression-logistique/)
+- [Entropie croisée (Wikipédia)](https://fr.wikipedia.org/wiki/Entropie_crois%C3%A9e)
+- [Log loss (scikit-learn)](https://scikit-learn.org/stable/modules/model_evaluation.html#log-loss)
 
 ### Data-viz & Dashboarding
 
