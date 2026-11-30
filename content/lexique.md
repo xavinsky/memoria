@@ -520,7 +520,7 @@ réécrit une condition niée sur une combinaison d'événements (ou un filtre D
 
 ## LoRA (Low-Rank Adaptation)
 
-technique de PEFT — ajoute une petite matrice entraînable EN PARALLÈLE des blocs existants d'un modèle gelé, au lieu de ré-entraîner tous ses poids. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
+méthode de PEFT qui ajoute, en parallèle de couches linéaires gelées, deux petites matrices de rang faible, seules entraînées ; elles peuvent ensuite être fusionnées dans les poids. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
 
 ## Loss Function
 
@@ -672,7 +672,7 @@ cherche la meilleure combinaison linéaire des features existantes pour résumer
 
 ## PEFT (Parameter-Efficient Fine-Tuning)
 
-gèle un LLM pré-entraîné et n'entraîne que quelques couches supplémentaires légères — ex: LoRA. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
+méthodes de fine-tuning qui n'entraînent qu'une petite partie des paramètres d'un modèle pré-entraîné (LoRA, prompt tuning...), le reste restant gelé. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
 
 ## Perplexité
 
