@@ -11,7 +11,7 @@ subsubgroup: NLP
 **Bag-of-Words (BoW)** — compte les occurrences de chaque mot du vocabulaire dans chaque document ; chaque mot devient une feature (une colonne).
 
 :::compare
-- **Ne capture PAS la longueur du document** : un mot répété 5 fois dans un texte long pèse autant qu'un mot répété 5 fois dans un texte court → Tf-idf corrige ça
+- **Ne capture PAS la longueur du document** : un mot répété 5 fois dans un texte long pèse autant qu'un mot répété 5 fois dans un texte court → la normalisation du Tf-idf corrige ça
 - **Ne capture PAS le contexte/ordre** : "j'aime les acteurs mais pas le film" et "j'aime le film mais pas les acteurs" ont EXACTEMENT la même représentation BoW → N-grams corrige ça
 :::
 
@@ -19,7 +19,7 @@ subsubgroup: NLP
 TF_{x,d} = \dfrac{\text{occurrences de } x \text{ dans } d}{\text{nombre total de mots de } d}
 ```
 
-**Term Frequency (tf)** — fréquence relative d'un mot x dans un document d, normalisée par la longueur du document (contrairement au simple comptage du BoW).
+**Term Frequency (tf)** — fréquence relative d'un mot x dans un document d : c'est la définition « manuelle ». `TfidfVectorizer` prend le comptage brut comme tf, puis normalise chaque ligne (norme L2) : c'est cette normalisation qui neutralise la longueur du document.
 
 ```math
 w_{x,d} = \underbrace{tf_{x,d}}_{\text{tf}} \times \underbrace{\left[\log\!\left(\dfrac{N+1}{df_x+1}\right)+1\right]}_{\text{idf}}
