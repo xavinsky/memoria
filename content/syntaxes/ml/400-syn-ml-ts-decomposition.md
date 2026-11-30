@@ -10,7 +10,7 @@ Syntaxe:
 from statsmodels.tsa.seasonal import seasonal_decompose
 result = **seasonal_decompose**(df['value'], model='additive')
 ```
-Résultat: result.trend / .seasonal / .resid — cf. page Modélisation ▸ [Décomposition](#ts-decomposition)
+Résultat: result.trend / .seasonal / .resid — cf. page Modélisation ▸ [Décomposition](#ml-ts-decomposition)
 
 ## Visualiser la décomposition
 Syntaxe: result.**plot**()

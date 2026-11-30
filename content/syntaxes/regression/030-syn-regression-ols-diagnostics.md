@@ -50,7 +50,7 @@ c.columns = ["variable","coef"]
 p.**merge**(c, on="variable").**query**("p_value<0.05").sort_values("coef")
 ```
 Params: -
-Explication: combine pvalues et params par jointure (cf. [Fusion/jointures](#fusion)), puis filtre p<0.05
+Explication: combine pvalues et params par jointure (cf. [Fusion/jointures](#syn-pandas-fusion)), puis filtre p<0.05
 
 ## Graphiques de régression partielle (une feature à la fois, effet des autres neutralisé)
 Formule / Syntaxe:

@@ -8,4 +8,4 @@ Exemple d'architecture LOCALE pour une **plateforme d'agents IA** — plusieurs 
 ![](../../diagrams/infra-arch-agents-1.svg)
 
 > [!TIP]
-> 👉 Ce pattern (orchestrateur + agents spécialisés + état partagé) correspond à un graphe LangGraph multi-agents avec `checkpointer` — cf. [Agents LLM](#dl-agents) (page AI Engineering, plus haut) pour le détail du Multi-Agent System.
+> 👉 Ce pattern (orchestrateur + agents spécialisés + état partagé) correspond à un graphe LangGraph multi-agents avec `checkpointer` — cf. [Agents LLM](#aieng-agents) (page AI Engineering, plus haut) pour le détail du Multi-Agent System.

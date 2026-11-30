@@ -12,8 +12,8 @@ Les deux modèles les plus simples, et les premiers à essayer avant d'aller ver
 ```
 
 :::compare
-- **LinearRegression — régression** : target continue, sortie non bornée ; solution EXACTE en une étape ($\hat\beta=(X^\top X)^{-1}X^\top y$, cf. [Régression linéaire (OLS) — solution mathématique](#ols-theorie-fermee), groupe Maths), pas de descente de gradient nécessaire ; Loss = MSE
-- **LogisticRegression — classification** : target binaire, sortie = probabilité bornée [0,1] via la sigmoïde ; PAS de solution fermée, coefficients estimés par MLE de façon itérative (cf. [Régression logistique — MLE](#logit-theorie), groupe Maths) ; Loss = Log Loss
+- **LinearRegression — régression** : target continue, sortie non bornée ; solution EXACTE en une étape ($\hat\beta=(X^\top X)^{-1}X^\top y$, cf. [Régression linéaire (OLS) — solution mathématique](#math-regression-ols-theorie-fermee), groupe Maths), pas de descente de gradient nécessaire ; Loss = MSE
+- **LogisticRegression — classification** : target binaire, sortie = probabilité bornée [0,1] via la sigmoïde ; PAS de solution fermée, coefficients estimés par MLE de façon itérative (cf. [Régression logistique — MLE](#math-regression-logit-theorie), groupe Maths) ; Loss = Log Loss
 :::
 
 > [!WARNING]

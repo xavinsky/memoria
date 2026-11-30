@@ -11,7 +11,7 @@ subgroup: Métriques
 accuracy = \dfrac{TP+TN}{TP+TN+FP+FN}
 ```
 
-**Recall** — capacité à détecter les occurrences réelles d'une classe : à privilégier quand rater un positif coûte cher (ex: fraude, maladie) ; augmente quand on baisse le seuil de décision (cf. [Precision-Recall Tradeoff](#ml-precision-recall-tradeoff), page Syntaxes).
+**Recall** — capacité à détecter les occurrences réelles d'une classe : à privilégier quand rater un positif coûte cher (ex: fraude, maladie) ; augmente quand on baisse le seuil de décision (cf. [Precision-Recall Tradeoff](#syn-ml-precision-recall-tradeoff), page Syntaxes).
 
 ```math
 recall = \dfrac{TP}{TP+FN}
@@ -30,4 +30,4 @@ F_1 = 2\cdot\dfrac{precision \times recall}{precision + recall}
 ```
 
 > [!TIP]
-> 👉 Implémentation Sklearn de chacune, matrice de confusion et `classification_report` (cf. page Syntaxes ▸ [Métriques de classification](#ml-metrics-classification-syntax)).
+> 👉 Implémentation Sklearn de chacune, matrice de confusion et `classification_report` (cf. page Syntaxes ▸ [Métriques de classification](#syn-ml-metrics-classification)).

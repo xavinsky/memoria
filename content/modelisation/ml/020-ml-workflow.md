@@ -38,7 +38,7 @@ X_train = scaler.**fit_transform**(X_train)
 X_test = scaler.**transform**(X_test)
 ```
 
-**Classes/méthodes utilisables à cette étape** : `pd.to_datetime`, `pd.to_numeric` (conversion de types), `SimpleImputer`, `KNNImputer`, `StandardScaler`, `MinMaxScaler`, `RobustScaler`, `OneHotEncoder`, `OrdinalEncoder`, `pd.cut` (discretizing), `SMOTE` (balancing) (cf. [Dates et temps](#dates), Nettoyage des données, Valeurs manquantes, Feature Scaling, Encoding, Discretizing, Balancing, page Syntaxes).
+**Classes/méthodes utilisables à cette étape** : `pd.to_datetime`, `pd.to_numeric` (conversion de types), `SimpleImputer`, `KNNImputer`, `StandardScaler`, `MinMaxScaler`, `RobustScaler`, `OneHotEncoder`, `OrdinalEncoder`, `pd.cut` (discretizing), `SMOTE` (balancing) (cf. [Dates et temps](#syn-pandas-dates), Nettoyage des données, Valeurs manquantes, Feature Scaling, Encoding, Discretizing, Balancing, page Syntaxes).
 
 **Feature engineering & feature selection** — une fois les features propres et à l'échelle : encoder/discrétiser/créer de nouvelles features, puis réduire aux plus pertinentes (corrélation, VIF) AVANT le premier modèle. Cf. [Feature Selection](#ml-feature-selection-concept) — cette étape revient une seconde fois après le premier modèle entraîné (cf. Diagnostiquer l'écart, ci-dessous).
 
@@ -88,7 +88,7 @@ model.**fit**(X_train, y_train)
 model.**score**(X_test, y_test)
 ```
 
-**Classes/méthodes utilisables à cette étape** : `.fit()`, `.score()`, `DummyRegressor`, `DummyClassifier` (cf. [Baseline Score](#ml-baseline), Métriques, page Syntaxes).
+**Classes/méthodes utilisables à cette étape** : `.fit()`, `.score()`, `DummyRegressor`, `DummyClassifier` (cf. [Baseline Score](#syn-ml-baseline), Métriques, page Syntaxes).
 
 :::
 
@@ -120,7 +120,7 @@ Une fois validé — on jette le split et on réentraîne sur 100% des données 
 model.**fit**(X, y)  # X, y = dataset complet, pas X_train/y_train
 ```
 
-**Classes/méthodes utilisables à cette étape** : `.fit()` (cf. [Réentraînement final](#ml-predictions), page Syntaxes).
+**Classes/méthodes utilisables à cette étape** : `.fit()` (cf. [Réentraînement final](#syn-ml-predictions), page Syntaxes).
 
 :::
 
@@ -133,7 +133,7 @@ new_point_scaled = scaler.**transform**(new_point)
 model.**predict**(new_point_scaled)
 ```
 
-**Classes/méthodes utilisables à cette étape** : `.transform()`, `.predict()` (cf. [Réentraînement final & prédiction](#ml-predictions), page Syntaxes).
+**Classes/méthodes utilisables à cette étape** : `.transform()`, `.predict()` (cf. [Réentraînement final & prédiction](#syn-ml-predictions), page Syntaxes).
 
 :::
 

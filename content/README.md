@@ -31,8 +31,18 @@ content/
 - **Ordre** : le préfixe numérique du nom de fichier. Les fichiers sont numérotés de 10 en 10 pour
   pouvoir en intercaler un (`015-...`).
 - **Id** : le reste du nom de fichier. Il est unique sur tout le site, c'est la cible des liens
-  `[texte](#id)` et l'ancre de l'URL. Renommer un fichier change son id : mettre à jour les liens
-  (le build signale ceux qui cassent).
+  `[texte](#id)` et l'ancre de l'URL. Renommer un fichier change son id : mettre à jour les liens,
+  les badges et les `showSection` des schémas (le build signale ceux qui cassent).
+- **Règle de nommage** : l'id dit où se trouve la section, puis son sujet.
+
+  | Onglet | Forme | Exemple |
+  |---|---|---|
+  | Modélisation, Maths, Industrialisation | `<groupe>-<sujet>` | `rl-foundations`, `aieng-rag-why` |
+  | Syntaxes | `syn-<groupe>-<sujet>` | `syn-dl-sequential`, `syn-pandas-fusion` |
+  | Refs | `ref-<groupe>`, avec `-<sujet>` s'il y a plusieurs fichiers | `ref-data-france`, `ref-modelisation` |
+
+  `<groupe>` est le nom du dossier. Un sous-thème se met en tête du sujet (`ml-ts-arima`,
+  `ml-nlp-lda`).
 
 ## Front matter
 

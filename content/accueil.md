@@ -21,7 +21,7 @@ Le même enchaînement vaut quelle que soit la famille de modèle ; chaque étap
 
 :::step Poser le problème
 
-Type de tâche (régression, classification, clustering, génération...) et famille de modèle : [ML, DL ou RL ?](#ml-dl-choice). Fixer dès le départ la métrique qui dira si le modèle est bon : [Choisir sa métrique](#ml-choose-metric).
+Type de tâche (régression, classification, clustering, génération...) et famille de modèle : [ML, DL ou RL ?](#intro-ml-dl-choice). Fixer dès le départ la métrique qui dira si le modèle est bon : [Choisir sa métrique](#ml-choose-metric).
 
 :::
 
@@ -51,7 +51,7 @@ Cross-validation, compromis biais/variance, analyse des erreurs, recherche d'hyp
 
 :::step Industrialiser
 
-Suivre les expériences, déployer, optimiser l'inférence, surveiller la dérive en production : [Tracking d'expériences](#aieng-experiment-tracking), [Data Drift vs Concept Drift](#infra-drift).
+Suivre les expériences, déployer, optimiser l'inférence, surveiller la dérive en production : [Tracking d'expériences](#mlops-experiment-tracking), [Data Drift vs Concept Drift](#infra-drift).
 
 :::
 

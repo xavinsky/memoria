@@ -7,7 +7,7 @@ subsubgroup: Time Series
 **Time Series** — suite d'observations prises à intervalles de temps réguliers. Deux objectifs distincts : **comprendre** (décomposer, expliquer le comportement) et **prévoir** (prédire les valeurs futures à partir du passé seul).
 
 > [!WARNING]
-> ⚠️ Un `train_test_split` classique (aléatoire) est interdit sur une Time Series : il utiliserait des valeurs futures pour prédire le passé (data leakage temporel) — split forcément CONTIGU (cf. [Train/test split contigu](#ts-splitting), page Syntaxes).
+> ⚠️ Un `train_test_split` classique (aléatoire) est interdit sur une Time Series : il utiliserait des valeurs futures pour prédire le passé (data leakage temporel) — split forcément CONTIGU (cf. [Train/test split contigu](#syn-ml-ts-splitting), page Syntaxes).
 
 La plupart des Time Series se décomposent en 3 composantes : **Trend** (tendance long terme), **Seasonal/Periodic** (motif qui se répète, calendaire ou non) et **Irregularities** (résidus).
 

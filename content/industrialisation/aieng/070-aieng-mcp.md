@@ -6,7 +6,7 @@ subgroup: Agents
 Avant MCP, connecter un agent à N outils/sources de données demandait autant d'intégrations sur-mesure que de combinaisons agent × outil (le **problème M×N**) — chaque framework devait réécrire son propre connecteur pour chaque API/base de données. Le **MCP** (Anthropic, novembre 2024) résout ça en standardisant l'accès : un outil exposé UNE SEULE FOIS via un serveur MCP devient utilisable par N'IMPORTE QUEL agent compatible MCP, sans code de connexion dédié.
 
 :::compare
-- **MCP Server** : expose des Tools (fonctions appelables, cf. [Tool Calling](#dl-tool-calling) ci-dessus), des Resources (données consultables) et des Prompts (templates réutilisables) — un serveur par source/outil (ex: un serveur GitHub, un serveur PostgreSQL, un serveur Slack)
+- **MCP Server** : expose des Tools (fonctions appelables, cf. [Tool Calling](#aieng-tool-calling) ci-dessus), des Resources (données consultables) et des Prompts (templates réutilisables) — un serveur par source/outil (ex: un serveur GitHub, un serveur PostgreSQL, un serveur Slack)
 - **MCP Client** : intégré dans l'application agent (Claude, un IDE, un framework custom...) — découvre les capacités d'un serveur MCP et les rend disponibles au LLM, via un protocole standard (JSON-RPC)
 :::
 

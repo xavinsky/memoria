@@ -4,7 +4,7 @@ Un terme par titre `## Terme` ; la définition renvoie vers la section qui le d�
 
 ## A/B Test
 
-nom donné en pratique (produit/data) à un test d'hypothèse appliqué à une expérience : control group vs treatment group. [Maths ▸ Test d'hypothèse](#test-hypothese)
+nom donné en pratique (produit/data) à un test d'hypothèse appliqué à une expérience : control group vs treatment group. [Maths ▸ Test d'hypothèse](#inference-test-hypothese)
 
 ## Accuracy
 
@@ -12,7 +12,7 @@ proportion de prédictions correctes sur l'ensemble des prédictions. [Modélisa
 
 ## ACF (Autocorrelation Function)
 
-mesure la corrélation entre une Time Series et ses versions décalées (lags) — sert à estimer l'ordre q d'un processus MA. [Modélisation ▸ Modèles ▸ Time Series ▸ Autocorrélation (ACF & PACF)](#ts-autocorrelation)
+mesure la corrélation entre une Time Series et ses versions décalées (lags) — sert à estimer l'ordre q d'un processus MA. [Modélisation ▸ Modèles ▸ Time Series ▸ Autocorrélation (ACF & PACF)](#ml-ts-autocorrelation)
 
 ## AdaBoost
 
@@ -24,15 +24,15 @@ optimizer de réseau de neurones combinant Momentum et RMSProp — le choix par 
 
 ## ADF (Augmented Dickey-Fuller)
 
-test de stationnarité d'une Time Series : p-value proche de 0 (< 0.05) → série stationnaire. [Modélisation ▸ Stationnarité & test ADF](#ts-stationarity)
+test de stationnarité d'une Time Series : p-value proche de 0 (< 0.05) → série stationnaire. [Modélisation ▸ Stationnarité & test ADF](#ml-ts-stationarity)
 
 ## Agent (LLM)
 
-utilise un LLM pour prendre des actions vers un objectif (boucle Observe → Think → Act → Repeat), typiquement avec des outils (Tool Calling) et de la mémoire. [Industrialisation ▸ Agents LLM — de répondeur à exécutant](#dl-agents)
+utilise un LLM pour prendre des actions vers un objectif (boucle Observe → Think → Act → Repeat), typiquement avec des outils (Tool Calling) et de la mémoire. [Industrialisation ▸ Agents LLM — de répondeur à exécutant](#aieng-agents)
 
 ## Agent (RL)
 
-le décideur qui interagit avec un environnement — observe un état, choisit une action, reçoit une récompense, et met à jour sa stratégie. [Modélisation ▸ Reinforcement Learning — composants & boucle](#dl-rl-foundations)
+le décideur qui interagit avec un environnement — observe un état, choisit une action, reçoit une récompense, et met à jour sa stratégie. [Modélisation ▸ Reinforcement Learning — composants & boucle](#rl-foundations)
 
 ## Apprentissage non supervisé (Unsupervised Learning)
 
@@ -48,7 +48,7 @@ chaque exemple d'entraînement a une bonne réponse connue (label) — le modèl
 
 ## AR (AutoRegressive)
 
-modèle de Time Series qui régresse Y sur ses propres valeurs passées — un choc se propage loin dans le futur. [Modélisation ▸ AR & MA](#ts-ar-ma)
+modèle de Time Series qui régresse Y sur ses propres valeurs passées — un choc se propage loin dans le futur. [Modélisation ▸ AR & MA](#ml-ts-ar-ma)
 
 ## Arbre de décision (Decision Tree)
 
@@ -56,11 +56,11 @@ modèle hiérarchique qui sépare les données par une suite de décisions binai
 
 ## ARIMA
 
-modèle de Time Series combinant AutoRegressive (AR), Integrated (differencing) et Moving Average (MA), noté ARIMA(p,d,q). [Modélisation ▸ ARMA, ARIMA & SARIMA](#ts-arima)
+modèle de Time Series combinant AutoRegressive (AR), Integrated (differencing) et Moving Average (MA), noté ARIMA(p,d,q). [Modélisation ▸ ARMA, ARIMA & SARIMA](#ml-ts-arima)
 
 ## ARMA
 
-combine AR et MA : modélise Y à la fois par ses valeurs passées et par ses erreurs passées. [Modélisation ▸ ARMA, ARIMA & SARIMA](#ts-arima)
+combine AR et MA : modélise Y à la fois par ses valeurs passées et par ses erreurs passées. [Modélisation ▸ ARMA, ARIMA & SARIMA](#ml-ts-arima)
 
 ## Attention (Self-Attention)
 
@@ -88,7 +88,7 @@ calcule le gradient de la Loss d'un réseau de neurones en repartant de la sorti
 
 ## Bag-of-Words (BoW)
 
-représentation vectorielle d'un texte par comptage des occurrences de chaque mot, sans tenir compte de l'ordre. [Modélisation ▸ Vectorizing](#nlp-vectorizing)
+représentation vectorielle d'un texte par comptage des occurrences de chaque mot, sans tenir compte de l'ordre. [Modélisation ▸ Vectorizing](#ml-nlp-vectorizing)
 
 ## Bagging (Bootstrap Aggregating)
 
@@ -104,11 +104,11 @@ taille du sous-ensemble de données utilisé à chaque mise à jour des paramèt
 
 ## Bayes (Théorème de)
 
-relie la probabilité a posteriori d'une hypothèse à sa probabilité a priori et à la vraisemblance des données observées. [Maths ▸ Théorème de Bayes](#bayes-naive-bayes)
+relie la probabilité a posteriori d'une hypothèse à sa probabilité a priori et à la vraisemblance des données observées. [Maths ▸ Théorème de Bayes](#proba-bayes-naive-bayes)
 
 ## Bellman Equation
 
-formule de mise à jour du Q-Learning — combine la récompense immédiate et la meilleure valeur future estimée, pondérées par learning rate et discount factor. [Modélisation ▸ Q-Learning — apprendre la valeur d'une action](#dl-rl-q-learning)
+formule de mise à jour du Q-Learning — combine la récompense immédiate et la meilleure valeur future estimée, pondérées par learning rate et discount factor. [Modélisation ▸ Q-Learning — apprendre la valeur d'une action](#rl-q-learning)
 
 ## BERT (Bidirectional Encoder Representations from Transformers)
 
@@ -132,7 +132,7 @@ entraîne les weak learners EN SÉQUENCE, chacun corrigeant les erreurs du préc
 
 ## Box-Jenkins Method
 
-démarche complète de modélisation ARIMA : stationnariser, lire p/q sur ACF/PACF, fitter, inspecter les résidus, itérer. [Modélisation ▸ ARMA, ARIMA & SARIMA](#ts-arima)
+démarche complète de modélisation ARIMA : stationnariser, lire p/q sur ACF/PACF, fitter, inspecter les résidus, itérer. [Modélisation ▸ ARMA, ARIMA & SARIMA](#ml-ts-arima)
 
 ## Calibration (probabilités)
 
@@ -140,15 +140,15 @@ un modèle est bien calibré si, parmi les prédictions autour de p, environ p% 
 
 ## Chaîne de Markov (Markov Chain)
 
-modélise un système qui change d'état selon des probabilités de transition fixes — seul l'état actuel compte (propriété de Markov), pas l'historique. [Maths ▸ Chaînes de Markov](#chaines-markov)
+modélise un système qui change d'état selon des probabilités de transition fixes — seul l'état actuel compte (propriété de Markov), pas l'historique. [Maths ▸ Chaînes de Markov](#proba-chaines-markov)
 
 ## Checkpointer (LangGraph)
 
-donne une mémoire persistante à un agent — conserve l'historique de conversation entre plusieurs appels, identifié par un thread_id. [Industrialisation ▸ Agents LLM — de répondeur à exécutant](#dl-agents)
+donne une mémoire persistante à un agent — conserve l'historique de conversation entre plusieurs appels, identifié par un thread_id. [Industrialisation ▸ Agents LLM — de répondeur à exécutant](#aieng-agents)
 
 ## Chunking (RAG)
 
-découpe un document long en morceaux (chunks) avec un léger chevauchement, avant de les embedder — un chunk trop long dépasse la limite d'entrée de l'embedder, trop court perd le contexte. [Industrialisation ▸ Pipeline RAG — Embedding, Vector Database, Retrieval](#dl-rag-pipeline)
+découpe un document long en morceaux (chunks) avec un léger chevauchement, avant de les embedder — un chunk trop long dépasse la limite d'entrée de l'embedder, trop court perd le contexte. [Industrialisation ▸ Pipeline RAG — Embedding, Vector Database, Retrieval](#aieng-rag-pipeline)
 
 ## Classification
 
@@ -192,11 +192,11 @@ opération qui fait glisser un kernel sur une image, en multipliant terme à ter
 
 ## Corrélation de Pearson
 
-mesure la dépendance LINÉAIRE entre deux variables (r∈[-1,1]) — r=0 n'implique pas indépendance, seulement l'absence de lien linéaire. [Maths ▸ Statistiques descriptives](#stats-descriptives)
+mesure la dépendance LINÉAIRE entre deux variables (r∈[-1,1]) — r=0 n'implique pas indépendance, seulement l'absence de lien linéaire. [Maths ▸ Statistiques descriptives](#stats-desc-descriptives)
 
 ## Cosine Similarity
 
-mesure la similarité entre deux vecteurs via l'angle qui les sépare — métrique la plus utilisée pour la recherche de documents en RAG. [Industrialisation ▸ Pipeline RAG — Embedding, Vector Database, Retrieval](#dl-rag-pipeline)
+mesure la similarité entre deux vecteurs via l'angle qui les sépare — métrique la plus utilisée pour la recherche de documents en RAG. [Industrialisation ▸ Pipeline RAG — Embedding, Vector Database, Retrieval](#aieng-rag-pipeline)
 
 ## Cross-Attention
 
@@ -216,7 +216,7 @@ dégradation de la capacité de généralisation d'un modèle quand le nombre de
 
 ## darts (librairie)
 
-librairie Python de séries temporelles qui unifie de nombreux modèles (naïf, ARIMA, Prophet, TBATS...) sous une même API .fit()/.predict(), avec gestion native des covariables. [Modélisation ▸ Modèles ▸ Time Series ▸ ARMA, ARIMA & SARIMA](#ts-arima)
+librairie Python de séries temporelles qui unifie de nombreux modèles (naïf, ARIMA, Prophet, TBATS...) sous une même API .fit()/.predict(), avec gestion native des covariables. [Modélisation ▸ Modèles ▸ Time Series ▸ ARMA, ARIMA & SARIMA](#ml-ts-arima)
 
 ## Data Augmentation
 
@@ -232,11 +232,11 @@ fuite d'information du test set (ou du futur) dans l'entraînement, qui fausse l
 
 ## Décomposition (Time Series)
 
-sépare une série en Trend + Seasonal + Résidus (additive) ou Trend × Seasonal × Résidus (multiplicative). [Modélisation ▸ Modèles ▸ Time Series ▸ Décomposition](#ts-decomposition)
+sépare une série en Trend + Seasonal + Résidus (additive) ou Trend × Seasonal × Résidus (multiplicative). [Modélisation ▸ Modèles ▸ Time Series ▸ Décomposition](#ml-ts-decomposition)
 
 ## Deep Learning
 
-réseau de neurones avec BEAUCOUP de layers — pas pertinent sur toute donnée : voir quand le choisir plutôt qu'un modèle ML classique. [Modélisation ▸ ML, DL ou RL ?](#ml-dl-choice)
+réseau de neurones avec BEAUCOUP de layers — pas pertinent sur toute donnée : voir quand le choisir plutôt qu'un modèle ML classique. [Modélisation ▸ ML, DL ou RL ?](#intro-ml-dl-choice)
 
 ## Dendrogramme
 
@@ -244,11 +244,11 @@ arbre des fusions successives d'un clustering hiérarchique — la hauteur d'une
 
 ## Densité de probabilité (pdf)
 
-hauteur de la courbe d'une loi continue en un point x — ce n'est pas directement une probabilité (contrairement à la pmf discrète). [Maths ▸ Loi normale, LGN & TCL](#loi-normale)
+hauteur de la courbe d'une loi continue en un point x — ce n'est pas directement une probabilité (contrairement à la pmf discrète). [Maths ▸ Loi normale, LGN & TCL](#inference-loi-normale)
 
 ## Déterminant
 
-scalaire caractérisant une matrice carrée — déterminant = 0 ⇔ matrice NON inversible (colonnes colinéaires), même information que rang < nb de colonnes. [Maths ▸ Résoudre un système linéaire par inversion de matrice](#systeme-lineaire-matriciel)
+scalaire caractérisant une matrice carrée — déterminant = 0 ⇔ matrice NON inversible (colonnes colinéaires), même information que rang < nb de colonnes. [Maths ▸ Résoudre un système linéaire par inversion de matrice](#algebre-systeme-lineaire-matriciel)
 
 ## Discretizing
 
@@ -256,11 +256,11 @@ transformer une variable continue en catégories (ex: prix → Low/High), pour p
 
 ## Distillation (Model Compression)
 
-entraîne un petit modèle "élève" à imiter la distribution de probabilité d'un grand modèle "professeur" — pas seulement ses labels finaux. [Industrialisation ▸ Compresser un modèle — Quantization & Distillation](#dl-model-compression)
+entraîne un petit modèle "élève" à imiter la distribution de probabilité d'un grand modèle "professeur" — pas seulement ses labels finaux. [Industrialisation ▸ Compresser un modèle — Quantization & Distillation](#mlops-model-compression)
 
 ## DQN (Deep Q-Network)
 
-remplace la Q-table par un réseau de neurones qui prédit les Q-values à partir d'un état — passe à l'échelle sur des espaces d'états grands ou continus. [Modélisation ▸ Deep Q-Network (DQN) — dépasser la Q-table](#dl-rl-dqn)
+remplace la Q-table par un réseau de neurones qui prédit les Q-values à partir d'un état — passe à l'échelle sur des espaces d'états grands ou continus. [Modélisation ▸ Deep Q-Network (DQN) — dépasser la Q-table](#rl-dqn)
 
 ## Dropout
 
@@ -268,11 +268,11 @@ remplace la Q-table par un réseau de neurones qui prédit les Q-values à parti
 
 ## Écart interquartile (IQR)
 
-Q3-Q1 ; un point est considéré outlier hors de [Q1-1.5·IQR, Q3+1.5·IQR] — règle utilisée par les moustaches d'un boxplot. [Maths ▸ Statistiques descriptives](#stats-descriptives)
+Q3-Q1 ; un point est considéré outlier hors de [Q1-1.5·IQR, Q3+1.5·IQR] — règle utilisée par les moustaches d'un boxplot. [Maths ▸ Statistiques descriptives](#stats-desc-descriptives)
 
 ## Écart-type
 
-ramène la variance (dispersion autour de la moyenne) dans l'unité des données ; sur un échantillon, diviser par n-1 (correction de Bessel) plutôt que n. [Maths ▸ Statistiques descriptives](#stats-descriptives)
+ramène la variance (dispersion autour de la moyenne) dans l'unité des données ; sur un échantillon, diviser par n-1 (correction de Bessel) plutôt que n. [Maths ▸ Statistiques descriptives](#stats-desc-descriptives)
 
 ## Early Stopping
 
@@ -308,15 +308,15 @@ représentation compressée de l'input produite par l'encodeur d'un Autoencoder 
 
 ## Espérance (E[X])
 
-moyenne théorique des valeurs d'une variable aléatoire, pondérée par leur probabilité. [Maths ▸ Lois de probabilité discrètes](#lois-discretes)
+moyenne théorique des valeurs d'une variable aléatoire, pondérée par leur probabilité. [Maths ▸ Lois de probabilité discrètes](#proba-lois-discretes)
 
 ## Exploration vs Exploitation
 
-compromis en RL entre essayer de nouvelles actions (exploration) et réutiliser les actions déjà connues pour bien performer (exploitation). [Modélisation ▸ Exploration vs Exploitation, récompenses différées](#dl-rl-exploration-exploitation)
+compromis en RL entre essayer de nouvelles actions (exploration) et réutiliser les actions déjà connues pour bien performer (exploitation). [Modélisation ▸ Exploration vs Exploitation, récompenses différées](#rl-exploration-exploitation)
 
 ## F-statistic
 
-teste si un modèle de régression dans son ensemble est significatif (au moins un β≠0) ; Prob(F-statistic) = p-value associée, à regarder avant les coefficients individuels. [Maths ▸ Régression linéaire (OLS) — R² et diagnostic](#ols-theorie-r2)
+teste si un modèle de régression dans son ensemble est significatif (au moins un β≠0) ; Prob(F-statistic) = p-value associée, à regarder avant les coefficients individuels. [Maths ▸ Régression linéaire (OLS) — R² et diagnostic](#math-regression-ols-theorie-r2)
 
 ## F1 Score
 
@@ -344,7 +344,7 @@ transforme une série temporelle brute en paires (séquence d'entrée, cible) vi
 
 ## FFT (Fast Fourier Transform)
 
-convertit un signal du domaine temporel (amplitude vs. temps) vers le domaine fréquentiel (amplitude vs. fréquence) — fait ressortir les fréquences dominantes d'un signal complexe (son, etc.), une étape de feature engineering courante avant ML/DL sur de l'audio. [Maths ▸ Transformée de Fourier (FFT)](#fourier-transform)
+convertit un signal du domaine temporel (amplitude vs. temps) vers le domaine fréquentiel (amplitude vs. fréquence) — fait ressortir les fréquences dominantes d'un signal complexe (son, etc.), une étape de feature engineering courante avant ML/DL sur de l'audio. [Maths ▸ Transformée de Fourier (FFT)](#signal-fourier-transform)
 
 ## Filtre (CNN)
 
@@ -352,7 +352,7 @@ ensemble de kernels (1 par channel de l'input) dont les sorties sont sommées po
 
 ## Fine-tuning
 
-repart d'un modèle pré-entraîné et l'ajuste pour le spécialiser — moins coûteux qu'un entraînement from scratch, mais redevient obsolète dès que les données changent. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#dl-llm-adapt)
+repart d'un modèle pré-entraîné et l'ajuste pour le spécialiser — moins coûteux qu'un entraînement from scratch, mais redevient obsolète dès que les données changent. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
 
 ## from_logits
 
@@ -388,7 +388,7 @@ recherche exhaustive des meilleurs hyperparamètres en testant toutes les combin
 
 ## Grounding
 
-connecte un LLM à des données externes AU MOMENT DE L'USAGE (typiquement via RAG), sans ré-entraîner le modèle. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#dl-llm-adapt)
+connecte un LLM à des données externes AU MOMENT DE L'USAGE (typiquement via RAG), sans ré-entraîner le modèle. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
 
 ## GRU (Gated Recurrent Unit)
 
@@ -400,11 +400,11 @@ hyperparamètre d'un modèle de diffusion — contrôle la fidélité de l'image
 
 ## Gymnasium
 
-librairie (ex-OpenAI Gym) qui fournit des environnements RL prêts à l'emploi (make, reset, step, close) pour développer et comparer des algorithmes. [Modélisation ▸ Reinforcement Learning — composants & boucle](#dl-rl-foundations)
+librairie (ex-OpenAI Gym) qui fournit des environnements RL prêts à l'emploi (make, reset, step, close) pour développer et comparer des algorithmes. [Modélisation ▸ Reinforcement Learning — composants & boucle](#rl-foundations)
 
 ## Hétéroscédasticité
 
-variance des résidus non constante (motif en "entonnoir") — invalide l'hypothèse de variance constante de l'OLS ; le R² reste valide, mais p-values et IC des coefficients ne sont plus fiables. [Maths ▸ Régression linéaire (OLS) — R² et diagnostic](#ols-theorie-r2)
+variance des résidus non constante (motif en "entonnoir") — invalide l'hypothèse de variance constante de l'OLS ; le R² reste valide, mais p-values et IC des coefficients ne sont plus fiables. [Maths ▸ Régression linéaire (OLS) — R² et diagnostic](#math-regression-ols-theorie-r2)
 
 ## Hidden State (état interne)
 
@@ -428,7 +428,7 @@ mélange MSE (proche du minimum) et MAE (loin du minimum, peu sensible aux outli
 
 ## Hugging Face
 
-entreprise/communauté open-source ; sa librairie `transformers` donne accès en quelques lignes à des modèles pré-entraînés (BERT, GPT, T5...) via des pipelines. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#dl-llm-adapt)
+entreprise/communauté open-source ; sa librairie `transformers` donne accès en quelques lignes à des modèles pré-entraînés (BERT, GPT, T5...) via des pipelines. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
 
 ## Hyperparamètre
 
@@ -436,11 +436,11 @@ réglage du modèle choisi manuellement avant l'entraînement (ex: alpha, K, C) 
 
 ## Inférence bayésienne
 
-mise à jour d'une croyance (prior → posterior) à partir de données observées, via le théorème de Bayes. [Maths ▸ Théorème de Bayes](#bayes-naive-bayes)
+mise à jour d'une croyance (prior → posterior) à partir de données observées, via le théorème de Bayes. [Maths ▸ Théorème de Bayes](#proba-bayes-naive-bayes)
 
 ## Intervalle de confiance
 
-plage de valeurs plausibles pour un paramètre estimé, à un niveau de confiance donné (ex: 95%). [Maths ▸ Intervalle de confiance](#intervalle-confiance)
+plage de valeurs plausibles pour un paramètre estimé, à un niveau de confiance donné (ex: 95%). [Maths ▸ Intervalle de confiance](#inference-intervalle-confiance)
 
 ## K-Means
 
@@ -464,7 +464,7 @@ modèle non-paramétrique qui prédit à partir des K plus proches voisins d'un 
 
 ## LangChain
 
-framework Python qui fournit une interface commune pour appeler différents LLM (Google, OpenAI, Anthropic...), plus des briques pour du RAG, des agents, des chaînes de prompts. [Industrialisation ▸ Agents LLM — de répondeur à exécutant](#dl-agents)
+framework Python qui fournit une interface commune pour appeler différents LLM (Google, OpenAI, Anthropic...), plus des briques pour du RAG, des agents, des chaînes de prompts. [Industrialisation ▸ Agents LLM — de répondeur à exécutant](#aieng-agents)
 
 ## Lasso
 
@@ -472,7 +472,7 @@ régularisation L1 — peut ramener des coefficients exactement à 0, ce qui en 
 
 ## LDA (Latent Dirichlet Allocation)
 
-algorithme non supervisé de topic modeling — découvre des thèmes cachés dans un corpus de documents. [Modélisation ▸ Modèles ▸ NLP ▸ LDA (Topic Modeling)](#nlp-lda)
+algorithme non supervisé de topic modeling — découvre des thèmes cachés dans un corpus de documents. [Modélisation ▸ Modèles ▸ NLP ▸ LDA (Topic Modeling)](#ml-nlp-lda)
 
 ## Learning Curve (courbe d'apprentissage)
 
@@ -484,7 +484,7 @@ taille du pas de la descente de gradient à chaque itération — trop petit : c
 
 ## Lemmatisation
 
-ramène chaque mot à sa racine ("running" → "run") pour regrouper les mots par sens plutôt que par forme exacte. [Modélisation ▸ Text Preprocessing](#nlp-preprocessing)
+ramène chaque mot à sa racine ("running" → "run") pour regrouper les mots par sens plutôt que par forme exacte. [Modélisation ▸ Text Preprocessing](#ml-nlp-preprocessing)
 
 ## Log Loss (Cross-Entropy)
 
@@ -492,35 +492,35 @@ fonction de perte de la classification binaire, dérivée de la maximisation de 
 
 ## Log-Likelihood (log-vraisemblance)
 
-logarithme de la vraisemblance des données observées sous un modèle — maximisé lors du MLE. [Maths ▸ Régression logistique — MLE](#logit-theorie)
+logarithme de la vraisemblance des données observées sous un modèle — maximisé lors du MLE. [Maths ▸ Régression logistique — MLE](#math-regression-logit-theorie)
 
 ## Loi Binomiale
 
-probabilité d'obtenir exactement k succès sur n essais indépendants de même probabilité p. [Maths ▸ Lois de probabilité discrètes](#lois-discretes)
+probabilité d'obtenir exactement k succès sur n essais indépendants de même probabilité p. [Maths ▸ Lois de probabilité discrètes](#proba-lois-discretes)
 
 ## Loi de Bernoulli
 
-expérience à 2 issues complémentaires (succès/échec), de probabilité p. [Maths ▸ Lois de probabilité discrètes](#lois-discretes)
+expérience à 2 issues complémentaires (succès/échec), de probabilité p. [Maths ▸ Lois de probabilité discrètes](#proba-lois-discretes)
 
 ## Loi de Student (T)
 
-loi utilisée pour un test statistique sur petit échantillon (t-test) — plus "lourde aux extrémités" que la loi normale. [Maths ▸ t-test](#t-test)
+loi utilisée pour un test statistique sur petit échantillon (t-test) — plus "lourde aux extrémités" que la loi normale. [Maths ▸ t-test](#inference-t-test)
 
 ## Loi des probabilités totales
 
-reconstruit P(B) à partir des probabilités conditionnelles par scénario, quand P(B) n'est pas mesurable directement — c'est le dénominateur du théorème de Bayes. [Maths ▸ Théorie des ensembles & probabilités](#ensembles-base)
+reconstruit P(B) à partir des probabilités conditionnelles par scénario, quand P(B) n'est pas mesurable directement — c'est le dénominateur du théorème de Bayes. [Maths ▸ Théorie des ensembles & probabilités](#proba-ensembles-base)
 
 ## Loi Géométrique
 
-probabilité de réussir pour la première fois au n-ième essai. [Maths ▸ Lois de probabilité discrètes](#lois-discretes)
+probabilité de réussir pour la première fois au n-ième essai. [Maths ▸ Lois de probabilité discrètes](#proba-lois-discretes)
 
 ## Lois de De Morgan
 
-réécrit une condition niée sur une combinaison d'événements (ou un filtre DataFrame) : ¬(A∩B) = ¬A∪¬B et ¬(A∪B) = ¬A∩¬B. [Maths ▸ Théorie des ensembles & probabilités](#ensembles-base)
+réécrit une condition niée sur une combinaison d'événements (ou un filtre DataFrame) : ¬(A∩B) = ¬A∪¬B et ¬(A∪B) = ¬A∩¬B. [Maths ▸ Théorie des ensembles & probabilités](#proba-ensembles-base)
 
 ## LoRA (Low-Rank Adaptation)
 
-technique de PEFT — ajoute une petite matrice entraînable EN PARALLÈLE des blocs existants d'un modèle gelé, au lieu de ré-entraîner tous ses poids. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#dl-llm-adapt)
+technique de PEFT — ajoute une petite matrice entraînable EN PARALLÈLE des blocs existants d'un modèle gelé, au lieu de ré-entraîner tous ses poids. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
 
 ## Loss Function
 
@@ -544,7 +544,7 @@ transforme une fonction métrique maison (y_true, y_pred) -> score en un "scorer
 
 ## MAP (Maximum a Posteriori)
 
-estimation qui maximise la probabilité a posteriori, combinant la vraisemblance des données et un a priori sur le paramètre. [Maths ▸ Théorème de Bayes](#bayes-naive-bayes)
+estimation qui maximise la probabilité a posteriori, combinant la vraisemblance des données et un a priori sur le paramètre. [Maths ▸ Théorème de Bayes](#proba-bayes-naive-bayes)
 
 ## Masking (Keras)
 
@@ -556,11 +556,11 @@ borne l'erreur individuelle la plus grave d'un modèle de régression — utile 
 
 ## MCP (Model Context Protocol)
 
-protocole standard (Anthropic) pour exposer un outil/une source de données à N'IMPORTE QUEL agent compatible, sans code de connexion sur-mesure par paire agent-outil. [Industrialisation ▸ MCP (Model Context Protocol) — standardiser l'accès aux outils](#dl-mcp)
+protocole standard (Anthropic) pour exposer un outil/une source de données à N'IMPORTE QUEL agent compatible, sans code de connexion sur-mesure par paire agent-outil. [Industrialisation ▸ MCP (Model Context Protocol) — standardiser l'accès aux outils](#aieng-mcp)
 
 ## Médiane
 
-sépare les données triées en deux moitiés égales — contrairement à la moyenne, robuste aux outliers. [Maths ▸ Statistiques descriptives](#stats-descriptives)
+sépare les données triées en deux moitiés égales — contrairement à la moyenne, robuste aux outliers. [Maths ▸ Statistiques descriptives](#stats-desc-descriptives)
 
 ## Minimum local / global
 
@@ -568,11 +568,11 @@ un minimum local minimise une fonction au voisinage d'un point, sans être forc�
 
 ## MLE (Maximum Likelihood Estimation)
 
-estimation qui maximise la vraisemblance des données observées sous le modèle. [Maths ▸ Régression logistique — MLE](#logit-theorie)
+estimation qui maximise la vraisemblance des données observées sous le modèle. [Maths ▸ Régression logistique — MLE](#math-regression-logit-theorie)
 
 ## Mode (statistique)
 
-valeur la plus fréquente d'une distribution — il peut y en avoir plusieurs (distribution bimodale). [Maths ▸ Statistiques descriptives](#stats-descriptives)
+valeur la plus fréquente d'une distribution — il peut y en avoir plusieurs (distribution bimodale). [Maths ▸ Statistiques descriptives](#stats-desc-descriptives)
 
 ## ModelCheckpoint
 
@@ -584,7 +584,7 @@ génère une image en débruitant progressivement du bruit pur, guidé par un pr
 
 ## Moyenne
 
-somme des valeurs divisée par leur nombre — notée µ sur toute la population, x̄ sur un échantillon extrait de cette population. [Maths ▸ Statistiques descriptives](#stats-descriptives)
+somme des valeurs divisée par leur nombre — notée µ sur toute la population, x̄ sur un échantillon extrait de cette population. [Maths ▸ Statistiques descriptives](#stats-desc-descriptives)
 
 ## MSE (Mean Squared Error)
 
@@ -596,7 +596,7 @@ MSE calculé sur le log de la prédiction/target — pénalise l'erreur RELATIVE
 
 ## Multi-Agent System
 
-plusieurs agents LLM spécialisés collaborent sur une tâche complexe (ex: recherche, résumé, rédaction) — spécialisation, parallélisme, délégation. [Industrialisation ▸ Agents LLM — de répondeur à exécutant](#dl-agents)
+plusieurs agents LLM spécialisés collaborent sur une tâche complexe (ex: recherche, résumé, rédaction) — spécialisation, parallélisme, délégation. [Industrialisation ▸ Agents LLM — de répondeur à exécutant](#aieng-agents)
 
 ## Multi-Head Attention
 
@@ -604,15 +604,15 @@ exécute plusieurs mécanismes d'attention en parallèle (têtes), chacune spéc
 
 ## Multicolinéarité
 
-redondance entre plusieurs features, au-delà des simples paires détectées par une matrice de corrélation classique. [Maths ▸ Multicolinéarité — VIF](#ml-multicollinearity)
+redondance entre plusieurs features, au-delà des simples paires détectées par une matrice de corrélation classique. [Maths ▸ Multicolinéarité — VIF](#math-regression-multicollinearity)
 
 ## N-gram
 
-séquence de n mots consécutifs (bigram, trigram...), utilisée en vectorizing pour restaurer une partie du contexte perdu par le Bag-of-Words. [Modélisation ▸ Vectorizing](#nlp-vectorizing)
+séquence de n mots consécutifs (bigram, trigram...), utilisée en vectorizing pour restaurer une partie du contexte perdu par le Bag-of-Words. [Modélisation ▸ Vectorizing](#ml-nlp-vectorizing)
 
 ## Naive Bayes
 
-classifieur de texte basé sur le théorème de Bayes, sous l'hypothèse (naïve) que les mots d'un document sont conditionnellement indépendants. [Modélisation ▸ Naive Bayes](#nlp-naive-bayes)
+classifieur de texte basé sur le théorème de Bayes, sous l'hypothèse (naïve) que les mots d'un document sont conditionnellement indépendants. [Modélisation ▸ Naive Bayes](#ml-nlp-naive-bayes)
 
 ## NearestNeighbors
 
@@ -640,7 +640,7 @@ stratégies pour étendre un classifieur binaire à k classes — OvR : un modè
 
 ## Opérations sur les ensembles (Union, Intersection, Complémentaire)
 
-Union : P(A∪B)=P(A)+P(B)-P(A∩B) ; Intersection d'événements indépendants : P(A∩B)=P(A)·P(B) ; Complémentaire : P(Ā)=1-P(A). [Maths ▸ Théorie des ensembles & probabilités](#ensembles-base)
+Union : P(A∪B)=P(A)+P(B)-P(A∩B) ; Intersection d'événements indépendants : P(A∩B)=P(A)·P(B) ; Complémentaire : P(Ā)=1-P(A). [Maths ▸ Théorie des ensembles & probabilités](#proba-ensembles-base)
 
 ## Overfitting (surapprentissage)
 
@@ -648,11 +648,11 @@ le modèle capte le bruit des données d'entraînement en plus du signal — sco
 
 ## p-value
 
-probabilité d'observer un résultat au moins aussi extrême que celui obtenu, sous l'hypothèse nulle. [Maths ▸ Test d'hypothèse](#test-hypothese)
+probabilité d'observer un résultat au moins aussi extrême que celui obtenu, sous l'hypothèse nulle. [Maths ▸ Test d'hypothèse](#inference-test-hypothese)
 
 ## PACF (Partial Autocorrelation Function)
 
-corrélation entre une Time Series et un lag donné, en retirant l'effet des lags intermédiaires — sert à estimer l'ordre p d'un processus AR. [Modélisation ▸ Modèles ▸ Time Series ▸ Autocorrélation (ACF & PACF)](#ts-autocorrelation)
+corrélation entre une Time Series et un lag donné, en retirant l'effet des lags intermédiaires — sert à estimer l'ordre p d'un processus AR. [Modélisation ▸ Modèles ▸ Time Series ▸ Autocorrélation (ACF & PACF)](#ml-ts-autocorrelation)
 
 ## Padding (CNN)
 
@@ -672,7 +672,7 @@ cherche la meilleure combinaison linéaire des features existantes pour résumer
 
 ## PEFT (Parameter-Efficient Fine-Tuning)
 
-gèle un LLM pré-entraîné et n'entraîne que quelques couches supplémentaires légères — ex: LoRA. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#dl-llm-adapt)
+gèle un LLM pré-entraîné et n'entraîne que quelques couches supplémentaires légères — ex: LoRA. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
 
 ## Perplexité
 
@@ -684,11 +684,11 @@ enchaînement d'étapes de preprocessing puis de modélisation en un seul objet 
 
 ## PMF (Probability Mass Function)
 
-probabilité P(X=xᵢ) qu'une variable aléatoire DISCRÈTE prenne une valeur précise — équivalent discret de la pdf (densité) d'une variable continue. [Maths ▸ Variable aléatoire](#variable-aleatoire)
+probabilité P(X=xᵢ) qu'une variable aléatoire DISCRÈTE prenne une valeur précise — équivalent discret de la pdf (densité) d'une variable continue. [Maths ▸ Variable aléatoire](#proba-variable-aleatoire)
 
 ## Policy (RL)
 
-stratégie de l'agent — associe à chaque état la ou les actions à prendre, pour maximiser la récompense cumulée sur le long terme. [Modélisation ▸ Reinforcement Learning — composants & boucle](#dl-rl-foundations)
+stratégie de l'agent — associe à chaque état la ou les actions à prendre, pour maximiser la récompense cumulée sur le long terme. [Modélisation ▸ Reinforcement Learning — composants & boucle](#rl-foundations)
 
 ## PolynomialFeatures
 
@@ -704,7 +704,7 @@ ajouté à l'embedding de chaque token pour réintroduire l'information de posit
 
 ## PPO (Proximal Policy Optimization)
 
-algorithme RL policy-based — ajuste directement la policy (au lieu d'une Q-table/Q-network), pour des actions discrètes ou continues, avec un clipping qui limite l'ampleur de chaque mise à jour. [Modélisation ▸ Deep Q-Network (DQN) — dépasser la Q-table](#dl-rl-dqn)
+algorithme RL policy-based — ajuste directement la policy (au lieu d'une Q-table/Q-network), pour des actions discrètes ou continues, avec un clipping qui limite l'ampleur de chaque mise à jour. [Modélisation ▸ Deep Q-Network (DQN) — dépasser la Q-table](#rl-dqn)
 
 ## Precision
 
@@ -716,7 +716,7 @@ compromis entre precision et recall selon le seuil de décision choisi. [Modéli
 
 ## Probabilité conditionnelle
 
-restreint l'univers à B, puis regarde la part de A dedans : P(A|B) = P(A∩B)/P(B). [Maths ▸ Théorie des ensembles & probabilités](#ensembles-base)
+restreint l'univers à B, puis regarde la part de A dedans : P(A|B) = P(A∩B)/P(B). [Maths ▸ Théorie des ensembles & probabilités](#proba-ensembles-base)
 
 ## Prompt Engineering
 
@@ -724,27 +724,27 @@ formuler soigneusement l'instruction donnée à un LLM (zero-shot, few-shot, exe
 
 ## Prophet (Facebook)
 
-librairie de prévision de séries temporelles, alternative à ARIMA — gère nativement tendance et saisonnalité(s) sans passer par ACF/PACF/differencing, format imposé (colonnes ds/y). [Modélisation ▸ Modèles ▸ Time Series ▸ ARMA, ARIMA & SARIMA](#ts-arima)
+librairie de prévision de séries temporelles, alternative à ARIMA — gère nativement tendance et saisonnalité(s) sans passer par ACF/PACF/differencing, format imposé (colonnes ds/y). [Modélisation ▸ Modèles ▸ Time Series ▸ ARMA, ARIMA & SARIMA](#ml-ts-arima)
 
 ## Pseudo R²
 
-indicateur de qualité d'ajustement pour la régression logistique, basé sur le rapport des log-vraisemblances. [Maths ▸ Régression logistique — MLE](#logit-theorie)
+indicateur de qualité d'ajustement pour la régression logistique, basé sur le rapport des log-vraisemblances. [Maths ▸ Régression logistique — MLE](#math-regression-logit-theorie)
 
 ## Puissance (test statistique)
 
-probabilité de détecter un effet réel quand il existe vraiment (1-β) — plus elle est grande, mieux c'est. [Maths ▸ Test d'hypothèse](#test-hypothese)
+probabilité de détecter un effet réel quand il existe vraiment (1-β) — plus elle est grande, mieux c'est. [Maths ▸ Test d'hypothèse](#inference-test-hypothese)
 
 ## Q-Learning
 
-algorithme RL model-free qui apprend, dans une Q-table, la valeur de chaque paire (état, action), mise à jour via l'équation de Bellman. [Modélisation ▸ Q-Learning — apprendre la valeur d'une action](#dl-rl-q-learning)
+algorithme RL model-free qui apprend, dans une Q-table, la valeur de chaque paire (état, action), mise à jour via l'équation de Bellman. [Modélisation ▸ Q-Learning — apprendre la valeur d'une action](#rl-q-learning)
 
 ## Q-Value (Q(s,a))
 
-estime à quel point il est bon de prendre l'action a dans l'état s — le Q-Learning choisit toujours l'action de plus haut Q. [Modélisation ▸ Q-Learning — apprendre la valeur d'une action](#dl-rl-q-learning)
+estime à quel point il est bon de prendre l'action a dans l'état s — le Q-Learning choisit toujours l'action de plus haut Q. [Modélisation ▸ Q-Learning — apprendre la valeur d'une action](#rl-q-learning)
 
 ## Quantization
 
-remplace les poids d'un modèle par une précision plus faible (16-bit float, 8-bit int...) — modèle plus petit et plus rapide, perte de précision minime. [Industrialisation ▸ Compresser un modèle — Quantization & Distillation](#dl-model-compression)
+remplace les poids d'un modèle par une précision plus faible (16-bit float, 8-bit int...) — modèle plus petit et plus rapide, perte de précision minime. [Industrialisation ▸ Compresser un modèle — Quantization & Distillation](#mlops-model-compression)
 
 ## Query/Key/Value (Q/K/V)
 
@@ -756,7 +756,7 @@ proportion de la variance de y expliquée par le modèle. [Modélisation ▸ Mé
 
 ## RAG (Retrieval-Augmented Generation)
 
-récupère les documents pertinents pour une question (Information Retrieval) puis les injecte dans le prompt avant génération, au lieu de fine-tuner le modèle. [Industrialisation ▸ Pourquoi le RAG — les limites d'un LLM figé](#dl-rag-why)
+récupère les documents pertinents pour une question (Information Retrieval) puis les injecte dans le prompt avant génération, au lieu de fine-tuner le modèle. [Industrialisation ▸ Pourquoi le RAG — les limites d'un LLM figé](#aieng-rag-why)
 
 ## Random Forest
 
@@ -780,7 +780,7 @@ argument d'une couche RNN — renvoie la sortie à CHAQUE pas de temps (au lieu 
 
 ## Règle du produit (chain rule, probabilités)
 
-P(A∩B) = P(A|B)·P(B) = P(B|A)·P(A) — reste valable même si A et B ne sont PAS indépendants. [Maths ▸ Théorie des ensembles & probabilités](#ensembles-base)
+P(A∩B) = P(A|B)·P(B) = P(B|A)·P(A) — reste valable même si A et B ne sont PAS indépendants. [Maths ▸ Théorie des ensembles & probabilités](#proba-ensembles-base)
 
 ## Régression
 
@@ -800,7 +800,7 @@ pénalité ajoutée à la Loss Function pour limiter la complexité du modèle e
 
 ## Reinforcement Learning
 
-un agent apprend par essai-erreur à maximiser une récompense en interagissant avec un environnement — pas de label, seulement une récompense reçue après une séquence d'actions. [Modélisation ▸ Reinforcement Learning — composants & boucle](#dl-rl-foundations)
+un agent apprend par essai-erreur à maximiser une récompense en interagissant avec un environnement — pas de label, seulement une récompense reçue après une séquence d'actions. [Modélisation ▸ Reinforcement Learning — composants & boucle](#rl-foundations)
 
 ## ReLU
 
@@ -812,7 +812,7 @@ régularisation L2 — rétrécit les coefficients vers 0 sans jamais les annule
 
 ## RLHF (Reinforcement Learning from Human Feedback)
 
-fine-tuning dont le signal de récompense vient d'évaluations humaines — à la base des modèles "chat" grand public. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#dl-llm-adapt)
+fine-tuning dont le signal de récompense vient d'évaluations humaines — à la base des modèles "chat" grand public. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
 
 ## RMSE (Root Mean Squared Error)
 
@@ -832,7 +832,7 @@ mesure la proportion de l'information de la référence retrouvée dans le texte
 
 ## SARIMA
 
-extension d'ARIMA avec 3 hyperparamètres supplémentaires (P,D,Q)[S] pour modéliser la saisonnalité directement. [Modélisation ▸ ARMA, ARIMA & SARIMA](#ts-arima)
+extension d'ARIMA avec 3 hyperparamètres supplémentaires (P,D,Q)[S] pour modéliser la saisonnalité directement. [Modélisation ▸ ARMA, ARIMA & SARIMA](#ml-ts-arima)
 
 ## Scheduler (Learning Rate)
 
@@ -840,7 +840,7 @@ fait décroître automatiquement le learning rate pendant l'entraînement (ex: E
 
 ## Score-z (z-score)
 
-nombre d'écarts-types séparant une observation de la moyenne — permet de comparer des valeurs mesurées sur des échelles différentes. [Maths ▸ Loi normale, LGN & TCL](#loi-normale)
+nombre d'écarts-types séparant une observation de la moyenne — permet de comparer des valeurs mesurées sur des échelles différentes. [Maths ▸ Loi normale, LGN & TCL](#inference-loi-normale)
 
 ## SGD (Stochastic Gradient Descent)
 
@@ -852,7 +852,7 @@ couche récurrente la plus simple et la plus rapide à entraîner, mais à mémo
 
 ## Smoothing (NLP)
 
-ajoute un paramètre α>0 aux fréquences de mots pour éviter les probabilités nulles en Naive Bayes, quand un mot n'a jamais été vu dans une classe. [Modélisation ▸ Naive Bayes](#nlp-naive-bayes)
+ajoute un paramètre α>0 aux fréquences de mots pour éviter les probabilités nulles en Naive Bayes, quand un mot n'a jamais été vu dans une classe. [Modélisation ▸ Naive Bayes](#ml-nlp-naive-bayes)
 
 ## SMOTE (Synthetic Minority Oversampling Technique)
 
@@ -872,7 +872,7 @@ méthode utilisée pour minimiser la Loss Function pendant `.fit()` — résolut
 
 ## Stable Baselines3 (sb3)
 
-librairie d'implémentations fiables d'algorithmes RL (DQN, PPO, A2C...) — entraîner un agent tient en quelques lignes (DQN, .learn(), .predict()). [Modélisation ▸ Reinforcement Learning — composants & boucle](#dl-rl-foundations)
+librairie d'implémentations fiables d'algorithmes RL (DQN, PPO, A2C...) — entraîner un agent tient en quelques lignes (DQN, .learn(), .predict()). [Modélisation ▸ Reinforcement Learning — composants & boucle](#rl-foundations)
 
 ## Stacking
 
@@ -880,11 +880,11 @@ entraîne des modèles DIFFÉRENTS qui capturent chacun une structure différent
 
 ## Stationnarité
 
-propriété d'une Time Series dont les caractéristiques statistiques (moyenne, variance, autocorrélation) ne dépendent pas du temps. [Modélisation ▸ Stationnarité & test ADF](#ts-stationarity)
+propriété d'une Time Series dont les caractéristiques statistiques (moyenne, variance, autocorrélation) ne dépendent pas du temps. [Modélisation ▸ Stationnarité & test ADF](#ml-ts-stationarity)
 
 ## Stopwords
 
-mots très fréquents porteurs de peu d'information ("the", "is"...), souvent retirés en preprocessing NLP — sauf en analyse de sentiment. [Modélisation ▸ Text Preprocessing](#nlp-preprocessing)
+mots très fréquents porteurs de peu d'information ("the", "is"...), souvent retirés en preprocessing NLP — sauf en analyse de sentiment. [Modélisation ▸ Text Preprocessing](#ml-nlp-preprocessing)
 
 ## Stratify (train_test_split)
 
@@ -904,11 +904,11 @@ points d'entraînement situés sur la frontière de la marge d'un SVM — ce son
 
 ## Système linéaire (Xθ=y)
 
-système de n équations à n inconnues résolu par inversion de matrice (θ=X⁻¹y) — quand il y a plus d'observations que d'inconnues (surdéterminé), plus de solution exacte : c'est le problème que la régression linéaire (OLS) résout par approximation. [Maths ▸ Résoudre un système linéaire par inversion de matrice](#systeme-lineaire-matriciel)
+système de n équations à n inconnues résolu par inversion de matrice (θ=X⁻¹y) — quand il y a plus d'observations que d'inconnues (surdéterminé), plus de solution exacte : c'est le problème que la régression linéaire (OLS) résout par approximation. [Maths ▸ Résoudre un système linéaire par inversion de matrice](#algebre-systeme-lineaire-matriciel)
 
 ## t-test
 
-test statistique comparant une moyenne observée à une hypothèse, adapté aux petits échantillons. [Maths ▸ t-test](#t-test)
+test statistique comparant une moyenne observée à une hypothèse, adapté aux petits échantillons. [Maths ▸ t-test](#inference-t-test)
 
 ## T5 (Text-to-Text Transfer Transformer)
 
@@ -920,7 +920,7 @@ contrôle le hasard du choix du prochain token d'un LLM — basse = déterminist
 
 ## TensorBoard
 
-interface de suivi/comparaison d'entraînements en direct, à partir de logs écrits dans un dossier — via un callback Keras ([Modélisation ▸ Early Stopping & jeu de validation](#dl-early-stopping)) ou le paramètre tensorboard_log d'un modèle Stable Baselines3 ([Modélisation ▸ Reinforcement Learning — composants & boucle](#dl-rl-foundations)).
+interface de suivi/comparaison d'entraînements en direct, à partir de logs écrits dans un dossier — via un callback Keras ([Modélisation ▸ Early Stopping & jeu de validation](#dl-early-stopping)) ou le paramètre tensorboard_log d'un modèle Stable Baselines3 ([Modélisation ▸ Reinforcement Learning — composants & boucle](#rl-foundations)).
 
 ## TensorFlow
 
@@ -932,7 +932,7 @@ couche Keras qui convertit du texte en séquences d'entiers de même longueur, e
 
 ## Tf-idf
 
-pondère le comptage Bag-of-Words par l'inverse document frequency, pour donner plus de poids aux mots rares dans le corpus. [Modélisation ▸ Vectorizing](#nlp-vectorizing)
+pondère le comptage Bag-of-Words par l'inverse document frequency, pour donner plus de poids aux mots rares dans le corpus. [Modélisation ▸ Vectorizing](#ml-nlp-vectorizing)
 
 ## tf.data.Dataset
 
@@ -940,11 +940,11 @@ objet Keras qui charge un gros dataset (ex: images) batch par batch, sans tout m
 
 ## Théorème Central Limite (TCL)
 
-la moyenne d'échantillons tend vers une loi normale quand la taille d'échantillon augmente, quelle que soit la distribution d'origine. [Maths ▸ Loi normale, LGN & TCL](#loi-normale)
+la moyenne d'échantillons tend vers une loi normale quand la taille d'échantillon augmente, quelle que soit la distribution d'origine. [Maths ▸ Loi normale, LGN & TCL](#inference-loi-normale)
 
 ## Time Series
 
-suite d'observations prises à intervalles de temps réguliers — deux objectifs : comprendre (décomposer) ou prévoir (forecaster). [Modélisation ▸ Modèles ▸ Time Series ▸ Décomposition](#ts-decomposition)
+suite d'observations prises à intervalles de temps réguliers — deux objectifs : comprendre (décomposer) ou prévoir (forecaster). [Modélisation ▸ Modèles ▸ Time Series ▸ Décomposition](#ml-ts-decomposition)
 
 ## Tokenizer (Keras)
 
@@ -952,7 +952,7 @@ ancienne classe Keras de vectorisation mot→entier (`fit_on_texts`, `texts_to_s
 
 ## Tool Calling (Function Calling)
 
-traduit une requête en langage naturel en appel de fonction avec les bons arguments — le LLM identifie QUOI appeler, il n'exécute rien lui-même. [Industrialisation ▸ Tool Calling (Function Calling)](#dl-tool-calling)
+traduit une requête en langage naturel en appel de fonction avec les bons arguments — le LLM identifie QUOI appeler, il n'exécute rien lui-même. [Industrialisation ▸ Tool Calling (Function Calling)](#aieng-tool-calling)
 
 ## Top-k / Top-p
 
@@ -992,7 +992,7 @@ lors de la backpropagation, le gradient rétrécit à mesure qu'il remonte vers 
 
 ## Variable aléatoire
 
-formalise le passage d'une issue qualitative (ex: "pile") à une valeur numérique manipulable (ex: 1). [Maths ▸ Variable aléatoire](#variable-aleatoire)
+formalise le passage d'une issue qualitative (ex: "pile") à une valeur numérique manipulable (ex: 1). [Maths ▸ Variable aléatoire](#proba-variable-aleatoire)
 
 ## Variance
 
@@ -1000,19 +1000,19 @@ sensibilité du modèle au bruit des données d'entraînement — une variance �
 
 ## Variance (dispersion statistique)
 
-mesure la dispersion des données autour de la moyenne, en unités au carré — à ne pas confondre avec la Variance du Bias/Variance tradeoff (overfitting d'un modèle). [Maths ▸ Statistiques descriptives](#stats-descriptives)
+mesure la dispersion des données autour de la moyenne, en unités au carré — à ne pas confondre avec la Variance du Bias/Variance tradeoff (overfitting d'un modèle). [Maths ▸ Statistiques descriptives](#stats-desc-descriptives)
 
 ## Vector Database
 
-base de données spécialisée qui stocke des embeddings (vecteurs) et leurs métadonnées, interrogeable par similarité — ex: Chroma. [Industrialisation ▸ Pipeline RAG — Embedding, Vector Database, Retrieval](#dl-rag-pipeline)
+base de données spécialisée qui stocke des embeddings (vecteurs) et leurs métadonnées, interrogeable par similarité — ex: Chroma. [Industrialisation ▸ Pipeline RAG — Embedding, Vector Database, Retrieval](#aieng-rag-pipeline)
 
 ## Vectorizing (NLP)
 
-conversion de texte préprocessé en représentation numérique (Bag-of-Words, Tf-idf...), seule forme exploitable par un modèle ML. [Modélisation ▸ Vectorizing](#nlp-vectorizing)
+conversion de texte préprocessé en représentation numérique (Bag-of-Words, Tf-idf...), seule forme exploitable par un modèle ML. [Modélisation ▸ Vectorizing](#ml-nlp-vectorizing)
 
 ## VIF (Variance Inflation Factor)
 
-mesure de multicolinéarité entre features, détecte les redondances qu'une simple matrice de corrélation ne voit pas. [Maths ▸ Multicolinéarité — VIF](#ml-multicollinearity)
+mesure de multicolinéarité entre features, détecte les redondances qu'une simple matrice de corrélation ne voit pas. [Maths ▸ Multicolinéarité — VIF](#math-regression-multicollinearity)
 
 ## Word2Vec
 

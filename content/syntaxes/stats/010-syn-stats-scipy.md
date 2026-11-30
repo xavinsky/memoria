@@ -88,4 +88,4 @@ $n$ : nombre d'essais
 $p$ : probabilité de succès
 $k$ : nombre de succès recherché
 ```
-Explication: équivalent scipy de la formule manuelle math.comb(n,k) * p**k * (1-p)**(n-k) (cf. [Lois de probabilité discrètes](#lois-discretes), page Maths) — même logique que norm(mu, sigma) ci-dessus, mais pour une loi discrète
+Explication: équivalent scipy de la formule manuelle math.comb(n,k) * p**k * (1-p)**(n-k) (cf. [Lois de probabilité discrètes](#proba-lois-discretes), page Maths) — même logique que norm(mu, sigma) ci-dessus, mais pour une loi discrète

@@ -25,4 +25,4 @@ subgroup: Métriques
 - **[ROC-AUC](#ml-roc-auc)** : robustesse générale, indépendante du seuil
 :::
 
-**Compromis precision/recall** — les deux évoluent en sens inverse selon le seuil de décision (0.5 par défaut) : baisser le seuil augmente le recall (plus de points classés positifs) mais fait baisser la precision, et inversement (cf. [Precision-Recall Tradeoff](#ml-precision-recall-tradeoff), page Syntaxes, pour l'implémentation).
+**Compromis precision/recall** — les deux évoluent en sens inverse selon le seuil de décision (0.5 par défaut) : baisser le seuil augmente le recall (plus de points classés positifs) mais fait baisser la precision, et inversement (cf. [Precision-Recall Tradeoff](#syn-ml-precision-recall-tradeoff), page Syntaxes, pour l'implémentation).

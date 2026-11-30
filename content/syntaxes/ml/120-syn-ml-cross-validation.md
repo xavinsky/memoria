@@ -35,7 +35,7 @@ Syntaxe:
 from sklearn.model_selection import TimeSeriesSplit
 cross_validate(model, X, y, **cv=TimeSeriesSplit(5)**)
 ```
-Résultat: chaque fold d'entraînement précède chronologiquement son fold de test — jamais de shuffle (cf. page Modélisation ▸ Modèles ▸ Time Series ▸ [Décomposition](#ts-decomposition))
+Résultat: chaque fold d'entraînement précède chronologiquement son fold de test — jamais de shuffle (cf. page Modélisation ▸ Modèles ▸ Time Series ▸ [Décomposition](#ml-ts-decomposition))
 
 ## Données groupées : garder chaque groupe entier dans un seul fold
 Syntaxe:

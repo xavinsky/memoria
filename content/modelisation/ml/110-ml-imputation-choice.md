@@ -13,4 +13,4 @@ Combler les valeurs manquantes (NaN) avant `.fit()` — la plupart des modèles 
 :::
 
 > [!TIP]
-> 👉 **Repère rapide** : peu de NaN et pas de structure particulière → SimpleImputer (median par défaut) ; NaN corrélés à d'autres colonnes (ex: features géographiques proches) → KNNImputer peut capter cette structure (cf. [Valeurs manquantes](#ml-missing-data), page Syntaxes, pour la syntaxe).
+> 👉 **Repère rapide** : peu de NaN et pas de structure particulière → SimpleImputer (median par défaut) ; NaN corrélés à d'autres colonnes (ex: features géographiques proches) → KNNImputer peut capter cette structure (cf. [Valeurs manquantes](#syn-ml-missing-data), page Syntaxes, pour la syntaxe).

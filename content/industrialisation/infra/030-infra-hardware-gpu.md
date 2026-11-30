@@ -11,4 +11,4 @@ Entraîner ou faire tourner un modèle DL/LLM en local dépend fortement du GPU 
 :::
 
 > [!WARNING]
-> ⚠️ Pour un LLM en local, la taille du modèle (nombre de paramètres × précision, cf. [Quantization](#dl-model-compression), page MLOps) doit tenir en VRAM — ex: un modèle 7B en 16-bit demande environ 14 Go, réductible via la quantization (8-bit ≈ 7 Go, 4-bit ≈ 3.5 Go).
+> ⚠️ Pour un LLM en local, la taille du modèle (nombre de paramètres × précision, cf. [Quantization](#mlops-model-compression), page MLOps) doit tenir en VRAM — ex: un modèle 7B en 16-bit demande environ 14 Go, réductible via la quantization (8-bit ≈ 7 Go, 4-bit ≈ 3.5 Go).

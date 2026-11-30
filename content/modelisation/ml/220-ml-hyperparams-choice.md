@@ -86,14 +86,14 @@ Tous les hyperparamètres des modèles vus jusqu'ici, regroupés au même endroi
 - **n_init** : nombre d'initialisations aléatoires des centroïdes essayées — K-Means peut converger vers un optimum local selon le tirage de départ ; n_init garde le meilleur résultat parmi plusieurs essais.
 :::
 
-**ARIMA / SARIMA** (cf. [ARMA, ARIMA & SARIMA](#ts-arima) pour le mécanisme complet)
+**ARIMA / SARIMA** (cf. [ARMA, ARIMA & SARIMA](#ml-ts-arima) pour le mécanisme complet)
 
 :::compare
 - **p, d, q** : ordre AR (nombre de lags), ordre de différenciation, ordre MA — lus sur PACF/ACF ou trouvés par `auto_arima` (grid search sur l'AIC).
 - **P, D, Q, S (SARIMA)** : mêmes rôles que p, d, q mais au niveau saisonnier — S = période de la saisonnalité (ex: 12 pour un cycle annuel mensuel), à choisir manuellement (pas trouvé par grid search).
 :::
 
-**CountVectorizer / TfidfVectorizer** (NLP — cf. [Vectorizing](#nlp-vectorizing) pour le mécanisme complet)
+**CountVectorizer / TfidfVectorizer** (NLP — cf. [Vectorizing](#ml-nlp-vectorizing) pour le mécanisme complet)
 
 :::compare
 - **max_df / min_df** : retirent les mots trop fréquents / trop rares du vocabulaire — construisent des "stopwords" spécifiques au corpus.
@@ -101,7 +101,7 @@ Tous les hyperparamètres des modèles vus jusqu'ici, regroupés au même endroi
 - **ngram_range** : longueur des séquences de mots capturées (unigrams/bigrams/trigrams) — capture une partie du contexte perdu par un simple comptage de mots isolés.
 :::
 
-**MultinomialNB / LatentDirichletAllocation** (NLP — cf. [Naive Bayes](#nlp-naive-bayes), [LDA](#nlp-lda) pour le mécanisme complet)
+**MultinomialNB / LatentDirichletAllocation** (NLP — cf. [Naive Bayes](#ml-nlp-naive-bayes), [LDA](#ml-nlp-lda) pour le mécanisme complet)
 
 :::compare
 - **alpha (MultinomialNB)** : paramètre de smoothing — évite les probabilités nulles pour un mot jamais vu dans une classe à l'entraînement.

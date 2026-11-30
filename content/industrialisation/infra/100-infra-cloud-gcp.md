@@ -34,7 +34,7 @@ entraîner, déployer et monitorer VOS modèles.
 |---|---|---|
 | Cycle de vie ML : entraînement, registry, serving, pipelines | [Gemini Enterprise Agent Platform](https://tekio.org/memoria-gcp/gemini-enterprise-agent-platform.html) | Vertex AI |
 | Notebooks managés | [Agent Platform Workbench, Colab Enterprise](https://tekio.org/memoria-gcp/gemini-enterprise-agent-platform.html) | Vertex AI Workbench |
-| Feature store | [Agent Platform Feature Store](https://tekio.org/memoria-gcp/mlops.html) | Vertex AI Feature Store, équivalent de [Feast](#aieng-feature-store) |
+| Feature store | [Agent Platform Feature Store](https://tekio.org/memoria-gcp/mlops.html) | Vertex AI Feature Store, équivalent de [Feast](#mlops-feature-store) |
 | Base vectorielle pour un RAG | [Vector Search, Agent Retrieval](https://tekio.org/memoria-gcp/rag.html) | Vertex AI Vector Search, cf. [Vector Databases](#aieng-rag-vectordb-strategies) |
 | VM avec GPU | [Compute Engine](https://tekio.org/memoria-gcp/compute-engine.html) + [Cloud GPUs](https://tekio.org/memoria-gcp/cloud-gpus.html) |  |
 | Accélérateur propre à Google | [Cloud TPU](https://tekio.org/memoria-gcp/cloud-tpu.html) | surtout JAX et TensorFlow |
@@ -54,7 +54,7 @@ partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
 | Besoin | Produit GCP | Ancien nom, repère |
 |---|---|---|
 | Catalogue de modèles | [Model Garden](https://tekio.org/memoria-gcp/model-garden.html) | Vertex AI Model Garden |
-| Construire un agent | [ADK, Agent Studio](https://tekio.org/memoria-gcp/construire-un-agent.html) | cf. [Agents LLM](#dl-agents) |
+| Construire un agent | [ADK, Agent Studio](https://tekio.org/memoria-gcp/construire-un-agent.html) | cf. [Agents LLM](#aieng-agents) |
 | Faire communiquer des agents et des outils | [MCP et A2A](https://tekio.org/memoria-gcp/protocoles-mcp-a2a.html) |  |
 
 ---

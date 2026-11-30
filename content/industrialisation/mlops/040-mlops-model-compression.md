@@ -11,4 +11,4 @@ Un LLM entier pèse souvent des dizaines/centaines de Go — trop lourd et lent 
 :::
 
 > [!TIP]
-> 👉 Les deux techniques sont combinables et cumulables avec le PEFT (cf. [Adapter un LLM](#dl-llm-adapt), ci-dessus) — ex: QLoRA = LoRA appliqué à un modèle déjà quantizé.
+> 👉 Les deux techniques sont combinables et cumulables avec le PEFT (cf. [Adapter un LLM](#aieng-llm-adapt), ci-dessus) — ex: QLoRA = LoRA appliqué à un modèle déjà quantizé.

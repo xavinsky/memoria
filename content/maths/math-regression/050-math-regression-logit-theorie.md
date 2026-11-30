@@ -6,7 +6,7 @@ title: Régression logistique — MLE et log-vraisemblance
 L(\beta) = \prod_{i=1}^n \hat p_i^{\,y_i}(1-\hat p_i)^{1-y_i}
 ```
 
-**Vraisemblance (likelihood)** d'un modèle de Bernoulli ($y_i\in\{0,1\}$ : classe réelle, $\hat p_i$ : probabilité prédite) — produit des probabilités de Bernoulli de chaque observation. Contrairement à l'OLS (minimiser une somme de carrés), la régression logistique n'a pas de solution fermée : les coefficients sont estimés en maximisant cette vraisemblance (MLE, cf. [Théorème de Bayes](#bayes-naive-bayes)), par une méthode itérative.
+**Vraisemblance (likelihood)** d'un modèle de Bernoulli ($y_i\in\{0,1\}$ : classe réelle, $\hat p_i$ : probabilité prédite) — produit des probabilités de Bernoulli de chaque observation. Contrairement à l'OLS (minimiser une somme de carrés), la régression logistique n'a pas de solution fermée : les coefficients sont estimés en maximisant cette vraisemblance (MLE, cf. [Théorème de Bayes](#proba-bayes-naive-bayes)), par une méthode itérative.
 
 ```math
 \log L(\beta) = \sum_{i=1}^n \Big(y_i\log \hat p_i + (1-y_i)\log(1-\hat p_i)\Big)

@@ -11,7 +11,7 @@ prédire une catégorie parmi un nombre fini de classes connues : target discrè
 
 | Échantillons | Données textuelles ? | Modèle(s) à essayer d'abord | Si insuffisant |
 |---|---|---|---|
-| <100K | Oui | [[P:MultinomialNB\|Naive Bayes\|nlp-naive-bayes]] | \- |
+| <100K | Oui | [[P:MultinomialNB\|Naive Bayes\|ml-nlp-naive-bayes]] | \- |
 | <100K | Non | [[P:LogisticRegression\|Régression logistique\|ml-linear-logistic]] / [[P:LinearSVC\|SVM linéaire]] | [[NP:KNeighborsClassifier\|KNN\|ml-knn]] → [[NP:DecisionTreeClassifier\|Arbre de décision\|ml-decision-tree]] → [[NP:RandomForestClassifier\|Random Forest\|ml-ensemble-methods]] / [[NP:SVC\|SVM à noyau\|ml-svm-margin]] |
 | ≥100K | \- | [[P:SGDClassifier\|SGD linéaire\|ml-solvers]] | [[P:Nystroem\|Approximation de kernel]] |
 
@@ -28,7 +28,7 @@ prédire une quantité continue : target numérique, labels disponibles.
 | ≥100K | \- | [[P:SGDRegressor\|SGD linéaire\|ml-solvers]] | \- |
 
 > [!TIP]
-> 👉 **Escalade Ensemble Methods** (au-delà de Random Forest, en classification comme en régression) : AdaBoost, GradientBoosting, XGBoost — mêmes cas d'usage, souvent plus performants mais plus longs à tuner ; Voting/Stacking combinent plusieurs des modèles ci-dessus plutôt que d'en remplacer un seul (cf. [Ensemble Methods](#ml-ensemble-methods), ci-dessus). **Time Series** (structure temporelle, ex: ARIMA/SARIMA) est un cas particulier de régression que ce radar générique sklearn ne couvre pas — cf. groupe Modèles ▸ Time Series ▸ [Décomposition](#ts-decomposition).
+> 👉 **Escalade Ensemble Methods** (au-delà de Random Forest, en classification comme en régression) : AdaBoost, GradientBoosting, XGBoost — mêmes cas d'usage, souvent plus performants mais plus longs à tuner ; Voting/Stacking combinent plusieurs des modèles ci-dessus plutôt que d'en remplacer un seul (cf. [Ensemble Methods](#ml-ensemble-methods), ci-dessus). **Time Series** (structure temporelle, ex: ARIMA/SARIMA) est un cas particulier de régression que ce radar générique sklearn ne couvre pas — cf. groupe Modèles ▸ Time Series ▸ [Décomposition](#ml-ts-decomposition).
 
 ---
 

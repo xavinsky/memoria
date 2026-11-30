@@ -35,7 +35,7 @@ class CustomGridEnv(**gym.Env**):
         ...
         return observation, reward, terminated, truncated, info
 ```
-Résultat: même signature reset()/step() qu'un environnement Gymnasium natif — cf. page Modélisation ▸ [Créer son propre environnement Gymnasium](#dl-rl-custom-env)
+Résultat: même signature reset()/step() qu'un environnement Gymnasium natif — cf. page Modélisation ▸ [Créer son propre environnement Gymnasium](#rl-custom-env)
 
 ## Vectoriser un environnement personnalisé pour SB3
 Syntaxe:

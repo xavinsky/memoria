@@ -49,4 +49,4 @@ from sklearn.metrics import PrecisionRecallDisplay
 # ou : .from_predictions(y_test, y_proba)
 ```
 Params: -
-Explication: équivalent "tout-en-un" de precision_recall_curve + plt.plot (cf. [Precision-Recall Tradeoff](#ml-precision-recall-tradeoff), ci-dessus)
+Explication: équivalent "tout-en-un" de precision_recall_curve + plt.plot (cf. [Precision-Recall Tradeoff](#syn-ml-precision-recall-tradeoff), ci-dessus)

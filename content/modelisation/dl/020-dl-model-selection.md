@@ -35,7 +35,7 @@ dimension temporelle, X.shape = (n_séquences, n_observations, n_features) — c
 | Contexte | Architecture à essayer d'abord | Alternative |
 |---|---|---|
 | Dépendances temporelles à mémoriser | [[P:LSTM\|RNN (LSTM/GRU)\|dl-rnn-zoology]] | [[P:SimpleRNN]] si séquences courtes (moins de vanishing gradient à gérer) |
-| Peu de features, série univariée simple | \- | statistique classique : [[NP:SARIMAX\|ARIMA/SARIMA\|ts-arima]] (groupe Machine Learning) — souvent suffisant, plus rapide à mettre en œuvre |
+| Peu de features, série univariée simple | \- | statistique classique : [[NP:SARIMAX\|ARIMA/SARIMA\|ml-ts-arima]] (groupe Machine Learning) — souvent suffisant, plus rapide à mettre en œuvre |
 
 ---
 

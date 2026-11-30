@@ -56,7 +56,7 @@ Params:
 coef : $\beta_i$ estimé
 t = coef / std err
 ```
-Explication: P>|t| < 0.05 (seuil usuel) ⇒ le coefficient est statistiquement significatif, on rejette $H_0: \beta_i=0$ (cf. [Test d'hypothèse](#test-hypothese), page Maths) — formule du std err en page Maths ▸ Régression
+Explication: P>|t| < 0.05 (seuil usuel) ⇒ le coefficient est statistiquement significatif, on rejette $H_0: \beta_i=0$ (cf. [Test d'hypothèse](#inference-test-hypothese), page Maths) — formule du std err en page Maths ▸ Régression
 
 ## Intervalle de confiance du coefficient
 Formule / Syntaxe: **[0.025   0.975]**

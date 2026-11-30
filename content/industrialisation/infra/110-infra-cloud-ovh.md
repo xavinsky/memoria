@@ -39,7 +39,7 @@ entraîner, déployer et monitorer VOS modèles.
 :::
 
 > [!TIP]
-> 👉 Pas d'accélérateur IA propriétaire chez OVHcloud (aucun équivalent au TPU/Trainium-Inferentia) — uniquement du GPU NVIDIA. Pas d'équivalent trouvé non plus pour un **Feature Store** managé (cf. Feast en open-source, [Feature Store](#aieng-feature-store), page MLOps, pour combler ce manque soi-même).
+> 👉 Pas d'accélérateur IA propriétaire chez OVHcloud (aucun équivalent au TPU/Trainium-Inferentia) — uniquement du GPU NVIDIA. Pas d'équivalent trouvé non plus pour un **Feature Store** managé (cf. Feast en open-source, [Feature Store](#mlops-feature-store), page MLOps, pour combler ce manque soi-même).
 
 :::compare
 - **Managed OpenSearch** : moteur vectoriel managé — équivalent OVHcloud de Vector Search/OpenSearch Service, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://docs.ovhcloud.com/en/guides/public-cloud/databases/opensearch-getting-started)
@@ -56,7 +56,7 @@ partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
 :::
 
 > [!TIP]
-> 👉 Pas d'équivalent trouvé chez OVHcloud pour la construction d'agents (pas de pendant à Agent Studio/ADK/Bedrock AgentCore) ni pour un RAG managé packagé (pas de pendant à Bedrock Knowledge Bases) — à construire soi-même sur AI Endpoints + AI Deploy avec un framework comme LangGraph (cf. [Agents LLM](#dl-agents), page AI Engineering).
+> 👉 Pas d'équivalent trouvé chez OVHcloud pour la construction d'agents (pas de pendant à Agent Studio/ADK/Bedrock AgentCore) ni pour un RAG managé packagé (pas de pendant à Bedrock Knowledge Bases) — à construire soi-même sur AI Endpoints + AI Deploy avec un framework comme LangGraph (cf. [Agents LLM](#aieng-agents), page AI Engineering).
 
 ---
 

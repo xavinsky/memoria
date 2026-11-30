@@ -14,4 +14,4 @@ Un modèle en prod peut se dégrader sans aucun bug de code ni changement de son
 > ⚠️ Les deux se détectent différemment : le Data Drift se surveille en comparant les distributions des features entre entraînement et prod (ex: test de Kolmogorov-Smirnov) ; le Concept Drift demande d'observer la performance RÉELLE du modèle dans le temps — donc d'avoir accès aux vrais labels, souvent en différé.
 
 > [!TIP]
-> 👉 Notion générale, valable pour tout modèle ML — cf. [Monitorer un LLM en prod](#aieng-llm-monitoring) (page MLOps) pour le cas particulier des LLM (hallucinations, LLM-as-a-judge).
+> 👉 Notion générale, valable pour tout modèle ML — cf. [Monitorer un LLM en prod](#mlops-llm-monitoring) (page MLOps) pour le cas particulier des LLM (hallucinations, LLM-as-a-judge).

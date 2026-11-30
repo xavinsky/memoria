@@ -43,7 +43,7 @@ entraîner, déployer et monitorer VOS modèles.
 
 :::compare
 - **Amazon OpenSearch Service (moteur vectoriel)** : base vectorielle managée — équivalent AWS de Vector Search, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://docs.aws.amazon.com/opensearch-service/)
-- **SageMaker Feature Store** : feature store managé — équivalent AWS d'Agent Platform Feature Store/Feast (cf. [Feature Store](#aieng-feature-store), page MLOps) — [doc officielle](https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store.html)
+- **SageMaker Feature Store** : feature store managé — équivalent AWS d'Agent Platform Feature Store/Feast (cf. [Feature Store](#mlops-feature-store), page MLOps) — [doc officielle](https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store.html)
 :::
 
 ---
@@ -57,7 +57,7 @@ partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
 :::
 
 > [!TIP]
-> 👉 La construction d'agents passe par **[Amazon Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/)** (équivalent AWS d'Agent Studio/ADK) et le RAG managé par **[Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html)** — cf. [Agents LLM](#dl-agents), page AI Engineering, pour le pattern générique.
+> 👉 La construction d'agents passe par **[Amazon Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/)** (équivalent AWS d'Agent Studio/ADK) et le RAG managé par **[Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html)** — cf. [Agents LLM](#aieng-agents), page AI Engineering, pour le pattern générique.
 
 ---
 

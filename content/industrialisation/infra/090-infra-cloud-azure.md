@@ -39,7 +39,7 @@ entraîner, déployer et monitorer VOS modèles.
 
 :::compare
 - **Azure AI Search** : moteur de recherche + base vectorielle managée — équivalent Azure de Vector Search/OpenSearch Service, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://learn.microsoft.com/en-us/azure/search/)
-- **Azure ML managed feature store** : feature store managé de la plateforme — équivalent Azure d'Agent Platform Feature Store/Feast (cf. [Feature Store](#aieng-feature-store), page MLOps) — [doc officielle](https://learn.microsoft.com/en-us/azure/machine-learning/concept-what-is-managed-feature-store)
+- **Azure ML managed feature store** : feature store managé de la plateforme — équivalent Azure d'Agent Platform Feature Store/Feast (cf. [Feature Store](#mlops-feature-store), page MLOps) — [doc officielle](https://learn.microsoft.com/en-us/azure/machine-learning/concept-what-is-managed-feature-store)
 :::
 
 ---
@@ -53,7 +53,7 @@ partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
 :::
 
 > [!TIP]
-> 👉 L'**[Azure OpenAI Service](https://learn.microsoft.com/en-us/azure/ai-services/openai/)** reste disponible comme SKU autonome (accès direct aux modèles OpenAI avec garanties d'entreprise) — Foundry l'englobe désormais sans l'obliger à disparaître. cf. [Agents LLM](#dl-agents), page AI Engineering, pour le pattern générique agentique.
+> 👉 L'**[Azure OpenAI Service](https://learn.microsoft.com/en-us/azure/ai-services/openai/)** reste disponible comme SKU autonome (accès direct aux modèles OpenAI avec garanties d'entreprise) — Foundry l'englobe désormais sans l'obliger à disparaître. cf. [Agents LLM](#aieng-agents), page AI Engineering, pour le pattern générique agentique.
 
 ---
 

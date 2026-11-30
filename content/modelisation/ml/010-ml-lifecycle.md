@@ -27,7 +27,7 @@ df['target'].**value_counts**()
 > [!WARNING]
 > ⚠️ Le dtype ne reflète pas toujours le contenu réel : une date au format texte (`"2023-01-15"`) ou un nombre écrit en texte (`"1 200"`, `"3,5"`) apparaissent tous les deux comme `object`, exactement comme une vraie colonne catégorielle — à repérer ici, à convertir dans Preprocessing (cf. [Workflow ML — sans pipeline](#wf1-preprocessing) ou [avec pipeline](#wf2-preprocessing)).
 
-**Classes/méthodes utilisables à cette étape** : `.isnull()`, `.duplicated()`, `.value_counts()`, `.describe()`, `.dtypes`, `.info()` (cf. [Explorer avant de modéliser](#ml-explore), page Syntaxes).
+**Classes/méthodes utilisables à cette étape** : `.isnull()`, `.duplicated()`, `.value_counts()`, `.describe()`, `.dtypes`, `.info()` (cf. [Explorer avant de modéliser](#syn-ml-explore), page Syntaxes).
 
 :::
 

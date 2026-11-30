@@ -8,7 +8,7 @@ Un score seul ne raconte jamais toute l'histoire (cf. [Error analysis](#ml-error
 **Partie commune — quel que soit le modèle**
 
 :::compare
-- **Comparer au Baseline Score** : un score seul ne veut rien dire sans référence — 92% d'accuracy est excellent si le baseline est à 70%, médiocre s'il est déjà à 91% (cf. [Baseline Score](#ml-baseline), page Syntaxes)
+- **Comparer au Baseline Score** : un score seul ne veut rien dire sans référence — 92% d'accuracy est excellent si le baseline est à 70%, médiocre s'il est déjà à 91% (cf. [Baseline Score](#syn-ml-baseline), page Syntaxes)
 - **Écart train/cross-val vs test** : diagnostique overfitting (écart important) vs underfitting (les deux scores bas) — cf. [Bias/Variance tradeoff](#ml-bias-variance), ci-dessus
 - **Confusion Matrix / résidus** : classification : où les erreurs se concentrent-elles (quelle classe) ? régression : les résidus tracés vs les prédictions forment-ils un motif (→ variable explicative manquante) ou un nuage sans structure ?
 - **Error Analysis** : repérer des schémas récurrents dans les erreurs individuelles (sous-groupes, classes, erreurs extrêmes) plutôt que de s'arrêter à un score agrégé

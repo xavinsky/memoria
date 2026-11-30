@@ -18,7 +18,7 @@ df_train = df.**iloc**[:index]
 df_test = df.**iloc**[index:]
 ```
 Params: -
-Explication: JAMAIS train_test_split classique — data leakage temporel (cf. page Modélisation ▸ Modèles ▸ Time Series ▸ [Décomposition](#ts-decomposition))
+Explication: JAMAIS train_test_split classique — data leakage temporel (cf. page Modélisation ▸ Modèles ▸ Time Series ▸ [Décomposition](#ml-ts-decomposition))
 
 ## Créer des features autorégressives (lags)
 Syntaxe:
@@ -43,7 +43,7 @@ Explication: pondère les points récents plus fort que rolling() (poids décroi
 ## Baseline TS (prédire la valeur précédente)
 Syntaxe: y_pred = df_test['value'].**shift**(1)
 Params: -
-Explication: modèle le plus simple possible — point de comparaison minimal (cf. [Baseline Score](#ml-baseline), groupe ml)
+Explication: modèle le plus simple possible — point de comparaison minimal (cf. [Baseline Score](#syn-ml-baseline), groupe ml)
 
 ## Encoder une variable cyclique (angle, heure, jour...)
 Syntaxe:
