@@ -14,10 +14,10 @@ Descend itérativement la Loss Function en suivant la pente inverse de son gradi
 \beta^{(k+1)} = \beta^{(k)} - \eta \nabla L(\beta^{(k)})
 ```
 
-η (eta) = learning rate. Le gradient s'annule au minimum, donc les pas rétrécissent en approchant du minimum — la descente de gradient fait ainsi peu de calculs loin du minimum, plus près de lui.
+η (eta) = learning rate. La taille d'un pas vaut η × le gradient : grande là où la pente est forte, elle rétrécit près du minimum, où le gradient s'annule. Le coût de calcul d'un pas reste le même.
 
 :::compare
-- **η petit** : convergence lente mais précise — risque de rester bloqué dans un minimum local
+- **η petit** : convergence stable mais lente — le nombre maximum d'itérations peut être atteint avant le minimum
 - **η grand** : convergence rapide — risque de ne jamais converger
 :::
 
