@@ -17,7 +17,7 @@ model.compile(loss=custom_mse)
 ```
 
 > [!TIP]
-> 👉 Cette règle ne s'applique QU'À L'INTÉRIEUR du graphe Keras (loss/metric/layer custom appelés pendant `.fit()`/`.evaluate()`/`.predict()`). En dehors — préparer X/y AVANT `.fit()`, analyser des résultats APRÈS `.predict()` — Numpy, Pandas et Sklearn restent parfaitement utilisables (cf. `StandardScaler`, page Syntaxes ▸ Preprocessing intégré au modèle).
+> 👉 Cette règle ne s'applique QU'À L'INTÉRIEUR du graphe Keras (loss/metric/layer custom appelés pendant `.fit()`/`.evaluate()`/`.predict()`). En dehors — préparer X/y AVANT `.fit()`, analyser des résultats APRÈS `.predict()` — Numpy, Pandas et Sklearn restent parfaitement utilisables (cf. `StandardScaler`, [Preprocessing intégré au modèle](#syn-dl-preprocessing)).
 
 Équivalents Numpy → TensorFlow les plus courants : cf. page Syntaxes ▸ [TensorFlow](#syn-dl-tensorflow-tensors) — manipuler des tensors.
 

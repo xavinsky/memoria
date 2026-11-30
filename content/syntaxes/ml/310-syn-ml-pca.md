@@ -22,7 +22,7 @@ Explication: toujours scaler (StandardScaler) avant de fitter une PCA — cf. pa
 ## Variance expliquée par composante
 Syntaxe: pca.**explained_variance_ratio_**
 Params: -
-Explication: sert à choisir k avec la méthode du coude (cf. Modélisation ▸ PCA)
+Explication: sert à choisir k avec la méthode du coude (cf. [PCA](#ml-pca))
 
 ## Choisir k via un seuil de variance cumulée
 Syntaxe:

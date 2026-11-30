@@ -11,7 +11,7 @@ from diffusers import StableDiffusionPipeline
 pipe = StableDiffusionPipeline.**from_pretrained**(model_id, torch_dtype=torch.float32)
 pipe = pipe.to("cpu")
 ```
-Résultat: même logique qu'un pipeline Hugging Face (cf. page Syntaxes ▸ Hugging Face) mais pour l'image ; torch_dtype=torch.float16 sur GPU pour accélérer, float32 sur CPU
+Résultat: même logique qu'un pipeline Hugging Face (cf. [Hugging Face](#syn-dl-huggingface)) mais pour l'image ; torch_dtype=torch.float16 sur GPU pour accélérer, float32 sur CPU
 
 ## Générer une image à partir d'un prompt
 Syntaxe:

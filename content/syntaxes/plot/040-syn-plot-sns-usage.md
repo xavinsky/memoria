@@ -38,7 +38,7 @@ Résultat: deux histogrammes sur le même axe, avec légende — utile pour juge
 
 ## Histogramme cumulatif (fonction de répartition empirique)
 Syntaxe: sns.**histplot**(df["col"], binwidth=5, **cumulative=True**, stat="percent")
-Résultat: cumulative=True cumule les effectifs bin par bin, stat="percent" affiche des % plutôt que des comptes — version empirique/graphique de la cdf théorique (cf. Probabilité à partir du z-score, page Maths)
+Résultat: cumulative=True cumule les effectifs bin par bin, stat="percent" affiche des % plutôt que des comptes — version empirique/graphique de la cdf théorique (cf. [Loi normale et z-score](#inference-loi-normale))
 
 ## Distributions côte à côte, une par catégorie
 Syntaxe:

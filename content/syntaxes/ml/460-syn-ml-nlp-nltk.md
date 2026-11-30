@@ -25,7 +25,7 @@ from nltk.corpus import stopwords
 stop_words = set(**stopwords.words**('english'))
 ```
 Params: -
-Explication: set de mots à filtrer — attention en sentiment analysis (cf. page Modélisation)
+Explication: set de mots à filtrer — attention en sentiment analysis (cf. [Text Preprocessing](#ml-nlp-preprocessing))
 
 ## Retirer les stopwords d'une liste de tokens
 Syntaxe: [w for w in tokens if not w in stop_words]
@@ -40,7 +40,7 @@ from nltk.stem import WordNetLemmatizer
 WordNetLemmatizer().lemmatize(word, pos='n')  # noms
 ```
 Params: -
-Explication: pos= précise la nature grammaticale (cf. page Modélisation) — 'n' (nom) par défaut si omis
+Explication: pos= précise la nature grammaticale (cf. [Text Preprocessing](#ml-nlp-preprocessing)) — 'n' (nom) par défaut si omis
 
 ## Détecter automatiquement le pos= de chaque mot
 Syntaxe:

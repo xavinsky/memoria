@@ -5,7 +5,7 @@ subgroup: Modèles
 
 [[P:PCA]]
 
-**Principal Component Analysis** — cherche la meilleure combinaison linéaire des features existantes pour "résumer" le dataset dans moins de dimensions, un peu comme combiner $X_2+X_3$ pour éviter la multicolinéarité en régression (cf. Régression), mais en systématique et automatique.
+**Principal Component Analysis** — cherche la meilleure combinaison linéaire des features existantes pour "résumer" le dataset dans moins de dimensions, un peu comme combiner $X_2+X_3$ pour éviter la multicolinéarité en régression (cf. [Multicolinéarité — VIF](#math-regression-multicollinearity)), mais en systématique et automatique.
 
 > [!WARNING]
 > ⚠️ Les features doivent être **centrées-réduites** (StandardScaler) avant la PCA — sinon une feature à grande échelle domine artificiellement la variance. En interne, `PCA.transform()` ne fait que CENTRER (soustraire la moyenne), jamais réduire — d'où l'importance de scaler soi-même en amont.

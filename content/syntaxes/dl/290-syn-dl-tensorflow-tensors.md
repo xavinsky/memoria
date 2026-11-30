@@ -29,7 +29,7 @@ PyTorch:
 x.**numpy**()  # sur GPU : x.cpu().numpy()
 # avec gradient : x.detach().numpy()
 ```
-Résultat: ndarray — pour inspecter/afficher un résultat EN DEHORS du graphe, jamais dans une loss/metric/layer custom (cf. page Modélisation ▸ Pourquoi tf.* et pas Numpy/Pandas)
+Résultat: ndarray — pour inspecter/afficher un résultat EN DEHORS du graphe, jamais dans une loss/metric/layer custom (cf. [Pourquoi tf.* et pas Numpy/Pandas](#dl-tf-ops-required))
 
 ## Élever au carré
 TensorFlow: **tf**.square(x)

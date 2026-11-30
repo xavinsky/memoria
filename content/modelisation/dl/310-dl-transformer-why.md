@@ -8,7 +8,7 @@ Un RNN (même LSTM/GRU, cf. [SimpleRNN, LSTM, GRU](#dl-rnn-zoology)) souffre de 
 
 :::compare
 - **1\. Calcul forcément séquentiel** : un token doit attendre le résultat du précédent — impossible à paralléliser, entraînement lent sur de longues séquences
-- **2\. Vanishing gradient** : persiste même avec LSTM/GRU sur de très longues séquences (cf. Forward & Backward Propagation)
+- **2\. Vanishing gradient** : persiste même avec LSTM/GRU sur de très longues séquences (cf. [Forward & Backward Propagation](#dl-backpropagation))
 - **3\. Recency bias** : le modèle tend à privilégier le contexte récent — le début d'une longue phrase est facilement "oublié"
 :::
 

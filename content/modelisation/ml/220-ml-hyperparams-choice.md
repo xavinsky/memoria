@@ -20,7 +20,7 @@ Tous les hyperparamètres des modèles vus jusqu'ici, regroupés au même endroi
 
 :::compare
 - **C** : inverse de la force de régularisation (C = 1/α) — C petit = régularisation forte (modèle plus simple) ; C grand = régularisation faible, proche d'une régression non régularisée. Sens inversé par rapport à alpha (Ridge/Lasso) : attention à ne pas confondre.
-- **class_weight** : ='balanced' compense automatiquement un déséquilibre de classes en pondérant l'erreur sur la classe minoritaire — alternative à SMOTE/undersampling (cf. Balancing) qui ne modifie pas les données elles-mêmes.
+- **class_weight** : ='balanced' compense automatiquement un déséquilibre de classes en pondérant l'erreur sur la classe minoritaire — alternative à SMOTE/undersampling (cf. [Balancing](#ml-balancing-concept)) qui ne modifie pas les données elles-mêmes.
 - **solver** : méthode d'optimisation utilisée pour maximiser la vraisemblance (cf. [Que fait .fit() ?](#ml-fit-hood)) — 'lbfgs' (défaut) convient à la plupart des cas ; 'liblinear' pour les petits datasets ou une pénalité L1 (Lasso).
 :::
 

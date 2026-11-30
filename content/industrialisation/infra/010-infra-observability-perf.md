@@ -3,7 +3,7 @@ title: Observabilité de performance — latence, débit
 subgroup: Supervision & Maintenance en Production
 ---
 
-Une fois un modèle déployé (cf. page MLOps ▸ Format d'inférence & moteurs), le monitoring d'infra classique (CPU/RAM/uptime) ne suffit pas — l'inférence, surtout pour un LLM, a ses propres métriques de performance à suivre en continu (**Observabilité**).
+Une fois un modèle déployé (cf. [MLOps ▸ Format d'inférence & moteurs](#mlops-inference-optimization)), le monitoring d'infra classique (CPU/RAM/uptime) ne suffit pas — l'inférence, surtout pour un LLM, a ses propres métriques de performance à suivre en continu (**Observabilité**).
 
 :::compare
 - **Latence** : pour un LLM en streaming, se décompose en **TTFT** (Time To First Token — délai avant le premier token renvoyé) et **TPOT** (Time Per Output Token — délai entre chaque token suivant) ; TTFT domine la réactivité perçue, TPOT domine la vitesse de lecture perçue

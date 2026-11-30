@@ -16,7 +16,7 @@ from sklearn.svm import SVC
 model = **SVC**(kernel='linear', C=10)
 ```
 Params: kernel : linear/poly/rbf/sigmoid — C : force de la pénalité sur les points mal classés
-Explication: toujours scaler les features avant (cf. Feature Scaling) — cf. page Modélisation ▸ SVM pour le détail marge/kernel
+Explication: toujours scaler les features avant (cf. [Feature Scaling](#syn-ml-scaling)) — cf. page Modélisation ▸ SVM pour le détail marge/kernel
 
 ## SVR — régression à marge maximale
 Syntaxe:

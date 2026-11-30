@@ -22,7 +22,7 @@ Syntaxe:
 from statsmodels.tsa.stattools import adfuller
 p_value = **adfuller**(df.value)[1]
 ```
-Résultat: p < 0.05 → série stationnaire (cf. page Modélisation ▸ Stationnarité)
+Résultat: p < 0.05 → série stationnaire (cf. [Stationnarité](#ml-ts-stationarity))
 
 ## Différencier (rendre stationnaire)
 Syntaxe:

@@ -8,7 +8,7 @@ Combler les valeurs manquantes (NaN) avant `.fit()` — la plupart des modèles 
 :::compare
 - **mean / median (SimpleImputer)** : colonne numérique — mean si distribution à peu près symétrique sans outliers ; median si distribution asymétrique ou avec outliers (plus robuste, même logique que RobustScaler).
 - **most_frequent (SimpleImputer)** : colonne catégorielle — remplace par la modalité la plus fréquente.
-- **constant (SimpleImputer)** : valeur fixe imposée (ex: 0, "Unknown") — utile quand NaN a un sens propre plutôt qu'une vraie donnée manquante (cf. Nettoyer, dans chaque workflow).
+- **constant (SimpleImputer)** : valeur fixe imposée (ex: 0, "Unknown") — utile quand NaN a un sens propre plutôt qu'une vraie donnée manquante (cf. [Nettoyer — Valeurs manquantes](#syn-ml-missing-data)).
 - **KNNImputer** : remplace par la moyenne des k plus proches voisins (calculée sur les autres colonnes) — plus précis qu'une moyenne globale, mais plus coûteux et sensible à l'échelle des features (scaler les colonnes avant).
 :::
 

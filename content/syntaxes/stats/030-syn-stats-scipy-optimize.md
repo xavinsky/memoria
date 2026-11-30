@@ -21,7 +21,7 @@ Params:
 f : fonction à minimiser (accepte un scalaire ou un array)
 x0 : point de départ
 ```
-Explication: ne trouve qu'un minimum LOCAL — reste bloqué dedans si f n'est pas convexe, sauf si x0 est déjà proche du minimum global (cf. minimum local, page Modélisation ▸ Descente de gradient)
+Explication: ne trouve qu'un minimum LOCAL — reste bloqué dedans si f n'est pas convexe, sauf si x0 est déjà proche du minimum global (cf. minimum local, [Descente de gradient](#ml-gradient-descent))
 
 ## Minimiser sous contraintes et bornes
 Formule / Syntaxe: optimize.minimize(h, X0, **method**="SLSQP", **bounds**=((1,5),)*4, **constraints**=[{"type":"eq","fun":c1}, {"type":"ineq","fun":c2}])

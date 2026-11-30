@@ -4,7 +4,7 @@ subgroup: Entraînement (fit)
 ---
 
 > [!TIP]
-> 💡 La Loss sert à ENTRAÎNER le modèle (`.fit()`), la métrique sert à ÉVALUER après coup (cf. Métriques, Syntaxes) — une Loss doit être (sous-)différentiable, ce que l'accuracy n'est pas (donc jamais utilisable comme Loss).
+> 💡 La Loss sert à ENTRAÎNER le modèle (`.fit()`), la métrique sert à ÉVALUER après coup (cf. [Métriques de régression](#syn-ml-metrics-regression)) — une Loss doit être (sous-)différentiable, ce que l'accuracy n'est pas (donc jamais utilisable comme Loss).
 
 ```math
 L_2 = MSE = \dfrac1n\sum_i (\hat y_i - y_i)^2 \qquad L_1 = MAE = \dfrac1n\sum_i |\hat y_i - y_i|

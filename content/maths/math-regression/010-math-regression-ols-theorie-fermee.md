@@ -6,7 +6,7 @@ title: Régression linéaire (OLS) — solution mathématique
 Y = X\beta + u
 ```
 
-**Écriture matricielle du modèle** ($Y$ : vecteur cible n×1, $X$ : matrice des features n×p avec une colonne de 1 pour l'intercept, $\beta$ : coefficients p×1, $u$ : erreurs résiduelles) — forme équivalente à la formule texte "y ~ x1 + x2 + ..." (cf. statsmodels, Syntaxes).
+**Écriture matricielle du modèle** ($Y$ : vecteur cible n×1, $X$ : matrice des features n×p avec une colonne de 1 pour l'intercept, $\beta$ : coefficients p×1, $u$ : erreurs résiduelles) — forme équivalente à la formule texte "y ~ x1 + x2 + ..." (cf. [statsmodels, Syntaxes](#syn-regression-ols-fit)).
 
 ```math
 \hat\beta = (X^\top X)^{-1} X^\top Y

@@ -60,7 +60,7 @@ Syntaxe:
 model.**save**(model_path)
 model = DQN.**load**(model_path, env=env)
 ```
-Résultat: même logique que la sauvegarde d'un modèle Keras (cf. page Syntaxes ▸ Sauvegarder &amp; charger un modèle)
+Résultat: même logique que la sauvegarde d'un modèle Keras (cf. [Sauvegarder & charger un modèle](#syn-dl-save-load))
 
 ## Utiliser le modèle entraîné
 Syntaxe:

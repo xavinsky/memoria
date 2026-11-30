@@ -26,7 +26,7 @@ Explication: évite de calculer explicitement X⁻¹ — équivalent numériquem
 ## Rang d'une matrice
 Syntaxe: np.linalg.**matrix_rank**(X)
 Params: -
-Explication: rang < nb de colonnes ⇒ colonnes colinéaires, X non inversible (cf. Maths ▸ OLS — solution mathématique, condition d'existence de β̂)
+Explication: rang < nb de colonnes ⇒ colonnes colinéaires, X non inversible (cf. [Maths ▸ OLS — solution mathématique](#math-regression-ols-theorie-fermee), condition d'existence de β̂)
 
 ## Trace (somme des éléments diagonaux)
 Syntaxe: np.**diag**(X).sum()

@@ -22,4 +22,4 @@ Explication: sans limite de profondeur, overfit quasi garanti — cf. page Modé
 ## Importance des features
 Syntaxe: tree.**feature_importances_**
 Params: -
-Explication: basé sur la baisse de Gini apportée par chaque feature — utile pour une sélection de features (cf. Feature Selection)
+Explication: basé sur la baisse de Gini apportée par chaque feature — utile pour une sélection de features (cf. [Feature Selection](#syn-ml-feature-selection))

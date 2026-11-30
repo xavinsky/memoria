@@ -21,7 +21,7 @@ $y$ : cible binaire (0/1)
 $\hat p$ : probabilité prédite d'appartenir à la classe 1
 même syntaxe formule que smf.ols : C() pour catégorielles, -1 pour retirer l'intercept
 ```
-Explication: fit() maximise la log-vraisemblance par une méthode itérative, pas de solution fermée comme pour OLS (cf. page Maths ▸ Régression)
+Explication: fit() maximise la log-vraisemblance par une méthode itérative, pas de solution fermée comme pour OLS (cf. [Maths ▸ Régression logistique](#math-regression-logit-theorie))
 
 ## Ce que produit .fit()
 Formule / Syntaxe:
@@ -41,7 +41,7 @@ Explication: piège : contrairement à OLS, model.fittedvalues n'est pas sur l'�
 ## Prédire une classe à partir d'une probabilité
 Formule / Syntaxe: y_pred = (model.**predict**(df) > 0.5).astype(int)
 Params: 0.5 : seuil de décision par défaut
-Explication: au-dessus du seuil → classe 1, en dessous → classe 0 ; le seuil peut être ajusté selon le coût respectif des faux positifs / faux négatifs (cf. Erreurs de Type I/II, page Maths)
+Explication: au-dessus du seuil → classe 1, en dessous → classe 0 ; le seuil peut être ajusté selon le coût respectif des faux positifs / faux négatifs (cf. [Test d'hypothèse](#inference-test-hypothese))
 
 ## La chaîne concrète, une valeur PAR LIGNE : de Xβ à la probabilité
 Formule / Syntaxe:

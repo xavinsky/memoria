@@ -13,4 +13,4 @@ L'entraînement s'arrête quand la loss de validation cesse de s'améliorer d'un
 > ⚠️ Le K-fold cross-validation reste préférable à un simple holdout, mais est très coûteux en Deep Learning (K entraînements complets) — en pratique, on se contente souvent d'un split train/validation unique.
 
 > [!TIP]
-> 👉 `restore_best_weights` (cf. page Syntaxes) restaure à la fin les poids de l'epoch qui avait la MEILLEURE loss de validation, pas ceux de la dernière epoch (potentiellement dégradée depuis).
+> 👉 `restore_best_weights` (cf. [callback Early Stopping](#syn-dl-early-stopping)) restaure à la fin les poids de l'epoch qui avait la MEILLEURE loss de validation, pas ceux de la dernière epoch (potentiellement dégradée depuis).

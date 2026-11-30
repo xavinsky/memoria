@@ -9,7 +9,7 @@ Résultat: un point par ligne, coloré selon la modalité de categorie — synta
 
 ## Boîte à moustaches (médiane, quartiles, outliers) par catégorie
 Syntaxe: sns.**boxplot**(data=df, x="categorie", y="valeur", hue="autre_categorie")
-Résultat: une boîte par modalité de categorie — les moustaches représentent $[Q_1-1.5\,IQR,\ Q_3+1.5\,IQR]$, les points au-delà sont les outliers (cf. Écart interquartile, page Maths)
+Résultat: une boîte par modalité de categorie — les moustaches représentent $[Q_1-1.5\,IQR,\ Q_3+1.5\,IQR]$, les points au-delà sont les outliers (cf. [Statistiques descriptives](#stats-desc-descriptives))
 
 ## Violon (boxplot + densité KDE combinés)
 Syntaxe: sns.**violinplot**(data=df, x="categorie", y="valeur")

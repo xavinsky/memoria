@@ -25,7 +25,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 X = **TfidfVectorizer**().fit_transform(texts)
 ```
 Params: -
-Explication: pondère par l'importance du mot dans le corpus (cf. page Modélisation)
+Explication: pondère par l'importance du mot dans le corpus (cf. [Vectorizing](#ml-nlp-vectorizing))
 
 ## Récupérer le vocabulaire appris
 Syntaxe: vectorizer.**get_feature_names_out**()

@@ -7,7 +7,7 @@ Transforme une variable continue en catégories (ex: prix → Low/High) — chan
 
 :::compare
 - **Pourquoi discrétiser** : simplifie l'interprétation ("prix élevé" plutôt qu'un chiffre précis), robustesse à des variations continues sans grande importance métier, ou tâche métier naturellement catégorielle (ex: churn oui/non plutôt qu'une probabilité).
-- **Coût** : perte d'information — deux valeurs proches d'un seuil de coupure se retrouvent dans deux classes différentes ; les bornes doivent être choisies avec soin (cf. `pd.cut`, page Syntaxes).
+- **Coût** : perte d'information — deux valeurs proches d'un seuil de coupure se retrouvent dans deux classes différentes ; les bornes doivent être choisies avec soin (cf. [syntaxe `pd.cut`](#syn-ml-discretizing)).
 :::
 
 > [!TIP]

@@ -21,7 +21,7 @@ Les deux modèles les plus simples, et les premiers à essayer avant d'aller ver
 
 :::compare
 - **Avantages** : rapides à entraîner, coefficients directement interprétables (effet de chaque feature, toutes choses égales par ailleurs), bons baselines avant d'essayer un modèle plus complexe
-- **Limites** : supposent une relation linéaire entre features et target (ou log-odds pour Logit) — aucune non-linéarité captée sans feature engineering manuel ; sensibles aux outliers et à la multicolinéarité (cf. VIF, page Syntaxes)
+- **Limites** : supposent une relation linéaire entre features et target (ou log-odds pour Logit) — aucune non-linéarité captée sans feature engineering manuel ; sensibles aux outliers et à la multicolinéarité (cf. [VIF](#syn-regression-vif))
 :::
 
 > [!TIP]

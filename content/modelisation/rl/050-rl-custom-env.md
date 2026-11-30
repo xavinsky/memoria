@@ -3,7 +3,7 @@ title: Créer son propre environnement Gymnasium
 subgroup: Reinforcement Learning
 ---
 
-Pour entraîner un agent sur une tâche qui n'existe pas déjà dans le catalogue Gymnasium (cf. page Syntaxes), on définit son propre environnement en sous-classant `gym.Env` — l'agent (DQN, Stable Baselines3...) l'utilise ensuite exactement comme un environnement prêt à l'emploi.
+Pour entraîner un agent sur une tâche qui n'existe pas déjà dans le catalogue Gymnasium (cf. [syntaxe](#syn-rl-custom-env)), on définit son propre environnement en sous-classant `gym.Env` — l'agent (DQN, Stable Baselines3...) l'utilise ensuite exactement comme un environnement prêt à l'emploi.
 
 1. **Définir les espaces** dans `__init__` : `action_space` (les actions possibles) et `observation_space` (la forme d'une observation) — `Discrete(n)` pour un choix parmi n valeurs, `Box(low, high, shape)` pour un vecteur borné, `Dict({...})` pour combiner plusieurs sous-espaces (ex: position de l'agent + position de la cible)
 2. **`reset(seed, options)`** : réinitialise l'état interne à chaque nouvel épisode, renvoie `(observation, info)`

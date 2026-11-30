@@ -19,7 +19,7 @@ scaler.**fit**(df[['col']])
 df[['col']] = scaler.**transform**(df[['col']])
 ```
 Params: -
-Explication: centre à 0 (μ=0) et réduit à écart-type 1 (σ=1) — sensible aux outliers ; bon choix par défaut pour la plupart des modèles (ex: régression linéaire, réseaux de neurones) — doubles crochets df[['col']] des deux côtés (cf. piège 2D/1D dans Valeurs manquantes)
+Explication: centre à 0 (μ=0) et réduit à écart-type 1 (σ=1) — sensible aux outliers ; bon choix par défaut pour la plupart des modèles (ex: régression linéaire, réseaux de neurones) — doubles crochets df[['col']] des deux côtés (cf. piège 2D/1D dans [Valeurs manquantes](#syn-ml-missing-data))
 
 ## MinMaxScaler (normaliser)
 Formule / Syntaxe:
@@ -56,7 +56,7 @@ X_train[cols] = scaler.transform(X_train[cols])
 X_train.columns  # ou : scaler.**get_feature_names_out**()
 ```
 Params: cols : liste de colonnes numériques
-Explication: évite de retaper les noms de colonnes à la main quand on scale plusieurs features en une seule fois (contrairement à df[['col']] utilisé ci-dessus pour une seule colonne) — même pattern que pour OneHotEncoder (cf. Encoding)
+Explication: évite de retaper les noms de colonnes à la main quand on scale plusieurs features en une seule fois (contrairement à df[['col']] utilisé ci-dessus pour une seule colonne) — même pattern que pour OneHotEncoder (cf. [Encoding](#syn-ml-encoding))
 
 ## Récupérer directement un DataFrame (pas un array)
 Formule / Syntaxe:

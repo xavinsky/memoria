@@ -31,4 +31,4 @@ scaler = MinMaxScaler().fit(X)
 nn.fit(scaler.transform(X))
 ```
 Params: -
-Explication: des features sur des échelles très différentes dominent le calcul de distance — même piège que pour KNeighborsClassifier/Regressor (cf. Feature Scaling)
+Explication: des features sur des échelles très différentes dominent le calcul de distance — même piège que pour KNeighborsClassifier/Regressor (cf. [Feature Scaling](#syn-ml-scaling))

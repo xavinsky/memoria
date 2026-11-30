@@ -12,8 +12,8 @@ Deux familles : les méthodes **memory-based** (décrites ici : on précalcule d
 :::
 
 1. Construire une matrice **item × features** (content-based : Bag-of-Words sur du texte, cf. NLP) ou **item × utilisateurs** (collaborative : pivot des notes)
-2. Réduire sa dimension si elle est grande/creuse (cf. `TruncatedSVD`, page Syntaxes) — sur du texte ou des attributs
-3. Calculer la **similarité cosinus** entre un item cible et tous les autres (cf. page Syntaxes) — ou utiliser `NearestNeighbors` (cf. Unsupervised Learning, page Syntaxes) pour ne récupérer que les k plus proches
+2. Réduire sa dimension si elle est grande/creuse (cf. [syntaxe `TruncatedSVD`](#syn-ml-recommender)) — sur du texte ou des attributs
+3. Calculer la **similarité cosinus** entre un item cible et tous les autres (cf. [syntaxe de la similarité](#syn-ml-recommender)) — ou utiliser `NearestNeighbors` (cf. [NearestNeighbors](#syn-ml-nearest-neighbors)) pour ne récupérer que les k plus proches
 4. Recommander les items les plus similaires (hors l'item cible lui-même)
 
 > [!WARNING]

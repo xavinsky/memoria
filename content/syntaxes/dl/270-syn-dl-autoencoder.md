@@ -44,7 +44,7 @@ PyTorch:
 ```
 autoencoder = nn.**Sequential**(encoder, decoder)
 ```
-Résultat: Functional API (cf. page Syntaxes ▸ Architectures non-linéaires) — encoder et decoder restent utilisables séparément après coup
+Résultat: Functional API (cf. [Architectures non-linéaires](#syn-dl-functional-api)) — encoder et decoder restent utilisables séparément après coup
 
 ## Entraîner — la target EST l'input
 Keras:

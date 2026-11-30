@@ -30,4 +30,4 @@ w_{x,d} = \underbrace{tf_{x,d}}_{\text{tf}} \times \underbrace{\left[\log\!\left
 **N-grams** — au lieu de compter des mots isolés (unigrams), compter des séquences de n mots consécutifs (bigrams n=2, trigrams n=3...) — restaure une partie du contexte perdu par le BoW/Tf-idf.
 
 > [!TIP]
-> 👉 **Contrôler la taille du vocabulaire** (curse of dimensionality, cf. [Feature Selection](#ml-feature-selection-concept)) : `min_df`/`max_df` retirent les mots trop rares/trop fréquents, `max_features` garde les k mots les plus fréquents, `ngram_range` fixe la longueur des séquences capturées (cf. page Syntaxes pour la syntaxe exacte).
+> 👉 **Contrôler la taille du vocabulaire** (curse of dimensionality, cf. [Feature Selection](#ml-feature-selection-concept)) : `min_df`/`max_df` retirent les mots trop rares/trop fréquents, `max_features` garde les k mots les plus fréquents, `ngram_range` fixe la longueur des séquences capturées (cf. [syntaxe exacte](#syn-ml-nlp-vectorizer)).

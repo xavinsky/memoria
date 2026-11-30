@@ -25,7 +25,7 @@ Y = Y_{trend} \times Y_{season} \times Y_{resid} \qquad\text{(multiplicative)}
 :::
 
 > [!TIP]
-> 👉 **Repère rapide** : résidus qui semblent "perdre la notion du temps" (bruit stable, pas de forme résiduelle) → bon modèle. Comparer visuellement les résidus additifs vs multiplicatifs pour choisir (cf. `seasonal_decompose`, page Syntaxes).
+> 👉 **Repère rapide** : résidus qui semblent "perdre la notion du temps" (bruit stable, pas de forme résiduelle) → bon modèle. Comparer visuellement les résidus additifs vs multiplicatifs pour choisir (cf. [syntaxe `seasonal_decompose`](#syn-ml-ts-decomposition)).
 
 1. **Retirer la saisonnalité à la main** (alternative à SARIMA, qui la gère en interne) : soustraire (additif) ou diviser (multiplicatif) la série par sa composante `.seasonal` — la composante se répète à l'identique, ses 12 (ou S) premières valeurs suffisent à la caractériser pour n'importe quelle période future
 2. Modéliser/prédire sur la série DÉSAISONNALISÉE (souvent avec un ARIMA simple, cf. page Syntaxes)

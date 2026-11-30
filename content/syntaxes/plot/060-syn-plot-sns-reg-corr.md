@@ -9,7 +9,7 @@ Résultat: scatter + droite de régression linéaire, avec un cône ombré = int
 
 ## Matrice de corrélation entre toutes les colonnes numériques
 Syntaxe: df.**corr**(numeric_only=True)
-Résultat: DataFrame carré (n_cols x n_cols) des coefficients de corrélation de Pearson entre chaque paire de colonnes (cf. Corrélation de Pearson, page Maths)
+Résultat: DataFrame carré (n_cols x n_cols) des coefficients de corrélation de Pearson entre chaque paire de colonnes (cf. [Corrélation de Pearson](#stats-desc-descriptives))
 
 ## Visualiser la matrice de corrélation
 Syntaxe: sns.**heatmap**(df.corr(numeric_only=True), cmap="coolwarm", annot=True)

@@ -34,9 +34,9 @@ from sklearn.linear_model import ElasticNet
 model = **ElasticNet**(alpha=1, l1_ratio=0.2)
 ```
 Params: l1_ratio : proportion L1/L2 (0 = Ridge pur, 1 = Lasso pur)
-Explication: moyenne pondérée Ridge/Lasso — 2 hyperparamètres à tuner (cf. page Modélisation ▸ Régularisation pour le détail des formules)
+Explication: moyenne pondérée Ridge/Lasso — 2 hyperparamètres à tuner (cf. [Régularisation](#ml-regularization) pour le détail des formules)
 
 ## ⚠️ Toujours scaler avant de régulariser
 Syntaxe: StandardScaler().fit_transform(X)  # AVANT Ridge/Lasso/ElasticNet
 Params: -
-Explication: sinon chaque βᵢ n'est pas pénalisé équitablement (cf. Feature Scaling)
+Explication: sinon chaque βᵢ n'est pas pénalisé équitablement (cf. [Feature Scaling](#syn-ml-scaling))

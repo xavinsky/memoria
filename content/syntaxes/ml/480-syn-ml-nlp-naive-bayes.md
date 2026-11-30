@@ -14,7 +14,7 @@ Résultat: cf. page Modélisation ▸ Naive Bayes pour la formule et l'hypothès
 
 ## Lisser (éviter les probabilités nulles)
 Syntaxe: MultinomialNB(**alpha**=0.1)
-Résultat: alpha = paramètre de smoothing (cf. page Modélisation)
+Résultat: alpha = paramètre de smoothing (cf. [Naive Bayes](#ml-nlp-naive-bayes))
 
 ## Tuner vectorizer + modèle simultanément
 Syntaxe:

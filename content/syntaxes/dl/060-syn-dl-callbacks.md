@@ -36,7 +36,7 @@ scheduler = torch.optim.lr_scheduler.**ReduceLROnPlateau**(
     optimizer, factor=0.1, patience=3)
 # à chaque epoch : scheduler.step(val)
 ```
-Résultat: si val_loss ne s'améliore plus pendant patience epochs, multiplie le learning rate par factor — alternative/complément à un scheduler fixe (cf. page Modélisation ▸ Hyperparamètres)
+Résultat: si val_loss ne s'améliore plus pendant patience epochs, multiplie le learning rate par factor — alternative/complément à un scheduler fixe (cf. [Hyperparamètres](#dl-hyperparameters))
 
 ## Combiner plusieurs callbacks
 Keras: model.fit(X_train, y_train, validation_data=(X_val, y_val), callbacks=[es, mc, rlr])

@@ -17,7 +17,7 @@ subgroup: Fondamentaux
 | Classification multi-classe (k classes) | k | softmax |
 
 > [!TIP]
-> 👉 `model.summary()` affiche le détail des couches et le nombre de paramètres entraînables par couche — utile pour vérifier une architecture avant de l'entraîner (cf. page Syntaxes).
+> 👉 `model.summary()` affiche le détail des couches et le nombre de paramètres entraînables par couche — utile pour vérifier une architecture avant de l'entraîner (cf. [syntaxe Sequential](#syn-dl-sequential)).
 
 > [!TIP]
 > 💡 `Sequential` suffit tant que l'architecture est une pile LINÉAIRE de couches (une entrée, une sortie, un seul chemin). Dès qu'il faut plusieurs entrées/sorties, ou faire converger plusieurs branches en parallèle vers un même point, il faut la **Functional API** (`Input` + appeler les couches comme des fonctions + `Model(inputs, outputs)`, cf. page Syntaxes) — plus verbeuse, mais qui autorise n'importe quel graphe de couches.
