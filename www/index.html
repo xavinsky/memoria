@@ -1486,7 +1486,7 @@ var stockage = {
     body{height:auto; overflow:visible;}
     #topnav{flex-wrap:wrap; gap:10px; padding:10px 16px;}
     #topnav .brand{width:auto; padding-left:0;}
-    .top-tabs{padding-left:0;}
+    .top-tabs{padding-left:0; flex-wrap:wrap; max-width:100%;}
     #body-row{flex-direction:column; height:auto; overflow:visible;}
     #sidebar{
       width:100%;
@@ -1501,7 +1501,10 @@ var stockage = {
     .page-navbody{padding-bottom:0;}
     .nav-group{margin-top:14px;}
     #main-root{height:auto; overflow-y:visible; padding:14px 14px 40px;}
-    .block-compare{grid-template-columns:1fr;}
+    .block-compare{grid-template-columns:minmax(0,1fr);}
+    .compare-card{min-width:0;}
+    .concept-block code, .compare-card{overflow-wrap:anywhere;}
+    .concept-block:has(.katex){overflow-x:auto;}
     .derivation-step{padding:10px 12px;}
     .syntax-table, .syntax-table thead, .syntax-table tbody, .syntax-table th, .syntax-table td, .syntax-table tr{display:block;}
     .syntax-table thead{display:none;}
