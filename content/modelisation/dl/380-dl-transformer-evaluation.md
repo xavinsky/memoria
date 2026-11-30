@@ -4,7 +4,7 @@ subgroup: LLM
 subsubgroup: Transformers
 ---
 
-Les métriques de classification classiques (Accuracy, Precision, Recall, F1 — cf. groupe ml) restent valables quand un LLM sert à CLASSIFIER. Pour des tâches Seq2Seq (traduction, résumé), il faut d'autres métriques : il existe souvent plusieurs bonnes réponses différentes, pas UNE seule vérité terrain.
+Les métriques de classification classiques (Accuracy, Precision, Recall, F1 — cf. [Métriques de classification](#ml-metrics-classification)) restent valables quand un LLM sert à CLASSIFIER. Pour des tâches Seq2Seq (traduction, résumé), il faut d'autres métriques : il existe souvent plusieurs bonnes réponses différentes, pas UNE seule vérité terrain.
 
 :::compare
 - **BLEU** : proportion des n-grammes du texte généré qui apparaissent dans la référence (proche d'une precision), pénalise les textes trop courts — utilisé en traduction

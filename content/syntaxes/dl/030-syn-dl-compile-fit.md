@@ -34,7 +34,7 @@ PyTorch:
 # pas de loss intégrée
 loss = nn.functional.mse_loss(torch.**log1p**(pred), torch.log1p(y))
 ```
-Résultat: Mean Squared Log Error — cf. page Modélisation ▸ Loss Functions — régression (groupe ml) ; dernière couche 'relu', pas 'linear'
+Résultat: Mean Squared Log Error — cf. page Modélisation ▸ [Loss Functions](#ml-loss-functions) ; dernière couche 'relu', pas 'linear'
 
 ## Personnaliser l'optimizer (learning rate...)
 Keras:

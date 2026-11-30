@@ -4,7 +4,7 @@ subgroup: LLM
 subsubgroup: Transformers
 ---
 
-Un RNN (même LSTM/GRU, cf. groupe RNN) souffre de 3 limites qui l'empêchent de passer à l'échelle :
+Un RNN (même LSTM/GRU, cf. [SimpleRNN, LSTM, GRU](#dl-rnn-zoology)) souffre de 3 limites qui l'empêchent de passer à l'échelle :
 
 :::compare
 - **1\. Calcul forcément séquentiel** : un token doit attendre le résultat du précédent — impossible à paralléliser, entraînement lent sur de longues séquences

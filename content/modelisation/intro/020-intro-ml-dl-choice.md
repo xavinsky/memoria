@@ -9,9 +9,9 @@ title: ML, DL ou RL ?
 
 | Critère | ML classique (arbres, régressions...) | Deep Learning | Reinforcement Learning |
 |---|---|---|---|
-| Type de données | tabulaire/structuré — lignes/colonnes avec un sens métier clair | non-structuré — image, texte, audio, vidéo (CNN/RNN/Transformer, cf. groupe dl) | pas de dataset fixe — expérience générée par interaction avec un environnement (simulateur ou réel) |
+| Type de données | tabulaire/structuré — lignes/colonnes avec un sens métier clair | non-structuré — image, texte, audio, vidéo (CNN/RNN/Transformer, cf. [Choisir son architecture](#dl-model-selection)) | pas de dataset fixe — expérience générée par interaction avec un environnement (simulateur ou réel) |
 | Volume de données | fonctionne dès quelques centaines/milliers de lignes | a besoin de BEAUCOUP de données (dizaines de milliers et +) pour ne pas overfitter | pas un volume à collecter à l'avance — dépend du nombre d'épisodes nécessaires pour converger (souvent très élevé) |
-| Feature engineering | souvent manuel, demande une expertise métier | extraction automatique par le modèle lui-même (cf. [Convolution — kernel, filtre, feature map](#dl-cnn-convolution)) | définir observation_space/action_space/reward function (cf. groupe rl) — l'effort porte sur la récompense, pas les features |
+| Feature engineering | souvent manuel, demande une expertise métier | extraction automatique par le modèle lui-même (cf. [Convolution — kernel, filtre, feature map](#dl-cnn-convolution)) | définir observation_space/action_space/reward function (cf. [Reinforcement Learning](#rl-foundations)) — l'effort porte sur la récompense, pas les features |
 | Calcul / temps d'entraînement | secondes à minutes, CPU suffit | GPU quasi indispensable, entraînement long | long, souvent simulé massivement en parallèle (nombreux épisodes) |
 | Interprétabilité | coefficients/règles lisibles (OLS, arbre de décision) | boîte noire — explicabilité seulement approximative | boîte noire — la policy résultante est difficile à interpréter |
 

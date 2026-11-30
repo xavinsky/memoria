@@ -5,7 +5,7 @@ subgroup: Régularisation
 
 [[P:regularizers.L1]] · [[P:regularizers.L2]]
 
-Même principe que Ridge/Lasso (cf. Régularisation, groupe ml) : la Loss régularisée pénalise la magnitude de θ, pondérée par α.
+Même principe que Ridge/Lasso (cf. [Régularisation](#ml-regularization)) : la Loss régularisée pénalise la magnitude de θ, pondérée par α.
 
 ```math
 Loss_{reg} = Loss + \alpha\sum_i|\theta_i| \ \ (L1) \qquad Loss_{reg} = Loss + \alpha\sum_i\theta_i^2 \ \ (L2)

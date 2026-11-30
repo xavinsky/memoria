@@ -24,7 +24,7 @@ Tous les hyperparamètres Deep Learning vus jusqu'ici, regroupés au même endro
 **Régularisation** (cf. [Régularisation par couche](#dl-regularization-layers), [Dropout](#dl-dropout))
 
 :::compare
-- **kernel_regularizer / bias_regularizer / activity_regularizer** : L1/L2 appliquée respectivement aux poids W, aux biais b, ou à la sortie de la couche — même principe que Ridge/Lasso (cf. groupe ml), mais couche par couche.
+- **kernel_regularizer / bias_regularizer / activity_regularizer** : L1/L2 appliquée respectivement aux poids W, aux biais b, ou à la sortie de la couche — même principe que [Ridge/Lasso](#ml-regularization), mais couche par couche.
 - **rate (Dropout)** : fraction des neurones "tués" (=0) à chaque itération d'entraînement — force le réseau à répartir l'information plutôt que de sur-spécialiser un neurone.
 :::
 

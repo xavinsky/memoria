@@ -83,4 +83,4 @@ for train_idx, test_idx in tscv.split(y):
     ...
 ```
 Params: -
-Explication: ARIMA (statsmodels) n'a pas l'API sklearn compatible avec cross_validate — même raison/pattern que la CV manuelle en Deep Learning (cf. groupe dl)
+Explication: ARIMA (statsmodels) n'a pas l'API sklearn compatible avec cross_validate — même raison/pattern que la [CV manuelle en Deep Learning](#dl-manual-cv)

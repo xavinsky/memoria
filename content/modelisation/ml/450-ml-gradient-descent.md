@@ -30,7 +30,7 @@ Descend itérativement la Loss Function en suivant la pente inverse de son gradi
 **Critères d'arrêt** : minimum step size (ex: 0.001) ou nombre maximum d'epochs (ex: 1000).
 
 > [!TIP]
-> 👉 Même principe qu'en Deep Learning (cf. [Early Stopping & jeu de validation](#dl-early-stopping), groupe dl) : la loss du TRAIN set décroît toujours, mais celle d'un jeu de VALIDATION dédié (jamais le test set) finit par remonter (overfitting) — s'arrêter dès cette remontée, avec de la patience si la loss est bruitée (mini-batch/SGD).
+> 👉 Même principe qu'en Deep Learning (cf. [Early Stopping & jeu de validation](#dl-early-stopping)) : la loss du TRAIN set décroît toujours, mais celle d'un jeu de VALIDATION dédié (jamais le test set) finit par remonter (overfitting) — s'arrêter dès cette remontée, avec de la patience si la loss est bruitée (mini-batch/SGD).
 
 ```math
 \nabla SSR(\beta) = -2X^T(y-\hat y)

@@ -3,7 +3,7 @@ title: Hyperparamètres — learning rate, batch size, epochs
 subgroup: Optimisation
 ---
 
-Le **learning rate** contrôle l'amplitude du changement de θ à chaque update (cf. [Gradient Descent](#ml-gradient-descent), groupe ml) — plus petit ⇒ plus d'epochs nécessaires pour converger. Un **scheduler** (ex: `ExponentialDecay`, cf. page Syntaxes) fait décroître automatiquement le learning rate pendant l'entraînement — grands pas au début (convergence rapide), petits pas vers la fin (évite d'osciller autour du minimum).
+Le **learning rate** contrôle l'amplitude du changement de θ à chaque update (cf. [Gradient Descent](#ml-gradient-descent)) — plus petit ⇒ plus d'epochs nécessaires pour converger. Un **scheduler** (ex: `ExponentialDecay`, cf. page Syntaxes) fait décroître automatiquement le learning rate pendant l'entraînement — grands pas au début (convergence rapide), petits pas vers la fin (évite d'osciller autour du minimum).
 
 :::compare
 - **batch_size petit** : gradient plus bruité, ce qui agit comme une régularisation et généralise souvent mieux, mais exploite mal le GPU

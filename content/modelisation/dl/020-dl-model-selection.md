@@ -12,7 +12,7 @@ features numériques/catégorielles en colonnes, comme pour du ML classique — 
 Toujours un réseau **Dense (DNN)**, cf. [Neurone, Layer, Réseau](#dl-neuron-network) — la tâche ne détermine que la couche de sortie (cf. [Construire l'architecture — règles de choix](#dl-architecture-rules)), jamais l'architecture elle-même.
 
 > [!TIP]
-> 👉 Sur du tabulaire, le Machine Learning classique (Random Forest, Gradient Boosting...) reste souvent PLUS performant et bien plus rapide à entraîner qu'un DNN — le Deep Learning brille surtout sur des données non structurées (image/séquence/texte). Cf. [Choisir son modèle](#ml-model-selection), groupe Machine Learning, avant de partir sur un DNN par défaut.
+> 👉 Sur du tabulaire, le Machine Learning classique (Random Forest, Gradient Boosting...) reste souvent PLUS performant et bien plus rapide à entraîner qu'un DNN — le Deep Learning brille surtout sur des données non structurées (image/séquence/texte). Cf. [Choisir son modèle](#ml-model-selection), avant de partir sur un DNN par défaut.
 
 ---
 
@@ -35,7 +35,7 @@ dimension temporelle, X.shape = (n_séquences, n_observations, n_features) — c
 | Contexte | Architecture à essayer d'abord | Alternative |
 |---|---|---|
 | Dépendances temporelles à mémoriser | [[P:LSTM\|RNN (LSTM/GRU)\|dl-rnn-zoology]] | [[P:SimpleRNN]] si séquences courtes (moins de vanishing gradient à gérer) |
-| Peu de features, série univariée simple | \- | statistique classique : [[NP:SARIMAX\|ARIMA/SARIMA\|ml-ts-arima]] (groupe Machine Learning) — souvent suffisant, plus rapide à mettre en œuvre |
+| Peu de features, série univariée simple | \- | statistique classique : [[NP:SARIMAX\|ARIMA/SARIMA\|ml-ts-arima]] — souvent suffisant, plus rapide à mettre en œuvre |
 
 ---
 

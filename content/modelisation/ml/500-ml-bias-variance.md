@@ -11,7 +11,7 @@ subgroup: Test
 > [!TIP]
 > 💡 **No Free Lunch Theorem** : aucun modèle n'est optimal pour tous les problèmes — le choix dépend des hypothèses faites sur les données.
 
-**Pas de variable dédiée** : Sklearn n'a pas d'attribut `model.bias_` ou `model.variance_` — on lit les deux séparément à partir de `train_score` et `test_score` (cf. `return_train_score`, groupe Model Tuning).
+**Pas de variable dédiée** : Sklearn n'a pas d'attribut `model.bias_` ou `model.variance_` — on lit les deux séparément à partir de `train_score` et `test_score` (cf. `return_train_score`, [Model Tuning](#ml-model-tuning)).
 
 |  | train_score | test_score |
 |---|---|---|

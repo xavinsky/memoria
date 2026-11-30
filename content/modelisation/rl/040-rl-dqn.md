@@ -3,7 +3,7 @@ title: Deep Q-Network (DQN) — dépasser la Q-table
 subgroup: Reinforcement Learning
 ---
 
-Le **DQN** remplace la Q-table par un RÉSEAU DE NEURONES : au lieu de stocker une valeur Q par paire (état, action) dans un tableau, le réseau prend un état en entrée et prédit directement les Q-values de toutes les actions possibles — exactement comme un CNN peut estimer un état à partir d'une image brute (cf. groupe CNN).
+Le **DQN** remplace la Q-table par un RÉSEAU DE NEURONES : au lieu de stocker une valeur Q par paire (état, action) dans un tableau, le réseau prend un état en entrée et prédit directement les Q-values de toutes les actions possibles — exactement comme un CNN peut estimer un état à partir d'une image brute (cf. [Convolution](#dl-cnn-convolution)).
 
 :::compare
 - **Q-Learning (table)** : traite chaque état séparément — ingérable pour de grands espaces d'états (ex: pixels)

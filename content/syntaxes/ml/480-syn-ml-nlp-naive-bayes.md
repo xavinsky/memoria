@@ -25,4 +25,4 @@ grid = {
 }
 **GridSearchCV**(pipeline, grid, scoring='recall', cv=5)
 ```
-Résultat: syntaxe `étape__param`, comme n'importe quel pipeline (cf. Model Tuning, groupe ml)
+Résultat: syntaxe `étape__param`, comme n'importe quel pipeline (cf. [Model Tuning](#ml-model-tuning))

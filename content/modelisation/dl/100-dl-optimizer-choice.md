@@ -5,7 +5,7 @@ subgroup: Optimisation
 
 [[P:SGD]] · [[P:RMSprop]] · [[P:Adagrad]] · [[P:Adam]]
 
-Une descente de gradient simple (cf. groupe ml) ne suffit pas en Deep Learning : la Loss est beaucoup plus complexe (non convexe), et l'optimizer est surtout freiné par les **points selles** et les plateaux, où le gradient est presque nul.
+Une [descente de gradient](#ml-gradient-descent) simple ne suffit pas en Deep Learning : la Loss est beaucoup plus complexe (non convexe), et l'optimizer est surtout freiné par les **points selles** et les plateaux, où le gradient est presque nul.
 
 :::compare
 - **Momentum** : ajoute de l'inertie au déplacement — accumule les gradients précédents pour continuer sur sa lancée et franchir les minima locaux peu profonds

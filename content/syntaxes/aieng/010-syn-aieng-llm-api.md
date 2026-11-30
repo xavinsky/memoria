@@ -33,4 +33,4 @@ config=genai.types.GenerateContentConfig(
     **temperature**=1.2,
 )
 ```
-Résultat: system_instruction = rôle/consignes globales ; temperature/max_output_tokens — cf. page Modélisation ▸ Contrôler la génération (groupe Transformers)
+Résultat: system_instruction = rôle/consignes globales ; temperature/max_output_tokens — cf. page Modélisation ▸ [Contrôler la génération](#dl-transformer-generation-params)

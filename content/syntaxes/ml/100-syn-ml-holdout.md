@@ -14,7 +14,7 @@ Résultat: ~70/30 usuel — random_state fixe le tirage aléatoire pour la repro
 
 ## Conserver les proportions de classes (target déséquilibrée)
 Syntaxe: train_test_split(X, y, test_size=0.3, **stratify**=y, random_state=88)
-Résultat: répartit chaque classe de y dans les mêmes proportions entre train et test — indispensable sur un dataset déséquilibré (cf. Balancing, groupe ml)
+Résultat: répartit chaque classe de y dans les mêmes proportions entre train et test — indispensable sur un dataset déséquilibré (cf. [Balancing](#ml-balancing-concept))
 
 ## Split en 3 : train / validation / test
 Syntaxe:

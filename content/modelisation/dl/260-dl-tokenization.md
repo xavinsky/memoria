@@ -10,7 +10,7 @@ Avant même de choisir COMMENT représenter un mot (cf. [Embedding](#dl-nlp-word
 
 1. **Construire le vocabulaire** : parcourir le corpus, attribuer un entier à chaque mot rencontré (souvent trié par fréquence décroissante) — un token spécial (ex: `<OOV>`) reçoit tout mot ABSENT du vocabulaire au moment de l'usage
 2. **Convertir** chaque phrase en séquence de ces entiers
-3. **Uniformiser la longueur** (padding) : les phrases n'ont pas toutes le même nombre de mots, or un batch doit être un tableau rectangulaire — compléter les séquences courtes avec un token `<PAD>` (cf. Séquences de longueurs différentes, groupe RNN)
+3. **Uniformiser la longueur** (padding) : les phrases n'ont pas toutes le même nombre de mots, or un batch doit être un tableau rectangulaire — compléter les séquences courtes avec un token `<PAD>` (cf. [Séquences de longueurs différentes](#dl-rnn-padding))
 
 **Sous-mots** (BPE, WordPiece, SentencePiece) — ce qu'utilisent BERT et les LLM : un mot fréquent reste entier, un mot rare est découpé en morceaux. Ainsi il n'y a presque plus de mot hors vocabulaire. Exemple avec le tokenizer de CamemBERT (`▁` marque un début de mot) :
 

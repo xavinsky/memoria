@@ -20,4 +20,4 @@ $P_t$ = vecteur ligne de probabilités d'être dans chaque état au temps t. Ava
 > 👉 Beaucoup de chaînes convergent vers une **distribution stationnaire** ($P_{t+1} = P_t$, un point fixe de Q) après un grand nombre d'étapes — mais pas toutes (contre-exemple : un système à 2 états qui bascule à coup sûr à chaque étape ne converge jamais).
 
 > [!TIP]
-> 👉 Base du **PageRank** de Google (pages web = états, liens = transitions) et du **Markov Decision Process** en Reinforcement Learning (cf. groupe Reinforcement Learning) — un environnement RL suppose justement que l'état actuel suffit à décider de la suite, sans historique.
+> 👉 Base du **PageRank** de Google (pages web = états, liens = transitions) et du **Markov Decision Process** en Reinforcement Learning (cf. [Reinforcement Learning](#rl-foundations)) — un environnement RL suppose justement que l'état actuel suffit à décider de la suite, sans historique.

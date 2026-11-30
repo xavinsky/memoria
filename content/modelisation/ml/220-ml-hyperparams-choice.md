@@ -40,7 +40,7 @@ Tous les hyperparamètres des modèles vus jusqu'ici, regroupés au même endroi
 - **epsilon (SVR uniquement)** : largeur de la "rue" dans laquelle les points ne sont pas pénalisés.
 :::
 
-**SGDRegressor / SGDClassifier** (cf. [Variantes de la descente de gradient](#ml-solvers), groupe Entraînement (fit), pour le mécanisme SGD)
+**SGDRegressor / SGDClassifier** (cf. [Variantes de la descente de gradient](#ml-solvers), pour le mécanisme SGD)
 
 :::compare
 - **loss** : définit quel modèle est émulé — squared_error ≈ LinearRegression (OLS), huber (robuste aux outliers) ; log_loss ≈ LogisticRegression, hinge ≈ SVC.

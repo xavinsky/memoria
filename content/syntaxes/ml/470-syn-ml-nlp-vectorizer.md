@@ -40,7 +40,7 @@ Explication: construit des "stopwords" spécifiques au corpus
 ## Limiter le vocabulaire aux k mots les plus fréquents
 Syntaxe: CountVectorizer(**max_features**=1000)
 Params: max_features : int
-Explication: lutte contre la curse of dimensionality (cf. Feature Selection, groupe ml)
+Explication: lutte contre la curse of dimensionality (cf. [Feature Selection](#ml-feature-selection-concept))
 
 ## Capturer le contexte (bi/tri-grammes)
 Syntaxe: CountVectorizer(**ngram_range**=(1,2))

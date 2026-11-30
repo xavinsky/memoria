@@ -5,7 +5,7 @@ subgroup: Workflow
 
 ![](../../diagrams/dl-lifecycle-1.html)
 
-Contrairement au workflow Scikit-learn (cf. [Workflow ML](#ml-lifecycle), groupe Machine Learning), pas de distinction "avec/sans Pipeline" — Keras impose déjà une séquence unique **définir → compiler → fit**. Chaque étape ci-dessous renvoie vers sa carte détaillée plutôt que de la ré-expliquer.
+Contrairement au workflow Scikit-learn (cf. [Workflow ML](#ml-lifecycle)), pas de distinction "avec/sans Pipeline" — Keras impose déjà une séquence unique **définir → compiler → fit**. Chaque étape ci-dessous renvoie vers sa carte détaillée plutôt que de la ré-expliquer.
 
 1. **Prétraiter** — scaler le numérique (même logique que pour un modèle classique, cf. [Feature Scaling](#ml-scaling-choice)), tokeniser le texte (cf. [Tokenization](#dl-tokenization)), redimensionner/augmenter les images (cf. [Data Augmentation](#dl-cnn-data-augmentation))
 2. **Séparer train / validation / test** — le jeu de VALIDATION (distinct du test) est indispensable dès qu'on utilise l'Early Stopping (cf. [Early Stopping & jeu de validation](#dl-early-stopping))

@@ -45,4 +45,4 @@ pipe = make_pipeline(PCA(), SVC())
 GridSearchCV(pipe, {'**pca__n_components**': [50,100,200,300]}, cv=5)
 ```
 Params: -
-Explication: laisse la cross-validation trancher k au lieu d'un seuil de variance fixé à l'avance — syntaxe étape__param, cf. GridSearch un pipeline (groupe ml, Model Tuning)
+Explication: laisse la cross-validation trancher k au lieu d'un seuil de variance fixé à l'avance — syntaxe étape__param, cf. [GridSearch un pipeline](#syn-ml-grid-search)

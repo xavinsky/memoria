@@ -5,7 +5,7 @@ subgroup: Optimisation
 
 [[P:EarlyStopping]]
 
-Utiliser le TEST SET pour décider quand arrêter l'entraînement revient à s'en servir pour OPTIMISER le modèle — une fuite de données (cf. [Cross-Validation](#ml-cross-validation-concept), groupe ml). On utilise à la place un sous-ensemble du train set dédié : le **jeu de validation**.
+Utiliser le TEST SET pour décider quand arrêter l'entraînement revient à s'en servir pour OPTIMISER le modèle — une fuite de données (cf. [Cross-Validation](#ml-cross-validation-concept)). On utilise à la place un sous-ensemble du train set dédié : le **jeu de validation**.
 
 L'entraînement s'arrête quand la loss de validation cesse de s'améliorer d'une epoch à l'autre — mais la loss étant stochastique, il faut tolérer un nombre d'epochs sans amélioration avant de stopper : la **patience**.
 

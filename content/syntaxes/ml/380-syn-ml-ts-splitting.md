@@ -44,7 +44,7 @@ Explication: pondère les points récents plus fort que rolling() (poids décroi
 Incorrect: y_pred = df_test['value'].**shift**(1)
 Syntaxe: y_pred = df['value'].**shift**(1).**iloc**[index:]
 Params: -
-Explication: modèle le plus simple possible — point de comparaison minimal (cf. [Baseline Score](#syn-ml-baseline), groupe ml). Décaler la série entière : la 1ère prédiction du test est la dernière valeur du train, et non NaN
+Explication: modèle le plus simple possible — point de comparaison minimal (cf. [Baseline Score](#syn-ml-baseline)). Décaler la série entière : la 1ère prédiction du test est la dernière valeur du train, et non NaN
 
 ## Encoder une variable cyclique (angle, heure, jour...)
 Syntaxe:

@@ -6,7 +6,7 @@ subsubgroup: NLP
 
 [[P:MultinomialNB]]
 
-Applique le théorème de Bayes (cf. [Théorème de Bayes](#proba-bayes-naive-bayes), groupe Maths) pour classer un document à partir des mots qu'il contient — ex. classique : spam vs normal ("ham").
+Applique le théorème de Bayes (cf. [Théorème de Bayes](#proba-bayes-naive-bayes)) pour classer un document à partir des mots qu'il contient — ex. classique : spam vs normal ("ham").
 
 ```math
 P(S \mid x_1,...,x_k) = \dfrac{P(S)\prod_{i=1}^k P(x_i \mid S)}{P(S)\prod_{i=1}^k P(x_i \mid S) + P(N)\prod_{i=1}^k P(x_i \mid N)}

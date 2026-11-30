@@ -10,7 +10,7 @@ subsubgroup: Transformers
 - **Encoder-Decoder (ex: T5)** : combine les deux — pour les tâches séquence→séquence (traduction, résumé, question-réponse)
 :::
 
-Pour réutiliser un modèle encoder-only déjà entraîné (ex: BERT) sur une nouvelle tâche : ajouter une "tête" de classification par-dessus ses embeddings de sortie — même logique que le Transfer Learning en CNN (cf. groupe CNN) — soit en gelant l'encodeur, soit en le ré-entraînant aussi.
+Pour réutiliser un modèle encoder-only déjà entraîné (ex: BERT) sur une nouvelle tâche : ajouter une "tête" de classification par-dessus ses embeddings de sortie — même logique que le Transfer Learning en CNN (cf. [Transfer Learning](#dl-cnn-transfer-learning)) — soit en gelant l'encodeur, soit en le ré-entraînant aussi.
 
 > [!TIP]
 > 👉 **Token [CLS]** — un token spécial que BERT place au tout début de chaque séquence ; son embedding de sortie résume l'information de la phrase ENTIÈRE (grâce à l'attention bidirectionnelle) — c'est LUI qu'on réutilise comme feature pour la tête de classification, plutôt que les embeddings des mots individuels. Pour la recherche sémantique (RAG), on prend plutôt la **moyenne** des embeddings de tous les tokens (*mean pooling*), avec un modèle entraîné pour cela.

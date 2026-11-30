@@ -3,7 +3,7 @@ title: Cross-Validation manuelle en Deep Learning
 subgroup: Optimisation
 ---
 
-`cross_val_score` (Sklearn, cf. [Cross-Validation](#ml-cross-validation-concept), groupe ml) ne fonctionne pas directement sur un modèle Keras — quand un simple holdout ne suffit pas (score jugé trop instable selon le split), il faut coder la boucle K-Fold à la main.
+`cross_val_score` (Sklearn, cf. [Cross-Validation](#ml-cross-validation-concept)) ne fonctionne pas directement sur un modèle Keras — quand un simple holdout ne suffit pas (score jugé trop instable selon le split), il faut coder la boucle K-Fold à la main.
 
 1. Découper les indices avec `KFold` (Sklearn) plutôt que les données elles-mêmes — permet d'indexer X ET y de façon cohérente à chaque fold
 2. À CHAQUE fold : refaire le preprocessing (`.fit_transform` sur le train du fold, `.transform` sur sa validation) — jamais le préprocesseur global, sous peine de fuite de données entre folds

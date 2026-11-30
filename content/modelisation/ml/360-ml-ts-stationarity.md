@@ -10,7 +10,7 @@ subsubgroup: Time Series
 H_0 : \text{la série n'est PAS stationnaire}
 ```
 
-**Augmented Dickey-Fuller (ADF)** — test d'hypothèse sur la stationnarité (cf. [Test d'hypothèse](#inference-test-hypothese), groupe Maths) : p-value proche de 0 (p < 0.05) → on rejette H0 → série stationnaire.
+**Augmented Dickey-Fuller (ADF)** — test d'hypothèse sur la stationnarité (cf. [Test d'hypothèse](#inference-test-hypothese)) : p-value proche de 0 (p < 0.05) → on rejette H0 → série stationnaire.
 
 :::compare
 - **Décomposition** : retirer trend + seasonal, ne garder/prédire que les résidus (cf. [Décomposition](#ml-ts-decomposition))
