@@ -19,11 +19,11 @@ Une ligne par besoin, une colonne par fournisseur. Détail de chacun : [GCP](#in
 | Kubernetes managé | [GKE](https://tekio.org/memoria-gcp/gke.html) | EKS | AKS | Managed Kubernetes | Kubernetes Kapsule |
 | Modèles prêts à appeler | [Model Garden](https://tekio.org/memoria-gcp/model-garden.html) | Bedrock | Microsoft Foundry | AI Endpoints | Generative APIs |
 | Construire des agents | [ADK, Agent Studio](https://tekio.org/memoria-gcp/construire-un-agent.html) | Bedrock AgentCore | Foundry Agent Service | — | — |
-| Base vectorielle | [Vector Search](https://tekio.org/memoria-gcp/rag.html) | OpenSearch Service | AI Search | Managed OpenSearch | OpenSearch |
+| Base vectorielle | [Vector Search](https://tekio.org/memoria-gcp/rag.html) | OpenSearch Service | Foundry IQ (AI Search) | Managed OpenSearch | OpenSearch |
 | Feature store | [Agent Platform Feature Store](https://tekio.org/memoria-gcp/mlops.html) | SageMaker Feature Store | Azure ML feature store | — | — |
 | Documents (OCR) | [Document AI](https://tekio.org/memoria-gcp/document-ai.html) | Textract | Document Intelligence | modèle vision (AI Endpoints) | modèle OCR (Generative APIs) |
-| Audio → texte | [Speech-to-Text](https://tekio.org/memoria-gcp/speech-to-text.html) | Transcribe | AI Speech | Whisper (AI Endpoints) | Whisper (Generative APIs) |
-| Texte → audio | [Text-to-Speech](https://tekio.org/memoria-gcp/text-to-speech.html) | Polly | AI Speech | voix NVIDIA Riva, sans le français (AI Endpoints) | — |
+| Audio → texte | [Speech-to-Text](https://tekio.org/memoria-gcp/speech-to-text.html) | Transcribe | Azure Speech | Whisper (AI Endpoints) | Whisper (Generative APIs) |
+| Texte → audio | [Text-to-Speech](https://tekio.org/memoria-gcp/text-to-speech.html) | Polly | Azure Speech | voix NVIDIA Riva, sans le français (AI Endpoints) | — |
 
 > [!WARNING]
 > ⚠️ Deux produits sur une même ligne couvrent le même besoin, pas les mêmes fonctions : comparer les limites, les régions et les garanties avant de transposer une architecture.

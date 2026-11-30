@@ -38,7 +38,7 @@ entraîner, déployer et monitorer VOS modèles.
 > 👉 Côté location, Azure repose sur des GPU : NVIDIA surtout, et AMD (série [ND MI300X v5](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/ndmi300xv5-series)). Microsoft conçoit ses propres puces (**Maia**) pour ses services ; contrairement au TPU (GCP) ou à Trainium/Inferentia (AWS), elles ne se louent pas comme une série de VM (au 30 novembre 2026).
 
 :::compare
-- **Azure AI Search** : moteur de recherche + base vectorielle managée — équivalent Azure de Vector Search/OpenSearch Service, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://learn.microsoft.com/en-us/azure/search/)
+- **Foundry IQ (Azure AI Search)** : moteur de recherche + base vectorielle managée — équivalent Azure de Vector Search/OpenSearch Service, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://learn.microsoft.com/en-us/azure/search/)
 - **Azure ML managed feature store** : feature store managé de la plateforme — équivalent Azure d'Agent Platform Feature Store/Feast (cf. [Feature Store](#mlops-feature-store), page MLOps) — [doc officielle](https://learn.microsoft.com/en-us/azure/machine-learning/concept-what-is-managed-feature-store)
 :::
 
@@ -62,10 +62,10 @@ appeler un modèle DÉJÀ entraîné par Microsoft pour une tâche standard (per
 :::
 
 :::compare
-- **Azure AI Document Intelligence** : OCR + extraction structurée de documents (anciennement **Form Recognizer**) — équivalent Azure de Document AI/Textract — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/)
-- **Azure AI Speech** : reconnaissance ET synthèse vocale managées (audio ↔ texte) — équivalent Azure de Speech-to-Text/Transcribe (+ Text-to-Speech intégré) — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/)
-- **Azure AI Vision** : vision par ordinateur managée — équivalent Azure de Vision AI/Rekognition — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/)
-- **Azure AI Language** : analyse de texte managée (sentiment, entités, classification) — équivalent Azure de Comprehend — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/language-service/)
+- **Azure Document Intelligence** : OCR + extraction structurée de documents (anciennement **Form Recognizer**) — équivalent Azure de Document AI/Textract — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/)
+- **Azure Speech** : (ex-Azure AI Speech) reconnaissance ET synthèse vocale managées (audio ↔ texte) — équivalent Azure de Speech-to-Text/Transcribe (+ Text-to-Speech intégré) — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/)
+- **Azure Vision** : (ex-Azure AI Vision) vision par ordinateur managée, dont l'API Image Analysis 4.0 est retirée le 25 septembre 2028 — équivalent Azure de Vision AI/Rekognition — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/)
+- **Azure Language** : (ex-Azure AI Language) analyse de texte managée (sentiment, entités, classification) — équivalent Azure de Comprehend — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/language-service/)
 :::
 
 > [!TIP]
