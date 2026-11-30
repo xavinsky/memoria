@@ -11,7 +11,7 @@ Deux règlements européens se cumulent : l'**AI Act** (règlement 2024/1689) en
 | **Transparence** (art. 50) | chatbot, contenu généré ou deepfake | dire qu'on parle à une IA, marquer les contenus générés |
 | **Autres usages** | filtre anti-spam, recommandation de produits | pas d'obligation propre au niveau de risque |
 
-Les **modèles à usage général** (LLM) ont leurs propres obligations pour leur fournisseur : documentation technique, information des intégrateurs, politique de respect du droit d'auteur, résumé des données d'entraînement ; plus pour les modèles à risque systémique. Intégrer un LLM dans une application ne fait en général pas de vous son fournisseur (un fine-tuning important peut changer cela), mais votre système garde son propre niveau de risque.
+Les **modèles à usage général** (LLM) ont leurs propres obligations pour leur fournisseur : documentation technique, information des intégrateurs, politique de respect du droit d'auteur, résumé des données d'entraînement ; plus pour les modèles à risque systémique. Un modèle publié sous licence libre et ouverte, poids compris, est dispensé de la documentation technique et de l'information des intégrateurs, sauf s'il présente un risque systémique (art. 53). Intégrer un LLM dans une application ne fait en général pas de vous son fournisseur ; le modifier peut le faire, quand le calcul de la modification dépasse le tiers de celui de l'entraînement d'origine selon les [lignes directrices de la Commission](https://digital-strategy.ec.europa.eu/en/faqs/guidelines-obligations-general-purpose-ai-providers) (non contraignantes). Dans tous les cas, votre système garde son propre niveau de risque.
 
 | À partir du | S'applique |
 |---|---|
