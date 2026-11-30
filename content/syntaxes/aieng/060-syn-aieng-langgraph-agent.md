@@ -10,7 +10,7 @@ Syntaxe:
 from langchain.agents import create_agent
 agent = **create_agent**(model, tools)
 ```
-Résultat: tools = liste d'objets Tool (cf. [Tool Calling](#syn-aieng-tool-calling)) — combine le cerveau (model) et la boîte à outils ; contrairement au tool calling seul, l'agent EXÉCUTE lui-même les tools nécessaires
+Résultat: tools = liste d'objets Tool (cf. [Tool Calling](#syn-aieng-tool-calling)) — combine le cerveau (model) et la boîte à outils ; contrairement au tool calling seul, l'agent EXÉCUTE lui-même les tools nécessaires. Quand les étapes sont connues d'avance, un graphe écrit à la main : [ExemplIA ▸ Workflow d'agents](https://tekio.org/exemplia/workflow-agents.html)
 
 ## Appeler l'agent
 Syntaxe:
