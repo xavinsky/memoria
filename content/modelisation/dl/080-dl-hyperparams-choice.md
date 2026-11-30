@@ -9,7 +9,7 @@ Tous les hyperparamètres Deep Learning vus jusqu'ici, regroupés au même endro
 
 :::compare
 - **learning_rate** : contrôle l'amplitude du changement de θ à chaque update — un scheduler (ex: ExponentialDecay) le fait décroître automatiquement pendant l'entraînement (grands pas au début, petits vers la fin).
-- **batch_size** : petit = plus stochastique, converge potentiellement plus vite mais généralise moins bien ; grand = meilleure généralisation, plus coûteux par update. En pratique : 16 ou 32 pour des données réelles.
+- **batch_size** : petit = gradient plus bruité, généralise souvent mieux ; grand = meilleur débit sur GPU, mais généralise souvent moins bien (compenser par un learning rate plus élevé et un warmup). En pratique : 16 ou 32 pour des données réelles.
 - **epochs** : pas besoin de fixer un nombre à l'avance — en mettre "autant que possible" et laisser l'Early Stopping arrêter au bon moment.
 - **patience (EarlyStopping)** : nombre d'epochs sans amélioration de la loss de validation tolérées avant d'arrêter l'entraînement (la loss étant stochastique, il en faut plusieurs pour ne pas s'arrêter trop tôt).
 :::
