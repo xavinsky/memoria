@@ -10,7 +10,7 @@ Syntaxe:
 from stable_baselines3.common.vec_env import DummyVecEnv
 env = **DummyVecEnv**([lambda: env])
 ```
-Résultat: obligatoire avant de le passer à un modèle SB3 — standardise l'API attendue, même avec un seul environnement (facilite le passage à plusieurs en parallèle plus tard)
+Résultat: facultatif avec un seul environnement : SB3 l'enveloppe lui-même. À écrire pour en faire tourner plusieurs (un lambda par environnement) ou pour ajouter un wrapper (ex: normalisation)
 
 ## Créer un modèle RL sur un environnement
 Syntaxe:
