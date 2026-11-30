@@ -21,7 +21,7 @@ Z_1 = a_{11}X_1 + a_{12}X_2 + a_{13}X_3
 - **Coût** : perte d'interprétabilité — chaque PC est un mélange de features d'origine, plus de sens métier direct ; perte d'information si k < nombre de features initial
 :::
 
-**Choisir k (nombre de PCs gardés)** — méthode du coude sur la variance expliquée cumulée : `pca.explained_variance_ratio_` puis chercher le point d'inflexion (au-delà, chaque PC supplémentaire apporte peu).
+**Choisir k (nombre de PCs gardés)** — méthode du coude sur la variance expliquée cumulée : `pca.explained_variance_ratio_` puis chercher le point d'inflexion (au-delà, chaque PC supplémentaire apporte peu). Plus direct : fixer la part de variance à conserver, `PCA(n_components=0.95)`.
 
 > [!TIP]
-> 👉 **Limite** : la PCA capture uniquement des structures LINÉAIRES — sur des données en "manifold" (courbées), elle peut mal fonctionner ; alternatives non-linéaires : t-SNE (visualisation), Kernel PCA (même principe que le [kernel trick des SVM](#ml-svm-kernels)).
+> 👉 **Limite** : la PCA capture uniquement des structures LINÉAIRES — sur des données en "manifold" (courbées), elle peut mal fonctionner ; alternatives non-linéaires : t-SNE et UMAP (visualisation), Kernel PCA (même principe que le [kernel trick des SVM](#ml-svm-kernels)).
