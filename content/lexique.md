@@ -42,6 +42,10 @@ règlement européen (2024/1689) qui encadre les systèmes d'IA selon leur nivea
 
 outil open-source de suivi d'expériences d'entraînement. [Industrialisation ▸ Schéma d'infrastructure — Entraînement de modèle](#infra-arch-training)
 
+## ANOVA
+
+analyse de la variance : teste si plusieurs groupes ont la même moyenne, en comparant la dispersion entre les groupes à la dispersion à l'intérieur. [Maths ▸ χ², ANOVA & bootstrap](#inference-chi2-anova-bootstrap)
+
 ## Apprentissage non supervisé (Unsupervised Learning)
 
 aucun label fourni — le modèle trouve des structures/patterns dans les données seules (ex: clustering, réduction de dimension). [Modélisation ▸ Qu'est-ce que la Modélisation](#intro-overview)
@@ -137,6 +141,10 @@ mesure la proportion de n-grammes du texte généré présents dans la référen
 ## Boosting
 
 entraîne les weak learners EN SÉQUENCE, chacun corrigeant les erreurs du précédent — réduit le biais. [Modélisation ▸ Ensemble Methods](#ml-ensemble-methods)
+
+## Bootstrap
+
+rééchantillonnage avec remise des données pour estimer l'incertitude d'une statistique sans formule. [Maths ▸ χ², ANOVA & bootstrap](#inference-chi2-anova-bootstrap)
 
 ## Box-Jenkins Method
 
