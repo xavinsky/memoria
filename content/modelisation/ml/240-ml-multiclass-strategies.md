@@ -11,4 +11,4 @@ Certains classifieurs sont nativement BINAIRES (2 classes seulement). Pour les �
 :::
 
 > [!TIP]
-> 👉 Beaucoup de modèles Sklearn (LogisticRegression, SVC...) gèrent déjà nativement le multiclasse en interne (souvent OvR par défaut) — `OneVsRestClassifier`/`OneVsOneClassifier` ne sont utiles que pour FORCER une stratégie précise, ou l'appliquer à un modèle purement binaire.
+> 👉 Beaucoup de modèles Sklearn gèrent le multiclasse sans rien ajouter, chacun à sa façon : `LogisticRegression` est **multinomiale** (softmax, un seul modèle) avec le solveur par défaut `lbfgs` ; `SVC` entraîne en interne en **OvO** (`decision_function_shape='ovr'` ne change que la forme des scores renvoyés). `OneVsRestClassifier`/`OneVsOneClassifier` servent à FORCER une stratégie, ou à l'appliquer à un modèle purement binaire.
