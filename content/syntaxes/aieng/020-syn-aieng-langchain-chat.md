@@ -8,7 +8,7 @@ type: syntax
 Syntaxe:
 ```
 from langchain.chat_models import init_chat_model
-model = **init_chat_model**("gemini-2.5-flash-lite", model_provider="google_genai")
+model = **init_chat_model**("gemini-3.5-flash-lite", model_provider="google_genai")
 ```
 Résultat: au lieu d'une classe spécifique (ex: ChatGoogleGenerativeAI) — changer de fournisseur (OpenAI, Anthropic...) ne demande alors que de changer ces deux arguments, pas de réécrire le code
 
@@ -20,13 +20,15 @@ response.text
 ```
 Résultat: interface commune quel que soit le fournisseur choisi à l'instanciation
 
-## Ajuster les hyperparamètres après coup
+## Régler les hyperparamètres
 Syntaxe:
 ```
-model.temperature = 1.0
-model.max_output_tokens = 200
+model = init_chat_model(
+    "gemini-3.5-flash-lite", model_provider="google_genai",
+    **temperature**=0.2, **max_tokens**=200,
+)
 ```
-Résultat: exposés comme de simples attributs de l'objet modèle — alternative à les passer à la création
+Résultat: paramètres passés à la création, sous des noms communs aux fournisseurs ; modifier les attributs d'un objet partagé changerait tous les appels suivants
 
 ## Conversation à plusieurs messages (système + utilisateur)
 Syntaxe:
