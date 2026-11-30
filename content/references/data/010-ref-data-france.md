@@ -16,6 +16,6 @@ type: refs
 
 :::cards
 - [CNC — Études et statistiques](https://www.cnc.fr/professionnels/etudes-et-rapports) : fréquentation & statistiques du cinéma en France
-- [Gallica (BnF)](https://gallica.bnf.fr/services-api) : bibliothèque numérique française, API & données ouvertes
+- [Gallica (BnF)](https://api.bnf.fr/fr/api-document-de-gallica) : bibliothèque numérique française, API & données ouvertes
 - [data.bnf.fr](https://data.bnf.fr/) : données ouvertes de la Bibliothèque nationale de France
 :::
