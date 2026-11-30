@@ -179,9 +179,9 @@ def model_tag(state, silent):
         cls = "model-tag model-tag-" + kind.lower()
         tooltip = f' data-tooltip="{esc(friendly)}"' if friendly else ""
         inner = f'{esc(name)}<span class="tag-suffix"> &#91;{kind}&#93;</span>'
-        tok = state.push("html_inline", "", 0)
+        tok = state.push("model_tag", "", 0)
+        tok.meta = {"target": target}
         if target:
-            state.env.setdefault("links", []).append(target)
             tok.content = f'<a href="#{esc(target)}" class="{cls} model-tag-link"{tooltip}>{inner}</a>'
         else:
             tok.content = f'<span class="{cls}"{tooltip}>{inner}</span>'
@@ -190,6 +190,13 @@ def model_tag(state, silent):
 
 
 # Règles de rendu inline : signature imposée par markdown-it (renderer, tokens, idx, options, env)
+
+def render_model_tag(_self, tokens, idx, _options, env):
+    """Badge de modèle ; sa cible est relevée au rendu pour le contrôle des liens."""
+    if target := tokens[idx].meta["target"]:
+        env.setdefault("links", []).append(target)
+    return tokens[idx].content
+
 
 def render_math(_self, tokens, idx, _options, _env):
     """Formule en ligne : texte source échappé, rendu ensuite par KaTeX."""
@@ -234,6 +241,7 @@ def make_parser():
     md.add_render_rule("math_inline", render_math)
     md.add_render_rule("code_inline", render_code_inline)
     md.add_render_rule("text", render_text)
+    md.add_render_rule("model_tag", render_model_tag)
     md.add_render_rule("link_open", render_link_open)
     md.add_render_rule("link_close", render_link_close)
     return md
@@ -488,6 +496,7 @@ class Renderer:
             raise BuildError(f"{path}: schéma introuvable {img.attrGet('src')}")
         content = target.read_text(encoding="utf-8").strip()
         self.links += [(path, h) for h in re.findall(r'href="#([^"]+)"', content)]
+        self.links += [(path, h) for h in re.findall(r"showSection\('([^']+)'\)", content)]
         return content
 
     # ----- Syntaxes -----
