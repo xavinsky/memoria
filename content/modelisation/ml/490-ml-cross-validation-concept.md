@@ -17,5 +17,8 @@ Répète le split train/test K fois sur des sous-échantillons différents, puis
 > [!WARNING]
 > ⚠️ **Ce que la cross-validation ne fait PAS** : elle n'entraîne pas un modèle utilisable, elle ne fait qu'ESTIMER la performance attendue. Une fois validé, il faut réentraîner sur l'ensemble des données (cf. [Workflow ML](#ml-lifecycle)).
 
+> [!WARNING]
+> ⚠️ **Score optimiste après réglage** : le meilleur score de CV obtenu en choisissant les hyperparamètres ne mesure plus la performance sur des données neuves. L'annoncer sur un test set resté à l'écart, ou par **validation croisée imbriquée** (la recherche d'hyperparamètres est refaite à l'intérieur de chaque fold externe : `cross_validate(GridSearchCV(...), X, y)`).
+
 > [!TIP]
 > 👉 **Choisir K** : compromis fiabilité / temps de calcul — règle empirique K=5 ou K=10.
