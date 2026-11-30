@@ -812,7 +812,7 @@ régularisation L2 — rétrécit les coefficients vers 0 sans jamais les annule
 
 ## RLHF (Reinforcement Learning from Human Feedback)
 
-fine-tuning dont le signal de récompense vient d'évaluations humaines — à la base des modèles "chat" grand public. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
+apprentissage par préférences humaines en trois temps : fine-tuning supervisé, modèle de récompense appris sur des préférences, puis RL (souvent PPO) contre ce modèle. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
 
 ## RMSE (Root Mean Squared Error)
 
