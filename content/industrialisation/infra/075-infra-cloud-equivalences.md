@@ -1,0 +1,32 @@
+---
+title: Équivalences multi-cloud
+subgroup: Cloud
+---
+
+Une ligne par besoin, une colonne par fournisseur. Détail de chacun : [GCP](#infra-cloud-gcp), [AWS](#infra-cloud-aws), [Azure](#infra-cloud-azure), [OVHcloud](#infra-cloud-ovh) ; [Scaleway](https://www.scaleway.com/en/docs/) est, comme OVHcloud, un fournisseur européen (français). « — » : pas d'équivalent managé trouvé (au 1er décembre 2026).
+
+| Besoin | GCP | AWS | Azure | OVHcloud | Scaleway |
+|---|---|---|---|---|---|
+| Stockage objet | [Cloud Storage](https://tekio.org/memoria-gcp/cloud-storage.html) | S3 | Blob Storage | Object Storage | Object Storage |
+| Entrepôt, analytique SQL | [BigQuery](https://tekio.org/memoria-gcp/bigquery.html) | Redshift, Athena | Fabric | Data Platform | Data Warehouse for ClickHouse |
+| Spark managé | [Managed Service for Apache Spark](https://tekio.org/memoria-gcp/managed-service-for-apache-spark.html) | EMR | Databricks | Data Processing | Clusters for Apache Spark |
+| Orchestration de pipelines | [Managed Service for Apache Airflow](https://tekio.org/memoria-gcp/managed-service-for-apache-airflow.html) | MWAA | Data Factory | — | Data Orchestrator (bêta) |
+| ML en SQL | [BigQuery ML](https://tekio.org/memoria-gcp/bigquery-ml.html) | Redshift ML | — | — | — |
+| Plateforme MLOps | [Gemini Enterprise Agent Platform](https://tekio.org/memoria-gcp/gemini-enterprise-agent-platform.html) | SageMaker AI | Azure Machine Learning | AI Training, AI Deploy | — |
+| Notebooks managés | [Workbench, Colab Enterprise](https://tekio.org/memoria-gcp/gemini-enterprise-agent-platform.html) | SageMaker | Azure Machine Learning | AI Notebooks | — |
+| Instances GPU | [Compute Engine](https://tekio.org/memoria-gcp/compute-engine.html) | EC2 (P, G) | VM NC, ND | Instances GPU | GPU Instances |
+| Accélérateur propre | [Cloud TPU](https://tekio.org/memoria-gcp/cloud-tpu.html) | Trainium, Inferentia | — | — | — |
+| Kubernetes managé | [GKE](https://tekio.org/memoria-gcp/gke.html) | EKS | AKS | Managed Kubernetes | Kubernetes Kapsule |
+| Modèles prêts à appeler | [Model Garden](https://tekio.org/memoria-gcp/model-garden.html) | Bedrock | Microsoft Foundry | AI Endpoints | Generative APIs |
+| Construire des agents | [ADK, Agent Studio](https://tekio.org/memoria-gcp/construire-un-agent.html) | Bedrock AgentCore | Foundry Agent Service | — | — |
+| Base vectorielle | [Vector Search](https://tekio.org/memoria-gcp/rag.html) | OpenSearch Service | AI Search | Managed OpenSearch | OpenSearch |
+| Feature store | [Agent Platform Feature Store](https://tekio.org/memoria-gcp/mlops.html) | SageMaker Feature Store | Azure ML feature store | — | — |
+| Documents (OCR) | [Document AI](https://tekio.org/memoria-gcp/document-ai.html) | Textract | Document Intelligence | modèle vision (AI Endpoints) | modèle OCR (Generative APIs) |
+| Audio → texte | [Speech-to-Text](https://tekio.org/memoria-gcp/speech-to-text.html) | Transcribe | AI Speech | Whisper (AI Endpoints) | Whisper (Generative APIs) |
+| Texte → audio | [Text-to-Speech](https://tekio.org/memoria-gcp/text-to-speech.html) | Polly | AI Speech | voix NVIDIA Riva, sans le français (AI Endpoints) | — |
+
+> [!WARNING]
+> ⚠️ Deux produits sur une même ligne couvrent le même besoin, pas les mêmes fonctions : comparer les limites, les régions et les garanties avant de transposer une architecture.
+
+> [!TIP]
+> 👉 Critère propre aux fournisseurs européens : l'hébergement en Europe par une entreprise de droit européen (**souveraineté**), à mettre en regard d'un catalogue plus resserré.
