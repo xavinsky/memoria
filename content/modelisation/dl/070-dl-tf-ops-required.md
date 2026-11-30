@@ -19,6 +19,6 @@ model.compile(loss=custom_mse)
 > [!TIP]
 > 👉 Cette règle ne s'applique QU'À L'INTÉRIEUR du graphe Keras (loss/metric/layer custom appelés pendant `.fit()`/`.evaluate()`/`.predict()`). En dehors — préparer X/y AVANT `.fit()`, analyser des résultats APRÈS `.predict()` — Numpy, Pandas et Sklearn restent parfaitement utilisables (cf. `StandardScaler`, page Syntaxes ▸ Preprocessing intégré au modèle).
 
-Équivalents Numpy → TensorFlow les plus courants : cf. page Syntaxes ▸ TensorFlow — manipuler des tensors.
+Équivalents Numpy → TensorFlow les plus courants : cf. page Syntaxes ▸ [TensorFlow](#syn-dl-tensorflow-tensors) — manipuler des tensors.
 
 **`tf.data.Dataset`** répond à un problème DIFFÉRENT (rien à voir avec le graphe de calcul ci-dessus) : charger un gros dataset (ex: des milliers d'images) qui ne tient pas entièrement en RAM. Au lieu de tout charger d'un coup dans un array Numpy, il streame les données batch par batch depuis le disque, directement compatible avec `model.fit(ds, ...)`.

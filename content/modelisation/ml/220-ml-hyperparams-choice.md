@@ -76,13 +76,13 @@ Tous les hyperparamètres des modèles vus jusqu'ici, regroupés au même endroi
 **PCA** (cf. [PCA](#ml-pca) pour le mécanisme complet)
 
 :::compare
-- **n_components** : nombre de composantes principales gardées (k) — choisi via la méthode du coude sur `explained_variance_ratio_` (cf. Syntaxes ▸ PCA).
+- **n_components** : nombre de composantes principales gardées (k) — choisi via la méthode du coude sur `explained_variance_ratio_` (cf. Syntaxes ▸ [PCA](#syn-ml-pca)).
 :::
 
 **K-Means** (cf. [K-Means](#ml-kmeans) pour le mécanisme complet)
 
 :::compare
-- **n_clusters (K)** : nombre de clusters — choisi via la méthode du coude sur `inertia_` (cf. Syntaxes ▸ K-Means).
+- **n_clusters (K)** : nombre de clusters — choisi via la méthode du coude sur `inertia_` (cf. Syntaxes ▸ [K-Means](#syn-ml-kmeans)).
 - **n_init** : nombre d'initialisations essayées, la meilleure étant gardée — K-Means peut converger vers un optimum local selon le départ. Par défaut `"auto"` : un seul essai avec l'initialisation **k-means++**, 10 avec `init="random"`.
 :::
 

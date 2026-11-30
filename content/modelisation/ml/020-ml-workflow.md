@@ -38,7 +38,7 @@ X_train = scaler.**fit_transform**(X_train)
 X_test = scaler.**transform**(X_test)
 ```
 
-**Classes/méthodes utilisables à cette étape** : `pd.to_datetime`, `pd.to_numeric` (conversion de types), `SimpleImputer`, `KNNImputer`, `StandardScaler`, `MinMaxScaler`, `RobustScaler`, `OneHotEncoder`, `OrdinalEncoder`, `pd.cut` (discretizing), `SMOTE` (balancing) (cf. [Dates et temps](#syn-pandas-dates), Nettoyage des données, Valeurs manquantes, Feature Scaling, Encoding, Discretizing, Balancing, page Syntaxes).
+**Classes/méthodes utilisables à cette étape** : `pd.to_datetime`, `pd.to_numeric` (conversion de types), `SimpleImputer`, `KNNImputer`, `StandardScaler`, `MinMaxScaler`, `RobustScaler`, `OneHotEncoder`, `OrdinalEncoder`, `pd.cut` (discretizing), `SMOTE` (balancing) (cf. [Dates et temps](#syn-pandas-dates), Nettoyage des données, [Valeurs manquantes](#syn-ml-missing-data), [Feature Scaling](#syn-ml-scaling), [Encoding](#syn-ml-encoding), [Discretizing](#syn-ml-discretizing), [Balancing](#syn-ml-balancing), page Syntaxes).
 
 **Feature engineering & feature selection** — après l'imputation, encoder/discrétiser/créer les nouvelles features **avant** le scaling (sinon elles ne sont pas mises à l'échelle), puis réduire aux plus pertinentes (corrélation, VIF) AVANT le premier modèle. Cf. [Feature Selection](#ml-feature-selection-concept) — cette étape revient une seconde fois après le premier modèle entraîné (cf. Diagnostiquer l'écart, ci-dessous).
 
@@ -53,7 +53,7 @@ from sklearn.linear_model import LinearRegression
 model = **LinearRegression**()
 ```
 
-**Classes/méthodes utilisables à cette étape** : `LinearRegression`, `LogisticRegression`, `KNeighborsRegressor`/`KNeighborsClassifier`, `Ridge`, `Lasso`, `ElasticNet`, `SVC`, `SVR`, `SGDRegressor`/`SGDClassifier` (cf. Choix du modèle, page Syntaxes).
+**Classes/méthodes utilisables à cette étape** : `LinearRegression`, `LogisticRegression`, `KNeighborsRegressor`/`KNeighborsClassifier`, `Ridge`, `Lasso`, `ElasticNet`, `SVC`, `SVR`, `SGDRegressor`/`SGDClassifier` (cf. [Choix du modèle](#syn-ml-models-overview), page Syntaxes).
 
 :::
 
@@ -72,7 +72,7 @@ cv_results = **cross_validate**(model, X_train, y_train, cv=5)
 cv_results['test_score'].mean()
 ```
 
-**Classes/méthodes utilisables à cette étape** : `cross_validate`, `cross_val_score`, `KFold` (cf. K-Fold Cross Validation, page Syntaxes).
+**Classes/méthodes utilisables à cette étape** : `cross_validate`, `cross_val_score`, `KFold` (cf. [K-Fold Cross Validation](#syn-ml-cross-validation), page Syntaxes).
 
 :::
 
@@ -105,7 +105,7 @@ abs(cv_score - test_score)
 **Classes/méthodes utilisables à cette étape** : `learning_curve` pour diagnostiquer plus finement (cf. [Bias/Variance tradeoff](#ml-bias-variance)).
 
 > [!TIP]
-> 👉 **Feature Selection, 2ᵉ passage** : une fois un premier modèle entraîné, `permutation_importance` révèle les features réellement utiles POUR CE modèle (contrairement à la corrélation, faite avant tout modèle) — retirer les features faibles puis reboucler sur l'étape Entraîner ("remodel") si ça améliore le score (cf. Feature Selection, page Syntaxes).
+> 👉 **Feature Selection, 2ᵉ passage** : une fois un premier modèle entraîné, `permutation_importance` révèle les features réellement utiles POUR CE modèle (contrairement à la corrélation, faite avant tout modèle) — retirer les features faibles puis reboucler sur l'étape Entraîner ("remodel") si ça améliore le score (cf. [Feature Selection](#syn-ml-feature-selection), page Syntaxes).
 
 :::
 

@@ -32,7 +32,7 @@ Trouver les meilleurs **hyperparamètres** (ex: alpha) — à ne pas confondre a
 > 👉 Démarrer par une recherche large (coarse grain, ex: `scipy.stats.loguniform` pour balayer plusieurs ordres de grandeur), puis affiner autour de la meilleure zone trouvée.
 
 > [!TIP]
-> 💡 `GridSearchCV` / `RandomizedSearchCV` combinent recherche d'hyperparamètres ET cross-validation en une seule syntaxe (cf. Model Tuning, page Syntaxes).
+> 💡 `GridSearchCV` / `RandomizedSearchCV` combinent recherche d'hyperparamètres ET cross-validation en une seule syntaxe (cf. [Model Tuning](#syn-ml-grid-search), page Syntaxes).
 
 > [!WARNING]
 > ⚠️ **Ne pas se fier qu'au meilleur score de validation** : une combinaison d'hyperparamètres peut avoir le meilleur score tout en ayant un gros écart train/validation (overfitting, cf. [Bias/Variance tradeoff](#ml-bias-variance)) — comparer aussi cet écart entre TOUTES les combinaisons testées, pas juste retenir `best_params_` les yeux fermés.
@@ -49,4 +49,4 @@ results['gap'] = results['mean_train_score'] - results['mean_test_score']
 results[['params', 'mean_test_score', 'gap']].sort_values('mean_test_score', ascending=False)
 ```
 
-**Classes/méthodes utilisables à cette étape** : `return_train_score` (paramètre de `GridSearchCV`/`RandomizedSearchCV`, `False` par défaut), `search.cv_results_`, `pd.DataFrame` (cf. Model Tuning, page Syntaxes).
+**Classes/méthodes utilisables à cette étape** : `return_train_score` (paramètre de `GridSearchCV`/`RandomizedSearchCV`, `False` par défaut), `search.cv_results_`, `pd.DataFrame` (cf. [Model Tuning](#syn-ml-grid-search), page Syntaxes).

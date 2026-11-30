@@ -46,7 +46,7 @@ preproc_full = **make_union**(preproc, ratio)
 > [!TIP]
 > 👉 `FunctionTransformer` ne marche que pour une transformation **stateless** (qui n'apprend rien pendant `.fit()`, comme ce ratio). Si la feature a besoin de calculer ET stocker une information pendant le fit (ex: une moyenne apprise sur le train), il faut écrire sa propre classe (`MyCustomTransformer`, héritant de `TransformerMixin`/`BaseEstimator`) — cf. [Transformers personnalisés](#syn-ml-pipelines-custom), page Syntaxes.
 
-**Classes/méthodes utilisables à cette étape** : `pd.to_datetime`, `pd.to_numeric` (conversion de types), `ColumnTransformer`, `make_column_transformer`, `make_column_selector`, `SimpleImputer`, `StandardScaler`, `OneHotEncoder`, `FeatureUnion`, `make_union`, `FunctionTransformer` (cf. [Dates et temps](#syn-pandas-dates), Nettoyage des données, Pipelines, page Syntaxes).
+**Classes/méthodes utilisables à cette étape** : `pd.to_datetime`, `pd.to_numeric` (conversion de types), `ColumnTransformer`, `make_column_transformer`, `make_column_selector`, `SimpleImputer`, `StandardScaler`, `OneHotEncoder`, `FeatureUnion`, `make_union`, `FunctionTransformer` (cf. [Dates et temps](#syn-pandas-dates), Nettoyage des données, [Pipelines](#syn-ml-pipelines-preproc), page Syntaxes).
 
 :::
 
@@ -60,7 +60,7 @@ model = **LinearRegression**()
 pipeline = **make_pipeline**(preproc, model)
 ```
 
-**Classes/méthodes utilisables à cette étape** : `LinearRegression`, `LogisticRegression`, `KNeighborsRegressor`/`KNeighborsClassifier`, `Ridge`, `Lasso`, `ElasticNet`, `SVC`, `SVR`, `SGDRegressor`/`SGDClassifier` (cf. Choix du modèle, page Syntaxes), `Pipeline`, `make_pipeline` (cf. Pipelines, page Syntaxes).
+**Classes/méthodes utilisables à cette étape** : `LinearRegression`, `LogisticRegression`, `KNeighborsRegressor`/`KNeighborsClassifier`, `Ridge`, `Lasso`, `ElasticNet`, `SVC`, `SVR`, `SGDRegressor`/`SGDClassifier` (cf. [Choix du modèle](#syn-ml-models-overview), page Syntaxes), `Pipeline`, `make_pipeline` (cf. [Pipelines](#syn-ml-pipelines-preproc), page Syntaxes).
 
 :::
 
@@ -79,7 +79,7 @@ cv_results = **cross_validate**(pipeline, X_train, y_train, cv=5)
 cv_results['test_score'].mean()
 ```
 
-**Classes/méthodes utilisables à cette étape** : `cross_validate`, `cross_val_score`, `KFold` (cf. K-Fold Cross Validation, page Syntaxes).
+**Classes/méthodes utilisables à cette étape** : `cross_validate`, `cross_val_score`, `KFold` (cf. [K-Fold Cross Validation](#syn-ml-cross-validation), page Syntaxes).
 
 :::
 
@@ -92,7 +92,7 @@ search = **GridSearchCV**(pipeline, param_grid={'linearregression__fit_intercept
 search.fit(X_train, y_train)
 ```
 
-**Classes/méthodes utilisables à cette étape** : `GridSearchCV`, `RandomizedSearchCV` (cf. Model Tuning, page Syntaxes).
+**Classes/méthodes utilisables à cette étape** : `GridSearchCV`, `RandomizedSearchCV` (cf. [Model Tuning](#syn-ml-grid-search), page Syntaxes).
 
 :::
 
@@ -125,7 +125,7 @@ abs(cv_score - test_score)
 **Classes/méthodes utilisables à cette étape** : `learning_curve` pour diagnostiquer plus finement (cf. [Bias/Variance tradeoff](#ml-bias-variance)).
 
 > [!TIP]
-> 👉 **Feature Selection, 2ᵉ passage** : une fois un premier modèle entraîné, `permutation_importance` révèle les features réellement utiles POUR CE modèle (contrairement à la corrélation, faite avant tout modèle) — retirer les features faibles puis reboucler sur l'étape Entraîner ("remodel") si ça améliore le score (cf. Feature Selection, page Syntaxes).
+> 👉 **Feature Selection, 2ᵉ passage** : une fois un premier modèle entraîné, `permutation_importance` révèle les features réellement utiles POUR CE modèle (contrairement à la corrélation, faite avant tout modèle) — retirer les features faibles puis reboucler sur l'étape Entraîner ("remodel") si ça améliore le score (cf. [Feature Selection](#syn-ml-feature-selection), page Syntaxes).
 
 :::
 

@@ -12,4 +12,4 @@ Les modèles Sklearn ne travaillent qu'avec des nombres — toute variable caté
 :::
 
 > [!TIP]
-> 👉 **Repère rapide** : y a-t-il un ordre naturel entre les catégories ? Oui → OrdinalEncoder. Non → OneHotEncoder (cf. Encoding, page Syntaxes, pour la syntaxe).
+> 👉 **Repère rapide** : y a-t-il un ordre naturel entre les catégories ? Oui → OrdinalEncoder. Non → OneHotEncoder (cf. [Encoding](#syn-ml-encoding), page Syntaxes, pour la syntaxe).

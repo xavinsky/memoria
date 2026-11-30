@@ -22,4 +22,4 @@ $\alpha$ (learning rate) contrôle l'ampleur de la mise à jour (haut = rapide m
 > ⚠️ La Q-table grandit avec le nombre d'états × d'actions — impraticable pour des environnements grands ou continus (ex: des pixels d'image). Adapté seulement aux petits environnements discrets.
 
 > [!TIP]
-> 👉 Implémentation "à la main" (sans bibliothèque RL) — cf. page Syntaxes ▸ Q-Learning manuel.
+> 👉 Implémentation "à la main" (sans bibliothèque RL) — cf. page Syntaxes ▸ [Q-Learning manuel](#syn-rl-qlearning).

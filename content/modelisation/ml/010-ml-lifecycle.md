@@ -36,7 +36,7 @@ df['target'].**value_counts**()
 Uniquement ce qui ne nécessite PAS de `.fit()` — donc safe à faire avant le split (contrairement à l'imputation, cf. Preprocessing dans chaque workflow).
 
 > [!WARNING]
-> ⚠️ Un outlier n'est pas toujours une erreur — peut être une observation rare (novelty) ou une feature en soi ; à traiter au cas par cas (cf. Outliers, page Syntaxes).
+> ⚠️ Un outlier n'est pas toujours une erreur — peut être une observation rare (novelty) ou une feature en soi ; à traiter au cas par cas (cf. [Outliers](#syn-ml-outliers), page Syntaxes).
 
 ```
 df = df.**drop_duplicates**()
@@ -44,7 +44,7 @@ mask = (df['col'] > 0) & (df['col'] < 5000)
 df = df[mask].**reset_index**(drop=True)
 ```
 
-**Classes/méthodes utilisables à cette étape** : `.drop_duplicates()`, `.boxplot()` (cf. Doublons, Outliers, page Syntaxes).
+**Classes/méthodes utilisables à cette étape** : `.drop_duplicates()`, `.boxplot()` (cf. [Doublons](#syn-ml-duplicates), [Outliers](#syn-ml-outliers), page Syntaxes).
 
 :::
 
@@ -62,7 +62,7 @@ AVANT de fitter quoi que ce soit — le split doit précéder le fit du scaler/e
 X_train, X_test, y_train, y_test = **train_test_split**(X, y, test_size=0.2, random_state=42)
 ```
 
-**Classes/méthodes utilisables à cette étape** : `train_test_split` (cf. Train/test split, page Syntaxes).
+**Classes/méthodes utilisables à cette étape** : `train_test_split` (cf. [Train/test split](#syn-ml-holdout), page Syntaxes).
 
 :::
 

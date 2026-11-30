@@ -23,7 +23,7 @@ ElasticNet: L = \|y-\hat y\|^2 + \alpha\big(\lambda|\beta| + (1-\lambda)\|\beta\
 **ElasticNet** : moyenne pondérée Ridge/Lasso — 2 hyperparamètres à tuner (α, λ = l1_ratio).
 
 > [!WARNING]
-> ⚠️ L'intercept β₀ n'est **jamais** régularisé — seuls β₁...βₚ (les coefficients associés à une feature) le sont. Toujours scaler les features avant de régulariser, pour pénaliser chaque βᵢ équitablement (cf. Feature Scaling, page Syntaxes).
+> ⚠️ L'intercept β₀ n'est **jamais** régularisé — seuls β₁...βₚ (les coefficients associés à une feature) le sont. Toujours scaler les features avant de régulariser, pour pénaliser chaque βᵢ équitablement (cf. [Feature Scaling](#syn-ml-scaling), page Syntaxes).
 
 > [!TIP]
 > 👉 **α (alpha)** contrôle la force de la régularisation — α grand : modèle plus simple, ⤵ variance, ⤴ bias ; α → 0 : revient à une régression non régularisée.

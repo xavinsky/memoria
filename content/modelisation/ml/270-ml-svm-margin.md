@@ -22,4 +22,4 @@ Les points sur la frontière de la marge sont les **support vectors** — ce son
 :::
 
 > [!TIP]
-> 👉 Tous les modèles à vecteurs de support nécessitent un scaling des features au préalable (cf. Feature Scaling, page Syntaxes).
+> 👉 Tous les modèles à vecteurs de support nécessitent un scaling des features au préalable (cf. [Feature Scaling](#syn-ml-scaling), page Syntaxes).
