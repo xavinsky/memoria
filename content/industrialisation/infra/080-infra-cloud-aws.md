@@ -69,8 +69,8 @@ appeler un modèle DÉJÀ entraîné par AWS pour une tâche standard (perceptio
 - **Amazon Textract** : OCR + extraction structurée de documents — équivalent AWS de Document AI — [doc officielle](https://docs.aws.amazon.com/textract/)
 - **Amazon Transcribe** : reconnaissance vocale managée (audio → texte) — équivalent AWS de Speech-to-Text — [doc officielle](https://docs.aws.amazon.com/transcribe/)
 - **Amazon Rekognition** : vision par ordinateur managée — équivalent AWS de Vision AI — [doc officielle](https://docs.aws.amazon.com/rekognition/)
-- **Amazon Comprehend** : analyse de texte managée (sentiment, entités, classification) — pas d'équivalent listé côté GCP dans ce mémo — [doc officielle](https://docs.aws.amazon.com/comprehend/)
-- **Amazon Polly** : synthèse vocale managée (texte → audio) — complément de Transcribe, pas d'équivalent listé côté GCP dans ce mémo — [doc officielle](https://docs.aws.amazon.com/polly/)
+- **Amazon Comprehend** : analyse de texte managée (sentiment, entités, classification) — équivalent AWS de Natural Language AI — [doc officielle](https://docs.aws.amazon.com/comprehend/)
+- **Amazon Polly** : synthèse vocale managée (texte → audio) — équivalent AWS de Text-to-Speech — [doc officielle](https://docs.aws.amazon.com/polly/)
 :::
 
 > [!TIP]
