@@ -8,8 +8,8 @@ type: syntax
 ## Uniformiser la longueur des séquences
 Syntaxe:
 ```
-from tensorflow.keras.preprocessing.sequence import pad_sequences
-X_pad = **pad_sequences**(X, dtype='float32', padding='post', value=-1000)
+import keras
+X_pad = keras.utils.**pad_sequences**(X, dtype='float32', padding='post', value=-1000)
 ```
 Résultat: padding='post' = ajoute le padding à LA FIN (recommandé) ; value = valeur absente des vraies données
 
