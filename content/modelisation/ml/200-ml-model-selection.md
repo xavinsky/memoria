@@ -62,6 +62,3 @@ compresser le nombre de features (visualiser en 2D/3D, accélérer un modèle en
 - {p} **Modèles paramétriques [P]** : nombre fixe de paramètres β à apprendre, indépendant de n (ex: LinearRegression, LogisticRegression, réseaux de neurones) — rapides à entraîner même sur de gros datasets (Stochastic Gradient Descent), mais nécessitent une hypothèse h a priori sur la structure des données
 - {np} **Modèles non-paramétriques [NP]** : aucune hypothèse a priori — le nombre de paramètres appris dépend des données elles-mêmes (ex: KNN stocke tout le dataset, kernel-SVM calcule un noyau entre chaque paire de points) — capturent des patterns complexes automatiquement, mais plus lents et plus sujets à l'overfitting sur de gros datasets
 :::
-
-> [!WARNING]
-> ⚠️ **Modèles à investiguer** : [[P:LinearSVC]] (SVM optimisée grande dimension), [[P:Nystroem]] (approximation de kernel), [[NP:SpectralClustering]], [[P:GaussianMixture]], [[P:BayesianGaussianMixture]], [[P:MiniBatchKMeans]] (variante KMeans grands datasets), [[NP:MeanShift]], [[NP:Isomap]], [[NP:SpectralEmbedding]], [[NP:LocallyLinearEmbedding]]
