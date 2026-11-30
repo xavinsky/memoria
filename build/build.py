@@ -697,6 +697,22 @@ def load_accueil(renderer):
     return {"title": meta["title"], "html": render_section(meta, body, rel, renderer)}
 
 
+# Renvois qui supposent un ordre de lecture entre cartes, alors qu'on arrive sur chacune par la
+# recherche ou un lien. « ci-dessus » reste permis à l'intérieur d'une carte.
+RENVOI_POSITIONNEL = re.compile(
+    r"\b(?:page|carte) (?:suivante|précédente)\b"
+    r"|\]\(#[a-z0-9-]+\)\)?,? (?:ci-dessus|ci-dessous|plus haut|plus bas)"
+    r"|\bgroupe [\w ]{1,30}?,? ci-(?:dessus|dessous)", re.I)
+
+
+def positional_references(sources):
+    """« fichier:ligne : texte » pour chaque renvoi positionnel à remplacer par un lien."""
+    return [f"{src}:{n} : renvoi positionnel « {m[0]} », mettre un lien"
+            for src in sources
+            for n, line in enumerate((ROOT / src).read_text(encoding="utf-8").splitlines(), 1)
+            for m in RENVOI_POSITIONNEL.finditer(line)]
+
+
 def check(site, sections, lexique, renderer):
     """Ids en double et liens internes vers une cible inexistante."""
     known = {p["key"]: "page" for p in site["pages"]}
@@ -713,6 +729,7 @@ def check(site, sections, lexique, renderer):
         known["lex-" + entry["t"][:1].lower()] = "lexique"
     broken = sorted({f"{src}: lien vers #{target} introuvable"
                      for src, target in renderer.links if target not in known})
+    broken += positional_references(sorted({str(sec["source"]) for sec in sections}))
     if broken:
         raise BuildError("\n".join(broken))
 
