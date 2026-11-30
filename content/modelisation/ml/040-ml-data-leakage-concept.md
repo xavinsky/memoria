@@ -10,6 +10,8 @@ subgroup: Data Preparation
 - **Scaler / encoder** : fit sur tout le dataset avant le split
 - **Oversampling** : appliqué avant le split
 - **Feature dérivée de la target** : ex: une colonne prix_euros ≈ target convertie dans une autre unité
+- **Information du futur** : agrégat calculé sur toute la période, valeur connue seulement après l'instant de prédiction (cf. [Cross-Validation](#ml-cross-validation-concept), `TimeSeriesSplit`)
+- **Fuite de groupe** : un même client ou patient présent dans train et test (cf. [Cross-Validation](#ml-cross-validation-concept), `GroupKFold`)
 :::
 
 > [!TIP]
