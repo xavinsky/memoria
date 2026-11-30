@@ -17,4 +17,4 @@ Ré-entraîner depuis zéro un réseau au niveau des architectures SOTA (AlexNet
 4. N'entraîner (forward/backward propagation) QUE ces nouvelles couches Dense
 
 > [!TIP]
-> 👉 Plusieurs modèles pré-entraînés sont disponibles directement dans Keras (`tensorflow.keras.applications` — VGG16, VGG19, ResNet50...), avec leurs poids ImageNet.
+> 👉 Plusieurs modèles pré-entraînés sont disponibles directement dans Keras (`keras.applications` — VGG16, VGG19, ResNet50...), avec leurs poids ImageNet.
