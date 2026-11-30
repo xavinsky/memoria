@@ -35,6 +35,6 @@ type: refs
 ### Data-viz & Dashboarding
 
 - [Choisir le type de graphique adapté à vos données (Tableau)](https://help.tableau.com/current/pro/desktop/fr-fr/what_chart_example.htm)
-- [Rendre ses graphiques accessibles (Tamara Sredojevic)](https://www.tamarasredojevic.com/fr/blog/dataviz)
+- [Rendre ses graphiques accessibles (Tamara Sredojevic)](https://www.tamarasredojevic.com/fr/writing/dataviz)
 - [Palettes adaptées aux daltoniens (Venngage)](https://fr.venngage.com/blog/palette-adaptee-aux-daltoniens/)
 - [Choisir des couleurs adaptées (OpenDataFrance)](https://opendatafrance.gitbook.io/editorialisation-des-donnees-publiques/mettre-en-oeuvre-son-projet-dataviz/choisir-des-couleurs-adaptees)

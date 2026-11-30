@@ -10,7 +10,7 @@ stocker, interroger et gouverner la donnée EN AMONT d'un modèle.
 :::
 
 :::compare
-- **Data Platform** : lakehouse construit sur Object Storage + Apache Iceberg + Trino (stack open-source) — équivalent PARTIEL de BigQuery/Lakehouse, sur une base ouverte plutôt qu'un moteur propriétaire — [doc officielle](https://docs.ovhcloud.com/en/guides/public-cloud/data-platform/general-what-is-the-data-platform)
+- **Data Platform** : lakehouse construit sur Object Storage + Apache Iceberg + Trino (stack open-source) — équivalent PARTIEL de BigQuery/Lakehouse, sur une base ouverte plutôt qu'un moteur propriétaire — [doc officielle](https://docs.ovhcloud.com/en/guides/public-cloud/data-platform/landing-page-data-platform)
 - **Analytics Manager** : requêtage SQL + dashboards (compatible Power BI/Tableau) sur le Data Platform — équivalent PARTIEL de BigQuery côté requêtage/visualisation — [doc officielle](https://www.ovhcloud.com/en/public-cloud/analytics-manager/)
 - **Data Processing** : traitement Apache Spark managé — équivalent OVHcloud de Managed Service for Apache Spark/EMR — [doc officielle](https://www.ovhcloud.com/en/public-cloud/data-processing-engine/)
 - **Managed Databases** : catalogue de bases managées (Kafka, PostgreSQL, MySQL, Cassandra, OpenSearch...) — briques individuelles, pas un service de gouvernance unifié comme Knowledge Catalog/Lake Formation — [doc officielle](https://www.ovhcloud.com/en/public-cloud/databases/)

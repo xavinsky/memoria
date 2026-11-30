@@ -8,7 +8,7 @@ type: refs
 - [Jupyter](https://docs.jupyter.org/en/latest/)
 - [NumPy](https://numpy.org/doc/stable/)
 - [Pandas](https://pandas.pydata.org/docs/reference/index.html)
-- [Matplotlib](https://matplotlib.org/gallery/index.html)
+- [Matplotlib](https://matplotlib.org/stable/gallery/index.html)
 - [Seaborn](https://seaborn.pydata.org/)
 - [StatsModels](https://devdocs.io/statsmodels/)
 - [Patsy](https://patsy.readthedocs.io/en/latest/formulas.html)
@@ -17,7 +17,7 @@ type: refs
 - [Plotly doc](https://plotly.com/python/)
 - [Plotly exemples](https://plotly.com/examples/)
 - [Dash](https://dash.plotly.com/)
-- [Dash Bootstrap Components](https://dash-bootstrap-components.opensource.faculty.ai/)
+- [Dash Bootstrap Components](https://www.dash-bootstrap-components.com/)
 - [Scikit-learn](https://scikit-learn.org/stable/)
 - [TPOT (AutoML)](http://epistasislab.github.io/tpot/latest/)
 

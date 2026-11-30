@@ -57,7 +57,7 @@ type: refs
 
 :::cards
 - [The Met Open Access](https://www.metmuseum.org/art/collection) : collection complète du musée en open data, images HD incluses
-- [Rijksmuseum API](https://data.rijksmuseum.nl/object-metadata/api/) : collection du musée néerlandais, très utilisée pour la vision par ordinateur
+- [Rijksmuseum API](https://data.rijksmuseum.nl/docs/) : collection du musée néerlandais, très utilisée pour la vision par ordinateur
 - [Art Institute of Chicago API](https://api.artic.edu/docs/) : collection ouverte avec images & métadonnées
 - [Wikidata / Wikimedia Commons](https://www.wikidata.org/) : métadonnées & images libres d'œuvres d'art de musées du monde entier
 :::

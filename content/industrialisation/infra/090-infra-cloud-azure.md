@@ -53,7 +53,7 @@ partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
 :::
 
 > [!TIP]
-> 👉 L'**[Azure OpenAI Service](https://learn.microsoft.com/en-us/azure/ai-services/openai/)** reste disponible comme SKU autonome (accès direct aux modèles OpenAI avec garanties d'entreprise) — Foundry l'englobe désormais sans l'obliger à disparaître. cf. [Agents LLM](#aieng-agents), page AI Engineering, pour le pattern générique agentique.
+> 👉 L'**[Azure OpenAI Service](https://learn.microsoft.com/en-us/azure/foundry/)** reste disponible comme SKU autonome (accès direct aux modèles OpenAI avec garanties d'entreprise) — Foundry l'englobe désormais sans l'obliger à disparaître. cf. [Agents LLM](#aieng-agents), page AI Engineering, pour le pattern générique agentique.
 
 ---
 

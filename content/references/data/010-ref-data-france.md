@@ -8,7 +8,7 @@ type: refs
 - [INSEE](https://www.insee.fr/fr/statistiques) : statistiques officielles (démographie, économie, entreprises)
 - [Banque de France — Webstat](https://webstat.banque-france.fr/) : données économiques & financières
 - [Open Data Réseaux Énergies](https://opendata.reseaux-energies.fr/) : RTE / Enedis / GRDF
-- [Géoportail (IGN)](https://www.geoportail.gouv.fr/) : données géographiques & cartographiques
+- [cartes.gouv.fr, ex-Géoportail (IGN)](https://cartes.gouv.fr/explorer-les-cartes/) : données géographiques & cartographiques
 - [SNCF Open Data](https://ressources.data.sncf.com/) : transport ferroviaire
 :::
 

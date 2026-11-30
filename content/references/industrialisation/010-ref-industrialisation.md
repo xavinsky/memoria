@@ -16,10 +16,10 @@ type: refs
 
 ### MLOps
 
-- [MLOps — industrialiser le cycle de vie du Machine Learning](https://blog.stephane-robert.info/docs/mlops/)
+- [MLOps — industrialiser le cycle de vie du Machine Learning](https://www.stephane-robert.info/docs/mlops/)
 - [MLflow — introduction et prise en main (La Revue IA)](https://larevueia.fr/mlflow/)
 - [Qu'est-ce qu'un Feature Store ? (Snowflake)](https://www.snowflake.com/fr/guides/feature-store-en-machine-learning/)
-- [Quantifier un LLM en pratique — GGUF, AWQ, GPTQ, FP8](https://blog.stephane-robert.info/docs/developper/programmation/python/quantification-pratique/)
+- [Quantifier un LLM en pratique — GGUF, AWQ, GPTQ, FP8](https://www.stephane-robert.info/docs/developper/programmation/python/quantification-pratique/)
 - [ONNX — vers une interopérabilité standardisée (Liora)](https://liora.io/onnx-tout-savoir)
 - [Ollama vs vLLM — quel runtime pour la production ? (QuelLLM)](https://quelllm.fr/guide/ollama-vs-vllm-production)
 
