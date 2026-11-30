@@ -13,4 +13,4 @@ subsubgroup: CNN
 :::
 
 > [!TIP]
-> 👉 Bonne pratique : une couche `MaxPooling2D` après chaque `Conv2D` — la feature map rétrécit progressivement pendant que le réseau s'enfonce dans les couches, jusqu'au `Flatten` final avant les couches Dense de classification/régression.
+> 👉 Bonne pratique : une couche `MaxPooling2D` après chaque `Conv2D` — la feature map rétrécit progressivement pendant que le réseau s'enfonce dans les couches, jusqu'à la mise à plat avant les couches Dense : `Flatten`, ou **`GlobalAveragePooling2D`** (moyenne de chaque feature map), qui demande bien moins de paramètres et réduit l'overfitting.
