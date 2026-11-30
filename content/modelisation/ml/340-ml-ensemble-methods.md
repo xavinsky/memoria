@@ -13,17 +13,17 @@ subgroup: Modèles
 - **Stacking** : entraîne des modèles DIFFÉRENTS (KNN, LogReg, arbre...) qui capturent chacun une structure différente des données, puis agrège leurs prédictions — par simple vote/moyenne (Voting) ou en entraînant un modèle final sur leurs prédictions (Stacking à proprement parler).
 :::
 
-**Bootstrapping** — les échantillons d'entraînement de chaque weak learner sont tirés aléatoirement AVEC remise dans le dataset d'origine (les features peuvent aussi être sous-échantillonnées pour diversifier davantage les weak learners).
+**Bootstrapping** — les échantillons d'entraînement de chaque weak learner sont tirés aléatoirement AVEC remise dans le dataset d'origine. **Random Forest** ajoute le point clé : à **chaque coupure**, seul un sous-ensemble de features tiré au hasard est examiné (`max_features`), ce qui décorrèle les arbres.
 
 > [!TIP]
 > 👉 Le bagging s'applique à N'IMPORTE QUEL modèle (`BaggingClassifier`/`BaggingRegressor` avec n'importe quel estimator, pas seulement des arbres) — Random Forest n'est qu'un cas particulier optimisé pour les arbres.
 
 **AdaBoost** — repondère les observations mal classées à chaque itération pour que le weak learner suivant s'y concentre davantage.
 
-**Gradient Boosting** — au lieu de repondérer, chaque arbre apprend à prédire le RÉSIDU (l'erreur) du précédent ; la prédiction finale = somme des prédictions de tous les arbres. Généralement plus performant qu'AdaBoost.
+**Gradient Boosting** — au lieu de repondérer, chaque arbre apprend à prédire le **gradient négatif** de la loss pour l'ensemble déjà construit (avec la MSE : le résidu) ; la prédiction finale = prédiction initiale + somme des arbres, chacun pondéré par le **learning rate** η (*shrinkage*). Généralement plus performant qu'AdaBoost.
 
 ```math
-D(x) = d_{tree\,1}(x) + d_{tree\,2}(x) + ... + d_{tree\,n}(x)
+D(x) = d_0 + \eta \, \big( d_{tree\,1}(x) + d_{tree\,2}(x) + ... + d_{tree\,n}(x) \big)
 ```
 
 > [!TIP]
@@ -36,7 +36,7 @@ D(x) = d_{tree\,1}(x) + d_{tree\,2}(x) + ... + d_{tree\,n}(x)
 - **Avantages Bagging** : réduit la variance/overfitting, applicable à n'importe quel modèle
 - **Inconvénients Bagging** : structure complexe, entraînement plus long, ignore la performance individuelle de chaque sous-modèle
 - **Avantages Boosting** : les sous-modèles forts pèsent plus dans la décision finale, réduit le biais
-- **Inconvénients Boosting** : coûteux (séquentiel, pas parallélisable), overfit facilement, sensible aux outliers (temps passé à essayer de bien les prédire)
+- **Inconvénients Boosting** : arbres construits l'un après l'autre (seule la construction de chaque arbre se parallélise), overfit facilement, sensible aux outliers (temps passé à essayer de bien les prédire)
 :::
 
 > [!WARNING]
