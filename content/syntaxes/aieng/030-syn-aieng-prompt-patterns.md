@@ -6,7 +6,17 @@ type: syntax
 
 ## Format Instruction/Sortie (réponse structurée)
 Syntaxe: f"Instruct: {question}\n**Output**:"
-Résultat: pousse le modèle à répondre directement plutôt qu'à continuer/paraphraser la question — surtout utile sur un petit modèle (SLM) pas fine-tuné par RLHF
+Résultat: format d'un **modèle de base** précis (Phi-2), qui le pousse à répondre plutôt qu'à continuer la question ; sur un modèle instruct, il remplace le gabarit attendu et dégrade la réponse (ligne suivante)
+
+## Mettre en forme le prompt d'un modèle instruct (chat)
+Syntaxe:
+```
+texte = tokenizer.**apply_chat_template**(
+    [{"role": "user", "content": question}],
+    tokenize=False, add_generation_prompt=True,
+)
+```
+Résultat: applique le gabarit de conversation propre au modèle (transformers) ; add_generation_prompt ouvre le tour de réponse
 
 ## Forcer un raisonnement étape par étape
 Syntaxe: question + " **Solve step by step.**"
