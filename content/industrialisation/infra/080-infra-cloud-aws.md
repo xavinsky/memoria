@@ -26,7 +26,7 @@ entraîner, déployer et monitorer VOS modèles.
 :::
 
 :::compare
-- **Amazon SageMaker AI** : plateforme managée qui centralise tout le cycle de vie ML — training, hosting/serving, Model Registry, pipelines — équivalent AWS de [Gemini Enterprise Agent Platform](#infra-cloud-gcp) ; renommée depuis "Amazon SageMaker" en décembre 2024 pour libérer ce nom (cf. ci-dessous) — [doc officielle](https://docs.aws.amazon.com/sagemaker/)
+- **Amazon SageMaker AI** : plateforme managée qui centralise tout le cycle de vie ML — training, hosting/serving, Model Registry, pipelines — équivalent AWS de [Gemini Enterprise Agent Platform](#infra-cloud-gcp) ; anciennement « Amazon SageMaker », nom qui désigne maintenant l'environnement unifié (cf. ci-dessous) — [doc officielle](https://docs.aws.amazon.com/sagemaker/)
 - **Amazon SageMaker (Unified Studio)** : environnement de développement UNIFIÉ qui regroupe Redshift/Athena/EMR/Glue/MWAA/Bedrock/SageMaker AI dans UNE seule interface — porte maintenant le nom "SageMaker" tout court ; pas d'équivalent GCP aussi intégré (le plus proche : BigQuery Studio, plus limité) — [doc officielle](https://docs.aws.amazon.com/sagemaker-unified-studio/latest/userguide/what-is-sagemaker-unified-studio.html)
 :::
 
