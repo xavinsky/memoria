@@ -31,7 +31,7 @@ Tous les hyperparamètres Deep Learning vus jusqu'ici, regroupés au même endro
 **CNN** (cf. [Convolution](#dl-cnn-convolution), [Hyperparamètres de la convolution](#dl-cnn-hyperparams))
 
 :::compare
-- **filters / kernel_size** : nombre de filtres appris en parallèle par la couche, et taille du kernel (ex: 3×3) — petits kernels/peu de filtres en début de réseau, l'inverse en fin (Transfer Learning).
+- **filters / kernel_size** : nombre de filtres appris en parallèle par la couche, et taille du kernel (ex: 3×3) — en pratique, des kernels 3×3 et un nombre de filtres qui croît avec la profondeur.
 - **strides** : pas de déplacement du kernel — 1 (défaut) glisse pixel par pixel ; 2 saute un pixel sur deux (feature map deux fois plus petite).
 - **padding** : 'valid' (défaut, la feature map rétrécit) ou 'same' (ajoute des 0 aux bords pour garder la même taille).
 - **pooling (MaxPooling/AveragePooling)** : réduit la taille de la feature map sans paramètre entraînable — une couche MaxPooling2D après chaque Conv2D est la pratique courante.
