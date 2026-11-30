@@ -3,7 +3,7 @@ title: Monitorer un LLM en prod — hallucinations, drift, LLM-as-a-judge
 subgroup: Évaluation & Monitoring des LLMs
 ---
 
-Une fois en prod, un LLM peut se dégrader SILENCIEUSEMENT — pas d'erreur explicite comme un crash logiciel classique. D'où le besoin d'un monitoring dédié, en plus des métriques d'évaluation hors ligne classiques (Accuracy/F1, BLEU/ROUGE, Perplexité — cf. Modélisation ▸ Évaluer un LLM).
+Une fois en prod, un LLM peut se dégrader SILENCIEUSEMENT — pas d'erreur explicite comme un crash logiciel classique. La matière première du suivi est la [trace](#mlops-llm-tracing). D'où le besoin d'un monitoring dédié, en plus des métriques d'évaluation hors ligne classiques (Accuracy/F1, BLEU/ROUGE, Perplexité — cf. Modélisation ▸ Évaluer un LLM).
 
 :::compare
 - **Détection d'hallucinations** : le modèle génère une information fausse, présentée avec assurance — détectable via un second LLM "juge" ou des règles de cohérence factuelle par rapport aux sources (RAG)

@@ -3,7 +3,7 @@ title: Format d'inférence & moteurs — ONNX, TensorRT, vLLM
 subgroup: Déploiement & Optimisation Hardware
 ---
 
-Un modèle brut sorti d'un script PyTorch de Data Scientist est souvent une horreur en termes de performance pure pour de la prod à grande échelle — trop lent, trop gourmand en mémoire.
+Pour l'exposer à une application, cf. [Servir un modèle](#mlops-model-serving). Un modèle brut sorti d'un script PyTorch de Data Scientist est souvent une horreur en termes de performance pure pour de la prod à grande échelle — trop lent, trop gourmand en mémoire.
 
 :::compare
 - **ONNX (Open Neural Network Exchange)** : format neutre de représentation d'un modèle ; un moteur comme **ONNX Runtime** l'exécute et l'optimise (CPU ou GPU), hors de l'écosystème Python
