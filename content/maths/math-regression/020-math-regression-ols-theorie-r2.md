@@ -18,7 +18,7 @@ se(\beta_1) = \dfrac{1}{\sqrt{n-2}} \cdot \dfrac{s_{résidus}}{s_x}
 **Erreur standard d'un coefficient** (régression simple) — explique la colonne "std err" de `.summary()` : plus les résidus sont dispersés (mauvais fit) ou x peu varié, plus l'incertitude sur $\beta_1$ est grande.
 
 > [!WARNING]
-> ⚠️ **Hétéroscédasticité** (variance des résidus non constante) : motif en "entonnoir" sur un scatter résidus vs. valeurs prédites — invalide l'hypothèse de variance constante de l'OLS : le R² reste valide, mais les p-values et IC des coefficients ne sont plus fiables.
+> ⚠️ **Hétéroscédasticité** (variance des résidus non constante) : motif en "entonnoir" sur un scatter résidus vs. valeurs prédites — invalide l'hypothèse de variance constante de l'OLS : le R² reste valide, mais les p-values et IC des coefficients ne sont plus fiables. Remède courant : des **erreurs standard robustes**, `smf.ols(...).fit(cov_type="HC3")`.
 
 > [!WARNING]
 > ⚠️ **Résidus autocorrélés / motif non aléatoire** : si les résidus suivent un motif visible (au lieu d'un nuage sans structure) vs. les prédictions ou dans le temps, ça signale une variable explicative manquante — pistes : ajouter des features, transformer y (ex: log), ou changer de famille de modèle ; Durbin-Watson (`.summary()`) détecte spécifiquement l'autocorrélation temporelle.
