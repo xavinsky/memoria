@@ -40,4 +40,4 @@ Les **modèles à usage général** (LLM) ont leurs propres obligations pour leu
 > 👉 Textes : [AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj), [modification de juillet 2026](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) (qui reporte le haut risque), [RGPD](https://eur-lex.europa.eu/eli/reg/2016/679/oj) ; guide pratique : [CNIL, fiches IA](https://www.cnil.fr/fr/les-fiches-pratiques-ia). Dates vérifiées au 30 novembre 2026.
 
 > [!TIP]
-> 🔗 **Voir en pratique** : [ExemplIA ▸ Garde](https://tekio.org/exemplia/garde.html) (masquage des données personnelles) · [AmeliorIA ▸ Désapprentissage](https://tekio.org/amelioria/desapprentissage.html) (retirer une connaissance d'un modèle)
+> 🔗 **Voir en pratique** : [ExemplIA ▸ Garde](https://tekio.org/exemplia/garde.html) (masquage des données personnelles) · [ExemplIA ▸ Conformité de l'application](https://tekio.org/exemplia/conformite-application.html) (ce qui est fait et ce qui manque) · [AmeliorIA ▸ Désapprentissage](https://tekio.org/amelioria/desapprentissage.html) (retirer une connaissance d'un modèle)
