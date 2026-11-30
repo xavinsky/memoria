@@ -26,8 +26,14 @@
 }
 </script>
 <script>
+// Préférences mémorisées. Le navigateur peut refuser le stockage (cookies bloqués, certains modes
+// privés ou ouvertures en file://) : la page s'affiche alors avec les réglages par défaut.
+var stockage = {
+  get: function(cle){ try { return localStorage.getItem(cle); } catch (e) { return null; } },
+  set: function(cle, valeur){ try { localStorage.setItem(cle, valeur); } catch (e) {} }
+};
 (function(){
-  var z = parseFloat(localStorage.getItem("memo-zoom"));
+  var z = parseFloat(stockage.get("memo-zoom"));
   if (!z || isNaN(z)) z = 1;
   document.documentElement.style.zoom = z * 1.2;
 })();
@@ -35,9 +41,9 @@
 // Choix explicite persisté dans localStorage "memo-theme" ; sans choix explicite, suit
 // prefers-color-scheme (géré côté CSS par le bloc @media, cf. :root[data-theme]).
 (function(){
-  var t = localStorage.getItem("memo-theme");
+  var t = stockage.get("memo-theme");
   if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
-  if (localStorage.getItem("memo-sidebar-cachee") === "1") document.documentElement.classList.add("sidebar-cachee");
+  if (stockage.get("memo-sidebar-cachee") === "1") document.documentElement.classList.add("sidebar-cachee");
 })();
 </script>
 <!-- Polices système (Palatino/Georgia/mono système, cf. skill style-html-generation) : pas de
@@ -1687,11 +1693,11 @@ document.querySelector('.last-updated').textContent = 'Dernière mise à jour : 
 
 /* ---------- Zoom (partagé) ---------- */
 const ZOOM_KEY = "memo-zoom", ZOOM_MIN = 0.8, ZOOM_MAX = 1.6, ZOOM_STEP = 0.1, ZOOM_BASE = 1.2;
-let currentZoom = parseFloat(localStorage.getItem(ZOOM_KEY)) || 1;
+let currentZoom = parseFloat(stockage.get(ZOOM_KEY)) || 1;
 function applyZoom(z){
   currentZoom = Math.round(Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, z)) * 100) / 100;
   document.documentElement.style.zoom = currentZoom * ZOOM_BASE;
-  localStorage.setItem(ZOOM_KEY, currentZoom);
+  stockage.set(ZOOM_KEY, currentZoom);
   document.getElementById("zoom-level").textContent = Math.round(currentZoom * 100) + "%";
 }
 document.getElementById("zoom-out").addEventListener("click", () => {
@@ -1718,7 +1724,7 @@ function syncThemeToggle(){
 themeToggleBtn.addEventListener("click", () => {
   const next = currentIsDark() ? "light" : "dark";
   document.documentElement.setAttribute("data-theme", next);
-  localStorage.setItem(THEME_KEY, next);
+  stockage.set(THEME_KEY, next);
   syncThemeToggle();
 });
 syncThemeToggle();
@@ -1756,18 +1762,18 @@ function applyScrollbarPref(visible){
   scrollbarToggleBtn.classList.toggle("active", visible);
   scrollbarToggleBtn.innerHTML = visible ? ICON_SCROLLBAR_ON : ICON_SCROLLBAR_OFF;
   scrollbarToggleBtn.setAttribute("aria-pressed", visible ? "true" : "false");
-  localStorage.setItem(SCROLLBAR_KEY, visible ? "1" : "0");
+  stockage.set(SCROLLBAR_KEY, visible ? "1" : "0");
 }
 scrollbarToggleBtn.addEventListener("click", () => {
   applyScrollbarPref(!sidebarScrollEl.classList.contains("scrollbar-visible"));
 });
-applyScrollbarPref(localStorage.getItem(SCROLLBAR_KEY) === "1");
+applyScrollbarPref(stockage.get(SCROLLBAR_KEY) === "1");
 
 /* ---------- Menu latéral masquable ---------- */
 const SIDEBAR_KEY = "memo-sidebar-cachee";
 function applySidebarPref(cachee){
   document.documentElement.classList.toggle("sidebar-cachee", cachee);
-  localStorage.setItem(SIDEBAR_KEY, cachee ? "1" : "0");
+  stockage.set(SIDEBAR_KEY, cachee ? "1" : "0");
 }
 document.getElementById("sidebar-toggle").addEventListener("click", () => applySidebarPref(true));
 document.getElementById("sidebar-show").addEventListener("click", () => applySidebarPref(false));
@@ -1778,7 +1784,7 @@ document.addEventListener("keydown", e => {
   e.preventDefault();
   applySidebarPref(!document.documentElement.classList.contains("sidebar-cachee"));
 });
-applySidebarPref(localStorage.getItem(SIDEBAR_KEY) === "1");
+applySidebarPref(stockage.get(SIDEBAR_KEY) === "1");
 
 /* ---------- Helpers communs ---------- */
 function escapeHtml(str){
