@@ -31,19 +31,20 @@ Params: -
 Explication: 1 colonne par lag ; dropna() retire les premières lignes incomplètes
 
 ## Moyenne mobile (lisser, isoler la tendance)
-Syntaxe: df['roll_12'] = df['value'].**rolling**(12).mean()
+Syntaxe: df['roll_12'] = df['value'].**shift**(1).**rolling**(12).mean()
 Params: fenêtre = nb de points glissants
-Explication: moyenne des N derniers points — lisse le bruit court terme, fait ressortir la tendance
+Explication: moyenne des N points précédents — le shift(1) exclut la valeur du jour : sans lui, une feature qui sert à prédire value contient value (fuite). Pour seulement visualiser la tendance, shift(1) est inutile
 
 ## Moyenne mobile exponentielle
-Syntaxe: df['ewm_3'] = df['value'].**ewm**(halflife=3).mean()
+Syntaxe: df['ewm_3'] = df['value'].**shift**(1).**ewm**(halflife=3).mean()
 Params: halflife : le poids d'un point est divisé par 2 tous les halflife pas
-Explication: pondère les points récents plus fort que rolling() (poids décroissant exponentiellement) — réagit plus vite à un changement récent
+Explication: pondère les points récents plus fort que rolling() (poids décroissant exponentiellement) — même règle : une feature ne voit que le passé
 
 ## Baseline TS (prédire la valeur précédente)
-Syntaxe: y_pred = df_test['value'].**shift**(1)
+Incorrect: y_pred = df_test['value'].**shift**(1)
+Syntaxe: y_pred = df['value'].**shift**(1).**iloc**[index:]
 Params: -
-Explication: modèle le plus simple possible — point de comparaison minimal (cf. [Baseline Score](#syn-ml-baseline), groupe ml)
+Explication: modèle le plus simple possible — point de comparaison minimal (cf. [Baseline Score](#syn-ml-baseline), groupe ml). Décaler la série entière : la 1ère prédiction du test est la dernière valeur du train, et non NaN
 
 ## Encoder une variable cyclique (angle, heure, jour...)
 Syntaxe:
