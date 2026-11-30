@@ -37,7 +37,7 @@ params : Series des $\beta_i$ estimés, indexée par nom de feature (+ Intercept
 fittedvalues : $\hat y$, une valeur par ligne de df
 resid : $y - \hat y$, une valeur par ligne
 ```
-Explication: fit() renvoie un objet Results complet, pas juste les coefficients — model.fittedvalues donne directement ŷ (les prédictions sur les données d'entraînement, même échelle que y) ; à comparer avec Logit ci-dessous, où fittedvalues n'est PAS sur l'échelle de y
+Explication: fit() renvoie un objet Results complet, pas juste les coefficients — model.fittedvalues donne directement ŷ (les prédictions sur les données d'entraînement, même échelle que y) ; à comparer avec [Logit](#syn-regression-logit-fit), où fittedvalues n'est PAS sur l'échelle de y
 
 ## Ajouter une variable catégorielle à la formule
 Formule / Syntaxe: model = smf.ols("y ~ x1 + **C(**cat_feature**)**", data=df).fit()

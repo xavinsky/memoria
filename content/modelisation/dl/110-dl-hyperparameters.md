@@ -16,4 +16,4 @@ En pratique : 16 ou 32 pour des données réelles (images...), davantage pour de
 n_{updates/epoch} = \left\lceil \dfrac{n_{lignes\ train}}{batch\_size} \right\rceil
 ```
 
-Le nombre d'**epochs** n'a pas besoin d'être fixé à l'avance : on en met "autant que possible", et on laisse l'**Early Stopping** (ci-dessous) arrêter l'entraînement au bon moment plutôt que de deviner un nombre fixe.
+Le nombre d'**epochs** n'a pas besoin d'être fixé à l'avance : on en met "autant que possible", et on laisse l'**Early Stopping** (cf. [Early Stopping](#dl-early-stopping)) arrêter l'entraînement au bon moment plutôt que de deviner un nombre fixe.

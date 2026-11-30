@@ -12,4 +12,4 @@ Processus itératif pour repérer des schémas récurrents dans les erreurs du m
 :::
 
 > [!WARNING]
-> ⚠️ **Une métrique ne raconte jamais toute l'histoire** — toujours croiser plusieurs métriques (cf. Choisir sa métrique ci-dessous) et regarder les erreurs individuelles, pas seulement un score agrégé.
+> ⚠️ **Une métrique ne raconte jamais toute l'histoire** — toujours croiser plusieurs métriques (cf. [Choisir sa métrique](#ml-choose-metric)) et regarder les erreurs individuelles, pas seulement un score agrégé.

@@ -94,7 +94,7 @@ model.**score**(X_test, y_test)
 
 :::step Diagnostiquer l'écart cross-val vs test {#wf1-diagnostic num=10}
 
-Écart 0-5% normal, 5-10% limite, +10% overfitting (cf. [Bias/Variance tradeoff](#ml-bias-variance), ci-dessous).
+Écart 0-5% normal, 5-10% limite, +10% overfitting (cf. [Bias/Variance tradeoff](#ml-bias-variance)).
 
 ```
 cv_score = cv_results['test_score'].mean()
@@ -102,7 +102,7 @@ test_score = model.score(X_test, y_test)
 abs(cv_score - test_score)
 ```
 
-**Classes/méthodes utilisables à cette étape** : `learning_curve` pour diagnostiquer plus finement (cf. [Bias/Variance tradeoff](#ml-bias-variance), ci-dessous).
+**Classes/méthodes utilisables à cette étape** : `learning_curve` pour diagnostiquer plus finement (cf. [Bias/Variance tradeoff](#ml-bias-variance)).
 
 > [!TIP]
 > 👉 **Feature Selection, 2ᵉ passage** : une fois un premier modèle entraîné, `permutation_importance` révèle les features réellement utiles POUR CE modèle (contrairement à la corrélation, faite avant tout modèle) — retirer les features faibles puis reboucler sur l'étape Entraîner ("remodel") si ça améliore le score (cf. Feature Selection, page Syntaxes).

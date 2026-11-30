@@ -131,7 +131,7 @@ En théorie de l'information (Shannon), l'**entropie** d'une distribution de pro
 
 :::step Le gradient, et son écho avec le MSE
 
-Sans refaire tout le calcul de dérivation (même démarche qu'avec la SSR — chain rule, terme par terme, puis somme, cf. Chain rule appliquée à la SSR ci-dessus), le résultat sous forme vectorielle pour un classifieur sigmoïde :
+Sans refaire tout le calcul de dérivation (même démarche qu'avec la SSR — chain rule, terme par terme, puis somme, cf. [Chain rule appliquée à la SSR](#math-regression-ssr-chain-rule)), le résultat sous forme vectorielle pour un classifieur sigmoïde :
 
 ```math
 \nabla LogLoss_{sigmoid} = -\dfrac1n X^T(y-\hat y)

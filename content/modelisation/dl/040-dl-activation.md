@@ -19,4 +19,4 @@ Toute combinaison de fonctions linéaires reste une fonction linéaire (démonst
 :::
 
 > [!TIP]
-> 👉 **Règle empirique** : (presque) toujours ReLU pour les couches cachées, sauf la DERNIÈRE couche dont l'activation est dictée par la tâche (cf. [Construire l'architecture](#dl-architecture-rules), ci-dessous) — pas par préférence.
+> 👉 **Règle empirique** : (presque) toujours ReLU pour les couches cachées, sauf la DERNIÈRE couche dont l'activation est dictée par la tâche (cf. [Construire l'architecture](#dl-architecture-rules)) — pas par préférence.

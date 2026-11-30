@@ -17,7 +17,7 @@ Les deux modèles les plus simples, et les premiers à essayer avant d'aller ver
 :::
 
 > [!WARNING]
-> ⚠️ **Piège** : contrairement à LinearRegression (aucune régularisation par défaut), `LogisticRegression` est régularisée L2 PAR DÉFAUT (hyperparamètre `C`, cf. Hyperparamètres ci-dessus) — un `LogisticRegression()` "nu" n'est donc pas un pur MLE, sauf à passer explicitement `penalty=None`.
+> ⚠️ **Piège** : contrairement à LinearRegression (aucune régularisation par défaut), `LogisticRegression` est régularisée L2 PAR DÉFAUT (hyperparamètre `C`, cf. [Hyperparamètres](#ml-hyperparams-choice)) — un `LogisticRegression()` "nu" n'est donc pas un pur MLE, sauf à passer explicitement `penalty=None`.
 
 :::compare
 - **Avantages** : rapides à entraîner, coefficients directement interprétables (effet de chaque feature, toutes choses égales par ailleurs), bons baselines avant d'essayer un modèle plus complexe
@@ -25,4 +25,4 @@ Les deux modèles les plus simples, et les premiers à essayer avant d'aller ver
 :::
 
 > [!TIP]
-> 👉 Pour lire les résultats d'un modèle déjà entraîné (coefficients, p-values, R²/Pseudo R²...), cf. [Lire ses résultats](#ml-read-results), ci-dessus, et Lire le résumé d'une régression / régression logistique, page Syntaxes.
+> 👉 Pour lire les résultats d'un modèle déjà entraîné (coefficients, p-values, R²/Pseudo R²...), cf. [Lire ses résultats](#ml-read-results), et Lire le résumé d'une régression / régression logistique, page Syntaxes.

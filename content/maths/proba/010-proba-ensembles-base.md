@@ -54,7 +54,7 @@ P(B) = \sum_i P(B \mid A_i)\,P(A_i)
 **Loi des probabilités totales** — sert à calculer P(B) quand on ne peut pas le mesurer directement, en le reconstruisant à partir des probas conditionnelles par scénario ($\{A_i\}$ = partition de l'univers, ex: malade/sain — sous-ensembles disjoints dont l'union couvre tout $\Omega$).
 
 > [!TIP]
-> 👉 C'est précisément le dénominateur utilisé dans le théorème de Bayes (page suivante).
+> 👉 C'est précisément le dénominateur utilisé dans le [théorème de Bayes](#proba-bayes-naive-bayes).
 
 ```math
 A \setminus B = A \cap \overline{B}

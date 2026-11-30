@@ -31,7 +31,7 @@ Tous les hyperparamètres des modèles vus jusqu'ici, regroupés au même endroi
 - **l1_ratio (ElasticNet)** : proportion L1/L2 — 0 = Ridge pur, 1 = Lasso pur.
 :::
 
-**SVC / SVR** (cf. SVM, ci-dessous, pour le mécanisme complet)
+**SVC / SVR** (cf. [SVM](#ml-svm-margin), pour le mécanisme complet)
 
 :::compare
 - **C** : force de la pénalité sur les points mal classés/mal placés — C grand = marge stricte (proche d'un Maximum Margin Classifier, risque d'overfitting) ; C petit = marge souple, plus régularisée.

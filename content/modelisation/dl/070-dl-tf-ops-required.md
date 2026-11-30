@@ -3,7 +3,7 @@ title: Pourquoi tf.* et pas Numpy/Pandas dans un modèle Keras
 subgroup: Fondamentaux
 ---
 
-Keras retrace en interne le CODE de toute fonction qu'il appelle PENDANT l'entraînement — custom loss, custom metric (cf. [Entraînement — loss & optimizer](#dl-training-loss-optim), ci-dessus), ou couche custom (`Layer.call()`) — pour construire un graphe de calcul et pouvoir en calculer automatiquement le gradient (cf. Backpropagation, ci-dessous).
+Keras retrace en interne le CODE de toute fonction qu'il appelle PENDANT l'entraînement — custom loss, custom metric (cf. [Entraînement — loss & optimizer](#dl-training-loss-optim)), ou couche custom (`Layer.call()`) — pour construire un graphe de calcul et pouvoir en calculer automatiquement le gradient (cf. [Backpropagation](#dl-backpropagation)).
 
 > [!WARNING]
 > ⚠️ Les opérations Numpy/Pandas/Python natif (`np.mean`, `.sum()`, une boucle `for`...) s'exécutent EN DEHORS de ce graphe : TensorFlow ne peut ni les tracer, ni calculer leur gradient. À l'intérieur de toute fonction appelée par Keras pendant l'entraînement, il faut donc exclusivement utiliser les opérations `tf.*` équivalentes.

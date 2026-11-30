@@ -10,12 +10,12 @@ Répète le split train/test K fois sur des sous-échantillons différents, puis
 :::compare
 - **KFold — régression, données i.i.d.** : K folds découpés sans tenir compte d'une structure particulière des données
 - **StratifiedKFold — classification** : préserve la proportion de chaque classe dans chaque fold — choisi automatiquement par cv=entier sur un classifieur
-- **TimeSeriesSplit — Time Series** : chaque fold d'entraînement précède chronologiquement son fold de test, jamais de shuffle (cf. groupe Time Series ci-dessous)
+- **TimeSeriesSplit — Time Series** : chaque fold d'entraînement précède chronologiquement son fold de test, jamais de shuffle (cf. [Time Series](#ml-ts-decomposition))
 - **GroupKFold — données groupées** : garde chaque groupe (ex: patient, utilisateur) entier dans un seul fold — évite qu'un même groupe fuite entre train et test
 :::
 
 > [!WARNING]
-> ⚠️ **Ce que la cross-validation ne fait PAS** : elle n'entraîne pas un modèle utilisable, elle ne fait qu'ESTIMER la performance attendue. Une fois validé, il faut réentraîner sur l'ensemble des données (cf. [Workflow ML](#ml-lifecycle), ci-dessus).
+> ⚠️ **Ce que la cross-validation ne fait PAS** : elle n'entraîne pas un modèle utilisable, elle ne fait qu'ESTIMER la performance attendue. Une fois validé, il faut réentraîner sur l'ensemble des données (cf. [Workflow ML](#ml-lifecycle)).
 
 > [!TIP]
 > 👉 **Choisir K** : compromis fiabilité / temps de calcul — règle empirique K=5 ou K=10.

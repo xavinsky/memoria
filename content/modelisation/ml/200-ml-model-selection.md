@@ -28,7 +28,7 @@ prédire une quantité continue : target numérique, labels disponibles.
 | ≥100K | \- | [[P:SGDRegressor\|SGD linéaire\|ml-solvers]] | \- |
 
 > [!TIP]
-> 👉 **Escalade Ensemble Methods** (au-delà de Random Forest, en classification comme en régression) : AdaBoost, GradientBoosting, XGBoost — mêmes cas d'usage, souvent plus performants mais plus longs à tuner ; Voting/Stacking combinent plusieurs des modèles ci-dessus plutôt que d'en remplacer un seul (cf. [Ensemble Methods](#ml-ensemble-methods), ci-dessus). **Time Series** (structure temporelle, ex: ARIMA/SARIMA) est un cas particulier de régression que ce radar générique sklearn ne couvre pas — cf. groupe Modèles ▸ Time Series ▸ [Décomposition](#ml-ts-decomposition).
+> 👉 **Escalade Ensemble Methods** (au-delà de Random Forest, en classification comme en régression) : AdaBoost, GradientBoosting, XGBoost — mêmes cas d'usage, souvent plus performants mais plus longs à tuner ; Voting/Stacking combinent plusieurs des modèles ci-dessus plutôt que d'en remplacer un seul (cf. [Ensemble Methods](#ml-ensemble-methods)). **Time Series** (structure temporelle, ex: ARIMA/SARIMA) est un cas particulier de régression que ce radar générique sklearn ne couvre pas — cf. groupe Modèles ▸ Time Series ▸ [Décomposition](#ml-ts-decomposition).
 
 ---
 

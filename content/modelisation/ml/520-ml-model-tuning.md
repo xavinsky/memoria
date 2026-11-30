@@ -3,7 +3,7 @@ title: Model Tuning — Grid Search vs Random Search
 subgroup: Model Tuning
 ---
 
-Trouver les meilleurs **hyperparamètres** (ex: alpha) — à ne pas confondre avec `.fit()` qui trouve les **paramètres** (β) en minimisant la Loss (cf. [Que fait .fit() ?](#ml-fit-hood) ci-dessus).
+Trouver les meilleurs **hyperparamètres** (ex: alpha) — à ne pas confondre avec `.fit()` qui trouve les **paramètres** (β) en minimisant la Loss (cf. [Que fait .fit() ?](#ml-fit-hood)).
 
 > [!WARNING]
 > ⚠️ **`scoring` ≠ Loss** : le `scoring` passé à `GridSearchCV`/`cross_validate` n'affecte PAS l'entraînement de chaque combinaison — chacune minimise sa propre Loss comme d'habitude pendant son `.fit()`. Le `scoring` agit uniquement sur la **comparaison entre modèles déjà entraînés** : il décide laquelle des combinaisons testées est retenue comme `best_estimator_`. Deux `scoring` différents sur la même grille peuvent donc désigner deux "meilleurs" hyperparamètres différents.
@@ -11,9 +11,9 @@ Trouver les meilleurs **hyperparamètres** (ex: alpha) — à ne pas confondre a
 **Qu'est-ce qu'on met dans une grille ?** N'importe quel paramètre du constructeur de l'estimator (accessible via `.get_params()`, ou `étape__param` dans un pipeline) — mais tous ne sont pas gridés avec la même fréquence en pratique.
 
 :::compare
-- **Hyperparamètres numériques — usuel** : alpha, C, n_neighbors, gamma, max_depth... c'est l'usage normal : affiner un modèle déjà choisi (cf. Hyperparamètres ci-dessus).
+- **Hyperparamètres numériques — usuel** : alpha, C, n_neighbors, gamma, max_depth... c'est l'usage normal : affiner un modèle déjà choisi (cf. [Hyperparamètres](#ml-hyperparams-choice)).
 - **kernel, solver, loss — techniquement possible, rarement fait** : ce sont aussi de simples paramètres du constructeur, donc gridables comme les autres (ex: `grid={'kernel':['linear','rbf'], 'C':[...]}` pour un SVC). Mais changer l'un d'eux change fondamentalement le modèle (l'hypothèse h pour le kernel, ce qui est optimisé pour la loss) — plus proche d'un choix de modèle que d'un réglage fin, donc rarement inclus dans la même grille que les hyperparamètres numériques.
-- **Changer de famille de modèle — pas directement** : un `param_grid` s'applique à UN estimator déjà instancié, on ne peut pas passer de LogisticRegression à SVC dedans. Possible via une astuce avancée (pipeline avec étape placeholder + liste de dicts, chacun ciblant une classe différente), mais en pratique on fait plutôt une GridSearchCV séparée par famille candidate, puis on compare les meilleurs résultats entre elles (cf. Choisir son modèle ci-dessus).
+- **Changer de famille de modèle — pas directement** : un `param_grid` s'applique à UN estimator déjà instancié, on ne peut pas passer de LogisticRegression à SVC dedans. Possible via une astuce avancée (pipeline avec étape placeholder + liste de dicts, chacun ciblant une classe différente), mais en pratique on fait plutôt une GridSearchCV séparée par famille candidate, puis on compare les meilleurs résultats entre elles (cf. [Choisir son modèle](#ml-model-selection)).
 :::
 
 1. Réserver un jeu de **validation** — jamais le test set pour le tuning

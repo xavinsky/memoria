@@ -6,7 +6,7 @@ title: Lois de probabilité discrètes
 \mathbb{E}[X] = \sum_{x} x \cdot P(X=x)
 ```
 
-**Espérance** d'une variable aléatoire — moyenne théorique des valeurs de X, pondérée par leur probabilité : le résultat "attendu en moyenne" si on répète l'expérience un grand nombre de fois (cf. Loi des Grands Nombres, page suivante).
+**Espérance** d'une variable aléatoire — moyenne théorique des valeurs de X, pondérée par leur probabilité : le résultat "attendu en moyenne" si on répète l'expérience un grand nombre de fois (cf. [Loi des Grands Nombres](#inference-loi-normale)).
 
 ```math
 P(\text{succès}) = p \qquad P(\text{échec}) = 1-p

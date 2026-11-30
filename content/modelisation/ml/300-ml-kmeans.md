@@ -8,7 +8,7 @@ subgroup: Modèles
 **Clustering** = regrouper des observations similaires SANS target connue (non-supervisé) — contrairement à la classification, les "classes" (clusters) ne sont pas données à l'avance, elles émergent des données.
 
 > [!TIP]
-> 👉 Fonctionne mieux sur des données déjà bien séparées géométriquement — appliquer une PCA en amont aide souvent (les distances euclidiennes sont plus fiables en dimension réduite, cf. PCA ci-dessus).
+> 👉 Fonctionne mieux sur des données déjà bien séparées géométriquement — appliquer une PCA en amont aide souvent (les distances euclidiennes sont plus fiables en dimension réduite, cf. [PCA](#ml-pca)).
 
 1. Choisir le nombre de clusters K
 2. Initialiser K centroïdes au hasard
@@ -16,7 +16,7 @@ subgroup: Modèles
 4. Assigner chaque point au centroïde le plus proche (un cluster se forme)
 5. Recalculer chaque centroïde comme la moyenne des points de son cluster, puis répéter depuis l'étape 3
 
-**Loss = inertia** — somme des distances au carré entre chaque point et le centroïde de son cluster (within-cluster sum of squares) ; `.fit()` cherche les centroïdes qui la minimisent, exactement comme `.fit()` minimise une Loss pour un modèle supervisé (cf. [Que fait .fit() ?](#ml-fit-hood), ci-dessous).
+**Loss = inertia** — somme des distances au carré entre chaque point et le centroïde de son cluster (within-cluster sum of squares) ; `.fit()` cherche les centroïdes qui la minimisent, exactement comme `.fit()` minimise une Loss pour un modèle supervisé (cf. [Que fait .fit() ?](#ml-fit-hood)).
 
 ```math
 inertia = \sum_{j=1}^{K}\sum_{x_i \in C_j} \lVert x_i - \mu_j \rVert^2

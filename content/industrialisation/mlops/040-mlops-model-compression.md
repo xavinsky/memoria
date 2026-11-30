@@ -11,7 +11,7 @@ Un LLM entier pèse souvent des dizaines/centaines de Go — trop lourd et lent 
 :::
 
 > [!TIP]
-> 👉 Les deux techniques sont combinables et cumulables avec le PEFT (cf. [Adapter un LLM](#aieng-llm-adapt), ci-dessus) — ex: QLoRA = LoRA appliqué à un modèle déjà quantizé.
+> 👉 Les deux techniques sont combinables et cumulables avec le PEFT (cf. [Adapter un LLM](#aieng-llm-adapt)) — ex: QLoRA = LoRA appliqué à un modèle déjà quantizé.
 
 > [!TIP]
 > 🔗 **Voir en pratique** : [AmeliorIA ▸ Quantification](https://tekio.org/amelioria/quantification.html) (méthode et exemple) · [AmeliorIA ▸ Distillation](https://tekio.org/amelioria/distillation.html) (méthode et exemple) · [AmeliorIA ▸ Élagage](https://tekio.org/amelioria/elagage.html) (méthode et exemple)

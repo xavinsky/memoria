@@ -13,7 +13,7 @@ Une fois en prod, un LLM peut se dégrader SILENCIEUSEMENT — pas d'erreur expl
 👉 L'**Évaluation automatisée (LLM-as-a-judge)** utilise un LLM (souvent plus puissant que celui évalué) pour noter la qualité d'une réponse selon des critères définis (pertinence, factualité, ton) — scalable comparé à une évaluation humaine systématique, mais hérite des biais du LLM juge lui-même.
 
 > [!TIP]
-> 👉 Sécurité et robustesse (gardes-fous / guardrails) font aussi partie du monitoring — cf. [LLM Guardrails](#aisec-llm-guardrails), plus haut, mêmes détections réutilisées en blocage temps réel ET en suivi de qualité dans le temps.
+> 👉 Sécurité et robustesse (gardes-fous / guardrails) font aussi partie du monitoring — cf. [LLM Guardrails](#aisec-llm-guardrails), mêmes détections réutilisées en blocage temps réel ET en suivi de qualité dans le temps.
 
 > [!TIP]
 > 🔗 **Voir en pratique** : [ExemplIA ▸ LLMOps](https://tekio.org/exemplia/llmops.html) (traces et surveillance par des juges)

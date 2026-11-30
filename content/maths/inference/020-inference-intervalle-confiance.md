@@ -13,7 +13,7 @@ lower = mu_estim.**ppf**((1 - confidence) / 2)
 upper = mu_estim.**ppf**((1 + confidence) / 2)
 ```
 
-**Intervalle de confiance pour μ** — s'appuie directement sur le TCL (page précédente) : $\bar X \approx \mathcal N(\mu, \sigma/\sqrt n)$, donc $\mu$ est probablement proche de $\bar x$ (notre MLE), à $z^*\sigma/\sqrt n$ près. Ex: n=1000, x̄=170cm, s=20cm → IC95% = [168.8, 171.2]cm.
+**Intervalle de confiance pour μ** — s'appuie directement sur le TCL (cf. [Loi normale, LGN & TCL](#inference-loi-normale)) : $\bar X \approx \mathcal N(\mu, \sigma/\sqrt n)$, donc $\mu$ est probablement proche de $\bar x$ (notre MLE), à $z^*\sigma/\sqrt n$ près. Ex: n=1000, x̄=170cm, s=20cm → IC95% = [168.8, 171.2]cm.
 
 > [!TIP]
 > ✅ "si on répétait l'échantillonnage plein de fois, 95% des intervalles construits contiendraient la vraie valeur μ"<br>❌ PAS "il y a 95% de chances que μ soit dans cet intervalle" — μ n'est pas aléatoire, c'est une valeur fixe (inconnue) ; c'est l'intervalle qui varie d'un échantillon à l'autre.

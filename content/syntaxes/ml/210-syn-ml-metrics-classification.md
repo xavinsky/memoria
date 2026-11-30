@@ -54,7 +54,7 @@ from sklearn.metrics import recall_score
 **recall_score**(y_true, y_pred)
 ```
 Params: -
-Explication: cf. page Modélisation ▸ [Métriques de classification](#ml-metrics-classification), et Precision-Recall Tradeoff ci-dessous
+Explication: cf. page Modélisation ▸ [Métriques de classification](#ml-metrics-classification), et [Precision-Recall Tradeoff](#syn-ml-precision-recall-tradeoff)
 
 ## Precision
 Syntaxe:
@@ -63,7 +63,7 @@ from sklearn.metrics import precision_score
 **precision_score**(y_true, y_pred)
 ```
 Params: -
-Explication: cf. page Modélisation ▸ [Métriques de classification](#ml-metrics-classification), et Precision-Recall Tradeoff ci-dessous
+Explication: cf. page Modélisation ▸ [Métriques de classification](#ml-metrics-classification), et [Precision-Recall Tradeoff](#syn-ml-precision-recall-tradeoff)
 
 ## F1 score
 Syntaxe:

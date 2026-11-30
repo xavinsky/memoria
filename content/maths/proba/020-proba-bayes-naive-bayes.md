@@ -6,7 +6,7 @@ title: Théorème de Bayes
 P(A \mid B) = \dfrac{P(B \mid A)\,P(A)}{P(B)}
 ```
 
-**Théorème de Bayes** — permet d'inverser une conditionnelle : passer de P(B|A) (facile à estimer) à P(A|B) (ce qu'on veut vraiment). Se déduit de la conditionnelle en y substituant la règle du produit (page précédente) ; le $P(B)$ du dénominateur se calcule souvent via la loi des probabilités totales.
+**Théorème de Bayes** — permet d'inverser une conditionnelle : passer de P(B|A) (facile à estimer) à P(A|B) (ce qu'on veut vraiment). Se déduit de la conditionnelle en y substituant la [règle du produit](#proba-ensembles-base) ; le $P(B)$ du dénominateur se calcule souvent via la loi des probabilités totales.
 
 :::compare
 - **P(A) — prior** : proba de A avant d'observer B

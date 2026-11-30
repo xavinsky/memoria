@@ -8,7 +8,7 @@ subsubgroup: Time Series
 AR(p): \quad Y_t = \alpha + \beta_1 Y_{t-1} + \beta_2 Y_{t-2} + \cdots + \beta_p Y_{t-p} + \epsilon_t
 ```
 
-**AR (AutoRegressive)** — régression linéaire multivariée de Y sur ses propres valeurs passées ; les coefficients βᵢ (lus sur la PACF, cf. ci-dessus) mesurent l'influence isolée de chaque lag. Un choc (ϵ) se propage loin dans le futur — pas nécessairement stationnaire (ex intuitif : un choc économique dont l'effet s'atténue progressivement mais dure plusieurs périodes).
+**AR (AutoRegressive)** — régression linéaire multivariée de Y sur ses propres valeurs passées ; les coefficients βᵢ (lus sur la PACF, cf. [Autocorrélation](#ml-ts-autocorrelation)) mesurent l'influence isolée de chaque lag. Un choc (ϵ) se propage loin dans le futur — pas nécessairement stationnaire (ex intuitif : un choc économique dont l'effet s'atténue progressivement mais dure plusieurs périodes).
 
 ```math
 MA(q): \quad Y_t = \alpha + \epsilon_t + \phi_1 \epsilon_{t-1} + \phi_2 \epsilon_{t-2} + \cdots + \phi_q \epsilon_{t-q}

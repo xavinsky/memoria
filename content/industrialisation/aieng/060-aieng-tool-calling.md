@@ -13,7 +13,7 @@ Le **Tool Calling** permet à un LLM de traduire une requête en langage naturel
 > ⚠️ Le LLM n'EXÉCUTE PAS la fonction lui-même — il se contente d'identifier QUELLE fonction appeler et avec QUELS arguments. C'est votre code qui appelle réellement la fonction avec ces arguments.
 
 > [!TIP]
-> 👉 Écrire le schéma JSON à la main (ci-dessus) ou le laisser être déduit automatiquement des type hints + docstring d'une fonction Python (ex: décorateur `@tool` de LangChain) revient au même pour le LLM — la seconde option évite juste de dupliquer l'information. Plus le schéma est précis (docstring détaillé, valeurs énumérées pour un paramètre catégoriel), plus les arguments extraits sont fiables. Pour exposer cet outil de façon RÉUTILISABLE par n'importe quel agent plutôt que de le recoder à chaque intégration, cf. [MCP](#aieng-mcp) ci-dessous.
+> 👉 Écrire le schéma JSON à la main (cf. [Syntaxes](#syn-aieng-tool-calling)) ou le laisser être déduit automatiquement des type hints + docstring d'une fonction Python (ex: décorateur `@tool` de LangChain) revient au même pour le LLM — la seconde option évite juste de dupliquer l'information. Plus le schéma est précis (docstring détaillé, valeurs énumérées pour un paramètre catégoriel), plus les arguments extraits sont fiables. Pour exposer cet outil de façon RÉUTILISABLE par n'importe quel agent plutôt que de le recoder à chaque intégration, cf. [MCP](#aieng-mcp).
 
 > [!TIP]
 > 🔗 **Voir en pratique** : [ExemplIA ▸ Service client](https://tekio.org/exemplia/service-client.html) (appel d'outils avec actions validées par le code) · [AmeliorIA ▸ Outils et agents](https://tekio.org/amelioria/outils-agents.html) (méthode et exemple)

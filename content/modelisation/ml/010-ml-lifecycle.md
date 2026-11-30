@@ -15,7 +15,7 @@ subgroup: Workflow
 Vérifier NaN, **types de colonnes**, doublons et équilibre des classes avant tout.
 
 > [!TIP]
-> 👉 **Pourquoi ces vérifications avant tout** : NaN → un modèle Sklearn ne fit pas avec des NaN (sauf modèles spécifiques) ; types de colonnes → une date ou un nombre stocké en texte n'est utilisable par aucun modèle tel quel ; doublons → faussent l'évaluation s'ils se répartissent entre train et test (cf. [Data Leakage](#ml-data-leakage-concept), ci-dessous) ; classes déséquilibrées → le modèle apprend mal la classe minoritaire (cf. Balancing, ci-dessous).
+> 👉 **Pourquoi ces vérifications avant tout** : NaN → un modèle Sklearn ne fit pas avec des NaN (sauf modèles spécifiques) ; types de colonnes → une date ou un nombre stocké en texte n'est utilisable par aucun modèle tel quel ; doublons → faussent l'évaluation s'ils se répartissent entre train et test (cf. [Data Leakage](#ml-data-leakage-concept)) ; classes déséquilibrées → le modèle apprend mal la classe minoritaire (cf. [Balancing](#ml-balancing-concept)).
 
 ```
 df.**isnull**().sum()
@@ -50,7 +50,7 @@ df = df[mask].**reset_index**(drop=True)
 
 :::step Séparer train / test {#wf0-split}
 
-AVANT de fitter quoi que ce soit — le split doit précéder le fit du scaler/encoder, sinon data leakage (cf. [Data Leakage](#ml-data-leakage-concept), ci-dessous).
+AVANT de fitter quoi que ce soit — le split doit précéder le fit du scaler/encoder, sinon data leakage (cf. [Data Leakage](#ml-data-leakage-concept)).
 
 > [!TIP]
 > 👉 **Limites du Holdout** : split aléatoire → score qui varie selon le tirage ; perte d'information (les données de test ne servent pas à l'entraînement), surtout gênant sur un petit dataset.

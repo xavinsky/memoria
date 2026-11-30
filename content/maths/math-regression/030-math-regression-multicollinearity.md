@@ -5,7 +5,7 @@ title: Multicolinéarité — VIF
 **Multicolinéarité** — redondance entre PLUSIEURS features, au-delà des simples paires détectées par une matrice de corrélation classique (deux features peuvent être peu corrélées entre elles individuellement, mais l'une être presque entièrement prédite par une COMBINAISON des autres).
 
 > [!WARNING]
-> ⚠️ Ce n'est PAS un problème de prédiction — le R² global reste correct. Le problème est l'INTERPRÉTATION : l'OLS ne sait plus "répartir" l'effet entre features redondantes, leurs coefficients deviennent instables (grande variance), parfois de signes contre-intuitifs (cf. Cond. No., ci-dessus).
+> ⚠️ Ce n'est PAS un problème de prédiction — le R² global reste correct. Le problème est l'INTERPRÉTATION : l'OLS ne sait plus "répartir" l'effet entre features redondantes, leurs coefficients deviennent instables (grande variance), parfois de signes contre-intuitifs (cf. [Cond. No.](#math-regression-ols-theorie-r2)).
 
 ```math
 VIF_j = \dfrac{1}{1 - R_j^2}

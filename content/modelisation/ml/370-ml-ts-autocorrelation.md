@@ -21,4 +21,4 @@ ACF(k) = \dfrac{\sum_{t=k+1}^{n}(X_t-\bar X)(X_{t-k}-\bar X)}{\sum_{t=1}^{n}(X_t
 :::
 
 > [!TIP]
-> 👉 **Ce que ça sert à choisir** : le nombre de lags où la PACF "coupe" (cutoff) donne l'ordre p d'un processus AR ; celui où l'ACF coupe donne l'ordre q d'un processus MA (cf. ci-dessous).
+> 👉 **Ce que ça sert à choisir** : le nombre de lags où la PACF "coupe" (cutoff) donne l'ordre p d'un processus AR ; celui où l'ACF coupe donne l'ordre q d'un processus MA (cf. [AR et MA](#ml-ts-ar-ma)).

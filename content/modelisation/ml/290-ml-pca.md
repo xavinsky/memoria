@@ -24,4 +24,4 @@ Z_1 = a_{11}X_1 + a_{12}X_2 + a_{13}X_3
 **Choisir k (nombre de PCs gardés)** — méthode du coude sur la variance expliquée cumulée : `pca.explained_variance_ratio_` puis chercher le point d'inflexion (au-delà, chaque PC supplémentaire apporte peu).
 
 > [!TIP]
-> 👉 **Limite** : la PCA capture uniquement des structures LINÉAIRES — sur des données en "manifold" (courbées), elle peut mal fonctionner ; alternatives non-linéaires : t-SNE (visualisation), Kernel PCA (même principe que le kernel trick des SVM, cf. ci-dessus).
+> 👉 **Limite** : la PCA capture uniquement des structures LINÉAIRES — sur des données en "manifold" (courbées), elle peut mal fonctionner ; alternatives non-linéaires : t-SNE (visualisation), Kernel PCA (même principe que le [kernel trick des SVM](#ml-svm-kernels)).

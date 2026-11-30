@@ -12,7 +12,7 @@ L'IA générative introduit des failles logicielles inédites : contrairement à
 :::
 
 > [!WARNING]
-> ⚠️ Le RAG (source de documents externes) et les Agents (Tool Calling, navigation web) augmentent la surface d'attaque : tout contenu externe injecté dans le contexte peut contenir des instructions cachées — cf. LLM Guardrails ci-dessous pour s'en prémunir.
+> ⚠️ Le RAG (source de documents externes) et les Agents (Tool Calling, navigation web) augmentent la surface d'attaque : tout contenu externe injecté dans le contexte peut contenir des instructions cachées — cf. [LLM Guardrails](#aisec-llm-guardrails) pour s'en prémunir.
 
 > [!TIP]
 > 🔗 **Voir en pratique** : [ExemplIA ▸ Garde](https://tekio.org/exemplia/garde.html) (règles et classifieur sur des attaques en français) · [MemorIA GCP ▸ Évaluer et sécuriser](https://tekio.org/memoria-gcp/evaluer-et-securiser.html) (la version gérée)

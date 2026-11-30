@@ -2,7 +2,7 @@
 title: LLM Guardrails — NeMo Guardrails, Llama Guard
 ---
 
-Les **LLM Guardrails** sont des briques logicielles intermédiaires — des "firewalls de texte" — placées entre l'utilisateur et le LLM, pour filtrer les entrées toxiques/malveillantes (cf. Prompt Injection ci-dessus) et empêcher le modèle de divulguer des données confidentielles ou son propre system prompt.
+Les **LLM Guardrails** sont des briques logicielles intermédiaires — des "firewalls de texte" — placées entre l'utilisateur et le LLM, pour filtrer les entrées toxiques/malveillantes (cf. [Prompt Injection](#aisec-prompt-injection)) et empêcher le modèle de divulguer des données confidentielles ou son propre system prompt.
 
 :::compare
 - **Input rail** : filtre l'entrée AVANT qu'elle n'atteigne le LLM (détection d'injection, de contenu toxique)
@@ -16,7 +16,7 @@ Les **LLM Guardrails** sont des briques logicielles intermédiaires — des "fir
 :::
 
 > [!TIP]
-> 👉 Les guardrails recoupent le monitoring des LLMs en prod (cf. [Monitorer un LLM en prod](#mlops-llm-monitoring), plus bas) : les mêmes détections (hallucination, contenu toxique) alimentent à la fois un blocage temps réel (guardrail) et un suivi de qualité dans le temps (monitoring).
+> 👉 Les guardrails recoupent le monitoring des LLMs en prod (cf. [Monitorer un LLM en prod](#mlops-llm-monitoring)) : les mêmes détections (hallucination, contenu toxique) alimentent à la fois un blocage temps réel (guardrail) et un suivi de qualité dans le temps (monitoring).
 
 > [!TIP]
 > 🔗 **Voir en pratique** : [ExemplIA ▸ Garde](https://tekio.org/exemplia/garde.html) (règles, Presidio, Llama Guard, LLM juge) · [MemorIA GCP ▸ Évaluer et sécuriser](https://tekio.org/memoria-gcp/evaluer-et-securiser.html) (Model Armor et filtres)

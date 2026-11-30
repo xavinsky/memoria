@@ -11,7 +11,7 @@ Un **Agent LLM** utilise un LLM pour PRENDRE DES ACTIONS vers un objectif — pa
 
 :::compare
 - **LLM = cerveau** : raisonne, décide de la prochaine action
-- **Tools = mains** : exécutent des actions concrètes (Tool Calling, ci-dessus) — chercher sur le web, réserver, exécuter du code...
+- **Tools = mains** : exécutent des actions concrètes ([Tool Calling](#aieng-tool-calling)) — chercher sur le web, réserver, exécuter du code...
 - **Memory = contexte dans le temps** : historique de la conversation/des actions passées, éventuellement une base de connaissances (RAG)
 :::
 

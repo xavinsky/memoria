@@ -4,7 +4,7 @@ subgroup: LLM
 subsubgroup: NLP
 ---
 
-Une phrase est une séquence de mots (une observation à chaque pas de temps, cf. groupe RNN ci-dessus) — mais un réseau de neurones n'accepte que des nombres. Deux fausses bonnes idées avant d'arriver à la solution :
+Une phrase est une séquence de mots (une observation à chaque pas de temps, cf. [Pourquoi un RNN](#dl-rnn-input-shape)) — mais un réseau de neurones n'accepte que des nombres. Deux fausses bonnes idées avant d'arriver à la solution :
 
 :::compare
 - **❌ Tokenisation naïve (1 entier par mot)** : ex: {"this":9, "is":8, "good":1...} — fait croire au modèle à un ORDRE entre les mots (9 > 8 n'a aucun sens linguistique)

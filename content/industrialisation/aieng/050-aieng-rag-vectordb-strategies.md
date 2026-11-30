@@ -3,7 +3,7 @@ title: Vector Databases & recherche avancée — hybride, reranking
 subgroup: RAG
 ---
 
-Plusieurs **Vector Database** existent pour stocker et interroger des embeddings (cf. Pipeline RAG ci-dessus) — le choix dépend surtout du volume de données et du besoin ou non d'auto-hébergement.
+Plusieurs **Vector Database** existent pour stocker et interroger des embeddings (cf. [Pipeline RAG](#aieng-rag-pipeline)) — le choix dépend surtout du volume de données et du besoin ou non d'auto-hébergement.
 
 :::compare
 - **Chroma** : open-source, léger, facile à lancer en local — bon point de départ / prototypage
@@ -11,7 +11,7 @@ Plusieurs **Vector Database** existent pour stocker et interroger des embeddings
 - **Pinecone** : SaaS entièrement managé — pas d'infra à gérer, mais dépendance à un service tiers payant
 :::
 
-La seule **similarity search** (cf. ci-dessus) a une limite : elle rate parfois un document pertinent qui partage peu de vocabulaire avec la question (recherche purement sémantique). Deux techniques la complètent :
+La seule **similarity search** (cf. [Pipeline RAG](#aieng-rag-pipeline)) a une limite : elle rate parfois un document pertinent qui partage peu de vocabulaire avec la question (recherche purement sémantique). Deux techniques la complètent :
 
 :::compare
 - **Recherche hybride (hybrid search)** : combine la recherche sémantique (embeddings) ET la recherche lexicale classique (mots-clés, ex: BM25) — récupère plus large avant de filtrer

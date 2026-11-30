@@ -36,4 +36,4 @@ MSLE = \dfrac1n\sum_i \big(\log(\hat y_i+1) - \log(y_i+1)\big)^2
 model.compile(loss='**msle**', optimizer='adam')
 ```
 
-**MSLE** (Mean Squared Log Error, Keras) — un MSE calculé sur le LOG de la prédiction/target : pénalise l'ERREUR RELATIVE plutôt que l'écart absolu (une erreur de 10 % pèse à peu près pareil sur une cible de 500 ou de 50 000, alors qu'une erreur de 100 pèse bien plus sur la première), adapté à une target positive très étalée (ex: prix). ⚠️ Exige $\hat y > -1$ (sinon $\log$ indéfini) — utiliser une dernière couche `'relu'`, pas `'linear'` (cf. [Construire l'architecture](#dl-architecture-rules), ci-dessus).
+**MSLE** (Mean Squared Log Error, Keras) — un MSE calculé sur le LOG de la prédiction/target : pénalise l'ERREUR RELATIVE plutôt que l'écart absolu (une erreur de 10 % pèse à peu près pareil sur une cible de 500 ou de 50 000, alors qu'une erreur de 100 pèse bien plus sur la première), adapté à une target positive très étalée (ex: prix). ⚠️ Exige $\hat y > -1$ (sinon $\log$ indéfini) — utiliser une dernière couche `'relu'`, pas `'linear'` (cf. [Construire l'architecture](#dl-architecture-rules)).

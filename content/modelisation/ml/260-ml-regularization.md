@@ -5,7 +5,7 @@ subgroup: Modèles
 
 [[P:Ridge]] · [[P:Lasso]] · [[P:ElasticNet]]
 
-Solution à l'overfitting (cf. [Bias/Variance tradeoff](#ml-bias-variance), ci-dessous) : ajoute à la Loss un terme de pénalité qui augmente avec les β, pour limiter la complexité du modèle sans changer les features utilisées.
+Solution à l'overfitting (cf. [Bias/Variance tradeoff](#ml-bias-variance)) : ajoute à la Loss un terme de pénalité qui augmente avec les β, pour limiter la complexité du modèle sans changer les features utilisées.
 
 ```math
 Loss_{régularisée} = Loss(X,y,\beta) + Penalty(\beta)

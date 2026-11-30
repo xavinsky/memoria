@@ -3,7 +3,7 @@ title: OVHcloud
 subgroup: Cloud
 ---
 
-Contrairement aux 3 hyperscalers ci-dessus (GCP/AWS/Azure), **OVHcloud** est un acteur européen (français), avec un catalogue IA/ML plus resserré — équivalences GCP indiquées quand elles existent, sinon signalé explicitement.
+Contrairement aux 3 hyperscalers ([GCP](#infra-cloud-gcp), [AWS](#infra-cloud-aws), [Azure](#infra-cloud-azure)), **OVHcloud** est un acteur européen (français), avec un catalogue IA/ML plus resserré — équivalences GCP indiquées quand elles existent, sinon signalé explicitement.
 
 :::category Données & Analytics {#cat-ovh-data}
 stocker, interroger et gouverner la donnée EN AMONT d'un modèle.

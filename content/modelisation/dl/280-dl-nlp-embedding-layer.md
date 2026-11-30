@@ -12,7 +12,7 @@ Option 1 : apprendre un embedding SPÉCIFIQUE à la tâche en cours. `layers.Emb
 X.shape = (n_{phrases},\ max\_length,\ embedding\_dim)
 ```
 
-En amont, chaque phrase est **tokenisée** (mot → entier, via `TextVectorization`) puis **paddée** (cf. Séquences de longueurs différentes, ci-dessus) pour obtenir des séquences d'entiers de même longueur — c'est CE tensor d'entiers qui est passé en entrée de la couche `Embedding`, qui le transforme en vecteurs.
+En amont, chaque phrase est **tokenisée** (mot → entier, via `TextVectorization`) puis **paddée** (cf. [Séquences de longueurs différentes](#dl-rnn-padding)) pour obtenir des séquences d'entiers de même longueur — c'est CE tensor d'entiers qui est passé en entrée de la couche `Embedding`, qui le transforme en vecteurs.
 
 ```math
 n_{param} = (vocab\_size + 1) \times embedding\_dim

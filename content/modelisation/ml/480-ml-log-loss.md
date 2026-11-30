@@ -17,7 +17,7 @@ Loss de la régression logistique, dérivée de la maximisation du log-likelihoo
 \nabla LogLoss = -\dfrac1n X^T(y-\hat y)
 ```
 
-Même forme vectorielle que le gradient du MSE d'une régression linéaire (cf. Gradient de l'OLS ci-dessus, à un facteur 2 près) — seul $\hat y$ change : sigmoïde($X\beta$) en classification vs $X\beta$ en régression.
+Même forme vectorielle que le gradient du MSE d'une régression linéaire (cf. [Gradient de l'OLS](#math-regression-ols-theorie-fermee), à un facteur 2 près) — seul $\hat y$ change : sigmoïde($X\beta$) en classification vs $X\beta$ en régression.
 
 > [!TIP]
 > 👉 Chaque famille de classifieur (Logit, SVC, Naive Bayes...) a sa propre Loss adaptée à son hypothèse h — `hinge` ≈ SVC, `log_loss` ≈ Logit.

@@ -6,7 +6,7 @@ subsubgroup: NLP
 
 [[P:TextVectorization]] · [[P:AutoTokenizer]]
 
-Avant même de choisir COMMENT représenter un mot (cf. Embedding, ci-dessous), il faut d'abord le transformer en NOMBRE — un réseau ne lit que ça. La **Tokenization** découpe le texte en **tokens** et remplace chacun par son entier dans un **vocabulaire**. La version la plus simple prend un token par mot :
+Avant même de choisir COMMENT représenter un mot (cf. [Embedding](#dl-nlp-word-representation)), il faut d'abord le transformer en NOMBRE — un réseau ne lit que ça. La **Tokenization** découpe le texte en **tokens** et remplace chacun par son entier dans un **vocabulaire**. La version la plus simple prend un token par mot :
 
 1. **Construire le vocabulaire** : parcourir le corpus, attribuer un entier à chaque mot rencontré (souvent trié par fréquence décroissante) — un token spécial (ex: `<OOV>`) reçoit tout mot ABSENT du vocabulaire au moment de l'usage
 2. **Convertir** chaque phrase en séquence de ces entiers
@@ -27,4 +27,4 @@ Un token n'est donc pas un mot : une phrase compte en général plus de tokens q
 :::
 
 > [!TIP]
-> 👉 Étape purement mécanique — elle ne dit rien du SENS des mots (deux entiers voisins ne sont pas forcément des mots proches en signification), c'est le rôle de l'Embedding qui suit (cf. ci-dessous).
+> 👉 Étape purement mécanique — elle ne dit rien du SENS des mots (deux entiers voisins ne sont pas forcément des mots proches en signification), c'est le rôle de l'Embedding qui suit (cf. [Embedding](#dl-nlp-word-representation)).

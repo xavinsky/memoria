@@ -12,7 +12,7 @@ subsubgroup: Time Series
 Y_t = \alpha + \beta_1 Y_{t-1} + \cdots + \beta_p Y_{t-p} + \phi_1 \epsilon_{t-1} + \cdots + \phi_q \epsilon_{t-q}
 ```
 
-**ARIMA(p,d,q)** — ajoute le "I" (Integrated) : au lieu de modéliser Y directement, on modélise sa version différenciée d fois $Y^{(d)}$, pour la rendre stationnaire avant d'appliquer AR+MA (cf. Stationnarité, ci-dessus). Le choix de d se fait via l'ADF test ou `ndiffs` ; p et q se lisent sur PACF/ACF de la série différenciée.
+**ARIMA(p,d,q)** — ajoute le "I" (Integrated) : au lieu de modéliser Y directement, on modélise sa version différenciée d fois $Y^{(d)}$, pour la rendre stationnaire avant d'appliquer AR+MA (cf. [Stationnarité](#ml-ts-stationarity)). Le choix de d se fait via l'ADF test ou `ndiffs` ; p et q se lisent sur PACF/ACF de la série différenciée.
 
 :::compare
 - **p (AR)** : nombre de lags de Y — lu sur la PACF
