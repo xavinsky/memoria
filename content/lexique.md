@@ -660,7 +660,7 @@ remplissage à 0 ajouté autour d'une image avant une convolution — 'same' gar
 
 ## Padding (RNN)
 
-complète les séquences plus courtes que la plus longue du batch avec une valeur factice absente des données réelles, de préférence en fin de séquence (padding='post'). [Modélisation ▸ Séquences de longueurs différentes](#dl-rnn-padding)
+complète les séquences plus courtes que la plus longue du batch avec une valeur absente des données réelles ; avec Masking sa position ne change pas le résultat. [Modélisation ▸ Séquences de longueurs différentes](#dl-rnn-padding)
 
 ## Paramétrique (modèle)
 

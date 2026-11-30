@@ -8,7 +8,7 @@ subsubgroup: RNN
 
 Un tensor Keras impose que toutes les séquences d'un même batch aient la MÊME longueur — or des séquences réelles ont souvent des longueurs différentes (ex: historiques de villes commençant à des dates différentes).
 
-1. **Padding** : compléter les séquences courtes avec une valeur factice, absente des données réelles (ex: -1000), jusqu'à la longueur de la plus longue séquence — de préférence à LA FIN (`padding='post'`), pour ne pas perturber l'état interne dès les premiers pas de temps
+1. **Padding** : compléter les séquences courtes avec une valeur factice, absente des données réelles (ex: -1000), jusqu'à la longueur de la plus longue séquence — avec Masking, sa position ne change pas le résultat ; `padding='post'` (à la fin) est nécessaire à la version GPU (cuDNN) du LSTM / GRU. Sans Masking, préférer `'pre'` (défaut de `pad_sequences`) : les vraies valeurs arrivent en dernier dans l'état interne
 2. **Masking** : ajouter une couche `Masking(mask_value=...)` en tout début de modèle, pour que la couche RNN ignore ces pas de temps factices pendant le forward/backward pass
 
 > [!WARNING]
