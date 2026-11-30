@@ -16,7 +16,7 @@ Résultat: fonctionne, mais il faut refaire cette étape à chaque prédiction �
 ## Intégrer le scaling dans l'architecture
 Syntaxe:
 ```
-from tensorflow.keras.layers import Normalization
+from keras.layers import Normalization
 norm = **Normalization**()
 norm.adapt(X_train)
 model.add(norm)

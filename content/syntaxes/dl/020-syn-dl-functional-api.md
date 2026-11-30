@@ -50,5 +50,5 @@ Syntaxe: model.fit(x=[X_a, X_b], y=y, validation_split=0.3, epochs=50)
 Résultat: x = LISTE d'arrays (un par Input, dans le même ordre que inputs=[...] à la création du modèle), pas un seul array
 
 ## Visualiser l'architecture (utile si multi-branches)
-Syntaxe: tf.keras.utils.**plot_model**(model, "model.png", show_shapes=True)
+Syntaxe: keras.utils.**plot_model**(model, "model.png", show_shapes=True)
 Résultat: alternative à model.summary() — un schéma est souvent plus lisible qu'un texte pour un modèle à plusieurs entrées/branches

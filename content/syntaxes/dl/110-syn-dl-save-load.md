@@ -7,7 +7,7 @@ type: syntax
 ## Sauvegarder un modèle entraîné
 Syntaxe:
 ```
-from tensorflow.keras import models
+from keras import models
 models.**save_model**(model, 'my_model.keras')
 ```
 Résultat: format .keras (Keras 3) — indispensable pour partager/déployer un modèle sans le ré-entraîner

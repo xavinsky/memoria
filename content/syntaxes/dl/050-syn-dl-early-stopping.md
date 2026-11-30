@@ -7,7 +7,7 @@ type: syntax
 ## Créer le callback
 Syntaxe:
 ```
-from tensorflow.keras.callbacks import EarlyStopping
+from keras.callbacks import EarlyStopping
 es = **EarlyStopping**(patience=20, restore_best_weights=True)
 ```
 Résultat: patience = nb d'epochs tolérées sans amélioration de la loss de validation avant d'arrêter — cf. page Modélisation ▸ [Early Stopping & jeu de validation](#dl-early-stopping)

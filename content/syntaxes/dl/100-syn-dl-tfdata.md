@@ -7,7 +7,7 @@ type: syntax
 ## Charger des images depuis un dossier, batch par batch
 Syntaxe:
 ```
-from tensorflow.keras.utils import image_dataset_from_directory
+from keras.utils import image_dataset_from_directory
 ds = **image_dataset_from_directory**(data_dir, batch_size=32)
 ```
 Résultat: les classes sont inférées automatiquement depuis la structure des sous-dossiers ; les images ne sont chargées en RAM qu'au moment de leur utilisation, pas toutes d'un coup

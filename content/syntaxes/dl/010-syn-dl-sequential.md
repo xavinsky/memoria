@@ -39,7 +39,7 @@ Résultat: k = nombre de classes, sortie = probabilités qui somment à 1
 ## Préparer la target pour du softmax (One-Hot)
 Syntaxe:
 ```
-from tensorflow.keras.utils import to_categorical
+from keras.utils import to_categorical
 y_cat = **to_categorical**(y)
 ```
 Résultat: transforme un vecteur d'entiers (0,1,2...) en matrice One-Hot (n, k) — nécessaire pour loss='categorical_crossentropy' ; alternative : garder y tel quel avec loss='sparse_categorical_crossentropy'
