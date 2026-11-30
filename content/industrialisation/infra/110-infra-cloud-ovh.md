@@ -52,7 +52,7 @@ partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
 :::
 
 :::compare
-- **AI Endpoints** : catalogue de 40+ modèles open-source managés, servis en serverless (Llama, Mistral, Qwen, DeepSeek, Whisper...) — équivalent OVHcloud de Model Garden/Bedrock — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/)
+- **AI Endpoints** : catalogue d’une trentaine de modèles à poids ouverts managés, servis en serverless (Llama, Mistral, Qwen, DeepSeek, Whisper, voix de synthèse...) — équivalent OVHcloud de Model Garden/Bedrock — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/)
 :::
 
 > [!TIP]
