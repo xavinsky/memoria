@@ -18,7 +18,7 @@ Une ligne par besoin, une colonne par fournisseur. Détail de chacun : [GCP](#in
 | Accélérateur propre | [Cloud TPU](https://tekio.org/memoria-gcp/cloud-tpu.html) | Trainium, Inferentia | — | — | — |
 | Kubernetes managé | [GKE](https://tekio.org/memoria-gcp/gke.html) | EKS | AKS | Managed Kubernetes | Kubernetes Kapsule |
 | Modèles prêts à appeler | [Model Garden](https://tekio.org/memoria-gcp/model-garden.html) | Bedrock | Microsoft Foundry | AI Endpoints | Generative APIs |
-| Construire des agents | [ADK, Agent Studio](https://tekio.org/memoria-gcp/construire-un-agent.html) | Bedrock AgentCore | Foundry Agent Service | — | — |
+| Construire des agents | [ADK, Agent Studio](https://tekio.org/memoria-gcp/construire-un-agent.html) | Bedrock AgentCore | Foundry Agent Service | AI Agents (alpha) | — |
 | Base vectorielle | [Vector Search](https://tekio.org/memoria-gcp/rag.html) | OpenSearch Service | Foundry IQ (AI Search) | Managed OpenSearch | OpenSearch |
 | Feature store | [Agent Platform Feature Store](https://tekio.org/memoria-gcp/mlops.html) | SageMaker Feature Store | Azure ML feature store | — | — |
 | Documents (OCR) | [Document AI](https://tekio.org/memoria-gcp/document-ai.html) | Textract | Document Intelligence | modèle vision (AI Endpoints) | modèle OCR (Generative APIs) |

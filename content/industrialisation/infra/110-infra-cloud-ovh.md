@@ -52,11 +52,11 @@ partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
 :::
 
 :::compare
-- **AI Endpoints** : catalogue d’une trentaine de modèles à poids ouverts managés, servis en serverless (Llama, Mistral, Qwen, DeepSeek, Whisper, voix de synthèse...) — équivalent OVHcloud de Model Garden/Bedrock — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/)
+- **AI Endpoints** : catalogue de plus de 20 modèles à poids ouverts managés, servis en serverless (Llama, Mistral, Qwen, Whisper, Olala d'OVHcloud, voix de synthèse...), complété par des modèles de partenaires — équivalent OVHcloud de Model Garden/Bedrock — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/)
 :::
 
 > [!TIP]
-> 👉 Pas d'équivalent trouvé chez OVHcloud pour la construction d'agents (pas de pendant à Agent Studio/ADK/Bedrock AgentCore) ni pour un RAG managé packagé (pas de pendant à Bedrock Knowledge Bases) — à construire soi-même sur AI Endpoints + AI Deploy avec un framework comme LangGraph (cf. [Agents LLM](#aieng-agents), page AI Engineering).
+> 👉 Construction d'agents et RAG managé sont annoncés en alpha (au 19 novembre 2026) : **[AI Agents](https://labs.ovhcloud.com/en/ai-agents/)** à partir de décembre 2026 et **[AI Search](https://labs.ovhcloud.com/en/ai-search/)** à partir de janvier 2027. Pour la production, construire soi-même sur AI Endpoints + AI Deploy avec un framework comme LangGraph (cf. [Agents LLM](#aieng-agents), page AI Engineering).
 
 ---
 
