@@ -15,7 +15,7 @@ un besoin concret, le type de problème qu'il pose, et par quoi commencer.
 | Estimer un prix, une durée, une consommation | [Régression](#cat-regression) | [[P:Ridge\|Régression linéaire régularisée\|ml-regularization]] | boosting ([[NP:HistGradientBoostingRegressor\|HistGradientBoosting\|ml-ensemble-methods]]) |
 | Prévoir les ventes ou la fréquentation des prochains mois | [Séries temporelles](#cat-ts) | [[P:ARIMA\|ARIMA, SARIMA\|ml-ts-arima]] | [[P:SARIMAX\|SARIMAX\|ml-ts-arima]] avec des variables externes |
 | Repérer une fraude, une panne, une intrusion sans exemples étiquetés | [Anomalies](#cat-anomalies) | [[NP:IsolationForest\|Isolation Forest\|ml-anomaly-detection]] | [[NP:LocalOutlierFactor\|Local Outlier Factor\|ml-anomaly-detection]] |
-| Recommander des produits, des films, des articles | [Recommandation](#cat-reco) | [similarité entre contenus ou entre goûts](#ml-recommender-systems) | [factorisation de matrice](#ml-recommender-systems), hybride |
+| Recommander des produits, des films, des articles | [Recommandation](#cat-reco) | [[NP:NearestNeighbors\|Plus proches voisins (similarité cosinus)\|ml-recommender-systems]] | [[P:ALS\|Factorisation de matrice\|ml-recommender-systems]], [approche hybride](#ml-recommender-systems) |
 | Segmenter des clients sans catégories connues | [Clustering](#cat-clustering) | [[P:KMeans\|K-Means\|ml-kmeans]] | [clustering hiérarchique](#ml-hierarchical-clustering), [[NP:HDBSCAN\|HDBSCAN\|ml-dbscan]] |
 | Classer des messages, des avis, des tickets | [Classification](#cat-classification) de texte | [TF-IDF](#ml-nlp-vectorizing) puis [[P:LogisticRegression\|régression logistique\|ml-linear-logistic]] ou [[P:MultinomialNB\|Naive Bayes\|ml-nlp-naive-bayes]] | modèle pré-entraîné ([Transformers](#dl-transformer-families)) |
 | Découvrir les thèmes d'un ensemble de documents | [Clustering](#cat-clustering) de texte | [[P:LatentDirichletAllocation\|LDA\|ml-nlp-lda]] | [[P:NMF]] |
@@ -114,8 +114,8 @@ proposer à un utilisateur des articles qu'il n'a pas encore vus.
 
 | Données disponibles | Essayer d'abord | Si insuffisant |
 |---|---|---|
-| Attributs des articles, peu ou pas d'interactions | [similarité de contenu](#ml-recommender-systems) (cosinus, [[NP:NearestNeighbors]]) | hybride |
-| Notes ou clics des utilisateurs | [filtrage collaboratif](#ml-recommender-systems) | [factorisation de matrice](#ml-recommender-systems) (SVD, ALS) |
+| Attributs des articles, peu ou pas d'interactions | [[NP:NearestNeighbors\|Plus proches voisins\|ml-recommender-systems]] sur les attributs ([contenu](#ml-recommender-systems), similarité cosinus) | [approche hybride](#ml-recommender-systems) |
+| Notes ou clics des utilisateurs | [[NP:NearestNeighbors\|Plus proches voisins\|ml-recommender-systems]] sur les notes ([filtrage collaboratif](#ml-recommender-systems)) | [[P:ALS\|Factorisation de matrice\|ml-recommender-systems]] (Spark MLlib, ou SVD des bibliothèques de recommandation) |
 | Les deux | [approche hybride](#ml-recommender-systems) | \- |
 
 ---
