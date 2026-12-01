@@ -2290,9 +2290,10 @@ function showSection(id){
   });
   const activeBtn = document.querySelector('.nav-item[data-target="' + id + '"]');
   if (activeBtn){
-    activeBtn.closest('.nav-group').classList.remove('collapsed');
-    const subgroupEl = activeBtn.closest('.nav-subgroup');
-    if (subgroupEl) subgroupEl.classList.remove('collapsed');
+    // Tous les niveaux : groupe, sous-groupe et sous-sous-groupe
+    for (let box = activeBtn.closest('.nav-subgroup, .nav-group'); box; box = box.parentElement.closest('.nav-subgroup, .nav-group')){
+      box.classList.remove('collapsed');
+    }
   }
   // history.replaceState plutôt que location.hash= : cette dernière déclenche un événement
   // hashchange (même si c'est CE code-ci, via showSection, qui vient de le causer) — routeToHash()
