@@ -244,8 +244,12 @@ var stockage = {
     color:var(--tone-bright);
     margin-left:1px;
   }
+  /* Les onglets passent à la ligne quand la place manque : la recherche et le thème restent à l'écran. */
   .top-tabs{
     display:flex;
+    flex-wrap:wrap;
+    flex:1 1 0;
+    min-width:0;
     align-items:flex-start;
     gap:6px;
     padding-left:28px;
@@ -273,6 +277,17 @@ var stockage = {
   }
   .top-tab:hover{ background:var(--sidebar-hover); color:#fff; }
   .top-tab.active{ background:var(--topnav-tab-active-bg); color:var(--topnav-tab-active-text); font-weight:600; }
+  /* Barre resserrée, puis onglets sur leur propre rangée quand le titre, les onglets et la recherche
+     ne tiennent plus sur une ligne. */
+  @media (max-width:1540px){
+    #topnav .brand{width:auto;}
+    .top-tabs{padding-left:16px; gap:2px;}
+    .top-tab{padding-left:9px; padding-right:9px;}
+  }
+  @media (min-width:821px) and (max-width:1300px){
+    #topnav{flex-wrap:wrap; row-gap:6px;}
+    .top-tabs{order:1; flex-basis:100%;}
+  }
 
   /* ---------- BODY-ROW (sidebar + main, sous le topnav) ---------- */
   #body-row{
@@ -1490,7 +1505,7 @@ var stockage = {
     body{height:auto; overflow:visible;}
     #topnav{flex-wrap:wrap; gap:10px; padding:10px 16px;}
     #topnav .brand{width:auto; padding-left:0;}
-    .top-tabs{padding-left:0; flex-wrap:wrap; max-width:100%;}
+    .top-tabs{padding-left:0; flex:1 1 auto; max-width:100%;}
     #body-row{flex-direction:column; height:auto; overflow:visible;}
     #sidebar{
       width:100%;
