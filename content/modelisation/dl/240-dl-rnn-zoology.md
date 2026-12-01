@@ -15,4 +15,7 @@ Un RNN simple souffre du vanishing gradient (cf. [Forward & Backward Propagation
 :::
 
 > [!TIP]
+> **Seq2Seq** : un encodeur lit la séquence d'entrée, un décodeur produit la séquence de sortie (traduction, résumé). Faire passer toute l'entrée par un seul vecteur limite les longues phrases : c'est ce qui a motivé l'[attention](#dl-transformer-attention).
+
+> [!TIP]
 > `activation='tanh'` est le choix par défaut (quasi systématique) pour une couche récurrente — sa sortie bornée entre −1 et 1 empêche l'état caché d'exploser au fil de la récurrence (ce que ReLU ne garantit pas), elle est centrée sur 0, et sa dérivée monte jusqu'à 1 (contre 0,25 pour sigmoid). tanh sature quand même : contre le vanishing gradient, ce sont les portes du LSTM/GRU qui agissent.
