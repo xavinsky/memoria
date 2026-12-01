@@ -13,6 +13,7 @@ Toute combinaison de fonctions linéaires reste une fonction linéaire (démonst
 
 :::compare
 - **ReLU — hidden layers, choix par défaut** : $f(x)=\max(0,x)$ — rapide à calculer, le premier choix pour les couches cachées des CNN et des réseaux denses
+- **Leaky ReLU** : petite pente pour $x<0$, contre les neurones « morts » de ReLU, qui sortent toujours 0 et ne s'entraînent plus
 - **GELU, SiLU / SwiGLU — Transformers** : variantes lisses de ReLU, utilisées dans les couches cachées des Transformers
 - **Sigmoid — dernière couche, classification binaire** : écrase entre 0 et 1, interprétable comme une probabilité (1 neurone de sortie)
 - **Softmax — dernière couche, classification multi-classe** : généralise sigmoid à k classes — transforme k scores en probabilités qui somment à 1 (softmax à 2 classes = sigmoid)
