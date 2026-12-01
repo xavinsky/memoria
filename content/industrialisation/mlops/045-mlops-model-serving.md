@@ -3,7 +3,7 @@ title: Servir un modèle — API, moteur, formats
 subgroup: Servir un modèle
 ---
 
-**Servir** un modèle : l'exposer à une application, le plus souvent par une API HTTP, avec une latence et un débit tenables (cf. [Latence & débit](#infra-observability-perf)).
+**Servir** un modèle : l'exposer à une application, le plus souvent par une API HTTP, avec une latence et un débit tenables (cf. [Latence & débit](#mlops-observability-perf)).
 
 :::compare
 - **Modèle ML classique** : une API écrite avec [FastAPI](https://fastapi.tiangolo.com/), le modèle chargé une fois au démarrage

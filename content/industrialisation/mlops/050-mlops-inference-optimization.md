@@ -11,7 +11,7 @@ Pour l'exposer à une application, cf. [Servir un modèle](#mlops-model-serving)
 :::
 
 > [!WARNING]
-> Servir un LLM avec une boucle PyTorch simple gaspille le GPU. Les **moteurs d'inférence LLM** combinent le [**continuous batching**](#infra-observability-perf) et une gestion fine du KV-cache (**PagedAttention** dans vLLM). L'[article de vLLM](https://arxiv.org/abs/2309.06180) mesure un débit 2 à 4 fois supérieur à latence égale face à des moteurs déjà optimisés (FasterTransformer, Orca).
+> Servir un LLM avec une boucle PyTorch simple gaspille le GPU. Les **moteurs d'inférence LLM** combinent le [**continuous batching**](#mlops-observability-perf) et une gestion fine du KV-cache (**PagedAttention** dans vLLM). L'[article de vLLM](https://arxiv.org/abs/2309.06180) mesure un débit 2 à 4 fois supérieur à latence égale face à des moteurs déjà optimisés (FasterTransformer, Orca).
 
 :::compare
 - **Servir à plusieurs utilisateurs** : **vLLM**, **SGLang**
