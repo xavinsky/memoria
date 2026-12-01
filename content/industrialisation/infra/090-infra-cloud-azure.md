@@ -65,7 +65,7 @@ appeler un modèle DÉJÀ entraîné par Microsoft pour une tâche standard (per
 - **Azure Document Intelligence** : OCR + extraction structurée de documents (anciennement **Form Recognizer**) — équivalent Azure de Document AI/Textract — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/)
 - **Azure Speech** : (ex-Azure AI Speech) reconnaissance ET synthèse vocale managées (audio ↔ texte) — équivalent Azure de Speech-to-Text/Transcribe (+ Text-to-Speech intégré) — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/)
 - **Azure Vision** : (ex-Azure AI Vision) vision par ordinateur managée, dont l'API Image Analysis 4.0 est retirée le 25 septembre 2028 — équivalent Azure de Vision AI/Rekognition — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/)
-- **Azure Language** : (ex-Azure AI Language) analyse de texte managée (sentiment, entités, classification) — équivalent Azure de Comprehend — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/language-service/)
+- **Azure Language** : (ex-Azure AI Language) analyse de texte managée (entités, détection de langue) ; analyse de sentiment, expressions clés, résumé et classification personnalisée sont retirés le 31 mars 2029 au profit des modèles Foundry — équivalent Azure de Comprehend — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/language-service/)
 :::
 
 > [!TIP]
