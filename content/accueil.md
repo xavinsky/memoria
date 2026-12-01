@@ -57,6 +57,14 @@ Suivre les expériences, déployer, optimiser l'inférence, surveiller la dériv
 
 ::::
 
+## Par où commencer
+
+| Profil | Parcours de lecture |
+|---|---|
+| Je découvre le ML | [Qu'est-ce que la modélisation](#intro-overview) → [ML, DL ou RL ?](#intro-ml-dl-choice) → [Workflow ML](#ml-lifecycle) → [Baseline](#ml-baseline-concept) → [Choisir sa métrique](#ml-choose-metric) → [Cross-Validation](#ml-cross-validation-concept) → [Bias/Variance](#ml-bias-variance) |
+| Je viens du ML et passe aux LLM | [Pourquoi les Transformers](#dl-transformer-why) → [Attention](#dl-transformer-attention) → [Tokenization](#dl-tokenization) → [Choisir un LLM](#aieng-llm-choice) → [Pourquoi le RAG](#aieng-rag-why) → [Tool Calling](#aieng-tool-calling) → [Évaluer un LLM ou un agent](#aieng-llm-evaluation-agents) → [Prompt injection](#aisec-prompt-injection) |
+| Je prépare une mise en production | [Tracking d'expériences](#mlops-experiment-tracking) → [CI/CD](#mlops-cicd) → [Servir un modèle](#mlops-model-serving) → [Coût d'un projet IA](#infra-cost) → [Data Drift vs Concept Drift](#infra-drift) → [Suivi d'un LLM](#mlops-llm-monitoring) → [AI Act & RGPD](#aisec-ai-act-rgpd) |
+
 ## Ce que contient le site
 
 | Onglet | Contenu | Quand l'ouvrir |
