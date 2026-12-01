@@ -10,6 +10,8 @@ Option 2 : apprendre (ou charger) un embedding **indépendant** de la tâche, en
 
 **Word2Vec** entraîne ce type d'embedding à partir des voisins immédiats de chaque mot (la **fenêtre**, ou window) : **CBOW** prédit le mot à partir de ses voisins, **skip-gram** les voisins à partir du mot — la couche cachée de ce réseau auxiliaire, une fois entraînée, **est** l'embedding : chaque mot y est représenté par son vecteur de poids appris.
 
+**GloVe** et **fastText** sont deux autres embeddings de mots pré-entraînés : GloVe part des comptages de co-occurrences sur tout le corpus ; fastText compose un mot à partir de fragments de caractères, et donne ainsi un vecteur aux mots jamais vus.
+
 :::compare
 - **layers.Embedding — spécifique à la tâche** : représentation optimale pour **le** problème posé, mais plus de paramètres à apprendre → entraînement plus lent
 - **Word2Vec — indépendant de la tâche** : entraînement très rapide, moins de paramètres pour le RNN en aval — mais représentation potentiellement sous-optimale pour la tâche précise
