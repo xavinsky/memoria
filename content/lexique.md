@@ -14,6 +14,10 @@ proportion de prédictions correctes sur l'ensemble des prédictions. [Modélisa
 
 mesure la corrélation entre une Time Series et ses versions décalées (lags) — sert à estimer l'ordre q d'un processus MA. [Modélisation ▸ Modèles ▸ Time Series ▸ Autocorrélation (ACF & PACF)](#ml-ts-autocorrelation)
 
+## Actor-Critic
+
+méthode de RL où un acteur choisit l'action et un critique estime la valeur pour réduire la variance du gradient. [Modélisation ▸ Policy gradient & Actor-Critic](#rl-policy-gradient)
+
 ## AdaBoost
 
 boosting qui repondère les observations mal classées à chaque itération, pour que le weak learner suivant s'y concentre davantage. [Modélisation ▸ Ensemble Methods](#ml-ensemble-methods)
@@ -109,6 +113,10 @@ entraîne plusieurs weak learners **en parallèle** sur des échantillons bootst
 ## Baseline (Baseline Score)
 
 score d'un modèle trivial (ex: `DummyRegressor`, `DummyClassifier`), utilisé comme point de comparaison minimal avant tout modèle réel. [Modélisation ▸ Baseline — pourquoi comparer avant de complexifier](#ml-baseline-concept)
+
+## Batch Normalization
+
+recentre et réduit les activations sur le batch, puis applique une échelle et un décalage appris. [Modélisation ▸ Batch & Layer Normalization](#dl-normalization-layers)
 
 ## Batch Size
 
@@ -250,6 +258,10 @@ la distribution des features en entrée change dans le temps (nouveaux profils, 
 
 fuite d'information du test set (ou du futur) dans l'entraînement, qui fausse l'évaluation à la hausse. [Modélisation ▸ Data Leakage](#ml-data-leakage-concept)
 
+## DBSCAN
+
+clustering par densité : les zones denses forment les clusters, les points isolés sont déclarés bruit. [Modélisation ▸ DBSCAN & HDBSCAN](#ml-dbscan)
+
 ## Décomposition (Time Series)
 
 sépare une série en Trend + Seasonal + Résidus (additive) ou Trend × Seasonal × Résidus (multiplicative). [Modélisation ▸ Modèles ▸ Time Series ▸ Décomposition](#ml-ts-decomposition)
@@ -286,6 +298,10 @@ entraîne un petit modèle "élève" à imiter la distribution de probabilité d
 
 mesure, toujours positive et non symétrique, de l'écart d'une distribution de probabilité à une autre. [Maths ▸ Entropie, cross-entropy & divergence KL](#proba-entropie-kl)
 
+## DPO (Direct Preference Optimization)
+
+règle un LLM directement sur des paires réponse préférée / rejetée, sans modèle de récompense. [Modélisation ▸ RLHF, DPO](#rl-preferences)
+
 ## DQN (Deep Q-Network)
 
 remplace la Q-table par un réseau de neurones qui prédit les Q-values à partir d'un état — passe à l'échelle sur des espaces d'états grands ou continus. [Modélisation ▸ Deep Q-Network (DQN) — dépasser la Q-table](#rl-dqn)
@@ -293,6 +309,18 @@ remplace la Q-table par un réseau de neurones qui prédit les Q-values à parti
 ## Dropout
 
 à chaque itération d'entraînement, désactive aléatoirement une fraction des neurones d'une couche — empêche le réseau de sur-dépendre d'un neurone particulier, améliore la généralisation. [Modélisation ▸ Dropout](#dl-dropout)
+
+## GAN (Generative Adversarial Network)
+
+générateur et discriminateur entraînés l'un contre l'autre. [Modélisation ▸ GAN](#dl-gan)
+
+## IoU (Intersection over Union)
+
+recouvrement entre une zone prédite et la vraie : surface commune divisée par la surface réunie. [Modélisation ▸ Détection & segmentation](#dl-cnn-detection-segmentation)
+
+## Isolation Forest
+
+détecte les anomalies par le peu de coupures aléatoires nécessaires pour les isoler. [Modélisation ▸ Détection d'anomalies](#ml-anomaly-detection)
 
 ## Loi de Poisson
 
@@ -914,6 +942,10 @@ nombre d'écarts-types séparant une observation de la moyenne — permet de com
 
 mini-batch de taille 1 — moins stable qu'un Gradient Descent classique mais beaucoup plus rapide sur les gros datasets, permet de sortir d'un minimum local. [Modélisation ▸ Variantes de la descente de gradient](#ml-solvers)
 
+## SHAP
+
+répartit l'écart d'une prédiction à la moyenne entre les variables, d'après les valeurs de Shapley. [Modélisation ▸ Explicabilité](#ml-explainability)
+
 ## SimpleRNN
 
 couche récurrente la plus simple et la plus rapide à entraîner, mais à mémoire courte (vanishing gradient marqué à travers le temps). [Modélisation ▸ SimpleRNN, LSTM, GRU](#dl-rnn-zoology)
@@ -1061,6 +1093,10 @@ le modèle est trop simple pour capter les patterns des données — scores trai
 ## Universal Approximation Theorem
 
 un réseau dense avec une seule couche cachée peut en théorie approximer n'importe quelle fonction continue — ne garantit **pas** qu'on puisse facilement trouver ces paramètres optimaux. [Modélisation ▸ Entraînement — loss & optimizer](#dl-training-loss-optim)
+
+## VAE (autoencodeur variationnel)
+
+autoencodeur dont l'espace latent est probabiliste, utilisable pour générer. [Modélisation ▸ VAE](#dl-vae)
 
 ## Vanishing Gradient
 
