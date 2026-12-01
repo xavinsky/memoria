@@ -4,6 +4,8 @@ subgroup: Modèles
 subsubgroup: Séries temporelles
 ---
 
+[[P:AutoReg]] · [[P:ARIMA]] (statsmodels)
+
 ```math
 AR(p): \quad Y_t = \alpha + \beta_1 Y_{t-1} + \beta_2 Y_{t-2} + \cdots + \beta_p Y_{t-p} + \epsilon_t
 ```

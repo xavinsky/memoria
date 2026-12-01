@@ -4,6 +4,8 @@ subgroup: Modèles
 subsubgroup: Voisins & similarité
 ---
 
+[[NP:NearestNeighbors]] (scikit-learn) · [[P:ALS]] (Spark MLlib)
+
 Deux familles : les méthodes **memory-based** (décrites ici : on précalcule des similarités entre items ou entre utilisateurs, réutilisées directement) et les méthodes **model-based**, surtout la **factorisation de matrice** (SVD, ALS), qui apprend un vecteur par utilisateur et par item à partir des seules notes observées.
 
 :::compare

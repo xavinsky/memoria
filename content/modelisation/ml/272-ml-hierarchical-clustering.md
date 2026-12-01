@@ -4,6 +4,8 @@ subgroup: Modèles
 subsubgroup: Clustering & anomalies
 ---
 
+[[NP:AgglomerativeClustering]]
+
 Alternative à K-Means qui ne demande pas de fixer K à l'avance : construit un **arbre** de fusions successives (bottom-up), qu'on peut ensuite "couper" à la hauteur voulue pour obtenir le nombre de clusters souhaité.
 
 1. Chaque observation démarre dans son **propre** cluster

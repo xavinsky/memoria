@@ -4,6 +4,8 @@ subgroup: Modèles
 subsubgroup: Réduction de dimension
 ---
 
+[[NP:TSNE]] (scikit-learn) · [[NP:UMAP]] (umap-learn)
+
 Réductions de dimension **non linéaires** : elles rapprochent en 2D les points voisins dans l'espace d'origine, là où la [PCA](#ml-pca) ne fait que des projections linéaires.
 
 :::compare
