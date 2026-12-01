@@ -3,7 +3,7 @@ title: Équivalences multi-cloud
 subgroup: Cloud
 ---
 
-Une ligne par besoin, une colonne par fournisseur. Détail de chacun : [GCP](#infra-cloud-gcp), [AWS](#infra-cloud-aws), [Azure](#infra-cloud-azure), [OVHcloud](#infra-cloud-ovh) ; [Scaleway](https://www.scaleway.com/en/docs/) est, comme OVHcloud, un fournisseur européen (français). « — » : pas d'équivalent managé trouvé (au 1er décembre 2026).
+Une ligne par besoin, une colonne par fournisseur. Détail de chacun : [GCP](#infra-cloud-gcp), [AWS](#infra-cloud-aws), [Azure](#infra-cloud-azure), [OVHcloud](#infra-cloud-ovh), [Scaleway](#infra-cloud-scaleway). OVHcloud et Scaleway sont des fournisseurs européens (français). « — » : pas d'équivalent managé trouvé (au 1er décembre 2026).
 
 | Besoin | GCP | AWS | Azure | OVHcloud | Scaleway |
 |---|---|---|---|---|---|
@@ -13,13 +13,13 @@ Une ligne par besoin, une colonne par fournisseur. Détail de chacun : [GCP](#in
 | Orchestration de pipelines | [Managed Service for Apache Airflow](https://tekio.org/memoria-gcp/managed-service-for-apache-airflow.html) | MWAA | Data Factory | — | Data Orchestrator (bêta) |
 | ML en SQL | [BigQuery ML](https://tekio.org/memoria-gcp/bigquery-ml.html) | Redshift ML | — | — | — |
 | Plateforme MLOps | [Gemini Enterprise Agent Platform](https://tekio.org/memoria-gcp/gemini-enterprise-agent-platform.html) | SageMaker AI | Azure Machine Learning | AI Training, AI Deploy | — |
-| Notebooks managés | [Workbench, Colab Enterprise](https://tekio.org/memoria-gcp/gemini-enterprise-agent-platform.html) | SageMaker | Azure Machine Learning | AI Notebooks | — |
+| Notebooks managés | [Workbench, Colab Enterprise](https://tekio.org/memoria-gcp/gemini-enterprise-agent-platform.html) | SageMaker | Azure Machine Learning | AI Notebooks | JupyterLab des clusters Spark |
 | Instances GPU | [Compute Engine](https://tekio.org/memoria-gcp/compute-engine.html) | EC2 (P, G) | VM NC, ND | Instances GPU | GPU Instances |
 | Accélérateur propre | [Cloud TPU](https://tekio.org/memoria-gcp/cloud-tpu.html) | Trainium, Inferentia | — | — | — |
 | Kubernetes managé | [GKE](https://tekio.org/memoria-gcp/gke.html) | EKS | AKS | Managed Kubernetes | Kubernetes Kapsule |
 | Modèles prêts à appeler | [Model Garden](https://tekio.org/memoria-gcp/model-garden.html) | Bedrock | Microsoft Foundry | AI Endpoints | Generative APIs |
 | Construire des agents | [ADK, Agent Studio](https://tekio.org/memoria-gcp/construire-un-agent.html) | Bedrock AgentCore | Foundry Agent Service | AI Agents (alpha) | — |
-| Base vectorielle | [Vector Search](https://tekio.org/memoria-gcp/rag.html) | OpenSearch Service | Foundry IQ (AI Search) | Managed OpenSearch | OpenSearch |
+| Base vectorielle | [Vector Search](https://tekio.org/memoria-gcp/rag.html) | OpenSearch Service | Foundry IQ (AI Search) | Managed OpenSearch | PostgreSQL (pgvector), OpenSearch |
 | Feature store | [Agent Platform Feature Store](https://tekio.org/memoria-gcp/mlops.html) | SageMaker Feature Store | Azure ML feature store | — | — |
 | Documents (OCR) | [Document AI](https://tekio.org/memoria-gcp/document-ai.html) | Textract | Document Intelligence | modèle vision (AI Endpoints) | modèle OCR (Generative APIs) |
 | Audio → texte | [Speech-to-Text](https://tekio.org/memoria-gcp/speech-to-text.html) | Transcribe | Azure Speech | Whisper (AI Endpoints) | Whisper (Generative APIs) |
