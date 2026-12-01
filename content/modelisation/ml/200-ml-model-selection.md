@@ -6,7 +6,7 @@ subgroup: Concepts Modèles
 ![](../../diagrams/ml-model-selection-1.svg)
 
 > [!TIP]
-> 👉 Les tableaux suivent la [carte de choix de scikit-learn](https://scikit-learn.org/stable/machine_learning_map.html). **Sur données tabulaires**, un gradient boosting (`HistGradientBoosting*`, LightGBM, XGBoost — cf. [Ensemble Methods](#ml-ensemble-methods)) est un choix fort à essayer d'emblée, après le modèle linéaire de référence.
+> Les tableaux suivent la [carte de choix de scikit-learn](https://scikit-learn.org/stable/machine_learning_map.html). **Sur données tabulaires**, un gradient boosting (`HistGradientBoosting*`, LightGBM, XGBoost — cf. [Ensemble Methods](#ml-ensemble-methods)) est un choix fort à essayer d'emblée, après le modèle linéaire de référence.
 
 :::category Classification {#cat-classification}
 prédire une catégorie parmi un nombre fini de classes connues : target discrète, labels disponibles.
@@ -31,7 +31,7 @@ prédire une quantité continue : target numérique, labels disponibles.
 | ≥100K | \- | [[P:SGDRegressor\|SGD linéaire\|ml-solvers]] | \- |
 
 > [!TIP]
-> 👉 **Escalade Ensemble Methods** (au-delà de Random Forest, en classification comme en régression) : AdaBoost, GradientBoosting, XGBoost — mêmes cas d'usage, souvent plus performants mais plus longs à tuner ; Voting/Stacking combinent plusieurs des modèles ci-dessus plutôt que d'en remplacer un seul (cf. [Ensemble Methods](#ml-ensemble-methods)). **Time Series** (structure temporelle, ex: ARIMA/SARIMA) est un cas particulier de régression que ce radar générique sklearn ne couvre pas — cf. [Décomposition](#ml-ts-decomposition).
+> **Escalade Ensemble Methods** (au-delà de Random Forest, en classification comme en régression) : AdaBoost, GradientBoosting, XGBoost — mêmes cas d'usage, souvent plus performants mais plus longs à tuner ; Voting/Stacking combinent plusieurs des modèles ci-dessus plutôt que d'en remplacer un seul (cf. [Ensemble Methods](#ml-ensemble-methods)). **Time Series** (structure temporelle, ex: ARIMA/SARIMA) est un cas particulier de régression que ce radar générique sklearn ne couvre pas — cf. [Décomposition](#ml-ts-decomposition).
 
 ---
 
@@ -59,7 +59,7 @@ compresser le nombre de features (visualiser en 2D/3D, accélérer un modèle en
 | Non | \- | \- | cas difficile — pas de recommandation directe |
 
 > [!TIP]
-> 👉 **Cas spécifique texte** : LDA (topic modeling) est une forme de "clustering" de documents par thème sur données textuelles — hors du radar sklearn générique ci-dessus, cf. [LDA](#ml-nlp-lda).
+> **Cas spécifique texte** : LDA (topic modeling) est une forme de "clustering" de documents par thème sur données textuelles — hors du radar sklearn générique ci-dessus, cf. [LDA](#ml-nlp-lda).
 
 :::compare
 - {p} **Modèles paramétriques [P]** : nombre fixe de paramètres β à apprendre, indépendant de n (ex: LinearRegression, LogisticRegression, réseaux de neurones) — rapides à entraîner même sur de gros datasets (Stochastic Gradient Descent), mais nécessitent une hypothèse h a priori sur la structure des données

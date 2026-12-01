@@ -11,4 +11,4 @@ Une fois un modèle déployé (cf. [MLOps ▸ Format d'inférence & moteurs](#ml
 :::
 
 > [!TIP]
-> 👉 Débit et latence s'opposent par la **taille du batch** : plus de requêtes traitées ensemble, plus de débit, mais chaque token d'une requête peut attendre davantage. Le **continuous batching** ajoute et retire des requêtes à chaque itération de décodage au lieu d'attendre la fin de tout un lot (batching statique) : le GPU reste occupé et l'attente diminue.
+> Débit et latence s'opposent par la **taille du batch** : plus de requêtes traitées ensemble, plus de débit, mais chaque token d'une requête peut attendre davantage. Le **continuous batching** ajoute et retire des requêtes à chaque itération de décodage au lieu d'attendre la fin de tout un lot (batching statique) : le GPU reste occupé et l'attente diminue.

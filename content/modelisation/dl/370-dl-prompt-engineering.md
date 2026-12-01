@@ -13,10 +13,10 @@ Formuler soigneusement l'instruction donnée à un LLM pour améliorer sa répon
 :::
 
 > [!TIP]
-> 👉 **Prompt système** : instructions permanentes (rôle, ton, règles) séparées du message de l'utilisateur. **Sortie structurée** : demander un format imposé par un **JSON Schema**, que beaucoup d'API font respecter au décodage.
+> **Prompt système** : instructions permanentes (rôle, ton, règles) séparées du message de l'utilisateur. **Sortie structurée** : demander un format imposé par un **JSON Schema**, que beaucoup d'API font respecter au décodage.
 
 > [!TIP]
-> 👉 Un prompt bien structuré (rôle donné au modèle, format de sortie attendu explicite, contraintes précisées) réduit la variance des réponses — surtout utile avant d'envisager un fine-tuning, nettement plus coûteux.
+> Un prompt bien structuré (rôle donné au modèle, format de sortie attendu explicite, contraintes précisées) réduit la variance des réponses — surtout utile avant d'envisager un fine-tuning, nettement plus coûteux.
 
 > [!TIP]
-> 🔗 **Voir en pratique** : [AmeliorIA ▸ Optimisation du prompt](https://tekio.org/amelioria/optimisation-prompt.html) (recherche automatique du prompt, mesurée)
+> **Voir en pratique** : [AmeliorIA ▸ Optimisation du prompt](https://tekio.org/amelioria/optimisation-prompt.html) (recherche automatique du prompt, mesurée)

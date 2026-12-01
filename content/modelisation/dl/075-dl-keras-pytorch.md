@@ -24,10 +24,10 @@ Les deux bibliothèques construisent les mêmes réseaux. La différence de fond
 | Sauvegarde | `model.save` (architecture et poids) | `torch.save(model.state_dict(), …)` (poids) |
 
 > [!WARNING]
-> ⚠️ **Oublier `model.eval()`** laisse le Dropout actif et fausse les prédictions, sans aucune erreur.
+> **Oublier `model.eval()`** laisse le Dropout actif et fausse les prédictions, sans aucune erreur.
 
 > [!TIP]
-> 👉 Syntaxes côte à côte : [Sequential](#syn-dl-sequential), [Compiler & entraîner](#syn-dl-compile-fit), [Historique](#syn-dl-history), [Early Stopping](#syn-dl-early-stopping), [Sauvegarder un modèle](#syn-dl-save-load).
+> Syntaxes côte à côte : [Sequential](#syn-dl-sequential), [Compiler & entraîner](#syn-dl-compile-fit), [Historique](#syn-dl-history), [Early Stopping](#syn-dl-early-stopping), [Sauvegarder un modèle](#syn-dl-save-load).
 
 > [!TIP]
-> 🔗 **Voir en pratique** : [AmeliorIA ▸ PEFT](https://tekio.org/amelioria/peft.html) (méthode et exemple en PyTorch)
+> **Voir en pratique** : [AmeliorIA ▸ PEFT](https://tekio.org/amelioria/peft.html) (méthode et exemple en PyTorch)

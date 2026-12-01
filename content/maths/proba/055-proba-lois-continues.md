@@ -36,4 +36,4 @@ Var(X) = \mathbb{E}\big[(X-\mathbb{E}[X])^2\big] = \mathbb{E}[X^2] - \mathbb{E}[
 | Exponentielle(λ) | $1/\lambda$ | $1/\lambda^2$ |
 
 > [!TIP]
-> 👉 Voir aussi les [lois discrètes](#proba-lois-discretes) et la [loi normale](#inference-loi-normale).
+> Voir aussi les [lois discrètes](#proba-lois-discretes) et la [loi normale](#inference-loi-normale).

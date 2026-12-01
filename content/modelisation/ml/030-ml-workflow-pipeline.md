@@ -6,7 +6,7 @@ subgroup: Workflow
 ![](../../diagrams/ml-workflow-pipeline-1.html)
 
 > [!TIP]
-> 👉 Étapes 1-3 (Explorer, Nettoyer, Séparer train/test) détaillées une seule fois dans [Workflow ML](#ml-lifecycle) — identiques avec ou sans pipeline.
+> Étapes 1-3 (Explorer, Nettoyer, Séparer train/test) détaillées une seule fois dans [Workflow ML](#ml-lifecycle) — identiques avec ou sans pipeline.
 
 ::::derivation {start=4}
 
@@ -34,7 +34,7 @@ preproc = **make_column_transformer**(
 ```
 
 > [!WARNING]
-> ⚠️ Ne pas oublier `remainder='passthrough'` : sans lui, toute colonne non sélectionnée par le `ColumnTransformer` (ni numérique ni catégorielle) est supprimée par défaut.
+> Ne pas oublier `remainder='passthrough'` : sans lui, toute colonne non sélectionnée par le `ColumnTransformer` (ni numérique ni catégorielle) est supprimée par défaut.
 
 **Créer une nouvelle feature en parallèle** — un `FeatureUnion` applique plusieurs transformers au **même** jeu de colonnes puis concatène les résultats, utile pour ajouter une feature calculée en plus du preprocessing existant.
 
@@ -44,7 +44,7 @@ preproc_full = **make_union**(preproc, ratio)
 ```
 
 > [!TIP]
-> 👉 `FunctionTransformer` ne marche que pour une transformation **stateless** (qui n'apprend rien pendant `.fit()`, comme ce ratio). Si la feature a besoin de calculer **et** stocker une information pendant le fit (ex: une moyenne apprise sur le train), il faut écrire sa propre classe (`MyCustomTransformer`, héritant de `TransformerMixin`/`BaseEstimator`) — cf. [Transformers personnalisés](#syn-ml-pipelines-custom), page Syntaxes.
+> `FunctionTransformer` ne marche que pour une transformation **stateless** (qui n'apprend rien pendant `.fit()`, comme ce ratio). Si la feature a besoin de calculer **et** stocker une information pendant le fit (ex: une moyenne apprise sur le train), il faut écrire sa propre classe (`MyCustomTransformer`, héritant de `TransformerMixin`/`BaseEstimator`) — cf. [Transformers personnalisés](#syn-ml-pipelines-custom), page Syntaxes.
 
 **Classes/méthodes utilisables à cette étape** : `pd.to_datetime`, `pd.to_numeric` (conversion de types), `ColumnTransformer`, `make_column_transformer`, `make_column_selector`, `SimpleImputer`, `StandardScaler`, `OneHotEncoder`, `FeatureUnion`, `make_union`, `FunctionTransformer` (cf. [Dates et temps](#syn-pandas-dates), Nettoyage des données, [Pipelines](#syn-ml-pipelines-preproc), page Syntaxes).
 
@@ -69,10 +69,10 @@ pipeline = **make_pipeline**(preproc, model)
 Estime la performance avant de toucher au test set.
 
 > [!TIP]
-> 👉 **Choisir K** : compromis fiabilité / temps de calcul — règle empirique : K=5 ou K=10.
+> **Choisir K** : compromis fiabilité / temps de calcul — règle empirique : K=5 ou K=10.
 
 > [!WARNING]
-> ⚠️ **Ce que `cross_validate` ne fait pas** : elle ne renvoie pas un modèle entraîné, elle ne fait que scorer un modèle hypothétique entraîné sur tout le dataset — pour obtenir un modèle utilisable, il faut ensuite le fit sur l'ensemble des données.
+> **Ce que `cross_validate` ne fait pas** : elle ne renvoie pas un modèle entraîné, elle ne fait que scorer un modèle hypothétique entraîné sur tout le dataset — pour obtenir un modèle utilisable, il faut ensuite le fit sur l'ensemble des données.
 
 ```
 cv_results = **cross_validate**(pipeline, X_train, y_train, cv=5)
@@ -101,7 +101,7 @@ search.fit(X_train, y_train)
 Jamais vu à l'entraînement — comparer au Baseline Score, puis choisir la métrique adaptée à la tâche (métrique par défaut dépendante du modèle : R² pour LinearRegression, accuracy pour LogisticRegression) — à comparer au score de cross-validation de l'étape précédente. `.fit()` sur le pipeline entraîne le preprocessing **et** le modèle en un seul appel.
 
 > [!TIP]
-> 👉 **Pourquoi un modèle baseline** : point de comparaison minimal avant tout modèle réel — permet de juger si le modèle apporte vraiment de la valeur, et d'avancer rapidement dans le pipeline sans attendre d'avoir le modèle final.
+> **Pourquoi un modèle baseline** : point de comparaison minimal avant tout modèle réel — permet de juger si le modèle apporte vraiment de la valeur, et d'avancer rapidement dans le pipeline sans attendre d'avoir le modèle final.
 
 ```
 pipeline.**fit**(X_train, y_train)
@@ -125,7 +125,7 @@ abs(cv_score - test_score)
 **Classes/méthodes utilisables à cette étape** : `learning_curve` pour diagnostiquer plus finement (cf. [Bias/Variance tradeoff](#ml-bias-variance)).
 
 > [!TIP]
-> 👉 **Feature Selection, 2ᵉ passage** : une fois un premier modèle entraîné, `permutation_importance` révèle les features réellement utiles **pour ce** modèle (contrairement à la corrélation, faite avant tout modèle) — retirer les features faibles puis reboucler sur l'étape Entraîner ("remodel") si ça améliore le score (cf. [Feature Selection](#syn-ml-feature-selection), page Syntaxes).
+> **Feature Selection, 2ᵉ passage** : une fois un premier modèle entraîné, `permutation_importance` révèle les features réellement utiles **pour ce** modèle (contrairement à la corrélation, faite avant tout modèle) — retirer les features faibles puis reboucler sur l'étape Entraîner ("remodel") si ça améliore le score (cf. [Feature Selection](#syn-ml-feature-selection), page Syntaxes).
 
 :::
 

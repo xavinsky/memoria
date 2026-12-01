@@ -16,7 +16,7 @@ Option 2 : apprendre (ou charger) un embedding **indépendant** de la tâche, en
 :::
 
 > [!TIP]
-> 👉 En pratique : préférer Word2Vec sur un petit corpus (avec ses poids pré-entraînés, en Transfer Learning) — `layers.Embedding` a besoin de beaucoup de données pour apprendre une bonne représentation from scratch.
+> En pratique : préférer Word2Vec sur un petit corpus (avec ses poids pré-entraînés, en Transfer Learning) — `layers.Embedding` a besoin de beaucoup de données pour apprendre une bonne représentation from scratch.
 
 > [!TIP]
-> 👉 Pour représenter une phrase ou un document (recherche, RAG), on utilise plutôt des **embeddings de phrases** issus d'un Transformer (ex: sentence-transformers), cf. [Pipeline RAG](#aieng-rag-pipeline).
+> Pour représenter une phrase ou un document (recherche, RAG), on utilise plutôt des **embeddings de phrases** issus d'un Transformer (ex: sentence-transformers), cf. [Pipeline RAG](#aieng-rag-pipeline).

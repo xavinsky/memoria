@@ -18,7 +18,7 @@ Ré-entraîner depuis zéro un réseau au niveau des architectures de référenc
 5. **Fine-tuning** : dégeler ensuite les dernières couches de convolution et poursuivre avec un **learning rate faible** (les couches BatchNormalization restent en mode inférence)
 
 > [!TIP]
-> 👉 Plusieurs modèles pré-entraînés sont disponibles directement dans Keras (`keras.applications` — ResNet50, EfficientNet, ConvNeXt, VGG16...), avec leurs poids ImageNet.
+> Plusieurs modèles pré-entraînés sont disponibles directement dans Keras (`keras.applications` — ResNet50, EfficientNet, ConvNeXt, VGG16...), avec leurs poids ImageNet.
 
 > [!TIP]
-> 🔗 **Voir en pratique** : [AmeliorIA ▸ Fine-tuning supervisé](https://tekio.org/amelioria/fine-tuning-supervise.html) (dont un Vision Transformer)
+> **Voir en pratique** : [AmeliorIA ▸ Fine-tuning supervisé](https://tekio.org/amelioria/fine-tuning-supervise.html) (dont un Vision Transformer)

@@ -14,4 +14,4 @@ TPR = recall = \dfrac{TP}{TP+FN} \qquad FPR = \dfrac{FP}{FP+TN}
 **PR-AUC (Average Precision)** — aire sous la courbe precision-recall : à préférer à l'AUC-ROC sur un dataset **fortement** déséquilibré (l'AUC-ROC reste optimiste, le grand nombre de vrais négatifs écrasant le FPR ; la PR-AUC se concentre sur la classe positive rare).
 
 > [!TIP]
-> 👉 Implémentation Sklearn (`roc_curve`, `roc_auc_score`, `average_precision_score`) — cf. page Syntaxes ▸ [ROC-AUC](#syn-ml-roc-auc).
+> Implémentation Sklearn (`roc_curve`, `roc_auc_score`, `average_precision_score`) — cf. page Syntaxes ▸ [ROC-AUC](#syn-ml-roc-auc).

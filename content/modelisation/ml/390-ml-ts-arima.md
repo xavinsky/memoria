@@ -28,7 +28,7 @@ Y_t = \alpha + \beta_1 Y_{t-1} + \cdots + \beta_p Y_{t-p} + \phi_1 \epsilon_{t-1
 6. Inspecter les résidus (ACF/PACF) : bruit blanc → terminé, sinon itérer
 
 > [!TIP]
-> 👉 **Box-Jenkins Method** — nom de cette démarche complète ; `auto_arima` (page Syntaxes) automatise l'étape 3-5 par grid search sur l'AIC.
+> **Box-Jenkins Method** — nom de cette démarche complète ; `auto_arima` (page Syntaxes) automatise l'étape 3-5 par grid search sur l'AIC.
 
 > [!TIP]
-> 👉 **SARIMA(p,d,q)(P,D,Q)[S]** — étend ARIMA avec 3 hyperparamètres supplémentaires pour la saisonnalité (mêmes rôles que p,d,q mais au niveau du lag saisonnier m=S, ex: S=12 pour une saisonnalité annuelle) — évite d'avoir à déseasonnaliser la série manuellement en amont.
+> **SARIMA(p,d,q)(P,D,Q)[S]** — étend ARIMA avec 3 hyperparamètres supplémentaires pour la saisonnalité (mêmes rôles que p,d,q mais au niveau du lag saisonnier m=S, ex: S=12 pour une saisonnalité annuelle) — évite d'avoir à déseasonnaliser la série manuellement en amont.

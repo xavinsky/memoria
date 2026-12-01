@@ -13,4 +13,4 @@ Un RNN (même LSTM/GRU, cf. [SimpleRNN, LSTM, GRU](#dl-rnn-zoology)) souffre de 
 :::
 
 > [!TIP]
-> 👉 Le **Transformer** (papier "Attention is All You Need", 2017) répond aux trois à la fois : il traite **toute** la séquence **en parallèle**, via un mécanisme d'**attention** plutôt qu'un état interne séquentiel — à la base des LLM actuels (ChatGPT, Claude, Gemini...).
+> Le **Transformer** (papier "Attention is All You Need", 2017) répond aux trois à la fois : il traite **toute** la séquence **en parallèle**, via un mécanisme d'**attention** plutôt qu'un état interne séquentiel — à la base des LLM actuels (ChatGPT, Claude, Gemini...).

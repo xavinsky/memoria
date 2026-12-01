@@ -16,7 +16,7 @@ Un modèle en production se reconstruit : nouvelles données, nouveau code, nouv
 :::
 
 > [!WARNING]
-> ⚠️ **Trois choses à versionner ensemble** : le code, les données et le modèle. Sans l'une des trois, un résultat ne se reproduit pas.
+> **Trois choses à versionner ensemble** : le code, les données et le modèle. Sans l'une des trois, un résultat ne se reproduit pas.
 
 > [!TIP]
-> 🔗 **Voir en pratique** : [ExemplIA ▸ Tri des tickets](https://tekio.org/exemplia/tri-tickets.html) (runs comparés, alias champion) · [MemorIA GCP ▸ CI/CD data et IA](https://tekio.org/memoria-gcp/cicd-data-ia.html)
+> **Voir en pratique** : [ExemplIA ▸ Tri des tickets](https://tekio.org/exemplia/tri-tickets.html) (runs comparés, alias champion) · [MemorIA GCP ▸ CI/CD data et IA](https://tekio.org/memoria-gcp/cicd-data-ia.html)

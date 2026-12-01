@@ -22,15 +22,15 @@ Descend itérativement la Loss Function en suivant la pente inverse de son gradi
 :::
 
 > [!TIP]
-> 👉 **Minimum local vs global** — un minimum local minimise la Loss au **voisinage** d'un point, sans être forcément le minimum absolu (global) sur tout le domaine ; si la fonction n'est pas convexe, la descente peut y rester bloquée selon le point de départ (une Loss convexe comme la SSR de l'OLS n'a qu'un seul minimum, donc ce risque n'existe pas pour elle).
+> **Minimum local vs global** — un minimum local minimise la Loss au **voisinage** d'un point, sans être forcément le minimum absolu (global) sur tout le domaine ; si la fonction n'est pas convexe, la descente peut y rester bloquée selon le point de départ (une Loss convexe comme la SSR de l'OLS n'a qu'un seul minimum, donc ce risque n'existe pas pour elle).
 
 > [!TIP]
-> 💡 Toujours scaler les features (cf. [Feature Scaling](#syn-ml-scaling)) : la descente de gradient converge plus vite quand les features sont à la même échelle.
+> Toujours scaler les features (cf. [Feature Scaling](#syn-ml-scaling)) : la descente de gradient converge plus vite quand les features sont à la même échelle.
 
 **Critères d'arrêt** : minimum step size (ex: 0.001) ou nombre maximum d'epochs (ex: 1000).
 
 > [!TIP]
-> 👉 Même principe qu'en Deep Learning (cf. [Early Stopping & jeu de validation](#dl-early-stopping)) : la loss du **train** set décroît toujours, mais celle d'un jeu de **validation** dédié (jamais le test set) finit par remonter (overfitting) — s'arrêter dès cette remontée, avec de la patience si la loss est bruitée (mini-batch/SGD).
+> Même principe qu'en Deep Learning (cf. [Early Stopping & jeu de validation](#dl-early-stopping)) : la loss du **train** set décroît toujours, mais celle d'un jeu de **validation** dédié (jamais le test set) finit par remonter (overfitting) — s'arrêter dès cette remontée, avec de la patience si la loss est bruitée (mini-batch/SGD).
 
 ```math
 \nabla SSR(\beta) = -2X^T(y-\hat y)

@@ -16,7 +16,7 @@ Avant d'employer un modèle ou un jeu de données, deux questions : **à quoi se
 | Licence propre à l'éditeur (ex: [Llama](https://www.llama.com/llama4/license/)) | Sous conditions | Llama 4 : mention « Built with Llama », nom des modèles dérivés commençant par « Llama », accord à demander au-delà de 700 millions d'utilisateurs actifs par mois, politique d'usage |
 
 > [!WARNING]
-> ⚠️ **Poids ouverts ≠ open source** : des poids téléchargeables ne donnent ni tous les droits d'usage, ni les données et le code d'entraînement. La [définition de l'IA open source](https://opensource.org/ai/open-source-ai-definition) de l'OSI demande les poids, le code et une information suffisante sur les données.
+> **Poids ouverts ≠ open source** : des poids téléchargeables ne donnent ni tous les droits d'usage, ni les données et le code d'entraînement. La [définition de l'IA open source](https://opensource.org/ai/open-source-ai-definition) de l'OSI demande les poids, le code et une information suffisante sur les données.
 
 > [!TIP]
-> 👉 Vérifier la licence du **modèle de base**, de ses dérivés (un modèle réglé garde les contraintes de sa base) et des **données**. L'[AI Act](#aisec-ai-act-rgpd) ajoute ses propres obligations de documentation.
+> Vérifier la licence du **modèle de base**, de ses dérivés (un modèle réglé garde les contraintes de sa base) et des **données**. L'[AI Act](#aisec-ai-act-rgpd) ajoute ses propres obligations de documentation.

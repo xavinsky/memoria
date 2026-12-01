@@ -36,4 +36,4 @@ R^2 = 1 - \dfrac{\sum_i (y_i-\hat y_i)^2}{\sum_i (y_i-\bar y)^2}
 ```
 
 > [!TIP]
-> 👉 Implémentation Sklearn de chacune (cf. page Syntaxes ▸ [Métriques de régression](#syn-ml-metrics-regression)).
+> Implémentation Sklearn de chacune (cf. page Syntaxes ▸ [Métriques de régression](#syn-ml-metrics-regression)).

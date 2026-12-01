@@ -12,7 +12,7 @@ features numériques/catégorielles en colonnes, comme pour du ML classique — 
 Toujours un réseau **Dense (DNN)**, cf. [Neurone, Layer, Réseau](#dl-neuron-network) — la tâche ne détermine que la couche de sortie (cf. [Construire l'architecture — règles de choix](#dl-architecture-rules)), jamais l'architecture elle-même.
 
 > [!TIP]
-> 👉 Sur du tabulaire, le Machine Learning classique (Random Forest, Gradient Boosting...) reste souvent **plus** performant et bien plus rapide à entraîner qu'un DNN — le Deep Learning brille surtout sur des données non structurées (image/séquence/texte). Cf. [Choisir son modèle](#ml-model-selection), avant de partir sur un DNN par défaut.
+> Sur du tabulaire, le Machine Learning classique (Random Forest, Gradient Boosting...) reste souvent **plus** performant et bien plus rapide à entraîner qu'un DNN — le Deep Learning brille surtout sur des données non structurées (image/séquence/texte). Cf. [Choisir son modèle](#ml-model-selection), avant de partir sur un DNN par défaut.
 
 ---
 
@@ -50,4 +50,4 @@ une phrase = une séquence de tokens, cf. [Tokenization](#dl-tokenization) — m
 | Génération de texte / usage conversationnel | \- | LLM via API, ou modèle ouvert servi en local (Ollama, vLLM), plutôt qu'un entraînement — cf. [Moteurs d'inférence](#mlops-inference-optimization) |
 
 > [!TIP]
-> 👉 **Cas spécifiques déjà couverts** : LDA (topic modeling, une forme de clustering de documents par thème) reste un modèle Machine Learning classique, pas Deep Learning — cf. [LDA](#ml-nlp-lda).
+> **Cas spécifiques déjà couverts** : LDA (topic modeling, une forme de clustering de documents par thème) reste un modèle Machine Learning classique, pas Deep Learning — cf. [LDA](#ml-nlp-lda).

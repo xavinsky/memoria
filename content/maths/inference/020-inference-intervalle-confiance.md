@@ -29,4 +29,4 @@ upper = mu_estim.**ppf**((1 + confidence) / 2)
 **Taille d'échantillon n suffisante pour appliquer le TCL** (repères d'usage, pas des théorèmes : plus la loi est asymétrique, plus il faut d'observations) : n > 30 → le TCL s'applique, on peut utiliser l'écart-type d'échantillon s pour approximer σ. n > 10 **et** données non skewed / sans outliers → le TCL s'applique encore. Population déjà connue comme normale → le TCL s'applique quel que soit n, même très petit (à part : n < 10% × N pour considérer les tirages indépendants même sans remise).
 
 > [!WARNING]
-> ⚠️ Quand σ est **inconnu** et remplacé par s, l'intervalle exact (population normale) utilise le quantile de **Student** à la place de $z^*$, d'autant plus utile que n est petit (cf. [t-test](#inference-t-test)).
+> Quand σ est **inconnu** et remplacé par s, l'intervalle exact (population normale) utilise le quantile de **Student** à la place de $z^*$, d'autant plus utile que n est petit (cf. [t-test](#inference-t-test)).

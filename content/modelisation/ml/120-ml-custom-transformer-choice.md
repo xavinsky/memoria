@@ -12,4 +12,4 @@ Au-delà des transformers Sklearn standards (SimpleImputer, StandardScaler, OneH
 :::
 
 > [!TIP]
-> 👉 `BaseEstimator` fournit `get_params()`/`set_params()` (requis par toute Pipeline) ; `TransformerMixin` fournit `fit_transform()` automatiquement à partir de `fit()` et `transform()` — cf. [Transformers personnalisés](#syn-ml-pipelines-custom), page Syntaxes, pour le squelette de classe.
+> `BaseEstimator` fournit `get_params()`/`set_params()` (requis par toute Pipeline) ; `TransformerMixin` fournit `fit_transform()` automatiquement à partir de `fit()` et `transform()` — cf. [Transformers personnalisés](#syn-ml-pipelines-custom), page Syntaxes, pour le squelette de classe.

@@ -21,4 +21,4 @@ a \cdot b = \sum_i a_i b_i = \|a\|\,\|b\|\,\cos\theta
 **Similarité cosinus** — compare les directions sans tenir compte des longueurs : 1 même direction, 0 orthogonaux, −1 opposés. Métrique usuelle entre [embeddings](#dl-nlp-word-representation).
 
 > [!TIP]
-> 👉 Avec des vecteurs **normalisés** (norme 1), le cosinus est le produit scalaire, et $\|a-b\|^2 = 2 - 2\cos(a,b)$ : cosinus, produit scalaire et distance euclidienne donnent le même classement des voisins (cf. [Pipeline RAG](#aieng-rag-pipeline)).
+> Avec des vecteurs **normalisés** (norme 1), le cosinus est le produit scalaire, et $\|a-b\|^2 = 2 - 2\cos(a,b)$ : cosinus, produit scalaire et distance euclidienne donnent le même classement des voisins (cf. [Pipeline RAG](#aieng-rag-pipeline)).

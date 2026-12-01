@@ -27,4 +27,4 @@ X_k = \sum_{i=1}^{k} \sigma_i\,u_i v_i^\top
 **Approximation de rang faible** — ne garder que les $k$ plus grandes valeurs singulières donne la meilleure matrice de rang $k$ pour l'erreur au carré (théorème d'Eckart-Young). Le **rang** est le nombre de directions indépendantes (`np.linalg.matrix_rank`).
 
 > [!TIP]
-> 👉 **[LoRA](#aieng-llm-adapt)** repose sur le rang faible : la mise à jour d'une matrice de poids 4096 × 4096 (16,8 millions de valeurs) est remplacée par le produit $BA$ de deux matrices de rang 16 (131 072 valeurs entraînées).
+> **[LoRA](#aieng-llm-adapt)** repose sur le rang faible : la mise à jour d'une matrice de poids 4096 × 4096 (16,8 millions de valeurs) est remplacée par le produit $BA$ de deux matrices de rang 16 (131 072 valeurs entraînées).

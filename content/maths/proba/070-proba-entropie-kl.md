@@ -21,7 +21,7 @@ D_{KL}(P \parallel Q) = \sum_x P(x)\,\log\dfrac{P(x)}{Q(x)} = H(P,Q) - H(P)
 **Divergence de Kullback-Leibler** — surcoût dû à l'usage de $Q$ à la place de $P$ : toujours ≥ 0, nulle seulement si $P = Q$. Quand $P$ est fixe, minimiser la cross-entropy revient à minimiser la KL.
 
 > [!WARNING]
-> ⚠️ **Pas une distance** : $D_{KL}(P \parallel Q) \ne D_{KL}(Q \parallel P)$. Et elle devient infinie si $Q(x)=0$ là où $P(x)>0$.
+> **Pas une distance** : $D_{KL}(P \parallel Q) \ne D_{KL}(Q \parallel P)$. Et elle devient infinie si $Q(x)=0$ là où $P(x)>0$.
 
 :::compare
 - **[Distillation](#mlops-model-compression)** : l'élève minimise sa KL avec la distribution du professeur

@@ -12,7 +12,7 @@ Entraîner un réseau applique la même mécanique que [Gradient Descent](#ml-gr
 Calculer chaque dérivée partielle $\partial L/\partial\theta_i$ séparément demanderait un forward pass **par** paramètre. En repartant de la sortie, la règle de la chaîne permet de **réutiliser** les termes déjà calculés à la couche suivante — une seule passe backward donne **toutes** les dérivées, pour un coût proche d'un simple forward pass.
 
 > [!TIP]
-> 💡 Popularisée en 1986 (Rumelhart, Hinton et Williams), cette astuce de calcul est à l'origine de l'essor des réseaux de neurones : elle rend entraînable un modèle à des millions de paramètres.
+> Popularisée en 1986 (Rumelhart, Hinton et Williams), cette astuce de calcul est à l'origine de l'essor des réseaux de neurones : elle rend entraînable un modèle à des millions de paramètres.
 
 > [!WARNING]
-> ⚠️ **Vanishing gradient** — en repartant de la sortie, chaque multiplication de la règle de la chaîne peut réduire la magnitude du gradient. Les poids des **premières** couches (les plus loin de la sortie) reçoivent donc un gradient plus faible et sont plus difficiles à mettre à jour que ceux des dernières couches.
+> **Vanishing gradient** — en repartant de la sortie, chaque multiplication de la règle de la chaîne peut réduire la magnitude du gradient. Les poids des **premières** couches (les plus loin de la sortie) reçoivent donc un gradient plus faible et sont plus difficiles à mettre à jour que ceux des dernières couches.

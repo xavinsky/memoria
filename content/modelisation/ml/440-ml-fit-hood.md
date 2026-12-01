@@ -22,4 +22,4 @@ LogisticRegression(**solver**='newton-cg')
 ```
 
 > [!TIP]
-> 👉 Le **solver** est la méthode utilisée pour trouver ce β qui minimise L : résolution exacte (inversion matricielle, ex: SVD) ou itérative (Gradient Descent, Newton...) — cf. les sections suivantes.
+> Le **solver** est la méthode utilisée pour trouver ce β qui minimise L : résolution exacte (inversion matricielle, ex: SVD) ou itérative (Gradient Descent, Newton...) — cf. les sections suivantes.

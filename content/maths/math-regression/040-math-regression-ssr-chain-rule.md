@@ -26,7 +26,7 @@ h'(x) = \textcolor{#2E6F82}{2(5-x^2)}\cdot\textcolor{#9C3B31}{(-2x)}
 ```
 
 > [!TIP]
-> 👉 Dans $\textcolor{#2E6F82}{2(5-x^2)}$, on garde $g(x)$ tel quel — c'est juste "2 fois la valeur de g", pas besoin de la ré-écrire autrement. Dans $\textcolor{#9C3B31}{(-2x)}$, en revanche, on a bien dû utiliser la formule explicite $5-x^2$ pour calculer sa dérivée. C'est exactement le même mécanisme qu'on va retrouver avec la SSR — juste avec ŷᵢ à la place de g(x).
+> Dans $\textcolor{#2E6F82}{2(5-x^2)}$, on garde $g(x)$ tel quel — c'est juste "2 fois la valeur de g", pas besoin de la ré-écrire autrement. Dans $\textcolor{#9C3B31}{(-2x)}$, en revanche, on a bien dû utiliser la formule explicite $5-x^2$ pour calculer sa dérivée. C'est exactement le même mécanisme qu'on va retrouver avec la SSR — juste avec ŷᵢ à la place de g(x).
 
 :::
 
@@ -64,7 +64,7 @@ f'(g(\beta_0)) = 2\,\textcolor{#2E6F82}{(y_i - \hat y_i)}
 ```
 
 > [!TIP]
-> 👉 ŷᵢ reste tel quel — à cette étape, on ne dérive **pas** ŷᵢ, on l'utilise juste comme une valeur. On n'a aucune raison de la remplacer par sa formule ici, parce qu'on n'est pas en train de calculer "comment ŷᵢ varie" — on calcule juste la pente de la fonction "carré", évaluée à l'endroit où se trouve le résidu actuel.
+> ŷᵢ reste tel quel — à cette étape, on ne dérive **pas** ŷᵢ, on l'utilise juste comme une valeur. On n'a aucune raison de la remplacer par sa formule ici, parce qu'on n'est pas en train de calculer "comment ŷᵢ varie" — on calcule juste la pente de la fonction "carré", évaluée à l'endroit où se trouve le résidu actuel.
 
 :::
 
@@ -94,7 +94,7 @@ C'est la réponse directe à la question "pourquoi on mélange ŷᵢ et β" : ce
 :::
 
 > [!TIP]
-> 💡 **En une phrase** : on garde ŷᵢ en notation compacte partout où on ne fait que l'utiliser, et on la déplie en β₀+β₁X₁⁽ⁱ⁾ uniquement à l'endroit précis où on la dérive. Le "mélange" apparent, c'est juste ces deux rôles qui coexistent dans la même ligne de calcul.
+> **En une phrase** : on garde ŷᵢ en notation compacte partout où on ne fait que l'utiliser, et on la déplie en β₀+β₁X₁⁽ⁱ⁾ uniquement à l'endroit précis où on la dérive. Le "mélange" apparent, c'est juste ces deux rôles qui coexistent dans la même ligne de calcul.
 
 :::
 

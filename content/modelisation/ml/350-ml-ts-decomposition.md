@@ -7,7 +7,7 @@ subsubgroup: Time Series
 **Time Series** — suite d'observations prises à intervalles de temps réguliers. Deux objectifs distincts : **comprendre** (décomposer, expliquer le comportement) et **prévoir** (prédire les valeurs futures à partir du passé seul).
 
 > [!WARNING]
-> ⚠️ Un `train_test_split` classique (aléatoire) est interdit sur une Time Series : il utiliserait des valeurs futures pour prédire le passé (data leakage temporel) — split forcément **contigu** (cf. [Train/test split contigu](#syn-ml-ts-splitting), page Syntaxes).
+> Un `train_test_split` classique (aléatoire) est interdit sur une Time Series : il utiliserait des valeurs futures pour prédire le passé (data leakage temporel) — split forcément **contigu** (cf. [Train/test split contigu](#syn-ml-ts-splitting), page Syntaxes).
 
 La plupart des Time Series se décomposent en 3 composantes : **Trend** (tendance long terme), **Seasonal/Periodic** (motif qui se répète, calendaire ou non) et **Irregularities** (résidus).
 
@@ -25,7 +25,7 @@ Y = Y_{trend} \times Y_{season} \times Y_{resid} \qquad\text{(multiplicative)}
 :::
 
 > [!TIP]
-> 👉 **Repère rapide** : résidus qui semblent "perdre la notion du temps" (bruit stable, pas de forme résiduelle) → bon modèle. Comparer visuellement les résidus additifs vs multiplicatifs pour choisir (cf. [syntaxe `seasonal_decompose`](#syn-ml-ts-decomposition)).
+> **Repère rapide** : résidus qui semblent "perdre la notion du temps" (bruit stable, pas de forme résiduelle) → bon modèle. Comparer visuellement les résidus additifs vs multiplicatifs pour choisir (cf. [syntaxe `seasonal_decompose`](#syn-ml-ts-decomposition)).
 
 1. **Retirer la saisonnalité à la main** (alternative à SARIMA, qui la gère en interne) : soustraire (additif) ou diviser (multiplicatif) la série par sa composante `.seasonal` — la composante se répète à l'identique, ses 12 (ou S) premières valeurs suffisent à la caractériser pour n'importe quelle période future
 2. Modéliser/prédire sur la série **désaisonnalisée** (souvent avec un ARIMA simple, cf. page Syntaxes)

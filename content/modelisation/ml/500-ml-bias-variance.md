@@ -9,7 +9,7 @@ subgroup: Test
 :::
 
 > [!TIP]
-> 💡 **No Free Lunch Theorem** : aucun modèle n'est optimal pour tous les problèmes — le choix dépend des hypothèses faites sur les données.
+> **No Free Lunch Theorem** : aucun modèle n'est optimal pour tous les problèmes — le choix dépend des hypothèses faites sur les données.
 
 **Pas de variable dédiée** : Sklearn n'a pas d'attribut `model.bias_` ou `model.variance_` — on lit les deux séparément à partir de `train_score` et `test_score` (cf. `return_train_score`, [Model Tuning](#ml-model-tuning)).
 
@@ -31,4 +31,4 @@ test_scores.mean(axis=1)   # score moyen test par taille
 **Lecture des courbes** : convergence + plateau haut = idéal ; convergence + plateau bas = underfitting (plus de données n'aidera pas) ; écart persistant train ≫ test = overfitting (plus de données peut aider).
 
 > [!TIP]
-> 👉 **Repère chiffré** (heuristique : les seuils dépendent de la métrique et du bruit des données) : écart de 0-5% entre cross-val et test set = normal ; 5-10% = ok mais limite ; +10% = overfitting (le modèle a mémorisé le train plutôt que généralisé).
+> **Repère chiffré** (heuristique : les seuils dépendent de la métrique et du bruit des données) : écart de 0-5% entre cross-val et test set = normal ; 5-10% = ok mais limite ; +10% = overfitting (le modèle a mémorisé le train plutôt que généralisé).

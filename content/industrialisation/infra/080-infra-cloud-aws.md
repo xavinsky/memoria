@@ -17,7 +17,7 @@ stocker, interroger et gouverner la donnée **en amont** d'un modèle.
 :::
 
 > [!TIP]
-> 👉 **[Amazon MWAA](https://docs.aws.amazon.com/mwaa/)** (Managed Workflows for Apache Airflow) orchestre ces briques entre elles — équivalent AWS de Managed Service for Apache Airflow.
+> **[Amazon MWAA](https://docs.aws.amazon.com/mwaa/)** (Managed Workflows for Apache Airflow) orchestre ces briques entre elles — équivalent AWS de Managed Service for Apache Airflow.
 
 ---
 
@@ -30,7 +30,7 @@ entraîner, déployer et monitorer **vos** modèles.
 - **Amazon SageMaker (Unified Studio)** : environnement de développement **unifié** qui regroupe Redshift/Athena/EMR/Glue/MWAA/Bedrock/SageMaker AI dans **une** seule interface — porte maintenant le nom "SageMaker" tout court ; pas d'équivalent GCP aussi intégré (le plus proche : BigQuery Studio, plus limité) — [doc officielle](https://docs.aws.amazon.com/sagemaker-unified-studio/latest/userguide/what-is-sagemaker-unified-studio.html)
 :::
 
-👉 Plusieurs niveaux d'accès au calcul GPU/accélérateur IA, du plus géré au plus bas niveau :
+Plusieurs niveaux d'accès au calcul GPU/accélérateur IA, du plus géré au plus bas niveau :
 
 :::compare
 - **EC2 + GPU** : instances à la demande avec GPU NVIDIA attaché — famille **P** (de P4d, GPU A100, à P6, GPU Blackwell B200 / B300) pour l'entraînement lourd, famille **G** (G5 à G7e, GPU plus abordables) pour l'inférence — équivalent AWS de Compute Engine + GPU — [doc officielle](https://docs.aws.amazon.com/ec2/)
@@ -39,7 +39,7 @@ entraîner, déployer et monitorer **vos** modèles.
 :::
 
 > [!TIP]
-> 👉 Trainium/Inferentia sont une alternative moins chère au GPU NVIDIA mais, comme le TPU chez GCP, avec un écosystème logiciel plus restreint (SDK **AWS Neuron** dédié).
+> Trainium/Inferentia sont une alternative moins chère au GPU NVIDIA mais, comme le TPU chez GCP, avec un écosystème logiciel plus restreint (SDK **AWS Neuron** dédié).
 
 :::compare
 - **Amazon OpenSearch Service (moteur vectoriel)** : base vectorielle managée — équivalent AWS de Vector Search, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://docs.aws.amazon.com/opensearch-service/)
@@ -57,7 +57,7 @@ partir d'un modèle/agent **déjà** construit plutôt que de zéro.
 :::
 
 > [!TIP]
-> 👉 La construction d'agents passe par **[Amazon Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/)** (équivalent AWS d'Agent Studio/ADK) et le RAG managé par **[Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html)** — cf. [Agents LLM](#aieng-agents), page AI Engineering, pour le pattern générique.
+> La construction d'agents passe par **[Amazon Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/)** (équivalent AWS d'Agent Studio/ADK) et le RAG managé par **[Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html)** — cf. [Agents LLM](#aieng-agents), page AI Engineering, pour le pattern générique.
 
 ---
 
@@ -74,4 +74,4 @@ appeler un modèle **déjà** entraîné par AWS pour une tâche standard (perce
 :::
 
 > [!TIP]
-> 👉 Ces 5 API sont des modèles **déjà** entraînés par AWS, appelés via API — pas de training/fine-tuning à faire, à l'opposé de la plateforme MLOps ci-dessus (qui entraîne/héberge **vos** modèles). Bon réflexe : les essayer en premier pour un besoin standard (facture, image, audio, texte) avant d'envisager d'entraîner un modèle custom.
+> Ces 5 API sont des modèles **déjà** entraînés par AWS, appelés via API — pas de training/fine-tuning à faire, à l'opposé de la plateforme MLOps ci-dessus (qui entraîne/héberge **vos** modèles). Bon réflexe : les essayer en premier pour un besoin standard (facture, image, audio, texte) avant d'envisager d'entraîner un modèle custom.

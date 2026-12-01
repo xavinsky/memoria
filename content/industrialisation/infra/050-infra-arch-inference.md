@@ -8,7 +8,7 @@ Exemple d'architecture **locale** pour servir un modèle en inférence — la r�
 ![](../../diagrams/infra-arch-inference-1.svg)
 
 > [!TIP]
-> 👉 Le modèle chargé par le Moteur d'inférence est en général déjà compressé (cf. [Quantization / Distillation](#mlops-model-compression), page MLOps) — réduit la VRAM nécessaire (cf. [Configuration Hardware](#infra-hardware-gpu)) et améliore le débit.
+> Le modèle chargé par le Moteur d'inférence est en général déjà compressé (cf. [Quantization / Distillation](#mlops-model-compression), page MLOps) — réduit la VRAM nécessaire (cf. [Configuration Hardware](#infra-hardware-gpu)) et améliore le débit.
 
 > [!TIP]
-> 🔗 **Voir en pratique** : [ExemplIA ▸ Garde](https://tekio.org/exemplia/garde.html) (une réalisation exécutable, avec une partie de ces outils)
+> **Voir en pratique** : [ExemplIA ▸ Garde](https://tekio.org/exemplia/garde.html) (une réalisation exécutable, avec une partie de ces outils)

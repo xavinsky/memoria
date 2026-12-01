@@ -12,7 +12,7 @@ Nécessaire pour tout modèle basé sur une distance ou un gradient (KNN, SVM, r
 :::
 
 > [!WARNING]
-> ⚠️ **Données creuses (sparse)** : centrer ou décaler les valeurs détruit les zéros (`MinMaxScaler` refuse une matrice creuse). Utiliser **`MaxAbsScaler`**, ou `StandardScaler(with_mean=False)`.
+> **Données creuses (sparse)** : centrer ou décaler les valeurs détruit les zéros (`MinMaxScaler` refuse une matrice creuse). Utiliser **`MaxAbsScaler`**, ou `StandardScaler(with_mean=False)`.
 
 > [!TIP]
-> 👉 **Repère rapide** : outliers significatifs → RobustScaler ; sinon StandardScaler par défaut ; MinMaxScaler seulement si un intervalle borné [0,1] est spécifiquement requis (cf. [Feature Scaling](#syn-ml-scaling), page Syntaxes, pour la syntaxe).
+> **Repère rapide** : outliers significatifs → RobustScaler ; sinon StandardScaler par défaut ; MinMaxScaler seulement si un intervalle borné [0,1] est spécifiquement requis (cf. [Feature Scaling](#syn-ml-scaling), page Syntaxes, pour la syntaxe).

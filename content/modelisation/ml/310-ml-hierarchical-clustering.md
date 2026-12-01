@@ -14,4 +14,4 @@ Alternative à K-Means qui ne demande pas de fixer K à l'avance : construit un 
 Le résultat se lit sur un **dendrogramme** : chaque fusion est une branche, sa hauteur = la distance à laquelle les deux clusters ont été unis. Couper l'arbre à une hauteur donnée (ligne horizontale) donne directement le nombre de clusters à cette hauteur — pas besoin de relancer l'algorithme pour tester un autre K, contrairement à K-Means.
 
 > [!WARNING]
-> ⚠️ Algorithme **glouton (greedy)** : une fusion faite tôt n'est jamais remise en cause ensuite — peut tomber dans un optimum local, contrairement à une exploration plus globale.
+> Algorithme **glouton (greedy)** : une fusion faite tôt n'est jamais remise en cause ensuite — peut tomber dans un optimum local, contrairement à une exploration plus globale.

@@ -46,7 +46,7 @@ Nom du modèle en configuration, jeu d'évaluation rejoué à chaque changement 
 ::::
 
 > [!WARNING]
-> ⚠️ Un classement public mesure des tâches qui ne sont pas les vôtres : il sert à dresser la liste des candidats, pas à choisir.
+> Un classement public mesure des tâches qui ne sont pas les vôtres : il sert à dresser la liste des candidats, pas à choisir.
 
 > [!TIP]
-> 🔗 **Voir en pratique** : [MemorIA GCP ▸ Choisir un modèle](https://tekio.org/memoria-gcp/choisir-un-modele.html) (la famille Gemini) · [ExemplIA ▸ Installation](https://tekio.org/exemplia/installation.html) (un choix de modèles locaux sur 12 Go de VRAM)
+> **Voir en pratique** : [MemorIA GCP ▸ Choisir un modèle](https://tekio.org/memoria-gcp/choisir-un-modele.html) (la famille Gemini) · [ExemplIA ▸ Installation](https://tekio.org/exemplia/installation.html) (un choix de modèles locaux sur 12 Go de VRAM)

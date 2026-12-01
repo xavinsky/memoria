@@ -26,7 +26,7 @@ Une ligne par besoin, une colonne par fournisseur. Détail de chacun : [GCP](#in
 | Texte → audio | [Text-to-Speech](https://tekio.org/memoria-gcp/text-to-speech.html) | Polly | Azure Speech | voix NVIDIA Riva, sans le français (AI Endpoints) | — |
 
 > [!WARNING]
-> ⚠️ Deux produits sur une même ligne couvrent le même besoin, pas les mêmes fonctions : comparer les limites, les régions et les garanties avant de transposer une architecture.
+> Deux produits sur une même ligne couvrent le même besoin, pas les mêmes fonctions : comparer les limites, les régions et les garanties avant de transposer une architecture.
 
 > [!TIP]
-> 👉 Critère propre aux fournisseurs européens : l'hébergement en Europe par une entreprise de droit européen (**souveraineté**), à mettre en regard d'un catalogue plus resserré.
+> Critère propre aux fournisseurs européens : l'hébergement en Europe par une entreprise de droit européen (**souveraineté**), à mettre en regard d'un catalogue plus resserré.

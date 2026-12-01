@@ -11,7 +11,7 @@ Le **DQN** remplace la Q-table par un **réseau de neurones** : au lieu de stock
 :::
 
 > [!TIP]
-> 👉 Au-delà du DQN, d'autres familles d'algorithmes existent (Policy Gradient, PPO, A2C...) — cf. bibliothèques Gymnasium (environnements) et Stable Baselines3 (algorithmes), page Syntaxes.
+> Au-delà du DQN, d'autres familles d'algorithmes existent (Policy Gradient, PPO, A2C...) — cf. bibliothèques Gymnasium (environnements) et Stable Baselines3 (algorithmes), page Syntaxes.
 
 :::compare
 - **DQN — value-based** : apprend la Q-value de chaque action puis en déduit la policy (toujours la meilleure) — efficace en données car il réutilise ses expériences passées (off-policy), mais limité aux espaces d'**actions discrètes** (un nombre fini de choix) ; son entraînement est instable, ce qu'atténuent l'experience replay et le target network

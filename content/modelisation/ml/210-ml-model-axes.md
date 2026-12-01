@@ -18,7 +18,7 @@ y = h(X, \beta) + error
 :::
 
 > [!TIP]
-> 👉 Le **kernel** est un cas particulier d'hyperparamètre (propre aux modèles à noyau, ex: SVM) : il définit implicitement une partie de l'hypothèse h, sans jamais transformer explicitement les données (cf. [Kernel Trick](#ml-svm-kernels)).
+> Le **kernel** est un cas particulier d'hyperparamètre (propre aux modèles à noyau, ex: SVM) : il définit implicitement une partie de l'hypothèse h, sans jamais transformer explicitement les données (cf. [Kernel Trick](#ml-svm-kernels)).
 
 > [!WARNING]
-> ⚠️ La **métrique** n'est **pas** un réglage du modèle — c'est un outil d'**évaluation** utilisé après le fit pour juger le résultat, à ne pas confondre avec la Loss qui pilote l'entraînement (cf. [Choisir sa métrique](#ml-choose-metric)).
+> La **métrique** n'est **pas** un réglage du modèle — c'est un outil d'**évaluation** utilisé après le fit pour juger le résultat, à ne pas confondre avec la Loss qui pilote l'entraînement (cf. [Choisir sa métrique](#ml-choose-metric)).

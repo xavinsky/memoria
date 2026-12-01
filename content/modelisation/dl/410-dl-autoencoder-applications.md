@@ -11,4 +11,4 @@ subsubgroup: Autoencoder
 :::
 
 > [!WARNING]
-> ⚠️ Choisir la taille de l'espace latent est un compromis (méthode du coude, cf. [PCA](#ml-pca)) : trop petite → perte d'info excessive (reconstruction dégradée) ; trop grande (proche de la dimension d'origine) → aucune vraie compression, pas d'intérêt.
+> Choisir la taille de l'espace latent est un compromis (méthode du coude, cf. [PCA](#ml-pca)) : trop petite → perte d'info excessive (reconstruction dégradée) ; trop grande (proche de la dimension d'origine) → aucune vraie compression, pas d'intérêt.

@@ -9,13 +9,13 @@ subgroup: RAG
 4. **Génération** : concaténer les documents retrouvés + la question dans le prompt, et le passer au LLM
 
 > [!TIP]
-> 👉 "Retrieval-Augmented Generation" = Information Retrieval (étapes 1-3) + Text Generation (étape 4) — le LLM ne génère qu'**après** avoir reçu le contexte pertinent.
+> "Retrieval-Augmented Generation" = Information Retrieval (étapes 1-3) + Text Generation (étape 4) — le LLM ne génère qu'**après** avoir reçu le contexte pertinent.
 
 > [!TIP]
-> 👉 **À grande échelle**, la recherche passe par un index approché (**ANN** : HNSW, IVF), bien plus rapide qu'une comparaison à tous les vecteurs, au prix de quelques voisins manqués. Avec des embeddings normalisés, cosinus, produit scalaire et distance euclidienne donnent le même classement (cf. [Similarité cosinus](#algebre-produit-scalaire)).
+> **À grande échelle**, la recherche passe par un index approché (**ANN** : HNSW, IVF), bien plus rapide qu'une comparaison à tous les vecteurs, au prix de quelques voisins manqués. Avec des embeddings normalisés, cosinus, produit scalaire et distance euclidienne donnent le même classement (cf. [Similarité cosinus](#algebre-produit-scalaire)).
 
 > [!TIP]
-> 👉 **Taille des chunks** : trop petits, ils perdent le contexte ; trop grands, ils noient l'information. **Évaluer** séparément la recherche (rappel : le bon passage est-il dans les k retrouvés ?) et la réponse (fidèle aux passages, pertinente) : cf. [Évaluer un RAG](#aieng-rag-evaluation).
+> **Taille des chunks** : trop petits, ils perdent le contexte ; trop grands, ils noient l'information. **Évaluer** séparément la recherche (rappel : le bon passage est-il dans les k retrouvés ?) et la réponse (fidèle aux passages, pertinente) : cf. [Évaluer un RAG](#aieng-rag-evaluation).
 
 > [!TIP]
-> 🔗 **Voir en pratique** : [ExemplIA ▸ RAG ▸ fonctionnement](https://tekio.org/exemplia/rag-fonctionnement.html) (recherche hybride, reclassement, droits d'accès, citations) · [MemorIA GCP ▸ RAG](https://tekio.org/memoria-gcp/rag.html) (la version Google Cloud)
+> **Voir en pratique** : [ExemplIA ▸ RAG ▸ fonctionnement](https://tekio.org/exemplia/rag-fonctionnement.html) (recherche hybride, reclassement, droits d'accès, citations) · [MemorIA GCP ▸ RAG](https://tekio.org/memoria-gcp/rag.html) (la version Google Cloud)

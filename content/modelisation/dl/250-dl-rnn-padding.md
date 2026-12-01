@@ -12,4 +12,4 @@ Un tensor Keras impose que toutes les séquences d'un même batch aient la **mê
 2. **Masking** : ajouter une couche `Masking(mask_value=...)` en tout début de modèle, pour que la couche RNN ignore ces pas de temps factices pendant le forward/backward pass
 
 > [!WARNING]
-> ⚠️ Ne **jamais** padder avec une valeur qui existe réellement dans les données (ex: 0 si le dataset contient de vrais zéros) — le modèle ne pourrait plus distinguer un vrai 0 d'un pas de temps factice à ignorer.
+> Ne **jamais** padder avec une valeur qui existe réellement dans les données (ex: 0 si le dataset contient de vrais zéros) — le modèle ne pourrait plus distinguer un vrai 0 d'un pas de temps factice à ignorer.

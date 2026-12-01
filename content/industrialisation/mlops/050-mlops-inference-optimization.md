@@ -11,7 +11,7 @@ Pour l'exposer à une application, cf. [Servir un modèle](#mlops-model-serving)
 :::
 
 > [!WARNING]
-> ⚠️ Servir un LLM avec une boucle PyTorch simple gaspille le GPU. Les **moteurs d'inférence LLM** combinent le [**continuous batching**](#infra-observability-perf) et une gestion fine du KV-cache (**PagedAttention** dans vLLM). L'[article de vLLM](https://arxiv.org/abs/2309.06180) mesure un débit 2 à 4 fois supérieur à latence égale face à des moteurs déjà optimisés (FasterTransformer, Orca).
+> Servir un LLM avec une boucle PyTorch simple gaspille le GPU. Les **moteurs d'inférence LLM** combinent le [**continuous batching**](#infra-observability-perf) et une gestion fine du KV-cache (**PagedAttention** dans vLLM). L'[article de vLLM](https://arxiv.org/abs/2309.06180) mesure un débit 2 à 4 fois supérieur à latence égale face à des moteurs déjà optimisés (FasterTransformer, Orca).
 
 :::compare
 - **Servir à plusieurs utilisateurs** : **vLLM**, **SGLang**
@@ -21,7 +21,7 @@ Pour l'exposer à une application, cf. [Servir un modèle](#mlops-model-serving)
 **TGI** (Text Generation Inference, Hugging Face) est en [mode maintenance](https://github.com/huggingface/text-generation-inference) : Hugging Face recommande vLLM, SGLang ou llama.cpp.
 
 > [!TIP]
-> 👉 Combinable avec la [Quantization/Distillation](#mlops-model-compression) : un modèle déjà quantizé exporté en ONNX/TensorRT cumule les deux gains.
+> Combinable avec la [Quantization/Distillation](#mlops-model-compression) : un modèle déjà quantizé exporté en ONNX/TensorRT cumule les deux gains.
 
 > [!TIP]
-> 🔗 **Voir en pratique** : [AmeliorIA ▸ Calcul à l'inférence](https://tekio.org/amelioria/calcul-inference.html) (méthode et exemple) · [ExemplIA ▸ Installation](https://tekio.org/exemplia/installation.html) (modèles servis en local et VRAM)
+> **Voir en pratique** : [AmeliorIA ▸ Calcul à l'inférence](https://tekio.org/amelioria/calcul-inference.html) (méthode et exemple) · [ExemplIA ▸ Installation](https://tekio.org/exemplia/installation.html) (modèles servis en local et VRAM)

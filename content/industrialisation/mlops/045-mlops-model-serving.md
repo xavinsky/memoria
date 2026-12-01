@@ -18,7 +18,7 @@ subgroup: Servir un modèle
 :::
 
 > [!TIP]
-> 👉 **Sortie structurée** : quand l'application lit la réponse d'un LLM, imposer un **JSON Schema** ; le moteur contraint le décodage pour que chaque token reste conforme (*décodage contraint*). La forme est garantie, pas le contenu : valider les valeurs dans le code.
+> **Sortie structurée** : quand l'application lit la réponse d'un LLM, imposer un **JSON Schema** ; le moteur contraint le décodage pour que chaque token reste conforme (*décodage contraint*). La forme est garantie, pas le contenu : valider les valeurs dans le code.
 
 > [!TIP]
-> 🔗 **Voir en pratique** : [ExemplIA ▸ Installation](https://tekio.org/exemplia/installation.html) (modèles servis en local) · [MemorIA GCP ▸ Entraîner et servir](https://tekio.org/memoria-gcp/entrainer-et-servir.html) (endpoints gérés)
+> **Voir en pratique** : [ExemplIA ▸ Installation](https://tekio.org/exemplia/installation.html) (modèles servis en local) · [MemorIA GCP ▸ Entraîner et servir](https://tekio.org/memoria-gcp/entrainer-et-servir.html) (endpoints gérés)

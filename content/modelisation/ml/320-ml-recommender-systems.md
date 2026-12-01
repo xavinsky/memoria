@@ -17,4 +17,4 @@ Deux familles : les méthodes **memory-based** (décrites ici : on précalcule d
 4. Recommander les items les plus similaires (hors l'item cible lui-même)
 
 > [!WARNING]
-> ⚠️ **Une note manquante n'est pas un 0** : la remplir par 0 revient à dire « n'a pas aimé » et fausse les similarités. Centrer les notes par utilisateur (l'absence vaut alors « sa moyenne ») ou ne calculer que sur les notes observées.
+> **Une note manquante n'est pas un 0** : la remplir par 0 revient à dire « n'a pas aimé » et fausse les similarités. Centrer les notes par utilisateur (l'absence vaut alors « sa moyenne ») ou ne calculer que sur les notes observées.

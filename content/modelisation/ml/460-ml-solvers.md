@@ -17,7 +17,7 @@ model = **SGDRegressor**(loss='squared_error')
 **SGDRegressor** / **SGDClassifier** : modèle linéaire entraîné par SGD au lieu d'une résolution exacte — même hypothèse h que LinearRegression/LogisticRegression, solver différent, beaucoup plus rapide quand n ou p sont grands. Loss régression : squared_error (≈ OLS), huber... Loss classification : log_loss (≈ Logit), hinge (≈ SVC)...
 
 > [!TIP]
-> 👉 **Solvers du second ordre** (Hessienne, ex: newton-cg, lbfgs) : approxime la Loss par une fonction quadratique plutôt qu'une pente — convergent en peu d'epochs mais coûteux par epoch ; solver par défaut de LogisticRegression sur des problèmes de taille raisonnable.
+> **Solvers du second ordre** (Hessienne, ex: newton-cg, lbfgs) : approxime la Loss par une fonction quadratique plutôt qu'une pente — convergent en peu d'epochs mais coûteux par epoch ; solver par défaut de LogisticRegression sur des problèmes de taille raisonnable.
 
 > [!WARNING]
-> ⚠️ `SGDClassifier(loss='hinge')` (défaut) émule un SVM linéaire, qui n'a pas de notion de probabilité — `.predict_proba()` lève une `AttributeError`. Pour obtenir des probabilités (ex: ajuster un seuil), passer explicitement `loss='log_loss'` (émule une régression logistique).
+> `SGDClassifier(loss='hinge')` (défaut) émule un SVM linéaire, qui n'a pas de notion de probabilité — `.predict_proba()` lève une `AttributeError`. Pour obtenir des probabilités (ex: ajuster un seuil), passer explicitement `loss='log_loss'` (émule une régression logistique).

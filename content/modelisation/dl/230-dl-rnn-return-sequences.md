@@ -7,7 +7,7 @@ subsubgroup: RNN
 Par défaut, une couche RNN ne renvoie que l'état interne du **dernier** pas de temps ($y = h_n$) — un seul vecteur par séquence, quelle que soit sa longueur.
 
 > [!WARNING]
-> ⚠️ Ce vecteur de sortie n'est **pas** directement la prédiction — c'est un résumé de taille $n_h$, passé ensuite à une couche Dense pour produire la vraie prédiction.
+> Ce vecteur de sortie n'est **pas** directement la prédiction — c'est un résumé de taille $n_h$, passé ensuite à une couche Dense pour produire la vraie prédiction.
 
 :::compare
 - **return_sequences=False (défaut)** : une seule sortie par séquence (le dernier état) — adapté pour prédire **une** valeur future
@@ -15,4 +15,4 @@ Par défaut, une couche RNN ne renvoie que l'état interne du **dernier** pas de
 :::
 
 > [!TIP]
-> 👉 Pour empiler plusieurs couches RNN, **toutes** sauf la **dernière** doivent avoir `return_sequences=True` — sinon la couche suivante ne reçoit qu'un seul vecteur au lieu d'une séquence à traiter.
+> Pour empiler plusieurs couches RNN, **toutes** sauf la **dernière** doivent avoir `return_sequences=True` — sinon la couche suivante ne reçoit qu'un seul vecteur au lieu d'une séquence à traiter.

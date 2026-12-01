@@ -8,4 +8,4 @@ Exemple d'architecture **locale** (GPU maison) pour entraîner un modèle — le
 ![](../../diagrams/infra-arch-training-1.svg)
 
 > [!TIP]
-> 🔗 **Voir en pratique** : [ExemplIA ▸ Tri de tickets](https://tekio.org/exemplia/tri-tickets.html) (une réalisation exécutable, avec une partie de ces outils)
+> **Voir en pratique** : [ExemplIA ▸ Tri de tickets](https://tekio.org/exemplia/tri-tickets.html) (une réalisation exécutable, avec une partie de ces outils)

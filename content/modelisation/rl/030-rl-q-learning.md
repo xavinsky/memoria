@@ -19,7 +19,7 @@ Q(s,a) \leftarrow Q(s,a) + \alpha\Big[R(s,a) + \gamma \max_{a'} Q(s',a') - Q(s,a
 $\alpha$ (learning rate) contrôle l'ampleur de la mise à jour (haut = rapide mais instable, bas = stable mais lent) ; $\gamma$ (discount factor, < 1) pondère les récompenses futures par rapport à l'immédiate (proche de 1 = vision long terme, proche de 0 = récompense immédiate priorisée).
 
 > [!WARNING]
-> ⚠️ La Q-table grandit avec le nombre d'états × d'actions — impraticable pour des environnements grands ou continus (ex: des pixels d'image). Adapté seulement aux petits environnements discrets.
+> La Q-table grandit avec le nombre d'états × d'actions — impraticable pour des environnements grands ou continus (ex: des pixels d'image). Adapté seulement aux petits environnements discrets.
 
 > [!TIP]
-> 👉 Implémentation "à la main" (sans bibliothèque RL) — cf. page Syntaxes ▸ [Q-Learning manuel](#syn-rl-qlearning).
+> Implémentation "à la main" (sans bibliothèque RL) — cf. page Syntaxes ▸ [Q-Learning manuel](#syn-rl-qlearning).

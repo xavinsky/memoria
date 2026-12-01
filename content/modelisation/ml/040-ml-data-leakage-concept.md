@@ -15,4 +15,4 @@ subgroup: Data Preparation
 :::
 
 > [!TIP]
-> 👉 **Règle générale** : toute transformation (scaler, encoder, imputer...) doit être fit uniquement sur le train set, puis appliquée (transform) identiquement au train et au test (cf. [Train/test split](#syn-ml-holdout), page Syntaxes).
+> **Règle générale** : toute transformation (scaler, encoder, imputer...) doit être fit uniquement sur le train set, puis appliquée (transform) identiquement au train et au test (cf. [Train/test split](#syn-ml-holdout), page Syntaxes).

@@ -22,4 +22,4 @@ Empiler les sorties d'un layer comme input du layer suivant = un **réseau de ne
 Un réseau de neurones entier n'est qu'une fonction $f_\theta$ paramétrée par θ (l'ensemble des poids et biais de tous les neurones) — exactement comme une régression linéaire est paramétrée par β, mais avec beaucoup plus de paramètres et une structure en couches.
 
 > [!TIP]
-> 👉 Autrement dit : le Deep Learning n'est "rien de plus" que plusieurs régressions linéaires empilées, entrecoupées de fonctions non-linéaires (cf. [Fonctions d'activation](#dl-activation)).
+> Autrement dit : le Deep Learning n'est "rien de plus" que plusieurs régressions linéaires empilées, entrecoupées de fonctions non-linéaires (cf. [Fonctions d'activation](#dl-activation)).

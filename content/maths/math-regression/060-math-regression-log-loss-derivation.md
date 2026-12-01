@@ -48,7 +48,7 @@ Idée : si les observations sont indépendantes, on peut multiplier entre elles 
 un grand produit de nombres entre 0 et 1, un par observation. Ce produit s'appelle la **vraisemblance** (likelihood) : la probabilité, sous l'hypothèse du modèle h, d'observer exactement les y réels qu'on a dans les données. Plus il est proche de 1, meilleur est le modèle — on veut donc le **maximiser**.
 
 > [!TIP]
-> 💡 C'est exactement le même principe que le Maximum de Vraisemblance vu en régression logistique (cf. [Théorème de Bayes — MLE vs MAP](#proba-bayes-naive-bayes)) — ici on l'exprime juste en fonction de β via ŷ = h(X,β).
+> C'est exactement le même principe que le Maximum de Vraisemblance vu en régression logistique (cf. [Théorème de Bayes — MLE vs MAP](#proba-bayes-naive-bayes)) — ici on l'exprime juste en fonction de β via ŷ = h(X,β).
 
 :::
 
@@ -87,7 +87,7 @@ deux sommes séparées, chacune sur un sous-ensemble d'observations. Cette écri
 | 0 | 0 | log(1−ŷᵢ) | log(1−ŷᵢ) |
 
 > [!TIP]
-> 👉 yᵢ et ŷᵢ "se mélangent" dans la même formule parce que yᵢ n'est pas utilisé ici comme une probabilité : il est utilisé comme un **multiplicateur binaire** qui active un terme et désactive l'autre. Pour chaque observation, un seul des deux termes de la somme est réellement non nul — la formule à un seul Σ est juste une manière compacte d'écrire les deux sommes séparées, sans avoir à trier les observations.
+> yᵢ et ŷᵢ "se mélangent" dans la même formule parce que yᵢ n'est pas utilisé ici comme une probabilité : il est utilisé comme un **multiplicateur binaire** qui active un terme et désactive l'autre. Pour chaque observation, un seul des deux termes de la somme est réellement non nul — la formule à un seul Σ est juste une manière compacte d'écrire les deux sommes séparées, sans avoir à trier les observations.
 
 :::
 
@@ -119,7 +119,7 @@ y=1 \Rightarrow LogLoss = -\log(\hat y) \qquad y=0 \Rightarrow LogLoss = -\log(1
 | LogLoss = −log(ŷ) | 0.01 | 0.22 | 0.69 | 2.30 | 4.61 | → +∞ |
 
 > [!WARNING]
-> ⚠️ Quand le modèle est confiant et correct (ŷ proche de 1), la pénalité est presque nulle. Mais quand le modèle est confiant et **faux** (ŷ proche de 0 alors que la vraie classe est 1), la pénalité explose vers l'infini — log(0) = −∞. C'est une différence fondamentale avec l'accuracy : le Log Loss ne se contente pas de compter les erreurs, il punit sévèrement les erreurs confiantes.
+> Quand le modèle est confiant et correct (ŷ proche de 1), la pénalité est presque nulle. Mais quand le modèle est confiant et **faux** (ŷ proche de 0 alors que la vraie classe est 1), la pénalité explose vers l'infini — log(0) = −∞. C'est une différence fondamentale avec l'accuracy : le Log Loss ne se contente pas de compter les erreurs, il punit sévèrement les erreurs confiantes.
 
 :::
 
@@ -144,7 +144,7 @@ Sans refaire tout le calcul de dérivation (même démarche qu'avec la SSR — c
 ```
 
 > [!WARNING]
-> ⚠️ **Même forme, pas les mêmes nombres** : les deux gradients ont la structure $X^T(y-\hat y)$ (à un facteur près), mais ŷ n'est pas calculé pareil dans les deux cas — $\hat y_{linear} = X\beta$ (une droite) contre $\hat y_{sigmoid} = 1/(1+e^{-X\beta})$ (une courbe en S bornée entre 0 et 1). C'est cette ressemblance de forme, malgré des ŷ différents, qui rend la descente de gradient aussi simple à coder pour les deux modèles (~4 lignes NumPy).
+> **Même forme, pas les mêmes nombres** : les deux gradients ont la structure $X^T(y-\hat y)$ (à un facteur près), mais ŷ n'est pas calculé pareil dans les deux cas — $\hat y_{linear} = X\beta$ (une droite) contre $\hat y_{sigmoid} = 1/(1+e^{-X\beta})$ (une courbe en S bornée entre 0 et 1). C'est cette ressemblance de forme, malgré des ŷ différents, qui rend la descente de gradient aussi simple à coder pour les deux modèles (~4 lignes NumPy).
 
 :::
 

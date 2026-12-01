@@ -11,4 +11,4 @@ Transforme une variable continue en catégories (ex: prix → Low/High) — chan
 :::
 
 > [!TIP]
-> 👉 Discrétiser change la métrique d'évaluation attendue : on passe de R²/MSE (régression) à accuracy/F1 (classification) — cf. [Choisir sa métrique](#ml-choose-metric).
+> Discrétiser change la métrique d'évaluation attendue : on passe de R²/MSE (régression) à accuracy/F1 (classification) — cf. [Choisir sa métrique](#ml-choose-metric).

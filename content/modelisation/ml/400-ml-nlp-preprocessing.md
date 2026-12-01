@@ -12,13 +12,13 @@ Un modèle ML ne peut pas traiter du texte brut — comme pour toute donnée, un
 4. Lemmatizing : ramener chaque mot à sa racine ("running" → "run") pour regrouper les mots par **sens** plutôt que par forme exacte
 
 > [!WARNING]
-> ⚠️ **Retirer les stopwords est dangereux pour l'analyse de sentiment et l'attribution d'auteur** — "not" est considéré comme un stopword, or il inverse totalement le sens d'une phrase ("not going to the party"). Utile en revanche pour le topic modeling.
+> **Retirer les stopwords est dangereux pour l'analyse de sentiment et l'attribution d'auteur** — "not" est considéré comme un stopword, or il inverse totalement le sens d'une phrase ("not going to the party"). Utile en revanche pour le topic modeling.
 
 > [!WARNING]
-> ⚠️ **Pas avant un Transformer** : un modèle de type BERT ou un LLM a son propre tokenizer et se sert de la casse, de la ponctuation et des mots outils. Ce prétraitement vaut pour les représentations par comptage (BoW, Tf-idf, LDA).
+> **Pas avant un Transformer** : un modèle de type BERT ou un LLM a son propre tokenizer et se sert de la casse, de la ponctuation et des mots outils. Ce prétraitement vaut pour les représentations par comptage (BoW, Tf-idf, LDA).
 
 > [!TIP]
-> 👉 Les exemples ci-dessus sont en anglais ; en français, **spaCy** fournit des modèles `fr_core_news_*` (lemme dans `token.lemma_`).
+> Les exemples ci-dessus sont en anglais ; en français, **spaCy** fournit des modèles `fr_core_news_*` (lemme dans `token.lemma_`).
 
 > [!TIP]
-> 👉 La lemmatisation dépend de la nature grammaticale du mot (`pos='v'` pour un verbe, `pos='n'` pour un nom) — un mot peut se lemmatiser différemment selon qu'on le traite comme verbe ou nom.
+> La lemmatisation dépend de la nature grammaticale du mot (`pos='v'` pour un verbe, `pos='n'` pour un nom) — un mot peut se lemmatiser différemment selon qu'on le traite comme verbe ou nom.

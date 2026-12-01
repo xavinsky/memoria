@@ -43,7 +43,7 @@ entraîner, déployer et monitorer **vos** modèles.
 | Features en ligne à faible latence | [Bigtable](https://tekio.org/memoria-gcp/bigtable.html) |  |
 
 > [!TIP]
-> 👉 **[SkyPilot](https://docs.skypilot.ai/en/latest/docs/)** (logiciel libre, multi-cloud) lance un job sur ces accélérateurs sans écrire l'orchestration à la main.
+> **[SkyPilot](https://docs.skypilot.ai/en/latest/docs/)** (logiciel libre, multi-cloud) lance un job sur ces accélérateurs sans écrire l'orchestration à la main.
 
 ---
 
@@ -73,4 +73,4 @@ appeler un modèle **déjà** entraîné par Google pour une tâche standard.
 | Traduction | [Translation AI](https://tekio.org/memoria-gcp/translation-ai.html) |  |
 
 > [!TIP]
-> 👉 Ces API s'appellent sans entraîner de modèle : les essayer pour un besoin standard (facture, image, audio) avant d'envisager un modèle sur mesure.
+> Ces API s'appellent sans entraîner de modèle : les essayer pour un besoin standard (facture, image, audio) avant d'envisager un modèle sur mesure.

@@ -18,4 +18,4 @@ V(\text{Reine}) - V(\text{Roi}) \approx V(\text{Femme}) - V(\text{Homme})
 ```
 
 > [!TIP]
-> 👉 Illustration classique : dans un bon espace d'embedding, des opérations arithmétiques sur les vecteurs de mots correspondent à des relations de sens (cf. formule ci-dessus).
+> Illustration classique : dans un bon espace d'embedding, des opérations arithmétiques sur les vecteurs de mots correspondent à des relations de sens (cf. formule ci-dessus).

@@ -35,4 +35,4 @@ p(H \mid \text{data}) \propto p(\text{data} \mid H)\,p(H)
 :::
 
 > [!TIP]
-> 💡 Avec un prior plat (non informatif), MAP = MLE ; plus le prior est informatif, plus MAP s'écarte du MLE en se rapprochant du prior.
+> Avec un prior plat (non informatif), MAP = MLE ; plus le prior est informatif, plus MAP s'écarte du MLE en se rapprochant du prior.

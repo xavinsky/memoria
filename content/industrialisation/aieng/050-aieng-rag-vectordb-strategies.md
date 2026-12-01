@@ -21,7 +21,7 @@ La seule **similarity search** (cf. [Pipeline RAG](#aieng-rag-pipeline)) a une l
 :::
 
 > [!TIP]
-> 👉 Pattern courant : récupérer large (ex: top 50) avec une recherche hybride rapide, puis reranker pour ne garder que le top 5-10 réellement injecté dans le prompt — compromis rappel/précision/coût.
+> Pattern courant : récupérer large (ex: top 50) avec une recherche hybride rapide, puis reranker pour ne garder que le top 5-10 réellement injecté dans le prompt — compromis rappel/précision/coût.
 
 > [!TIP]
-> 🔗 **Voir en pratique** : [ExemplIA ▸ RAG ▸ fonctionnement](https://tekio.org/exemplia/rag-fonctionnement.html) (dense et BM25 fusionnés dans Qdrant) · [MemorIA GCP ▸ RAG](https://tekio.org/memoria-gcp/rag.html) (recherche vectorielle gérée)
+> **Voir en pratique** : [ExemplIA ▸ RAG ▸ fonctionnement](https://tekio.org/exemplia/rag-fonctionnement.html) (dense et BM25 fusionnés dans Qdrant) · [MemorIA GCP ▸ RAG](https://tekio.org/memoria-gcp/rag.html) (recherche vectorielle gérée)

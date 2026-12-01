@@ -15,7 +15,7 @@ stocker, interroger et gouverner la donnée **en amont** d'un modèle.
 :::
 
 > [!TIP]
-> 👉 Pas d'équivalent aussi direct que **BigQuery ML** (entraîner un modèle en SQL pur) — Fabric propose plutôt des notebooks Data Science intégrés (Spark) pour ce besoin.
+> Pas d'équivalent aussi direct que **BigQuery ML** (entraîner un modèle en SQL pur) — Fabric propose plutôt des notebooks Data Science intégrés (Spark) pour ce besoin.
 
 ---
 
@@ -27,7 +27,7 @@ entraîner, déployer et monitorer **vos** modèles.
 - **Azure Machine Learning** : plateforme managée pour entraîner/déployer/monitorer **vos** modèles — training, hosting/serving, Model Registry, pipelines, notebooks intégrés (studio) — équivalent Azure de la partie "MLOps classique" de Gemini Enterprise Agent Platform/SageMaker AI — [doc officielle](https://learn.microsoft.com/en-us/azure/machine-learning/)
 :::
 
-👉 Compute :
+Compute :
 
 :::compare
 - **VM série NC/ND (GPU)** : instances à la demande avec GPU NVIDIA attaché, dédiées au calcul IA — équivalent Azure de Compute Engine+GPU/EC2+GPU — [doc officielle](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/nd-family)
@@ -35,7 +35,7 @@ entraîner, déployer et monitorer **vos** modèles.
 :::
 
 > [!TIP]
-> 👉 Côté location, Azure repose sur des GPU : NVIDIA surtout, et AMD (série [ND MI300X v5](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/ndmi300xv5-series)). Microsoft conçoit ses propres puces (**Maia**) pour ses services ; contrairement au TPU (GCP) ou à Trainium/Inferentia (AWS), elles ne se louent pas comme une série de VM (au 30 novembre 2026).
+> Côté location, Azure repose sur des GPU : NVIDIA surtout, et AMD (série [ND MI300X v5](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/ndmi300xv5-series)). Microsoft conçoit ses propres puces (**Maia**) pour ses services ; contrairement au TPU (GCP) ou à Trainium/Inferentia (AWS), elles ne se louent pas comme une série de VM (au 30 novembre 2026).
 
 :::compare
 - **Foundry IQ (Azure AI Search)** : moteur de recherche + base vectorielle managée — équivalent Azure de Vector Search/OpenSearch Service, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://learn.microsoft.com/en-us/azure/search/)
@@ -53,7 +53,7 @@ partir d'un modèle/agent **déjà** construit plutôt que de zéro.
 :::
 
 > [!TIP]
-> 👉 L'**[Azure OpenAI Service](https://learn.microsoft.com/en-us/azure/foundry/)** reste disponible comme SKU autonome (accès direct aux modèles OpenAI avec garanties d'entreprise) — Foundry l'englobe désormais sans l'obliger à disparaître. cf. [Agents LLM](#aieng-agents), page AI Engineering, pour le pattern générique agentique.
+> L'**[Azure OpenAI Service](https://learn.microsoft.com/en-us/azure/foundry/)** reste disponible comme SKU autonome (accès direct aux modèles OpenAI avec garanties d'entreprise) — Foundry l'englobe désormais sans l'obliger à disparaître. cf. [Agents LLM](#aieng-agents), page AI Engineering, pour le pattern générique agentique.
 
 ---
 
@@ -69,4 +69,4 @@ appeler un modèle **déjà** entraîné par Microsoft pour une tâche standard 
 :::
 
 > [!TIP]
-> 👉 Ces 4 API (regroupées sous la bannière **Foundry Tools**, ex-Azure AI Services, ex-Cognitive Services) sont des modèles **déjà** entraînés par Microsoft, appelés via API — pas de training/fine-tuning à faire, à l'opposé de la plateforme MLOps ci-dessus. Bon réflexe : les essayer en premier pour un besoin standard (facture, image, audio, texte) avant d'envisager d'entraîner un modèle custom.
+> Ces 4 API (regroupées sous la bannière **Foundry Tools**, ex-Azure AI Services, ex-Cognitive Services) sont des modèles **déjà** entraînés par Microsoft, appelés via API — pas de training/fine-tuning à faire, à l'opposé de la plateforme MLOps ci-dessus. Bon réflexe : les essayer en premier pour un besoin standard (facture, image, audio, texte) avant d'envisager d'entraîner un modèle custom.

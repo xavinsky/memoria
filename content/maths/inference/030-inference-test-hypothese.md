@@ -13,10 +13,10 @@ Ex: $H_0$: μ=300s (le mode sombre ne change rien) — $H_a$: μ>300s (le mode s
 ```
 
 > [!WARNING]
-> ⚠️ La **p-value** (`1 - norm(mu0, sigma/np.sqrt(n)).cdf(valeur_observee)`) est la probabilité d'observer un résultat au moins aussi extrême que celui mesuré, **en supposant** que $H_0$ est vraie — ce n'est **pas** la probabilité que $H_0$ soit vraie (piège d'interprétation classique).
+> La **p-value** (`1 - norm(mu0, sigma/np.sqrt(n)).cdf(valeur_observee)`) est la probabilité d'observer un résultat au moins aussi extrême que celui mesuré, **en supposant** que $H_0$ est vraie — ce n'est **pas** la probabilité que $H_0$ soit vraie (piège d'interprétation classique).
 
 > [!TIP]
-> 👉 Cette formule est **unilatérale** ($H_a$: μ>μ₀). Le cas le plus courant est **bilatéral** ($H_a$: μ≠μ₀), où les écarts dans les deux sens comptent : `2 * norm.sf(abs(z))`, avec z le score-z de la moyenne observée. Choisir avant l'expérience.
+> Cette formule est **unilatérale** ($H_a$: μ>μ₀). Le cas le plus courant est **bilatéral** ($H_a$: μ≠μ₀), où les écarts dans les deux sens comptent : `2 * norm.sf(abs(z))`, avec z le score-z de la moyenne observée. Choisir avant l'expérience.
 
 ```math
 \text{p-value} < \alpha \Rightarrow \text{on rejette } H_0 \text{ au profit de } H_a
@@ -42,4 +42,4 @@ n_{par\ groupe} \approx \dfrac{2\,(z_{1-\alpha/2} + z_{1-\beta})^2\,\sigma^2}{\d
 **Taille d'échantillon d'un A/B test** (comparaison de deux moyennes, bilatéral), à calculer **avant** : δ = plus petit écart qu'on veut détecter. Ex: α=0.05, puissance 80 %, δ=0.5σ → environ 63 par groupe.
 
 > [!WARNING]
-> ⚠️ **Comparaisons multiples** : avec 20 tests à 5 % où rien ne change, on attend un faux positif. Corriger le seuil (**Bonferroni** : α / nombre de tests) ou contrôler le taux de fausses découvertes (**FDR**, Benjamini-Hochberg). Syntaxes : [tests avec SciPy](#syn-stats-tests).
+> **Comparaisons multiples** : avec 20 tests à 5 % où rien ne change, on attend un faux positif. Corriger le seuil (**Bonferroni** : α / nombre de tests) ou contrôler le taux de fausses découvertes (**FDR**, Benjamini-Hochberg). Syntaxes : [tests avec SciPy](#syn-stats-tests).

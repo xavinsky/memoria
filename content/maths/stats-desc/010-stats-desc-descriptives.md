@@ -27,7 +27,7 @@ s = \sqrt{\dfrac{1}{n-1}\sum_{i=1}^{n}(x_i-\bar x)^2}
 ```
 
 > [!WARNING]
-> ⚠️ **Écart-type d'échantillon (correction de Bessel)** : diviser par n sous-estimerait la vraie variance de la population (biais) — diviser par n-1 corrige ce biais. Piège : `pd.Series(data).std()` utilise ddof=1 par défaut, `np.std(data)` utilise ddof=0 par défaut — même donnée, résultat différent si on ne fait pas attention.
+> **Écart-type d'échantillon (correction de Bessel)** : diviser par n sous-estimerait la vraie variance de la population (biais) — diviser par n-1 corrige ce biais. Piège : `pd.Series(data).std()` utilise ddof=1 par défaut, `np.std(data)` utilise ddof=0 par défaut — même donnée, résultat différent si on ne fait pas attention.
 
 ```math
 IQR = Q_3 - Q_1

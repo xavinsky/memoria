@@ -11,4 +11,4 @@ Un score seul ne veut **rien** dire sans référence : 92% d'accuracy est excell
 :::
 
 > [!TIP]
-> 👉 **Repère pratique** (rasoir d'Ockham) : commencer simple, ne complexifier que si ça bat clairement la baseline — un modèle sophistiqué qui ne fait pas mieux qu'une constante n'apporte rien, et un score "élevé" peut simplement refléter un déséquilibre des classes plutôt qu'un vrai apprentissage.
+> **Repère pratique** (rasoir d'Ockham) : commencer simple, ne complexifier que si ça bat clairement la baseline — un modèle sophistiqué qui ne fait pas mieux qu'une constante n'apporte rien, et un score "élevé" peut simplement refléter un déséquilibre des classes plutôt qu'un vrai apprentissage.

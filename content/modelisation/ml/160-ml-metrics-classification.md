@@ -38,4 +38,4 @@ F_1 = 2\cdot\dfrac{precision \times recall}{precision + recall}
 :::
 
 > [!TIP]
-> 👉 Implémentation Sklearn de chacune, matrice de confusion et `classification_report` (cf. page Syntaxes ▸ [Métriques de classification](#syn-ml-metrics-classification)).
+> Implémentation Sklearn de chacune, matrice de confusion et `classification_report` (cf. page Syntaxes ▸ [Métriques de classification](#syn-ml-metrics-classification)).

@@ -13,4 +13,4 @@ Comme pour tout modèle Sklearn (cf. [Que fait .fit() ?](#ml-fit-hood)), entraî
 **Fitting** (`model.fit`) — processus itératif et stochastique (même logique que le [SGD](#ml-solvers)) : à chaque itération, un sous-ensemble de taille `batch_size` met à jour θ ; avoir parcouru tout le dataset une fois = un **epoch**.
 
 > [!TIP]
-> 💡 **Universal Approximation Theorem** : un réseau dense avec une seule couche cachée peut en théorie approximer n'importe quelle fonction continue avec une précision arbitraire — mais cela ne garantit **pas** qu'on puisse facilement trouver ces paramètres optimaux (peut demander énormément de données ou de calcul).
+> **Universal Approximation Theorem** : un réseau dense avec une seule couche cachée peut en théorie approximer n'importe quelle fonction continue avec une précision arbitraire — mais cela ne garantit **pas** qu'on puisse facilement trouver ces paramètres optimaux (peut demander énormément de données ou de calcul).

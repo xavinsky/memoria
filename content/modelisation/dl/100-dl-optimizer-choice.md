@@ -16,10 +16,10 @@ Une [descente de gradient](#ml-gradient-descent) simple ne suffit pas en Deep Le
 :::
 
 > [!TIP]
-> 👉 **Learning rate schedule** : le learning rate varie pendant l'entraînement — souvent une montée progressive (**warmup**) puis une décroissance en **cosinus**.
+> **Learning rate schedule** : le learning rate varie pendant l'entraînement — souvent une montée progressive (**warmup**) puis une décroissance en **cosinus**.
 
 > [!TIP]
-> 👉 En pratique : commencer avec `optimizer='adam'` (cf. [Compiler & entraîner](#syn-dl-compile-fit)) avant d'explorer les autres.
+> En pratique : commencer avec `optimizer='adam'` (cf. [Compiler & entraîner](#syn-dl-compile-fit)) avant d'explorer les autres.
 
 > [!TIP]
-> 💡 Le string `'adam'` utilise ses hyperparamètres par défaut — pour personnaliser le `learning_rate` (ou tout autre réglage), passer une **instance** de l'optimizer plutôt qu'un string (`optimizers.Adam(learning_rate=0.01)`, cf. page Syntaxes).
+> Le string `'adam'` utilise ses hyperparamètres par défaut — pour personnaliser le `learning_rate` (ou tout autre réglage), passer une **instance** de l'optimizer plutôt qu'un string (`optimizers.Adam(learning_rate=0.01)`, cf. page Syntaxes).

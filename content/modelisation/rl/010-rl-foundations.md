@@ -20,7 +20,7 @@ Le **Reinforcement Learning (RL)** est une branche du ML où un **agent** appren
 La **policy** est la stratégie de l'agent — une fonction qui associe à chaque état la (ou les) action(s) à prendre. Un bon policy maximise la récompense cumulée sur le long terme, pas juste la récompense immédiate.
 
 > [!TIP]
-> 👉 **RL et LLM** : le RL sert aussi à affiner des LLM — **RLHF** (récompense apprise à partir de préférences humaines, optimisée avec PPO) ou récompenses vérifiables par le code (ex: GRPO).
+> **RL et LLM** : le RL sert aussi à affiner des LLM — **RLHF** (récompense apprise à partir de préférences humaines, optimisée avec PPO) ou récompenses vérifiables par le code (ex: GRPO).
 
 > [!TIP]
-> 🔗 **Voir en pratique** : [AmeliorIA ▸ RL en ligne](https://tekio.org/amelioria/rl-en-ligne.html) · [AmeliorIA ▸ Optimisation des préférences](https://tekio.org/amelioria/optimisation-preferences.html)
+> **Voir en pratique** : [AmeliorIA ▸ RL en ligne](https://tekio.org/amelioria/rl-en-ligne.html) · [AmeliorIA ▸ Optimisation des préférences](https://tekio.org/amelioria/optimisation-preferences.html)

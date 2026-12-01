@@ -17,7 +17,7 @@ stocker, interroger et gouverner la donnée **en amont** d'un modèle.
 :::
 
 > [!TIP]
-> 👉 Pas d'équivalent trouvé chez OVHcloud pour **BigQuery ML** (entraîner un modèle directement en SQL) ni pour **Managed Service for Apache Airflow/MWAA** (orchestration de pipelines managée) — à combiner soi-même (Airflow auto-hébergé, ou orchestration via le Managed Kubernetes ci-dessous).
+> Pas d'équivalent trouvé chez OVHcloud pour **BigQuery ML** (entraîner un modèle directement en SQL) ni pour **Managed Service for Apache Airflow/MWAA** (orchestration de pipelines managée) — à combiner soi-même (Airflow auto-hébergé, ou orchestration via le Managed Kubernetes ci-dessous).
 
 ---
 
@@ -31,7 +31,7 @@ entraîner, déployer et monitorer **vos** modèles.
 - **AI Notebooks** : notebooks Jupyter/VS Code managés, démarrage instantané — équivalent OVHcloud d'Agent Platform Workbench/SageMaker Studio — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-notebooks/)
 :::
 
-👉 Compute :
+Compute :
 
 :::compare
 - **Public Cloud — instances GPU** : instances GPU NVIDIA à la demande, généralement moins chères que chez les hyperscalers américains — équivalent OVHcloud de Compute Engine/EC2 + GPU — [doc officielle](https://www.ovhcloud.com/en/public-cloud/gpu/)
@@ -39,7 +39,7 @@ entraîner, déployer et monitorer **vos** modèles.
 :::
 
 > [!TIP]
-> 👉 Pas d'accélérateur IA propriétaire chez OVHcloud (aucun équivalent au TPU/Trainium-Inferentia) — uniquement du GPU NVIDIA. Pas d'équivalent trouvé non plus pour un **Feature Store** managé (cf. Feast en open-source, [Feature Store](#mlops-feature-store), page MLOps, pour combler ce manque soi-même).
+> Pas d'accélérateur IA propriétaire chez OVHcloud (aucun équivalent au TPU/Trainium-Inferentia) — uniquement du GPU NVIDIA. Pas d'équivalent trouvé non plus pour un **Feature Store** managé (cf. Feast en open-source, [Feature Store](#mlops-feature-store), page MLOps, pour combler ce manque soi-même).
 
 :::compare
 - **Managed OpenSearch** : moteur vectoriel managé — équivalent OVHcloud de Vector Search/OpenSearch Service, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://docs.ovhcloud.com/en/guides/public-cloud/databases/opensearch-getting-started)
@@ -56,7 +56,7 @@ partir d'un modèle/agent **déjà** construit plutôt que de zéro.
 :::
 
 > [!TIP]
-> 👉 Construction d'agents et RAG managé sont annoncés en alpha (au 19 novembre 2026) : **[AI Agents](https://labs.ovhcloud.com/en/ai-agents/)** à partir de décembre 2026 et **[AI Search](https://labs.ovhcloud.com/en/ai-search/)** à partir de janvier 2027. Pour la production, construire soi-même sur AI Endpoints + AI Deploy avec un framework comme LangGraph (cf. [Agents LLM](#aieng-agents), page AI Engineering).
+> Construction d'agents et RAG managé sont annoncés en alpha (au 19 novembre 2026) : **[AI Agents](https://labs.ovhcloud.com/en/ai-agents/)** à partir de décembre 2026 et **[AI Search](https://labs.ovhcloud.com/en/ai-search/)** à partir de janvier 2027. Pour la production, construire soi-même sur AI Endpoints + AI Deploy avec un framework comme LangGraph (cf. [Agents LLM](#aieng-agents), page AI Engineering).
 
 ---
 
@@ -73,7 +73,7 @@ Contrairement à GCP/AWS, OVHcloud ne propose pas de suite d'API spécialisées 
 :::
 
 > [!TIP]
-> 👉 OVHcloud mise sur un catalogue **unique** de modèles génériques (texte, vision, audio) plutôt que sur des API spécialisées par tâche — plus simple à maintenir pour eux, mais moins clé-en-main pour un besoin de perception précis (facture, image) qu'un service dédié comme Document AI/Textract.
+> OVHcloud mise sur un catalogue **unique** de modèles génériques (texte, vision, audio) plutôt que sur des API spécialisées par tâche — plus simple à maintenir pour eux, mais moins clé-en-main pour un besoin de perception précis (facture, image) qu'un service dédié comme Document AI/Textract.
 
 > [!TIP]
-> 👉 L'argument différenciant d'OVHcloud n'est pas la richesse fonctionnelle mais la **souveraineté numérique** (données hébergées en Europe, hors Cloud Act américain) — pertinent pour des projets IA soumis à des contraintes réglementaires (RGPD, secteur public, santé...).
+> L'argument différenciant d'OVHcloud n'est pas la richesse fonctionnelle mais la **souveraineté numérique** (données hébergées en Europe, hors Cloud Act américain) — pertinent pour des projets IA soumis à des contraintes réglementaires (RGPD, secteur public, santé...).

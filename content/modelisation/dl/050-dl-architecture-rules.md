@@ -17,10 +17,10 @@ subgroup: Fondamentaux
 | Classification multi-classe (k classes) | k | softmax |
 
 > [!TIP]
-> 👉 `model.summary()` affiche le détail des couches et le nombre de paramètres entraînables par couche — utile pour vérifier une architecture avant de l'entraîner (cf. [syntaxe Sequential](#syn-dl-sequential)).
+> `model.summary()` affiche le détail des couches et le nombre de paramètres entraînables par couche — utile pour vérifier une architecture avant de l'entraîner (cf. [syntaxe Sequential](#syn-dl-sequential)).
 
 > [!TIP]
-> 💡 `Sequential` suffit tant que l'architecture est une pile **linéaire** de couches (une entrée, une sortie, un seul chemin). Dès qu'il faut plusieurs entrées/sorties, ou faire converger plusieurs branches en parallèle vers un même point, il faut la **Functional API** (`Input` + appeler les couches comme des fonctions + `Model(inputs, outputs)`, cf. page Syntaxes) — plus verbeuse, mais qui autorise n'importe quel graphe de couches.
+> `Sequential` suffit tant que l'architecture est une pile **linéaire** de couches (une entrée, une sortie, un seul chemin). Dès qu'il faut plusieurs entrées/sorties, ou faire converger plusieurs branches en parallèle vers un même point, il faut la **Functional API** (`Input` + appeler les couches comme des fonctions + `Model(inputs, outputs)`, cf. page Syntaxes) — plus verbeuse, mais qui autorise n'importe quel graphe de couches.
 
 > [!WARNING]
-> ⚠️ **Exception régression** : si la target ne peut être que **positive** (ex: un prix, une surface — jamais négative), préférer une dernière couche `'relu'` à `'linear'` — `'linear'` autorise des prédictions négatives, ce qui n'a pas de sens métier et peut fragiliser certaines loss (ex: MSLE, cf. [Loss Functions — régression](#ml-loss-functions), qui calcule un log et exige $\hat y \geq 0$).
+> **Exception régression** : si la target ne peut être que **positive** (ex: un prix, une surface — jamais négative), préférer une dernière couche `'relu'` à `'linear'` — `'linear'` autorise des prédictions négatives, ce qui n'a pas de sens métier et peut fragiliser certaines loss (ex: MSLE, cf. [Loss Functions — régression](#ml-loss-functions), qui calcule un log et exige $\hat y \geq 0$).

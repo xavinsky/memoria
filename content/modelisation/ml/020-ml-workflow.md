@@ -6,7 +6,7 @@ subgroup: Workflow
 ![](../../diagrams/ml-workflow-1.html)
 
 > [!TIP]
-> 👉 Étapes 1-3 (Explorer, Nettoyer, Séparer train/test) détaillées une seule fois dans [Workflow ML](#ml-lifecycle) — identiques avec ou sans pipeline.
+> Étapes 1-3 (Explorer, Nettoyer, Séparer train/test) détaillées une seule fois dans [Workflow ML](#ml-lifecycle) — identiques avec ou sans pipeline.
 
 ::::derivation {start=4}
 
@@ -26,7 +26,7 @@ df['price'] = pd.**to_numeric**(df['price'].str.replace(',', '.'), errors='coerc
 ```
 
 > [!WARNING]
-> ⚠️ **NaN ne veut pas toujours dire "donnée manquante"** : ex: NaN sur une colonne Alley peut signifier "pas d'allée", pas une erreur de mesure — nécessite la connaissance métier du dataset. Règle empirique : > 30% de NaN → envisager de supprimer la feature (ou la ligne) ; < 30% → envisager une imputation adaptée au sens de la colonne.
+> **NaN ne veut pas toujours dire "donnée manquante"** : ex: NaN sur une colonne Alley peut signifier "pas d'allée", pas une erreur de mesure — nécessite la connaissance métier du dataset. Règle empirique : > 30% de NaN → envisager de supprimer la feature (ou la ligne) ; < 30% → envisager une imputation adaptée au sens de la colonne.
 
 ```
 imputer = SimpleImputer(strategy="median")
@@ -62,10 +62,10 @@ model = **LinearRegression**()
 Estime la performance avant de toucher au test set.
 
 > [!TIP]
-> 👉 **Choisir K** : compromis fiabilité / temps de calcul — règle empirique : K=5 ou K=10.
+> **Choisir K** : compromis fiabilité / temps de calcul — règle empirique : K=5 ou K=10.
 
 > [!WARNING]
-> ⚠️ **Ce que `cross_validate` ne fait pas** : elle entraîne K modèles, chacun sur K−1 folds, et ne renvoie que leurs scores — pour obtenir un modèle utilisable, il faut ensuite le fit sur l'ensemble des données.
+> **Ce que `cross_validate` ne fait pas** : elle entraîne K modèles, chacun sur K−1 folds, et ne renvoie que leurs scores — pour obtenir un modèle utilisable, il faut ensuite le fit sur l'ensemble des données.
 
 ```
 cv_results = **cross_validate**(model, X_train, y_train, cv=5)
@@ -81,7 +81,7 @@ cv_results['test_score'].mean()
 Jamais vu à l'entraînement — comparer au Baseline Score, puis choisir la métrique adaptée à la tâche (métrique par défaut dépendante du modèle : R² pour LinearRegression, accuracy pour LogisticRegression) — à comparer au score de cross-validation de l'étape précédente.
 
 > [!TIP]
-> 👉 **Pourquoi un modèle baseline** : point de comparaison minimal avant tout modèle réel — permet de juger si le modèle apporte vraiment de la valeur, et d'avancer rapidement dans le pipeline sans attendre d'avoir le modèle final.
+> **Pourquoi un modèle baseline** : point de comparaison minimal avant tout modèle réel — permet de juger si le modèle apporte vraiment de la valeur, et d'avancer rapidement dans le pipeline sans attendre d'avoir le modèle final.
 
 ```
 model.**fit**(X_train, y_train)
@@ -105,7 +105,7 @@ abs(cv_score - test_score)
 **Classes/méthodes utilisables à cette étape** : `learning_curve` pour diagnostiquer plus finement (cf. [Bias/Variance tradeoff](#ml-bias-variance)).
 
 > [!TIP]
-> 👉 **Feature Selection, 2ᵉ passage** : une fois un premier modèle entraîné, `permutation_importance` révèle les features réellement utiles **pour ce** modèle (contrairement à la corrélation, faite avant tout modèle) — retirer les features faibles puis reboucler sur l'étape Entraîner ("remodel") si ça améliore le score (cf. [Feature Selection](#syn-ml-feature-selection), page Syntaxes).
+> **Feature Selection, 2ᵉ passage** : une fois un premier modèle entraîné, `permutation_importance` révèle les features réellement utiles **pour ce** modèle (contrairement à la corrélation, faite avant tout modèle) — retirer les features faibles puis reboucler sur l'étape Entraîner ("remodel") si ça améliore le score (cf. [Feature Selection](#syn-ml-feature-selection), page Syntaxes).
 
 :::
 
@@ -114,7 +114,7 @@ abs(cv_score - test_score)
 Une fois validé — on jette le split et on réentraîne sur 100% des données disponibles.
 
 > [!TIP]
-> 👉 **Pourquoi réentraîner sur tout le dataset** : le split train/test et la cross-validation ne servent qu'à **estimer** la performance — une fois le modèle validé, on jette le split et on réentraîne sur 100% des données pour obtenir le modèle final le plus informé possible.
+> **Pourquoi réentraîner sur tout le dataset** : le split train/test et la cross-validation ne servent qu'à **estimer** la performance — une fois le modèle validé, on jette le split et on réentraîne sur 100% des données pour obtenir le modèle final le plus informé possible.
 
 ```
 model.**fit**(X, y)  # X, y = dataset complet, pas X_train/y_train

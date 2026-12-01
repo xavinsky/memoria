@@ -19,4 +19,4 @@ Les métriques de classification classiques (Accuracy, Precision, Recall, F1 —
 C'est l'exponentielle de la [log-loss](#ml-log-loss) moyenne par token.
 
 > [!TIP]
-> 👉 Pour des tâches ouvertes (génération libre), on complète souvent par de l'évaluation humaine (fluidité, pertinence, cohérence) ou du **LLM-as-a-judge** (un autre LLM évalue la sortie).
+> Pour des tâches ouvertes (génération libre), on complète souvent par de l'évaluation humaine (fluidité, pertinence, cohérence) ou du **LLM-as-a-judge** (un autre LLM évalue la sortie).

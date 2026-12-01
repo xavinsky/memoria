@@ -4,7 +4,7 @@ subgroup: Entraînement (fit)
 ---
 
 > [!TIP]
-> 💡 La Loss sert à **entraîner** le modèle (`.fit()`), la métrique sert à **évaluer** après coup (cf. [Métriques de régression](#syn-ml-metrics-regression)) — une Loss doit être (sous-)différentiable, ce que l'accuracy n'est pas (donc jamais utilisable comme Loss).
+> La Loss sert à **entraîner** le modèle (`.fit()`), la métrique sert à **évaluer** après coup (cf. [Métriques de régression](#syn-ml-metrics-regression)) — une Loss doit être (sous-)différentiable, ce que l'accuracy n'est pas (donc jamais utilisable comme Loss).
 
 ```math
 L_2 = MSE = \dfrac1n\sum_i (\hat y_i - y_i)^2 \qquad L_1 = MAE = \dfrac1n\sum_i |\hat y_i - y_i|
@@ -16,7 +16,7 @@ L_2 = MSE = \dfrac1n\sum_i (\hat y_i - y_i)^2 \qquad L_1 = MAE = \dfrac1n\sum_i 
 :::
 
 > [!TIP]
-> 👉 `SGDRegressor` n'a pas de `loss='mae'` directement — `loss='epsilon_insensitive', epsilon=0` revient exactement à une MAE (cette loss ignore les erreurs sous `epsilon`, donc avec `epsilon=0` toute erreur compte, en valeur absolue).
+> `SGDRegressor` n'a pas de `loss='mae'` directement — `loss='epsilon_insensitive', epsilon=0` revient exactement à une MAE (cette loss ignore les erreurs sous `epsilon`, donc avec `epsilon=0` toute erreur compte, en valeur absolue).
 
 ```math
 L_\delta = \begin{cases}\frac12(y-\hat y)^2 & \text{si } |y-\hat y|<\delta\\ \delta(|y-\hat y|-\frac12\delta) & \text{sinon}\end{cases}

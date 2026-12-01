@@ -6,7 +6,7 @@ subgroup: Model Tuning
 Trouver les meilleurs **hyperparamètres** (ex: alpha) — à ne pas confondre avec `.fit()` qui trouve les **paramètres** (β) en minimisant la Loss (cf. [Que fait .fit() ?](#ml-fit-hood)).
 
 > [!WARNING]
-> ⚠️ **`scoring` ≠ Loss** : le `scoring` passé à `GridSearchCV`/`cross_validate` n'affecte **pas** l'entraînement de chaque combinaison — chacune minimise sa propre Loss comme d'habitude pendant son `.fit()`. Le `scoring` agit uniquement sur la **comparaison entre modèles déjà entraînés** : il décide laquelle des combinaisons testées est retenue comme `best_estimator_`. Deux `scoring` différents sur la même grille peuvent donc désigner deux "meilleurs" hyperparamètres différents.
+> **`scoring` ≠ Loss** : le `scoring` passé à `GridSearchCV`/`cross_validate` n'affecte **pas** l'entraînement de chaque combinaison — chacune minimise sa propre Loss comme d'habitude pendant son `.fit()`. Le `scoring` agit uniquement sur la **comparaison entre modèles déjà entraînés** : il décide laquelle des combinaisons testées est retenue comme `best_estimator_`. Deux `scoring` différents sur la même grille peuvent donc désigner deux "meilleurs" hyperparamètres différents.
 
 **Qu'est-ce qu'on met dans une grille ?** N'importe quel paramètre du constructeur de l'estimator (accessible via `.get_params()`, ou `étape__param` dans un pipeline) — mais tous ne sont pas gridés avec la même fréquence en pratique.
 
@@ -29,13 +29,13 @@ Trouver les meilleurs **hyperparamètres** (ex: alpha) — à ne pas confondre a
 :::
 
 > [!TIP]
-> 👉 Démarrer par une recherche large (coarse grain, ex: `scipy.stats.loguniform` pour balayer plusieurs ordres de grandeur), puis affiner autour de la meilleure zone trouvée.
+> Démarrer par une recherche large (coarse grain, ex: `scipy.stats.loguniform` pour balayer plusieurs ordres de grandeur), puis affiner autour de la meilleure zone trouvée.
 
 > [!TIP]
-> 💡 `GridSearchCV` / `RandomizedSearchCV` combinent recherche d'hyperparamètres **et** cross-validation en une seule syntaxe (cf. [Model Tuning](#syn-ml-grid-search), page Syntaxes).
+> `GridSearchCV` / `RandomizedSearchCV` combinent recherche d'hyperparamètres **et** cross-validation en une seule syntaxe (cf. [Model Tuning](#syn-ml-grid-search), page Syntaxes).
 
 > [!WARNING]
-> ⚠️ **Ne pas se fier qu'au meilleur score de validation** : une combinaison d'hyperparamètres peut avoir le meilleur score tout en ayant un gros écart train/validation (overfitting, cf. [Bias/Variance tradeoff](#ml-bias-variance)) — comparer aussi cet écart entre **toutes** les combinaisons testées, pas juste retenir `best_params_` les yeux fermés.
+> **Ne pas se fier qu'au meilleur score de validation** : une combinaison d'hyperparamètres peut avoir le meilleur score tout en ayant un gros écart train/validation (overfitting, cf. [Bias/Variance tradeoff](#ml-bias-variance)) — comparer aussi cet écart entre **toutes** les combinaisons testées, pas juste retenir `best_params_` les yeux fermés.
 
 ```
 search = GridSearchCV(model, grid, cv=5, **return_train_score**=True)

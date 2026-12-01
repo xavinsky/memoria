@@ -17,10 +17,10 @@ Une réponse enchaîne recherche, appels au modèle et outils : la **trace** enr
 **Coût d'une requête** — nombre de jetons × prix par jeton, entrée et sortie comptées séparément (la sortie est en général plus chère) ; à sommer sur **tous** les appels d'une même demande (agent, juge, reformulation).
 
 > [!TIP]
-> 👉 **Cache de préfixe** (*prompt caching*) : quand les requêtes commencent par le même long texte (consignes, documents), le calcul de ce début est réutilisé, ce qui réduit latence et coût. Placer le contenu stable **au début** du prompt.
+> **Cache de préfixe** (*prompt caching*) : quand les requêtes commencent par le même long texte (consignes, documents), le calcul de ce début est réutilisé, ce qui réduit latence et coût. Placer le contenu stable **au début** du prompt.
 
 > [!WARNING]
-> ⚠️ **Les traces contiennent les données des utilisateurs** : masquer avant d'écrire, restreindre l'accès, fixer une durée de conservation (cf. [AI Act & RGPD](#aisec-ai-act-rgpd)). Masquer l'entrée du modèle ne masque pas la trace.
+> **Les traces contiennent les données des utilisateurs** : masquer avant d'écrire, restreindre l'accès, fixer une durée de conservation (cf. [AI Act & RGPD](#aisec-ai-act-rgpd)). Masquer l'entrée du modèle ne masque pas la trace.
 
 > [!TIP]
-> 🔗 **Voir en pratique** : [ExemplIA ▸ LLMOps](https://tekio.org/exemplia/llmops.html) (traces MLflow et évaluations)
+> **Voir en pratique** : [ExemplIA ▸ LLMOps](https://tekio.org/exemplia/llmops.html) (traces MLflow et évaluations)

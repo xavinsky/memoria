@@ -11,4 +11,4 @@ subgroup: Optimisation
 4. Entraîner avec `validation_data=` puis lire `history.history['val_loss']` pour récupérer le score de ce fold
 
 > [!WARNING]
-> ⚠️ Cette boucle entraîne K modèles complets — d'où le coût déjà signalé ci-dessus. En pratique, on la réserve aux cas où le budget de calcul le permet **et** où le holdout seul laisse un doute réel sur la stabilité du score (grande variance suspectée entre splits).
+> Cette boucle entraîne K modèles complets — d'où le coût déjà signalé ci-dessus. En pratique, on la réserve aux cas où le budget de calcul le permet **et** où le holdout seul laisse un doute réel sur la stabilité du score (grande variance suspectée entre splits).

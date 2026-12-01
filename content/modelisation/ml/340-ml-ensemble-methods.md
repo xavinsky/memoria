@@ -16,7 +16,7 @@ subgroup: Modèles
 **Bootstrapping** — les échantillons d'entraînement de chaque weak learner sont tirés aléatoirement **avec** remise dans le dataset d'origine. **Random Forest** ajoute le point clé : à **chaque coupure**, seul un sous-ensemble de features tiré au hasard est examiné (`max_features`), ce qui décorrèle les arbres.
 
 > [!TIP]
-> 👉 Le bagging s'applique à **n'importe quel** modèle (`BaggingClassifier`/`BaggingRegressor` avec n'importe quel estimator, pas seulement des arbres) — Random Forest n'est qu'un cas particulier optimisé pour les arbres.
+> Le bagging s'applique à **n'importe quel** modèle (`BaggingClassifier`/`BaggingRegressor` avec n'importe quel estimator, pas seulement des arbres) — Random Forest n'est qu'un cas particulier optimisé pour les arbres.
 
 **AdaBoost** — repondère les observations mal classées à chaque itération pour que le weak learner suivant s'y concentre davantage.
 
@@ -27,10 +27,10 @@ D(x) = d_0 + \eta \, \big( d_{tree\,1}(x) + d_{tree\,2}(x) + ... + d_{tree\,n}(x
 ```
 
 > [!TIP]
-> 👉 **XGBoost** — implémentation dédiée et très optimisée du gradient boosting : approximation au second ordre de la loss, régularisation des feuilles, gestion native des valeurs manquantes, recherche des seuils par histogramme ; early stopping via un jeu de validation dédié.
+> **XGBoost** — implémentation dédiée et très optimisée du gradient boosting : approximation au second ordre de la loss, régularisation des feuilles, gestion native des valeurs manquantes, recherche des seuils par histogramme ; early stopping via un jeu de validation dédié.
 
 > [!TIP]
-> 👉 **Gradient boosting par histogrammes** : **LightGBM**, **CatBoost** et `HistGradientBoostingClassifier` / `Regressor` (scikit-learn) regroupent les valeurs en classes pour chercher les coupures, ce qui les rend rapides sur de gros volumes ; ils acceptent les valeurs manquantes (et, pour les trois, les variables catégorielles). Avec XGBoost, ce sont les choix forts sur données tabulaires.
+> **Gradient boosting par histogrammes** : **LightGBM**, **CatBoost** et `HistGradientBoostingClassifier` / `Regressor` (scikit-learn) regroupent les valeurs en classes pour chercher les coupures, ce qui les rend rapides sur de gros volumes ; ils acceptent les valeurs manquantes (et, pour les trois, les variables catégorielles). Avec XGBoost, ce sont les choix forts sur données tabulaires.
 
 :::compare
 - **Avantages Bagging** : réduit la variance/overfitting, applicable à n'importe quel modèle
@@ -40,4 +40,4 @@ D(x) = d_0 + \eta \, \big( d_{tree\,1}(x) + d_{tree\,2}(x) + ... + d_{tree\,n}(x
 :::
 
 > [!WARNING]
-> ⚠️ Les modèles à base d'arbres (Random Forest, Gradient Boosting, XGBoost...) coupent sur des **seuils** (ordre, pas magnitude) — pas besoin de scaling, **sauf** si on les combine à une PCA en amont (qui a besoin de features scalées) ou dans une pipeline où on veut pouvoir switcher facilement entre modèles.
+> Les modèles à base d'arbres (Random Forest, Gradient Boosting, XGBoost...) coupent sur des **seuils** (ordre, pas magnitude) — pas besoin de scaling, **sauf** si on les combine à une PCA en amont (qui a besoin de features scalées) ou dans une pipeline où on veut pouvoir switcher facilement entre modèles.

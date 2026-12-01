@@ -13,4 +13,4 @@ X \xrightarrow{\text{Encoder}} z\ (\text{latent},\ \dim(z) \ll \dim(X)) \xrighta
 Entraînement **non** supervisé dans sa forme : pas de label externe — la target **est** l'input lui-même ($y = X$). La loss compare $X$ à sa reconstruction $\hat X$ (MSE, comparaison pixel par pixel pour des images).
 
 > [!TIP]
-> 👉 Contrairement à une [PCA](#ml-pca), qui trouve la meilleure combinaison **linéaire** des features, un Autoencoder peut apprendre une compression NON-LINÉAIRE — plus flexible, mais sans les garanties mathématiques de la PCA (composantes non orthogonales, pas de % de variance expliquée directement lisible).
+> Contrairement à une [PCA](#ml-pca), qui trouve la meilleure combinaison **linéaire** des features, un Autoencoder peut apprendre une compression NON-LINÉAIRE — plus flexible, mais sans les garanties mathématiques de la PCA (composantes non orthogonales, pas de % de variance expliquée directement lisible).

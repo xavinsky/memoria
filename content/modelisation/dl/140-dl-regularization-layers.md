@@ -20,4 +20,4 @@ Nouveau par rapport à Sklearn : la régularisation se définit **couche par cou
 :::
 
 > [!TIP]
-> 💡 La régularisation n'ajoute **aucun** paramètre entraînable au modèle — α est un hyperparamètre fixé à l'avance, pas appris (vérifiable avec `model.summary()`, cf. page Syntaxes).
+> La régularisation n'ajoute **aucun** paramètre entraînable au modèle — α est un hyperparamètre fixé à l'avance, pas appris (vérifiable avec `model.summary()`, cf. page Syntaxes).

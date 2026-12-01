@@ -12,4 +12,4 @@ Une image est un tensor `(height, width, channels)` — 3 channels (RGB) pour un
 :::
 
 > [!TIP]
-> 👉 Les deux limites viennent du même geste : `Flatten` détruit la structure spatiale 2D de l'image avant même que le réseau ait pu l'exploiter — cf. [Convolution](#dl-cnn-convolution), qui la préserve.
+> Les deux limites viennent du même geste : `Flatten` détruit la structure spatiale 2D de l'image avant même que le réseau ait pu l'exploiter — cf. [Convolution](#dl-cnn-convolution), qui la préserve.

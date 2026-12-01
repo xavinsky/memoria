@@ -38,7 +38,7 @@ On paie le GPU **qu'il travaille ou non** : prix horaire × heures allumées (ou
 5. [Quantization](#mlops-model-compression) et [optimisation de l'inférence](#mlops-inference-optimization) (auto-hébergé)
 
 > [!WARNING]
-> ⚠️ Un [agent](#aieng-agents) appelle le modèle plusieurs fois par demande, avec un historique qui grossit : chiffrer à partir de traces réelles, pas d'un appel unique.
+> Un [agent](#aieng-agents) appelle le modèle plusieurs fois par demande, avec un historique qui grossit : chiffrer à partir de traces réelles, pas d'un appel unique.
 
 > [!TIP]
-> 🔗 **Voir en pratique** : [MemorIA GCP ▸ Application de référence](https://tekio.org/memoria-gcp/reference-application.html) (le même calcul avec des tarifs réels).
+> **Voir en pratique** : [MemorIA GCP ▸ Application de référence](https://tekio.org/memoria-gcp/reference-application.html) (le même calcul avec des tarifs réels).

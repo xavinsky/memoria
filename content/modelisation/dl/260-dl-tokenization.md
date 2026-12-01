@@ -27,4 +27,4 @@ Un token n'est donc pas un mot : une phrase compte en général plus de tokens q
 :::
 
 > [!TIP]
-> 👉 Étape purement mécanique — elle ne dit rien du **sens** des mots (deux entiers voisins ne sont pas forcément des mots proches en signification), c'est le rôle de l'Embedding qui suit (cf. [Embedding](#dl-nlp-word-representation)).
+> Étape purement mécanique — elle ne dit rien du **sens** des mots (deux entiers voisins ne sont pas forcément des mots proches en signification), c'est le rôle de l'Embedding qui suit (cf. [Embedding](#dl-nlp-word-representation)).

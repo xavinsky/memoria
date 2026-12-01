@@ -19,4 +19,4 @@ H_0 : \text{la série n'est PAS stationnaire}
 :::
 
 > [!TIP]
-> 👉 Ces trois méthodes se combinent : ex. déseasonnaliser (décomposition) **puis** linéariser (log) **puis** différencier une fois — cf. `ndiffs` (page Syntaxes) pour estimer automatiquement l'ordre de differencing nécessaire.
+> Ces trois méthodes se combinent : ex. déseasonnaliser (décomposition) **puis** linéariser (log) **puis** différencier une fois — cf. `ndiffs` (page Syntaxes) pour estimer automatiquement l'ordre de differencing nécessaire.

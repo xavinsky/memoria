@@ -5,7 +5,7 @@ title: Qu'est-ce que la Modélisation
 Un **modèle** est mathématiquement une **fonction**. Il est produit par un **algorithme** lors de la phase d'**entraînement** (basée sur un grand volume de données), et sert ensuite à transformer une entrée en nouvelles données (prédiction, classification, génération, ...).
 
 > [!TIP]
-> 👉 La modélisation est utile dès que la relation entrée→sortie est trop complexe ou trop coûteuse à coder explicitement (ex: reconnaître un chat sur une photo, prédire un prix), mais qu'on dispose d'exemples passés pour l'apprendre.
+> La modélisation est utile dès que la relation entrée→sortie est trop complexe ou trop coûteuse à coder explicitement (ex: reconnaître un chat sur une photo, prédire un prix), mais qu'on dispose d'exemples passés pour l'apprendre.
 
 On classe les modèles en 3 familles — Machine Learning classique / Deep Learning / Reinforcement Learning — et par **type d'apprentissage**.
 

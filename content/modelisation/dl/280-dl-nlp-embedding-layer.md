@@ -21,4 +21,4 @@ n_{param} = (vocab\_size + 1) \times embedding\_dim
 Le "+1" correspond à l'entier 0 réservé au padding. Ex: 10 000 mots en 100 dimensions ≈ 1M de paramètres rien que pour cette couche.
 
 > [!WARNING]
-> ⚠️ Plus l'espace d'embedding est grand, plus le modèle a de paramètres à apprendre → epochs plus lents **et** convergence plus lente. Un embedding appris "from scratch" peut être long à entraîner.
+> Plus l'espace d'embedding est grand, plus le modèle a de paramètres à apprendre → epochs plus lents **et** convergence plus lente. Un embedding appris "from scratch" peut être long à entraîner.

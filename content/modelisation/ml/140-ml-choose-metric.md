@@ -4,7 +4,7 @@ subgroup: Métriques
 ---
 
 > [!TIP]
-> 👉 Cette carte aide à **choisir** — cliquer sur le nom d'une métrique renvoie à sa définition et sa formule (ci-dessous).
+> Cette carte aide à **choisir** — cliquer sur le nom d'une métrique renvoie à sa définition et sa formule (ci-dessous).
 
 **Régression** — target continue
 

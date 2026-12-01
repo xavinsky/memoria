@@ -13,4 +13,4 @@ Une onde sinusoïdale pure de fréquence **f** (Hz) et d'amplitude A — la briq
 La **Fast Fourier Transform (FFT)** convertit un signal du **domaine temporel** (amplitude vs. temps) vers le **domaine fréquentiel** (amplitude vs. fréquence) — elle décompose le signal en ses fréquences constitutives et leurs poids respectifs. Un signal complexe (accord, instrument, son animal...) devient un spectre avec un ou plusieurs pics nets aux fréquences dominantes, bien plus interprétable que la forme d'onde brute.
 
 > [!TIP]
-> 👉 **Feature engineering courant avant ML/DL sur de l'audio** : passer du signal brut à son spectre FFT (ou à un spectrogramme, FFT glissante dans le temps) fait ressortir des motifs reconnaissables par un modèle — un peu comme PCA réduit des features corrélées à des axes plus informatifs (cf. [PCA](#ml-pca)).
+> **Feature engineering courant avant ML/DL sur de l'audio** : passer du signal brut à son spectre FFT (ou à un spectrogramme, FFT glissante dans le temps) fait ressortir des motifs reconnaissables par un modèle — un peu comme PCA réduit des features corrélées à des axes plus informatifs (cf. [PCA](#ml-pca)).

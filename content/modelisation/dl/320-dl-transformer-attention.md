@@ -15,4 +15,4 @@ Intuition (comme un dictionnaire Python, mais en lookup **flou** plutôt qu'exac
 On divise par $\sqrt{d_k}$ (scaling), où $d_k$ est la dimension des queries et des keys **d'une tête** ($d_k = d_{model}/n_{heads}$, cf. [Multi-Head Attention](#dl-transformer-multihead)) : la variance d'un produit scalaire de $d_k$ termes croît comme $d_k$, et de trop grandes valeurs saturent le softmax, ce qui écrase les gradients.
 
 > [!WARNING]
-> ⚠️ Le coût de calcul de l'attention croît **quadratiquement** avec la longueur de la séquence (matrice sequence_length × sequence_length) — contrairement au nombre de poids appris ($W_Q, W_K, W_V$), qui n'en dépend **pas**.
+> Le coût de calcul de l'attention croît **quadratiquement** avec la longueur de la séquence (matrice sequence_length × sequence_length) — contrairement au nombre de poids appris ($W_Q, W_K, W_V$), qui n'en dépend **pas**.

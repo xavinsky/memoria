@@ -19,7 +19,7 @@ Les étapes ci-dessous en donnent l'intuition, proche de l'échantillonnage de G
 5. Mettre à jour p(mot w avec topic t) = p(t|d) × p(w|t), répéter sur plusieurs itérations
 
 > [!TIP]
-> 👉 LDA est un modèle **génératif probabiliste** : chaque document reçoit une distribution sur les topics, utilisable pour explorer un corpus sans labels. L'équivalent par factorisation de matrice est la **NMF**.
+> LDA est un modèle **génératif probabiliste** : chaque document reçoit une distribution sur les topics, utilisable pour explorer un corpus sans labels. L'équivalent par factorisation de matrice est la **NMF**.
 
 > [!WARNING]
-> ⚠️ Vectoriser avec `CountVectorizer`, **pas** `TfidfVectorizer` — LDA modélise des **comptages** bruts (loi multinomiale) ; passer du Tf-idf casse cette hypothèse.
+> Vectoriser avec `CountVectorizer`, **pas** `TfidfVectorizer` — LDA modélise des **comptages** bruts (loi multinomiale) ; passer du Tf-idf casse cette hypothèse.
