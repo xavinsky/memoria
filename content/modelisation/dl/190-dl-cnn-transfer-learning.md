@@ -1,5 +1,5 @@
 ---
-title: Architecture typique & Transfer Learning
+title: Architecture typique & transfert d'apprentissage (transfer learning)
 subgroup: Modèles de base
 subsubgroup: CNN
 ---

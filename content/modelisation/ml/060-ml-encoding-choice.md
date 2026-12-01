@@ -1,5 +1,5 @@
 ---
-title: Encoding — quel encodage choisir
+title: Encodage — quel encodage choisir
 subgroup: Data Preparation
 ---
 

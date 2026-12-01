@@ -1,5 +1,5 @@
 ---
-title: SVM — marge maximale et Soft Margin
+title: SVM — marge maximale et marge souple (soft margin)
 subgroup: Modèles
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: Cross-Validation manuelle en Deep Learning
+title: Validation croisée manuelle en Deep Learning
 subgroup: Optimisation
 ---
 

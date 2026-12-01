@@ -1,5 +1,5 @@
 ---
-title: Bias/Variance tradeoff & Learning Curves
+title: Compromis biais / variance & courbes d'apprentissage
 subgroup: Test
 ---
 

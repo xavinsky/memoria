@@ -1,5 +1,5 @@
 ---
-title: Reinforcement Learning — composants & boucle
+title: Apprentissage par renforcement — composants & boucle
 subgroup: Reinforcement Learning
 ---
 

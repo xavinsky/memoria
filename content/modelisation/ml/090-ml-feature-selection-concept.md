@@ -1,5 +1,5 @@
 ---
-title: Feature Selection — pourquoi sélectionner des features
+title: Sélection de variables (feature selection) — pourquoi
 subgroup: Data Preparation
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: Feature Scaling — quel scaler choisir
+title: Mise à l'échelle (scaling) — quel scaler choisir
 subgroup: Data Preparation
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: Data Augmentation
+title: Augmentation de données (data augmentation)
 subgroup: Modèles de base
 subsubgroup: CNN
 ---

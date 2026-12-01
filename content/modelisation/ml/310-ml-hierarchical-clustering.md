@@ -1,5 +1,5 @@
 ---
-title: Clustering Hiérarchique — dendrogramme
+title: Clustering hiérarchique — dendrogramme
 subgroup: Modèles
 ---
 

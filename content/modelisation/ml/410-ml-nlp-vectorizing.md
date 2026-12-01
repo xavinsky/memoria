@@ -1,5 +1,5 @@
 ---
-title: Vectorizing (Bag-of-Words, Tf-idf, N-grams)
+title: Vectorisation (bag-of-words, TF-IDF, n-grams)
 subgroup: Modèles
 subsubgroup: NLP
 ---

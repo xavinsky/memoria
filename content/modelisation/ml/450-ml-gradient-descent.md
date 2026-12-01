@@ -1,5 +1,5 @@
 ---
-title: Gradient Descent
+title: Descente de gradient
 subgroup: Entraînement (fit)
 ---
 

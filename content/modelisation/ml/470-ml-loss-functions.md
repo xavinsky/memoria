@@ -1,5 +1,5 @@
 ---
-title: Loss Functions — régression
+title: Fonctions de perte (loss) — régression
 subgroup: Entraînement (fit)
 ---
 

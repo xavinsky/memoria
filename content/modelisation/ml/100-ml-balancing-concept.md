@@ -1,5 +1,5 @@
 ---
-title: Balancing — pourquoi équilibrer les classes
+title: Rééquilibrage des classes (balancing) — pourquoi
 subgroup: Data Preparation
 ---
 

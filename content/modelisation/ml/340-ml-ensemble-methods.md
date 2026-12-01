@@ -1,5 +1,5 @@
 ---
-title: Ensemble Methods — Bagging, Boosting, Stacking
+title: Méthodes d'ensemble — bagging, boosting, stacking
 subgroup: Modèles
 ---
 

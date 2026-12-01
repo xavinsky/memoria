@@ -1,5 +1,5 @@
 ---
-title: Data Leakage
+title: Fuite de données (data leakage)
 subgroup: Data Preparation
 ---
 

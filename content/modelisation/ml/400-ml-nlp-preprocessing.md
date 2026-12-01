@@ -1,5 +1,5 @@
 ---
-title: Text Preprocessing
+title: Prétraitement du texte (preprocessing)
 subgroup: Modèles
 subsubgroup: NLP
 ---

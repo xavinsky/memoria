@@ -1,5 +1,5 @@
 ---
-title: Cross-Validation
+title: Validation croisée (cross-validation)
 subgroup: Test
 ---
 

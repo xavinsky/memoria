@@ -1,5 +1,5 @@
 ---
-title: Kernel Trick — rendre les données linéairement séparables
+title: Astuce du noyau (kernel trick) — rendre les données linéairement séparables
 subgroup: Modèles
 ---
 

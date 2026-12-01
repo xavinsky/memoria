@@ -1,5 +1,5 @@
 ---
-title: Early Stopping & jeu de validation
+title: Arrêt anticipé (early stopping) & jeu de validation
 subgroup: Optimisation
 ---
 

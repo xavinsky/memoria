@@ -1,5 +1,5 @@
 ---
-title: Model Tuning — Grid Search vs Random Search
+title: Réglage du modèle (tuning) — grid search vs random search
 subgroup: Model Tuning
 ---
 

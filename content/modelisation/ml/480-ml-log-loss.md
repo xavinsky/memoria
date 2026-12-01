@@ -1,5 +1,5 @@
 ---
-title: Log Loss — classification
+title: Log loss — classification
 subgroup: Entraînement (fit)
 ---
 

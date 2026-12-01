@@ -1,5 +1,5 @@
 ---
-title: Error analysis
+title: Analyse des erreurs
 subgroup: Test
 ---
 
