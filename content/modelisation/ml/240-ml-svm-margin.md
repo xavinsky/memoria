@@ -1,6 +1,7 @@
 ---
 title: SVM — marge maximale et marge souple (soft margin)
 subgroup: Modèles
+subsubgroup: SVM & noyaux
 ---
 
 [[NP:SVC]] · [[NP:SVR]]

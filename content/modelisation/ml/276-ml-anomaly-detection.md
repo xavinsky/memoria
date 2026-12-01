@@ -1,6 +1,7 @@
 ---
 title: Détection d'anomalies
 subgroup: Modèles
+subsubgroup: Clustering & anomalies
 ---
 
 [[NP:IsolationForest]] · [[NP:LocalOutlierFactor]] · [[NP:OneClassSVM]]

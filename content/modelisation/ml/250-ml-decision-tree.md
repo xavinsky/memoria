@@ -1,6 +1,7 @@
 ---
 title: Arbre de décision — Gini & croissance
 subgroup: Modèles
+subsubgroup: Arbres & ensembles
 ---
 
 [[NP:DecisionTreeClassifier]] · [[NP:DecisionTreeRegressor]]

@@ -1,7 +1,7 @@
 ---
 title: ARMA, ARIMA & SARIMA
 subgroup: Modèles
-subsubgroup: Time Series
+subsubgroup: Séries temporelles
 ---
 
 [[P:ARIMA]] · [[P:SARIMAX]] (statsmodels)

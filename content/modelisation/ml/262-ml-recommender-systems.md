@@ -1,6 +1,7 @@
 ---
 title: Systèmes de recommandation
 subgroup: Modèles
+subsubgroup: Voisins & similarité
 ---
 
 Deux familles : les méthodes **memory-based** (décrites ici : on précalcule des similarités entre items ou entre utilisateurs, réutilisées directement) et les méthodes **model-based**, surtout la **factorisation de matrice** (SVD, ALS), qui apprend un vecteur par utilisateur et par item à partir des seules notes observées.
@@ -11,7 +12,7 @@ Deux familles : les méthodes **memory-based** (décrites ici : on précalcule d
 - **Hybrid** : combine les deux (ex: moyenne des deux similarités) — plus robuste que chacune seule : le contenu ancre la recommandation dans la thématique, le collaboratif ajoute la popularité/le goût réel des utilisateurs
 :::
 
-1. Construire une matrice **item × features** (content-based : Bag-of-Words sur du texte, cf. NLP) ou **item × utilisateurs** (collaborative : pivot des notes)
+1. Construire une matrice **item × features** (content-based : Bag-of-Words sur du texte, cf. [Vectorisation](#ml-nlp-vectorizing)) ou **item × utilisateurs** (collaborative : pivot des notes)
 2. Réduire sa dimension si elle est grande/creuse (cf. [syntaxe `TruncatedSVD`](#syn-ml-recommender)) — sur du texte ou des attributs
 3. Calculer la **similarité cosinus** entre un item cible et tous les autres (cf. [syntaxe de la similarité](#syn-ml-recommender)) — ou utiliser `NearestNeighbors` (cf. [NearestNeighbors](#syn-ml-nearest-neighbors)) pour ne récupérer que les k plus proches
 4. Recommander les items les plus similaires (hors l'item cible lui-même)

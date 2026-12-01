@@ -1,6 +1,7 @@
 ---
 title: Régression linéaire & logistique
 subgroup: Modèles
+subsubgroup: Modèles linéaires
 ---
 
 [[P:LinearRegression]] · [[P:LogisticRegression]]

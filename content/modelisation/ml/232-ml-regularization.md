@@ -1,6 +1,7 @@
 ---
 title: Régularisation — Ridge, Lasso, ElasticNet
 subgroup: Modèles
+subsubgroup: Modèles linéaires
 ---
 
 [[P:Ridge]] · [[P:Lasso]] · [[P:ElasticNet]]

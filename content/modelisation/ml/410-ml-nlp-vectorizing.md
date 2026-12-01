@@ -1,7 +1,7 @@
 ---
 title: Vectorisation (bag-of-words, TF-IDF, n-grams)
 subgroup: Modèles
-subsubgroup: NLP
+subsubgroup: Texte
 ---
 
 [[P:CountVectorizer]] · [[P:TfidfVectorizer]]

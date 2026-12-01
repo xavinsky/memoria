@@ -1,7 +1,7 @@
 ---
 title: LDA (Topic Modeling non supervisé)
 subgroup: Modèles
-subsubgroup: NLP
+subsubgroup: Texte
 ---
 
 [[P:LatentDirichletAllocation]]

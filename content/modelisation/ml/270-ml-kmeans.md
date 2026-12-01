@@ -1,6 +1,7 @@
 ---
 title: K-Means — Clustering
 subgroup: Modèles
+subsubgroup: Clustering & anomalies
 ---
 
 [[P:KMeans]]

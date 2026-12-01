@@ -18,7 +18,7 @@ df_train = df.**iloc**[:index]
 df_test = df.**iloc**[index:]
 ```
 Params: -
-Explication: **jamais** train_test_split classique — data leakage temporel (cf. page Modélisation ▸ Modèles ▸ Time Series ▸ [Décomposition](#ml-ts-decomposition))
+Explication: **jamais** train_test_split classique — data leakage temporel (cf. page Modélisation ▸ Modèles ▸ Séries temporelles ▸ [Décomposition](#ml-ts-decomposition))
 
 ## Créer des features autorégressives (lags)
 Syntaxe:

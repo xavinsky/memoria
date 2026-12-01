@@ -1,7 +1,7 @@
 ---
 title: Stationnarité & test ADF
 subgroup: Modèles
-subsubgroup: Time Series
+subsubgroup: Séries temporelles
 ---
 
 **Stationnarité** — une Time Series est stationnaire quand le temps n'influence **pas** ses propriétés statistiques (moyenne, variance, autocorrélation). La plupart des méthodes de prévision (AR, MA, ARMA...) sont conçues pour des séries stationnaires : elles capturent des propriétés statistiques et les extrapolent dans le futur, ce qui suppose que ces propriétés restent valables.

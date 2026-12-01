@@ -1,6 +1,7 @@
 ---
 title: Stratégies multiclasse (One-vs-Rest vs One-vs-One)
 subgroup: Modèles
+subsubgroup: Modèles linéaires
 ---
 
 Certains classifieurs sont nativement **binaires** (2 classes seulement). Pour les étendre à un problème à k classes, deux stratégies génériques combinent plusieurs classifieurs binaires — utilisables avec n'importe quel modèle de base.

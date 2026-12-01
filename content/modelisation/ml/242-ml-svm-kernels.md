@@ -1,6 +1,7 @@
 ---
 title: Astuce du noyau (kernel trick) — rendre les données linéairement séparables
 subgroup: Modèles
+subsubgroup: SVM & noyaux
 ---
 
 Si les classes ne sont pas linéairement séparables dans l'espace d'origine, une solution est d'ajouter des features transformées (ex: $Z = X^2+Y^2$) pour les rendre séparables dans un espace de dimension supérieure — une fonction de **feature mapping** φ.

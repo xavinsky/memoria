@@ -1,6 +1,7 @@
 ---
 title: t-SNE & UMAP — visualiser en 2D
 subgroup: Modèles
+subsubgroup: Réduction de dimension
 ---
 
 Réductions de dimension **non linéaires** : elles rapprochent en 2D les points voisins dans l'espace d'origine, là où la [PCA](#ml-pca) ne fait que des projections linéaires.

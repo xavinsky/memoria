@@ -1,6 +1,7 @@
 ---
 title: KNN — K-Nearest Neighbors
 subgroup: Modèles
+subsubgroup: Voisins & similarité
 ---
 
 [[NP:KNeighborsClassifier]] · [[NP:KNeighborsRegressor]]

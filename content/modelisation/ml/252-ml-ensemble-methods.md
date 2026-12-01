@@ -1,6 +1,7 @@
 ---
 title: Méthodes d'ensemble — bagging, boosting, stacking
 subgroup: Modèles
+subsubgroup: Arbres & ensembles
 ---
 
 [[NP:RandomForestClassifier]] · [[NP:RandomForestRegressor]] · [[NP:BaggingClassifier]] · [[NP:AdaBoostClassifier]] · [[NP:GradientBoostingClassifier]] · [[NP:XGBRegressor]] · [[NP:VotingClassifier]] · [[NP:StackingClassifier]]

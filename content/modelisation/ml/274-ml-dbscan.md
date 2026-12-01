@@ -1,6 +1,7 @@
 ---
 title: DBSCAN & HDBSCAN — clustering par densité
 subgroup: Modèles
+subsubgroup: Clustering & anomalies
 ---
 
 [[NP:DBSCAN]] · [[NP:HDBSCAN]]

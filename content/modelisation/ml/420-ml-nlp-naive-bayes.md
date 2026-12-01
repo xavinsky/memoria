@@ -1,7 +1,7 @@
 ---
 title: Naive Bayes (classification de texte)
 subgroup: Modèles
-subsubgroup: NLP
+subsubgroup: Texte
 ---
 
 [[P:MultinomialNB]]

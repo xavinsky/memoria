@@ -12,7 +12,7 @@ proportion de prédictions correctes sur l'ensemble des prédictions. [Modélisa
 
 ## ACF (Autocorrelation Function)
 
-mesure la corrélation entre une Time Series et ses versions décalées (lags) — sert à estimer l'ordre q d'un processus MA. [Modélisation ▸ Modèles ▸ Time Series ▸ Autocorrélation (ACF & PACF)](#ml-ts-autocorrelation)
+mesure la corrélation entre une Time Series et ses versions décalées (lags) — sert à estimer l'ordre q d'un processus MA. [Modélisation ▸ Modèles ▸ Séries temporelles ▸ Autocorrélation (ACF & PACF)](#ml-ts-autocorrelation)
 
 ## Actor-Critic
 
@@ -244,7 +244,7 @@ dégradation de la capacité de généralisation d'un modèle quand le nombre de
 
 ## darts (librairie)
 
-librairie Python de séries temporelles qui unifie de nombreux modèles (naïf, ARIMA, Prophet, TBATS...) sous une même API .fit()/.predict(), avec gestion native des covariables. [Modélisation ▸ Modèles ▸ Time Series ▸ ARMA, ARIMA & SARIMA](#ml-ts-arima)
+librairie Python de séries temporelles qui unifie de nombreux modèles (naïf, ARIMA, Prophet, TBATS...) sous une même API .fit()/.predict(), avec gestion native des covariables. [Modélisation ▸ Modèles ▸ Séries temporelles ▸ ARMA, ARIMA & SARIMA](#ml-ts-arima)
 
 ## Data Augmentation
 
@@ -264,7 +264,7 @@ clustering par densité : les zones denses forment les clusters, les points isol
 
 ## Décomposition (Time Series)
 
-sépare une série en Trend + Seasonal + Résidus (additive) ou Trend × Seasonal × Résidus (multiplicative). [Modélisation ▸ Modèles ▸ Time Series ▸ Décomposition](#ml-ts-decomposition)
+sépare une série en Trend + Seasonal + Résidus (additive) ou Trend × Seasonal × Résidus (multiplicative). [Modélisation ▸ Modèles ▸ Séries temporelles ▸ Décomposition](#ml-ts-decomposition)
 
 ## Deep Learning
 
@@ -544,7 +544,7 @@ régularisation L1 — peut ramener des coefficients exactement à 0, ce qui en 
 
 ## LDA (Latent Dirichlet Allocation)
 
-algorithme non supervisé de topic modeling — découvre des thèmes cachés dans un corpus de documents. [Modélisation ▸ Modèles ▸ NLP ▸ LDA (Topic Modeling)](#ml-nlp-lda)
+algorithme non supervisé de topic modeling — découvre des thèmes cachés dans un corpus de documents. [Modélisation ▸ Modèles ▸ Texte ▸ LDA (Topic Modeling)](#ml-nlp-lda)
 
 ## Learning Curve (courbe d'apprentissage)
 
@@ -740,7 +740,7 @@ probabilité d'observer un résultat au moins aussi extrême que celui obtenu, s
 
 ## PACF (Partial Autocorrelation Function)
 
-corrélation entre une Time Series et un lag donné, en retirant l'effet des lags intermédiaires — sert à estimer l'ordre p d'un processus AR. [Modélisation ▸ Modèles ▸ Time Series ▸ Autocorrélation (ACF & PACF)](#ml-ts-autocorrelation)
+corrélation entre une Time Series et un lag donné, en retirant l'effet des lags intermédiaires — sert à estimer l'ordre p d'un processus AR. [Modélisation ▸ Modèles ▸ Séries temporelles ▸ Autocorrélation (ACF & PACF)](#ml-ts-autocorrelation)
 
 ## Padding (CNN)
 
@@ -816,7 +816,7 @@ formuler soigneusement l'instruction donnée à un LLM (zero-shot, few-shot, exe
 
 ## Prophet (Facebook)
 
-librairie de prévision de séries temporelles, alternative à ARIMA — gère nativement tendance et saisonnalité(s) sans passer par ACF/PACF/differencing, format imposé (colonnes ds/y). [Modélisation ▸ Modèles ▸ Time Series ▸ ARMA, ARIMA & SARIMA](#ml-ts-arima)
+librairie de prévision de séries temporelles, alternative à ARIMA — gère nativement tendance et saisonnalité(s) sans passer par ACF/PACF/differencing, format imposé (colonnes ds/y). [Modélisation ▸ Modèles ▸ Séries temporelles ▸ ARMA, ARIMA & SARIMA](#ml-ts-arima)
 
 ## Pseudo R²
 
@@ -1048,7 +1048,7 @@ la moyenne d'échantillons tend vers une loi normale quand la taille d'échantil
 
 ## Time Series
 
-suite d'observations prises à intervalles de temps réguliers — deux objectifs : comprendre (décomposer) ou prévoir (forecaster). [Modélisation ▸ Modèles ▸ Time Series ▸ Décomposition](#ml-ts-decomposition)
+suite d'observations prises à intervalles de temps réguliers — deux objectifs : comprendre (décomposer) ou prévoir (forecaster). [Modélisation ▸ Modèles ▸ Séries temporelles ▸ Décomposition](#ml-ts-decomposition)
 
 ## Tokenizer
 

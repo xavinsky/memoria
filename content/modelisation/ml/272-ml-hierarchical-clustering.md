@@ -1,6 +1,7 @@
 ---
 title: Clustering hiérarchique — dendrogramme
 subgroup: Modèles
+subsubgroup: Clustering & anomalies
 ---
 
 Alternative à K-Means qui ne demande pas de fixer K à l'avance : construit un **arbre** de fusions successives (bottom-up), qu'on peut ensuite "couper" à la hauteur voulue pour obtenir le nombre de clusters souhaité.

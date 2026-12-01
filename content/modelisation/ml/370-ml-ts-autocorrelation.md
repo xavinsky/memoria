@@ -1,7 +1,7 @@
 ---
 title: Autocorrélation (ACF & PACF)
 subgroup: Modèles
-subsubgroup: Time Series
+subsubgroup: Séries temporelles
 ---
 
 **Autocorrélation** — corrélation entre une série Y(t) et une version décalée d'elle-même Y(t−i).

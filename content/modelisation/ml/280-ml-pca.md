@@ -1,6 +1,7 @@
 ---
 title: PCA — Réduction de dimension
 subgroup: Modèles
+subsubgroup: Réduction de dimension
 ---
 
 [[P:PCA]]

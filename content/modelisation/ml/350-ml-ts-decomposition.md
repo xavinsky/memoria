@@ -1,7 +1,7 @@
 ---
 title: Décomposition
 subgroup: Modèles
-subsubgroup: Time Series
+subsubgroup: Séries temporelles
 ---
 
 **Time Series** — suite d'observations prises à intervalles de temps réguliers. Deux objectifs distincts : **comprendre** (décomposer, expliquer le comportement) et **prévoir** (prédire les valeurs futures à partir du passé seul).

@@ -1,7 +1,7 @@
 ---
 title: AR & MA (processus autorégressifs et moyenne mobile)
 subgroup: Modèles
-subsubgroup: Time Series
+subsubgroup: Séries temporelles
 ---
 
 ```math

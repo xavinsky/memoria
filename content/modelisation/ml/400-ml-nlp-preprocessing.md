@@ -1,7 +1,7 @@
 ---
 title: Prétraitement du texte (preprocessing)
 subgroup: Modèles
-subsubgroup: NLP
+subsubgroup: Texte
 ---
 
 Un modèle ML ne peut pas traiter du texte brut — comme pour toute donnée, un preprocessing est nécessaire, mais les étapes diffèrent du preprocessing numérique.
