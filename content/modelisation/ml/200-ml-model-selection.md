@@ -36,7 +36,7 @@ prédire une quantité continue : target numérique, labels disponibles.
 ---
 
 :::category Clustering {#cat-clustering}
-regrouper des observations similaires entre elles, SANS target/labels connus au départ.
+regrouper des observations similaires entre elles, **sans** target/labels connus au départ.
 :::
 
 | Nb catégories connu ? | Échantillons | Modèle(s) à essayer d'abord | Si insuffisant |
@@ -49,7 +49,7 @@ regrouper des observations similaires entre elles, SANS target/labels connus au 
 ---
 
 :::category Réduction de dimension {#cat-reddim}
-compresser le nombre de features (visualiser en 2D/3D, accélérer un modèle en aval, débruiter), SANS target non plus.
+compresser le nombre de features (visualiser en 2D/3D, accélérer un modèle en aval, débruiter), **sans** target non plus.
 :::
 
 | Juste explorer ? | Échantillons | Modèle(s) à essayer d'abord | Si insuffisant |

@@ -23,11 +23,11 @@ Résultat: chaque condition entre parenthèses, avec & | ~ — jamais and / or /
 Syntaxe: df**[df["col"] > 10]**
 Résultat: lignes où col > 10
 
-## Filtrer avec ET
+## Filtrer avec et
 Syntaxe: df[(df["col1"] > 10) **&** (df["col2"] == "A")]
 Résultat: lignes vérifiant les deux conditions
 
-## Filtrer avec OU
+## Filtrer avec ou
 Syntaxe: df[(df["col1"] > 10) **|** (df["col2"] == "A")]
 Résultat: lignes vérifiant au moins une condition
 

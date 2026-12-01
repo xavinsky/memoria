@@ -3,7 +3,7 @@ title: Baseline — pourquoi comparer avant de complexifier
 subgroup: Métriques
 ---
 
-Un score seul ne veut RIEN dire sans référence : 92% d'accuracy est excellent si un modèle trivial plafonne à 70%, mais médiocre s'il atteint déjà 91%. La **Baseline** est ce modèle trivial — le plancher minimal à battre avant de juger qu'un modèle "réel" apporte quelque chose.
+Un score seul ne veut **rien** dire sans référence : 92% d'accuracy est excellent si un modèle trivial plafonne à 70%, mais médiocre s'il atteint déjà 91%. La **Baseline** est ce modèle trivial — le plancher minimal à battre avant de juger qu'un modèle "réel" apporte quelque chose.
 
 :::compare
 - **DummyRegressor** : prédit toujours la même valeur, quel que soit X — la moyenne (par défaut), la médiane, ou une constante choisie

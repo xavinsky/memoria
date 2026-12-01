@@ -36,7 +36,7 @@ Explication: raccourci de np.diag(X) (extrait la diagonale) + .sum()
 ## Déterminant
 Syntaxe: np.linalg.**det**(X)
 Params: X : matrice carrée
-Explication: det(X)=0 ⇔ X n'est PAS inversible (mêmes matrices singulières que rang < n colonnes, cf. matrix_rank ci-dessus) — deux façons différentes de détecter la même chose
+Explication: det(X)=0 ⇔ X n'est **pas** inversible (mêmes matrices singulières que rang < n colonnes, cf. matrix_rank ci-dessus) — deux façons différentes de détecter la même chose
 
 ## Comparer deux tableaux flottants (tolère les erreurs d'arrondi)
 Syntaxe: np.**allclose**(a, b)

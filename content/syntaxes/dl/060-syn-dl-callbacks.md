@@ -22,7 +22,7 @@ if val < best:
     best = val
     torch.**save**(model.state_dict(), "best_model.pt")
 ```
-Résultat: écrit sur disque à CHAQUE amélioration de val_loss pendant l'entraînement — utile pour ne rien perdre même si l'entraînement est interrompu
+Résultat: écrit sur disque à **chaque** amélioration de val_loss pendant l'entraînement — utile pour ne rien perdre même si l'entraînement est interrompu
 
 ## Réduire le learning rate quand la loss stagne
 Keras:

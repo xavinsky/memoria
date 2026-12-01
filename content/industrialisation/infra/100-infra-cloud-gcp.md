@@ -6,7 +6,7 @@ subgroup: Cloud
 Correspondance entre un besoin et le produit Google Cloud. Chaque produit renvoie à sa fiche dans [MemorIA GCP](https://tekio.org/memoria-gcp/), qui le décrit.
 
 :::category Données & Analytics {#cat-gcp-data}
-stocker, interroger et gouverner la donnée EN AMONT d'un modèle.
+stocker, interroger et gouverner la donnée **en amont** d'un modèle.
 :::
 
 | Besoin | Produit GCP | Ancien nom, repère |
@@ -27,7 +27,7 @@ stocker, interroger et gouverner la donnée EN AMONT d'un modèle.
 ---
 
 :::category Plateforme MLOps & Compute {#cat-gcp-mlops}
-entraîner, déployer et monitorer VOS modèles.
+entraîner, déployer et monitorer **vos** modèles.
 :::
 
 | Besoin | Produit GCP | Ancien nom, repère |
@@ -48,7 +48,7 @@ entraîner, déployer et monitorer VOS modèles.
 ---
 
 :::category Modèles & Agents {#cat-gcp-models-agents}
-partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
+partir d'un modèle/agent **déjà** construit plutôt que de zéro.
 :::
 
 | Besoin | Produit GCP | Ancien nom, repère |
@@ -60,7 +60,7 @@ partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
 ---
 
 :::category APIs IA pré-entraînées {#cat-gcp-apis}
-appeler un modèle DÉJÀ entraîné par Google pour une tâche standard.
+appeler un modèle **déjà** entraîné par Google pour une tâche standard.
 :::
 
 | Besoin | Produit GCP | Ancien nom, repère |

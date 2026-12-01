@@ -25,7 +25,7 @@ from sklearn.linear_model import LogisticRegression
 model = **LogisticRegression**()
 ```
 Métrique .score(): accuracy
-Explication: malgré le nom « regression », c'est un modèle de CLASSIFICATION : target catégorielle (ex: churn oui/non) — prédit une probabilité puis une classe ; équivalent Sklearn de smf.logit (cf. [régression logistique avec statsmodels](#syn-regression-logit-fit) pour l'inférence statistique)
+Explication: malgré le nom « regression », c'est un modèle de **classification** : target catégorielle (ex: churn oui/non) — prédit une probabilité puis une classe ; équivalent Sklearn de smf.logit (cf. [régression logistique avec statsmodels](#syn-regression-logit-fit) pour l'inférence statistique)
 
 ## KNeighborsRegressor / KNeighborsClassifier — KNN
 Syntaxe:

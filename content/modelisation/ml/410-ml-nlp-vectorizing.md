@@ -11,8 +11,8 @@ subsubgroup: NLP
 **Bag-of-Words (BoW)** — compte les occurrences de chaque mot du vocabulaire dans chaque document ; chaque mot devient une feature (une colonne).
 
 :::compare
-- **Ne capture PAS la longueur du document** : un mot répété 5 fois dans un texte long pèse autant qu'un mot répété 5 fois dans un texte court → la normalisation du Tf-idf corrige ça
-- **Ne capture PAS le contexte/ordre** : "j'aime les acteurs mais pas le film" et "j'aime le film mais pas les acteurs" ont EXACTEMENT la même représentation BoW → N-grams corrige ça
+- **Ne capture pas la longueur du document** : un mot répété 5 fois dans un texte long pèse autant qu'un mot répété 5 fois dans un texte court → la normalisation du Tf-idf corrige ça
+- **Ne capture pas le contexte/ordre** : "j'aime les acteurs mais pas le film" et "j'aime le film mais pas les acteurs" ont **exactement** la même représentation BoW → N-grams corrige ça
 :::
 
 ```math

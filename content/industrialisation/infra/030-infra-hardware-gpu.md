@@ -3,7 +3,7 @@ title: Configuration Hardware — GPU NVIDIA vs AMD
 subgroup: Matériel
 ---
 
-Entraîner ou faire tourner un modèle DL/LLM en local dépend fortement du GPU disponible — la **VRAM** (mémoire vidéo) est souvent le facteur limitant AVANT la puissance de calcul pure : charger un modèle + ses activations doit tenir en VRAM.
+Entraîner ou faire tourner un modèle DL/LLM en local dépend fortement du GPU disponible — la **VRAM** (mémoire vidéo) est souvent le facteur limitant **avant** la puissance de calcul pure : charger un modèle + ses activations doit tenir en VRAM.
 
 :::compare
 - **NVIDIA (CUDA)** : écosystème dominant en Deep Learning — quasi tous les frameworks (PyTorch, TensorFlow) et outils d'optimisation (TensorRT, vLLM) sont d'abord conçus pour CUDA ; le choix par défaut le plus sûr

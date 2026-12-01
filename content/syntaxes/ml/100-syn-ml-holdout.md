@@ -32,6 +32,6 @@ model.score(**X_test**, **y_test**)  # jamais X_train, y_train
 ```
 Résultat: sinon on mesure la mémorisation, pas la capacité à généraliser sur des données non vues
 
-## Stratifier sur une FEATURE plutôt que la target
+## Stratifier sur une feature plutôt que la target
 Syntaxe: train_test_split(X, y, **stratify**=X['col'], random_state=88)
-Résultat: cross_validate(cv=5) stratifie AUTOMATIQUEMENT sur la target pour un classifieur (StratifiedKFold en interne), mais jamais sur une feature — à faire soi-même si une catégorie (ex: une feature binaire) doit rester équilibrée entre folds
+Résultat: cross_validate(cv=5) stratifie **automatiquement** sur la target pour un classifieur (StratifiedKFold en interne), mais jamais sur une feature — à faire soi-même si une catégorie (ex: une feature binaire) doit rester équilibrée entre folds

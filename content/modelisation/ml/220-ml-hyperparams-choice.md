@@ -6,7 +6,7 @@ subgroup: Concepts Modèles
 Tous les hyperparamètres des modèles vus jusqu'ici, regroupés au même endroit.
 
 > [!TIP]
-> 👉 **LinearRegression** n'a PAS d'hyperparamètre significatif à tuner (juste `fit_intercept`, rarement touché) — c'est le modèle de référence "sans réglage", contrairement à tous les autres ci-dessous.
+> 👉 **LinearRegression** n'a **pas** d'hyperparamètre significatif à tuner (juste `fit_intercept`, rarement touché) — c'est le modèle de référence "sans réglage", contrairement à tous les autres ci-dessous.
 
 **KNN**
 

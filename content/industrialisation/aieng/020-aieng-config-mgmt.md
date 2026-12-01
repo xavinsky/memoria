@@ -6,16 +6,16 @@ Un projet ML/LLM accumule vite des paramètres épars (hyperparamètres, chemins
 
 :::compare
 - **Hydra** : framework de configuration hiérarchique (fichiers YAML composables) — surcharge des paramètres en ligne de commande (`python train.py model=resnet lr=0.01`) sans toucher au code
-- **Pydantic** : valide et TYPE le schéma d'une config (ou d'une réponse API) — lève une erreur explicite si un champ manque ou a le mauvais type, au lieu d'un bug silencieux détecté plus loin
+- **Pydantic** : valide et **type** le schéma d'une config (ou d'une réponse API) — lève une erreur explicite si un champ manque ou a le mauvais type, au lieu d'un bug silencieux détecté plus loin
 :::
 
 :::compare
-- **git-lfs (Git Large File Storage)** : remplace un gros fichier par un pointeur léger DANS le commit — le fichier réel est stocké et téléchargé à part
-- **DVC (Data Version Control)** : versionne datasets ET modèles comme du code (`dvc add`/`dvc push`, en parallèle de `git add`/`git push`), avec des pipelines reproductibles (`dvc.yaml`) qui ne ré-exécutent une étape que si son entrée a changé
+- **git-lfs (Git Large File Storage)** : remplace un gros fichier par un pointeur léger **dans** le commit — le fichier réel est stocké et téléchargé à part
+- **DVC (Data Version Control)** : versionne datasets **et** modèles comme du code (`dvc add`/`dvc push`, en parallèle de `git add`/`git push`), avec des pipelines reproductibles (`dvc.yaml`) qui ne ré-exécutent une étape que si son entrée a changé
 :::
 
 > [!TIP]
-> 👉 Les deux familles se combinent : une config Hydra versionnée par git détermine QUELS paramètres ont produit un modèle, DVC garantit que les données/poids correspondant à ce commit précis sont retrouvables plus tard.
+> 👉 Les deux familles se combinent : une config Hydra versionnée par git détermine **quels** paramètres ont produit un modèle, DVC garantit que les données/poids correspondant à ce commit précis sont retrouvables plus tard.
 
 > [!TIP]
 > 🔗 **Voir en pratique** : [AmeliorIA ▸ Structure commune](https://github.com/xavinsky/amelioria/blob/main/docs/structure-commune.md) (une même ligne de commande et les mêmes clés de configuration, surchargées par `--set`, pour tous les exemples)

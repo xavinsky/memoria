@@ -5,7 +5,7 @@ subgroup: Optimisation
 
 [[P:EarlyStopping]]
 
-Utiliser le TEST SET pour décider quand arrêter l'entraînement revient à s'en servir pour OPTIMISER le modèle — une fuite de données (cf. [Cross-Validation](#ml-cross-validation-concept)). On utilise à la place un sous-ensemble du train set dédié : le **jeu de validation**.
+Utiliser le **test set** pour décider quand arrêter l'entraînement revient à s'en servir pour **optimiser** le modèle — une fuite de données (cf. [Cross-Validation](#ml-cross-validation-concept)). On utilise à la place un sous-ensemble du train set dédié : le **jeu de validation**.
 
 L'entraînement s'arrête quand la loss de validation cesse de s'améliorer d'une epoch à l'autre — mais la loss étant stochastique, il faut tolérer un nombre d'epochs sans amélioration avant de stopper : la **patience**.
 
@@ -13,4 +13,4 @@ L'entraînement s'arrête quand la loss de validation cesse de s'améliorer d'un
 > ⚠️ Le K-fold cross-validation reste préférable à un simple holdout, mais est très coûteux en Deep Learning (K entraînements complets) — en pratique, on se contente souvent d'un split train/validation unique.
 
 > [!TIP]
-> 👉 `restore_best_weights` (cf. [callback Early Stopping](#syn-dl-early-stopping)) restaure à la fin les poids de l'epoch qui avait la MEILLEURE loss de validation, pas ceux de la dernière epoch (potentiellement dégradée depuis).
+> 👉 `restore_best_weights` (cf. [callback Early Stopping](#syn-dl-early-stopping)) restaure à la fin les poids de l'epoch qui avait la **meilleure** loss de validation, pas ceux de la dernière epoch (potentiellement dégradée depuis).

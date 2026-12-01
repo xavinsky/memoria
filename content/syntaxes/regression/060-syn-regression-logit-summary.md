@@ -48,7 +48,7 @@ Params:
 LL(model) : log-vraisemblance du modèle ajusté
 LL(null) : log-vraisemblance du modèle sans aucune feature (intercept seul)
 ```
-Explication: les 3 sont déjà calculés par statsmodels, pas besoin de les recalculer à la main — accessibles en attributs (llf/llnull/prsquared) ET affichés directement dans l'en-tête de model.summary() ("Log-Likelihood", "LL-Null", "Pseudo R-squ.") ; LL ∈ ]-∞,0], plus proche de 0 = meilleur fit (rôle analogue au SSR pour OLS) ; Pseudo R² ∈ [0,1] permet de comparer des modèles entre eux, mais est moins directement interprétable qu'un vrai R²
+Explication: les 3 sont déjà calculés par statsmodels, pas besoin de les recalculer à la main — accessibles en attributs (llf/llnull/prsquared) **et** affichés directement dans l'en-tête de model.summary() ("Log-Likelihood", "LL-Null", "Pseudo R-squ.") ; LL ∈ ]-∞,0], plus proche de 0 = meilleur fit (rôle analogue au SSR pour OLS) ; Pseudo R² ∈ [0,1] permet de comparer des modèles entre eux, mais est moins directement interprétable qu'un vrai R²
 
 ## Vérifier LL(null) en ajustant soi-même le modèle nul (intercept seul)
 Formule / Syntaxe:

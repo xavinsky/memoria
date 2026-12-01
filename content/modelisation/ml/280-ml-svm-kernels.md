@@ -25,4 +25,4 @@ SVC(**kernel**='rbf', C=1, gamma='scale')
 > 👉 Chaque kernel correspond à un feature mapping φ implicite différent — `linear` = pas de mapping, `rbf` = un mapping de dimension infinie.
 
 > [!TIP]
-> 💡 **PolynomialFeatures** applique la même idée (ajouter des termes polynomiaux/croisés : a², b², a·b...) mais de façon EXPLICITE plutôt qu'implicite — utilisable avec n'importe quel modèle linéaire (LinearRegression, Ridge...), pas seulement un SVM ; combiner avec une régularisation (cf. [Régularisation](#ml-regularization)) pour éviter l'overfitting que ces termes supplémentaires peuvent causer.
+> 💡 **PolynomialFeatures** applique la même idée (ajouter des termes polynomiaux/croisés : a², b², a·b...) mais de façon **explicite** plutôt qu'implicite — utilisable avec n'importe quel modèle linéaire (LinearRegression, Ridge...), pas seulement un SVM ; combiner avec une régularisation (cf. [Régularisation](#ml-regularization)) pour éviter l'overfitting que ces termes supplémentaires peuvent causer.

@@ -2,7 +2,7 @@
 title: Feature Store — Feast, Hopsworks
 ---
 
-Un **Feature Store** centralise les features (colonnes calculées) utilisées pour entraîner un modèle, pour garantir que l'ENTRAÎNEMENT et le SERVING (inférence en prod) utilisent EXACTEMENT le même calcul de feature.
+Un **Feature Store** centralise les features (colonnes calculées) utilisées pour entraîner un modèle, pour garantir que **l'entraînement** et le **serving** (inférence en prod) utilisent **exactement** le même calcul de feature.
 
 > [!WARNING]
 > ⚠️ Sans feature store, un décalage entre le code de calcul de feature utilisé à l'entraînement et celui utilisé en prod (le **training-serving skew**) est un piège classique : le modèle performe bien en test, mal en prod, sans bug de code évident.

@@ -12,7 +12,7 @@ subgroup: Workflow
 
 :::step Preprocessing {#wf2-preprocessing}
 
-**Conversion de types d'abord** — un `ColumnTransformer` route par dtype (`number` vs `object`) : une date ou un nombre écrit en texte (dtype `object`, repéré à l'étape Explorer) doit donc être converti et décomposé AVANT de construire le `ColumnTransformer`, sinon il finit dans la branche `OneHotEncoder` comme une catégorie au lieu d'être exploité comme une vraie date/un vrai nombre.
+**Conversion de types d'abord** — un `ColumnTransformer` route par dtype (`number` vs `object`) : une date ou un nombre écrit en texte (dtype `object`, repéré à l'étape Explorer) doit donc être converti et décomposé **avant** de construire le `ColumnTransformer`, sinon il finit dans la branche `OneHotEncoder` comme une catégorie au lieu d'être exploité comme une vraie date/un vrai nombre.
 
 ```
 df['date'] = pd.**to_datetime**(df['date'])
@@ -36,7 +36,7 @@ preproc = **make_column_transformer**(
 > [!WARNING]
 > ⚠️ Ne pas oublier `remainder='passthrough'` : sans lui, toute colonne non sélectionnée par le `ColumnTransformer` (ni numérique ni catégorielle) est supprimée par défaut.
 
-**Créer une nouvelle feature en parallèle** — un `FeatureUnion` applique plusieurs transformers au MÊME jeu de colonnes puis concatène les résultats, utile pour ajouter une feature calculée en plus du preprocessing existant.
+**Créer une nouvelle feature en parallèle** — un `FeatureUnion` applique plusieurs transformers au **même** jeu de colonnes puis concatène les résultats, utile pour ajouter une feature calculée en plus du preprocessing existant.
 
 ```
 ratio = FunctionTransformer(lambda df: pd.DataFrame(df['bmi'] / df['age']))
@@ -44,7 +44,7 @@ preproc_full = **make_union**(preproc, ratio)
 ```
 
 > [!TIP]
-> 👉 `FunctionTransformer` ne marche que pour une transformation **stateless** (qui n'apprend rien pendant `.fit()`, comme ce ratio). Si la feature a besoin de calculer ET stocker une information pendant le fit (ex: une moyenne apprise sur le train), il faut écrire sa propre classe (`MyCustomTransformer`, héritant de `TransformerMixin`/`BaseEstimator`) — cf. [Transformers personnalisés](#syn-ml-pipelines-custom), page Syntaxes.
+> 👉 `FunctionTransformer` ne marche que pour une transformation **stateless** (qui n'apprend rien pendant `.fit()`, comme ce ratio). Si la feature a besoin de calculer **et** stocker une information pendant le fit (ex: une moyenne apprise sur le train), il faut écrire sa propre classe (`MyCustomTransformer`, héritant de `TransformerMixin`/`BaseEstimator`) — cf. [Transformers personnalisés](#syn-ml-pipelines-custom), page Syntaxes.
 
 **Classes/méthodes utilisables à cette étape** : `pd.to_datetime`, `pd.to_numeric` (conversion de types), `ColumnTransformer`, `make_column_transformer`, `make_column_selector`, `SimpleImputer`, `StandardScaler`, `OneHotEncoder`, `FeatureUnion`, `make_union`, `FunctionTransformer` (cf. [Dates et temps](#syn-pandas-dates), Nettoyage des données, [Pipelines](#syn-ml-pipelines-preproc), page Syntaxes).
 
@@ -85,7 +85,7 @@ cv_results['test_score'].mean()
 
 :::step (Optionnel) Fine-tuner via GridSearchCV {#wf2-gridsearch num=9}
 
-Un pipeline permet de tuner en une seule recherche les hyperparamètres du preprocessing ET du modèle, avec la syntaxe `nom_étape__param`.
+Un pipeline permet de tuner en une seule recherche les hyperparamètres du preprocessing **et** du modèle, avec la syntaxe `nom_étape__param`.
 
 ```
 search = **GridSearchCV**(pipeline, param_grid={'linearregression__fit_intercept': [True, False]}, cv=5)
@@ -98,7 +98,7 @@ search.fit(X_train, y_train)
 
 :::step Entraîner puis évaluer sur le test set {#wf2-train num=10}
 
-Jamais vu à l'entraînement — comparer au Baseline Score, puis choisir la métrique adaptée à la tâche (métrique par défaut dépendante du modèle : R² pour LinearRegression, accuracy pour LogisticRegression) — à comparer au score de cross-validation de l'étape précédente. `.fit()` sur le pipeline entraîne le preprocessing ET le modèle en un seul appel.
+Jamais vu à l'entraînement — comparer au Baseline Score, puis choisir la métrique adaptée à la tâche (métrique par défaut dépendante du modèle : R² pour LinearRegression, accuracy pour LogisticRegression) — à comparer au score de cross-validation de l'étape précédente. `.fit()` sur le pipeline entraîne le preprocessing **et** le modèle en un seul appel.
 
 > [!TIP]
 > 👉 **Pourquoi un modèle baseline** : point de comparaison minimal avant tout modèle réel — permet de juger si le modèle apporte vraiment de la valeur, et d'avancer rapidement dans le pipeline sans attendre d'avoir le modèle final.
@@ -125,11 +125,11 @@ abs(cv_score - test_score)
 **Classes/méthodes utilisables à cette étape** : `learning_curve` pour diagnostiquer plus finement (cf. [Bias/Variance tradeoff](#ml-bias-variance)).
 
 > [!TIP]
-> 👉 **Feature Selection, 2ᵉ passage** : une fois un premier modèle entraîné, `permutation_importance` révèle les features réellement utiles POUR CE modèle (contrairement à la corrélation, faite avant tout modèle) — retirer les features faibles puis reboucler sur l'étape Entraîner ("remodel") si ça améliore le score (cf. [Feature Selection](#syn-ml-feature-selection), page Syntaxes).
+> 👉 **Feature Selection, 2ᵉ passage** : une fois un premier modèle entraîné, `permutation_importance` révèle les features réellement utiles **pour ce** modèle (contrairement à la corrélation, faite avant tout modèle) — retirer les features faibles puis reboucler sur l'étape Entraîner ("remodel") si ça améliore le score (cf. [Feature Selection](#syn-ml-feature-selection), page Syntaxes).
 
 :::
 
-:::step Réentraîner sur TOUT le dataset {#wf2-retrain num=12}
+:::step Réentraîner sur tout le dataset {#wf2-retrain num=12}
 
 Comme sans pipeline, une fois validé on jette le split et on réentraîne — mais un seul `.fit()` suffit pour tout réentraîner (preprocessing inclus).
 

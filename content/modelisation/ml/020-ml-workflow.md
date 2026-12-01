@@ -14,7 +14,7 @@ subgroup: Workflow
 
 Fit sur train, transform partout ; jamais de `.fit()` sur X_test — tout ce qui suit s'enchaîne dans cet ordre : **conversion de types** → imputation → feature engineering (créer, encoder, discrétiser) → scaling → feature selection → balancing (train seulement).
 
-**Conversion de types** — une date ou un nombre stocké en texte (repéré à l'étape Explorer, dtype `object`) doit être converti AVANT tout traitement numérique : `pd.to_datetime()` pour une date, puis en extraire des features numériques (un modèle ne comprend pas un `datetime` brut) ; `pd.to_numeric(errors="coerce")` pour un nombre écrit en texte — `errors="coerce"` transforme en NaN ce qui ne parse pas, traité ensuite comme une valeur manquante classique.
+**Conversion de types** — une date ou un nombre stocké en texte (repéré à l'étape Explorer, dtype `object`) doit être converti **avant** tout traitement numérique : `pd.to_datetime()` pour une date, puis en extraire des features numériques (un modèle ne comprend pas un `datetime` brut) ; `pd.to_numeric(errors="coerce")` pour un nombre écrit en texte — `errors="coerce"` transforme en NaN ce qui ne parse pas, traité ensuite comme une valeur manquante classique.
 
 ```
 df['date'] = pd.**to_datetime**(df['date'])
@@ -40,7 +40,7 @@ X_test = scaler.**transform**(X_test)
 
 **Classes/méthodes utilisables à cette étape** : `pd.to_datetime`, `pd.to_numeric` (conversion de types), `SimpleImputer`, `KNNImputer`, `StandardScaler`, `MinMaxScaler`, `RobustScaler`, `OneHotEncoder`, `OrdinalEncoder`, `pd.cut` (discretizing), `SMOTE` (balancing) (cf. [Dates et temps](#syn-pandas-dates), Nettoyage des données, [Valeurs manquantes](#syn-ml-missing-data), [Feature Scaling](#syn-ml-scaling), [Encoding](#syn-ml-encoding), [Discretizing](#syn-ml-discretizing), [Balancing](#syn-ml-balancing), page Syntaxes).
 
-**Feature engineering & feature selection** — après l'imputation, encoder/discrétiser/créer les nouvelles features **avant** le scaling (sinon elles ne sont pas mises à l'échelle), puis réduire aux plus pertinentes (corrélation, VIF) AVANT le premier modèle. Cf. [Feature Selection](#ml-feature-selection-concept) — cette étape revient une seconde fois après le premier modèle entraîné (cf. Diagnostiquer l'écart, ci-dessous).
+**Feature engineering & feature selection** — après l'imputation, encoder/discrétiser/créer les nouvelles features **avant** le scaling (sinon elles ne sont pas mises à l'échelle), puis réduire aux plus pertinentes (corrélation, VIF) **avant** le premier modèle. Cf. [Feature Selection](#ml-feature-selection-concept) — cette étape revient une seconde fois après le premier modèle entraîné (cf. Diagnostiquer l'écart, ci-dessous).
 
 :::
 
@@ -105,16 +105,16 @@ abs(cv_score - test_score)
 **Classes/méthodes utilisables à cette étape** : `learning_curve` pour diagnostiquer plus finement (cf. [Bias/Variance tradeoff](#ml-bias-variance)).
 
 > [!TIP]
-> 👉 **Feature Selection, 2ᵉ passage** : une fois un premier modèle entraîné, `permutation_importance` révèle les features réellement utiles POUR CE modèle (contrairement à la corrélation, faite avant tout modèle) — retirer les features faibles puis reboucler sur l'étape Entraîner ("remodel") si ça améliore le score (cf. [Feature Selection](#syn-ml-feature-selection), page Syntaxes).
+> 👉 **Feature Selection, 2ᵉ passage** : une fois un premier modèle entraîné, `permutation_importance` révèle les features réellement utiles **pour ce** modèle (contrairement à la corrélation, faite avant tout modèle) — retirer les features faibles puis reboucler sur l'étape Entraîner ("remodel") si ça améliore le score (cf. [Feature Selection](#syn-ml-feature-selection), page Syntaxes).
 
 :::
 
-:::step Réentraîner sur TOUT le dataset {#wf1-retrain num=11}
+:::step Réentraîner sur tout le dataset {#wf1-retrain num=11}
 
 Une fois validé — on jette le split et on réentraîne sur 100% des données disponibles.
 
 > [!TIP]
-> 👉 **Pourquoi réentraîner sur tout le dataset** : le split train/test et la cross-validation ne servent qu'à ESTIMER la performance — une fois le modèle validé, on jette le split et on réentraîne sur 100% des données pour obtenir le modèle final le plus informé possible.
+> 👉 **Pourquoi réentraîner sur tout le dataset** : le split train/test et la cross-validation ne servent qu'à **estimer** la performance — une fois le modèle validé, on jette le split et on réentraîne sur 100% des données pour obtenir le modèle final le plus informé possible.
 
 ```
 model.**fit**(X, y)  # X, y = dataset complet, pas X_train/y_train

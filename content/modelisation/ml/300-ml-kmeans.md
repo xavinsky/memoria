@@ -5,7 +5,7 @@ subgroup: Modèles
 
 [[P:KMeans]]
 
-**Clustering** = regrouper des observations similaires SANS target connue (non-supervisé) — contrairement à la classification, les "classes" (clusters) ne sont pas données à l'avance, elles émergent des données.
+**Clustering** = regrouper des observations similaires **sans** target connue (non-supervisé) — contrairement à la classification, les "classes" (clusters) ne sont pas données à l'avance, elles émergent des données.
 
 > [!WARNING]
 > ⚠️ **Mettre les features à l'échelle** : tout repose sur des distances euclidiennes. Le résultat est un minimum **local** de l'inertie, qui dépend du départ (`n_init` relance plusieurs initialisations).

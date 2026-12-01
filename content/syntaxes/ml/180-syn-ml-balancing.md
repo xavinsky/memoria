@@ -25,7 +25,7 @@ from imblearn.under_sampling import RandomUnderSampler
 X_res, y_res = **RandomUnderSampler**(random_state=42).fit_resample(X_train, y_train)
 ```
 Params: -
-Explication: supprime aléatoirement des observations de la classe MAJORITAIRE jusqu'à équilibre parfait — simple mais perd de l'information (contrairement à SMOTE qui n'en ajoute que)
+Explication: supprime aléatoirement des observations de la classe **majoritaire** jusqu'à équilibre parfait — simple mais perd de l'information (contrairement à SMOTE qui n'en ajoute que)
 
 ## TomekLinks (nettoyage de frontière)
 Syntaxe:
@@ -34,9 +34,9 @@ from imblearn.under_sampling import TomekLinks
 X_res, y_res = **TomekLinks**().fit_resample(X_train, y_train)
 ```
 Params: -
-Explication: ne rééquilibre PAS les classes — retire seulement les observations majoritaires formant une paire très proche avec une observation minoritaire (frontière ambiguë), pour rendre la frontière de décision plus nette
+Explication: ne rééquilibre **pas** les classes — retire seulement les observations majoritaires formant une paire très proche avec une observation minoritaire (frontière ambiguë), pour rendre la frontière de décision plus nette
 
-## ⚠️ Resampler uniquement le TRAIN set
+## ⚠️ Resampler uniquement le train set
 Syntaxe:
 ```
 X_train_res, y_train_res = SMOTE().fit_resample(X_train, y_train)

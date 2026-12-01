@@ -6,12 +6,12 @@ subgroup: Cloud
 Contrairement aux 3 hyperscalers ([GCP](#infra-cloud-gcp), [AWS](#infra-cloud-aws), [Azure](#infra-cloud-azure)), **OVHcloud** est un acteur européen (français), avec un catalogue IA/ML plus resserré — équivalences GCP indiquées quand elles existent, sinon signalé explicitement.
 
 :::category Données & Analytics {#cat-ovh-data}
-stocker, interroger et gouverner la donnée EN AMONT d'un modèle.
+stocker, interroger et gouverner la donnée **en amont** d'un modèle.
 :::
 
 :::compare
-- **Data Platform** : lakehouse construit sur Object Storage + Apache Iceberg + Trino (stack open-source) — équivalent PARTIEL de BigQuery/Lakehouse, sur une base ouverte plutôt qu'un moteur propriétaire — [doc officielle](https://docs.ovhcloud.com/en/guides/public-cloud/data-platform/landing-page-data-platform)
-- **Analytics Manager** : requêtage SQL + dashboards (compatible Power BI/Tableau) sur le Data Platform — équivalent PARTIEL de BigQuery côté requêtage/visualisation — [doc officielle](https://www.ovhcloud.com/en/public-cloud/analytics-manager/)
+- **Data Platform** : lakehouse construit sur Object Storage + Apache Iceberg + Trino (stack open-source) — équivalent **partiel** de BigQuery/Lakehouse, sur une base ouverte plutôt qu'un moteur propriétaire — [doc officielle](https://docs.ovhcloud.com/en/guides/public-cloud/data-platform/landing-page-data-platform)
+- **Analytics Manager** : requêtage SQL + dashboards (compatible Power BI/Tableau) sur le Data Platform — équivalent **partiel** de BigQuery côté requêtage/visualisation — [doc officielle](https://www.ovhcloud.com/en/public-cloud/analytics-manager/)
 - **Data Processing** : traitement Apache Spark managé — équivalent OVHcloud de Managed Service for Apache Spark/EMR — [doc officielle](https://www.ovhcloud.com/en/public-cloud/data-processing-engine/)
 - **Managed Databases** : catalogue de bases managées (Kafka, PostgreSQL, MySQL, Cassandra, OpenSearch...) — briques individuelles, pas un service de gouvernance unifié comme Knowledge Catalog/Lake Formation — [doc officielle](https://www.ovhcloud.com/en/public-cloud/databases/)
 :::
@@ -22,12 +22,12 @@ stocker, interroger et gouverner la donnée EN AMONT d'un modèle.
 ---
 
 :::category Plateforme MLOps & Compute {#cat-ovh-mlops}
-entraîner, déployer et monitorer VOS modèles.
+entraîner, déployer et monitorer **vos** modèles.
 :::
 
 :::compare
-- **AI Training** : entraîne un modèle sur un ou plusieurs nœuds CPU/GPU (PyTorch, TensorFlow, Scikit-learn) — équivalent PARTIEL (côté training) de la plateforme MLOps de GCP/AWS — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-training/)
-- **AI Deploy** : déploie un modèle en production avec un point d'accès API — équivalent PARTIEL (côté hosting/serving) de la plateforme MLOps de GCP/AWS — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-deploy/)
+- **AI Training** : entraîne un modèle sur un ou plusieurs nœuds CPU/GPU (PyTorch, TensorFlow, Scikit-learn) — équivalent **partiel** (côté training) de la plateforme MLOps de GCP/AWS — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-training/)
+- **AI Deploy** : déploie un modèle en production avec un point d'accès API — équivalent **partiel** (côté hosting/serving) de la plateforme MLOps de GCP/AWS — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-deploy/)
 - **AI Notebooks** : notebooks Jupyter/VS Code managés, démarrage instantané — équivalent OVHcloud d'Agent Platform Workbench/SageMaker Studio — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-notebooks/)
 :::
 
@@ -48,7 +48,7 @@ entraîner, déployer et monitorer VOS modèles.
 ---
 
 :::category Modèles & Agents {#cat-ovh-models-agents}
-partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
+partir d'un modèle/agent **déjà** construit plutôt que de zéro.
 :::
 
 :::compare
@@ -61,7 +61,7 @@ partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
 ---
 
 :::category APIs IA pré-entraînées {#cat-ovh-apis}
-appeler un modèle DÉJÀ entraîné pour une tâche standard (perception).
+appeler un modèle **déjà** entraîné pour une tâche standard (perception).
 :::
 
 Contrairement à GCP/AWS, OVHcloud ne propose pas de suite d'API spécialisées par tâche de perception (pas de pendant direct à Document AI/Vision AI ou Textract/Rekognition) — le même catalogue **AI Endpoints** (ci-dessus) couvre ces besoins via des modèles génériques :
@@ -73,7 +73,7 @@ Contrairement à GCP/AWS, OVHcloud ne propose pas de suite d'API spécialisées 
 :::
 
 > [!TIP]
-> 👉 OVHcloud mise sur un catalogue UNIQUE de modèles génériques (texte, vision, audio) plutôt que sur des API spécialisées par tâche — plus simple à maintenir pour eux, mais moins clé-en-main pour un besoin de perception précis (facture, image) qu'un service dédié comme Document AI/Textract.
+> 👉 OVHcloud mise sur un catalogue **unique** de modèles génériques (texte, vision, audio) plutôt que sur des API spécialisées par tâche — plus simple à maintenir pour eux, mais moins clé-en-main pour un besoin de perception précis (facture, image) qu'un service dédié comme Document AI/Textract.
 
 > [!TIP]
 > 👉 L'argument différenciant d'OVHcloud n'est pas la richesse fonctionnelle mais la **souveraineté numérique** (données hébergées en Europe, hors Cloud Act américain) — pertinent pour des projets IA soumis à des contraintes réglementaires (RGPD, secteur public, santé...).

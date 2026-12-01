@@ -67,7 +67,7 @@ model(inputs)
 ```
 Résultat: utile pour inspecter/visualiser ce qu'une couche a appris (ex: feature maps d'un CNN), sans ré-entraîner
 
-## Modèle à PLUSIEURS entrées — fusionner deux branches
+## Modèle à plusieurs entrées — fusionner deux branches
 Keras:
 ```
 inputs_a = Input(shape=(60,))       # ex: branche texte
@@ -105,7 +105,7 @@ for xa, xb, yb in loader:
     loss.backward()
     optimizer.step()
 ```
-Résultat: x = LISTE d'arrays (un par Input, dans le même ordre que inputs=[...] à la création du modèle), pas un seul array
+Résultat: x = **liste** d'arrays (un par Input, dans le même ordre que inputs=[...] à la création du modèle), pas un seul array
 
 ## Visualiser l'architecture (utile si multi-branches)
 Keras: keras.utils.**plot_model**(model, "model.png", show_shapes=True)

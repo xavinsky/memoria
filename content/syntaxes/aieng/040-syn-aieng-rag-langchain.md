@@ -32,7 +32,7 @@ vector_db = Chroma.**from_documents**(
 ```
 Résultat: embedding = un modèle d'embedding (ex: GoogleGenerativeAIEmbeddings) — calcule et stocke un vecteur par chunk ; vit en RAM, perdu à la fermeture (cf. ligne suivante pour la persistance)
 
-## Vector Database PERSISTANTE (stockée sur disque)
+## Vector Database persistante (stockée sur disque)
 Syntaxe:
 ```
 vector_db = Chroma(
@@ -50,7 +50,7 @@ Résultat: k = nombre de chunks retournés — cf. page Industrialisation ▸ Pi
 
 ## Filtrer la recherche par métadonnées
 Syntaxe: vector_db.similarity_search(query, k=5, **filter**={"session_date": "2026-07-06"})
-Résultat: restreint la recherche par similarité aux documents dont les metadata correspondent EXACTEMENT au filtre — utile pour combiner similarité sémantique et filtre exact (date, source...)
+Résultat: restreint la recherche par similarité aux documents dont les metadata correspondent **exactement** au filtre — utile pour combiner similarité sémantique et filtre exact (date, source...)
 
 ## Réutiliser un prompt RAG déjà éprouvé
 Syntaxe:

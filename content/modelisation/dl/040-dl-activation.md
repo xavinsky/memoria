@@ -20,7 +20,7 @@ Toute combinaison de fonctions linéaires reste une fonction linéaire (démonst
 :::
 
 > [!TIP]
-> 👉 **Règle empirique** : ReLU pour les couches cachées (GELU/SwiGLU dans un Transformer), sauf la DERNIÈRE couche dont l'activation est dictée par la tâche (cf. [Construire l'architecture](#dl-architecture-rules)) — pas par préférence.
+> 👉 **Règle empirique** : ReLU pour les couches cachées (GELU/SwiGLU dans un Transformer), sauf la **dernière** couche dont l'activation est dictée par la tâche (cf. [Construire l'architecture](#dl-architecture-rules)) — pas par préférence.
 
 > [!WARNING]
 > ⚠️ **Logits ou probabilités** : une dernière couche **sans activation** sort des *logits* ; la loss doit alors le savoir (`from_logits=True`). À l'inverse, `from_logits=True` après un softmax ou une sigmoid fausse la loss.

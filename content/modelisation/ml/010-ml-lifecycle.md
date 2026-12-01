@@ -33,7 +33,7 @@ df['target'].**value_counts**()
 
 :::step Nettoyer (doublons, outliers) {#wf0-nettoyer}
 
-Uniquement ce qui ne nécessite PAS de `.fit()` — donc safe à faire avant le split (contrairement à l'imputation, cf. Preprocessing dans chaque workflow).
+Uniquement ce qui ne nécessite **pas** de `.fit()` — donc safe à faire avant le split (contrairement à l'imputation, cf. Preprocessing dans chaque workflow).
 
 > [!WARNING]
 > ⚠️ Un outlier n'est pas toujours une erreur — peut être une observation rare (novelty) ou une feature en soi ; à traiter au cas par cas (cf. [Outliers](#syn-ml-outliers), page Syntaxes).
@@ -50,7 +50,7 @@ df = df[mask].**reset_index**(drop=True)
 
 :::step Séparer train / test {#wf0-split}
 
-AVANT de fitter quoi que ce soit — le split doit précéder le fit du scaler/encoder, sinon data leakage (cf. [Data Leakage](#ml-data-leakage-concept)).
+**Avant** de fitter quoi que ce soit — le split doit précéder le fit du scaler/encoder, sinon data leakage (cf. [Data Leakage](#ml-data-leakage-concept)).
 
 > [!TIP]
 > 👉 **Limites du Holdout** : split aléatoire → score qui varie selon le tirage ; perte d'information (les données de test ne servent pas à l'entraînement), surtout gênant sur un petit dataset.

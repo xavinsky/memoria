@@ -63,7 +63,7 @@ PyTorch:
 tf = models.VGG16_Weights.DEFAULT.**transforms**()
 X_vgg = tf(X_train)  # 224 × 224, stats ImageNet, valeurs 0-1
 ```
-Résultat: chaque modèle pré-entraîné attend un preprocessing précis (ici : centrage RGB selon les stats ImageNet) — PAS le /255 habituel ; alternative : l'insérer comme couche via layers.Lambda(preprocess_input) dans le Sequential
+Résultat: chaque modèle pré-entraîné attend un preprocessing précis (ici : centrage RGB selon les stats ImageNet) — **pas** le /255 habituel ; alternative : l'insérer comme couche via layers.Lambda(preprocess_input) dans le Sequential
 
 ## Learning rate réduit pour le fine-tuning
 Keras: model.compile(optimizer=optimizers.Adam(learning_rate=**1e-4**), loss='categorical_crossentropy')

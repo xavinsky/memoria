@@ -37,7 +37,7 @@ GridSearchCV(pipeline, param_grid={
 }, cv=5)
 ```
 Params: syntaxe : nom_étape__param (nom_étape__sous_étape__param si étape imbriquée)
-Explication: pipeline.get_params() liste tous les hyperparamètres accessibles, à tous les étages — permet de tuner preprocessing ET modèle en une seule GridSearch
+Explication: pipeline.get_params() liste tous les hyperparamètres accessibles, à tous les étages — permet de tuner preprocessing **et** modèle en une seule GridSearch
 
 ## Debug — inspecter une étape intermédiaire
 Syntaxe:
@@ -56,4 +56,4 @@ joblib.**dump**(pipeline_tuned, 'pipeline.joblib')
 my_pipeline = joblib.**load**('pipeline.joblib')
 ```
 Params: -
-Explication: sauvegarde preprocessing + modèle entraînés. Format basé sur pickle : charger un fichier EXÉCUTE du code, ne jamais charger un fichier d'origine inconnue (skops est une alternative plus sûre) ; recharger avec la MÊME version de scikit-learn
+Explication: sauvegarde preprocessing + modèle entraînés. Format basé sur pickle : charger un fichier **exécute** du code, ne jamais charger un fichier d'origine inconnue (skops est une alternative plus sûre) ; recharger avec la **même** version de scikit-learn

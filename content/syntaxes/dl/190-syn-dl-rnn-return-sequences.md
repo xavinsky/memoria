@@ -41,4 +41,4 @@ sortie, _ = rnn1(x)
 sortie, _ = **rnn2**(sortie)
 dernier = sortie[:, -1]
 ```
-Résultat: return_sequences=True sur TOUTES les couches sauf la dernière — cf. page Modélisation ▸ Sortie d'une couche RNN
+Résultat: return_sequences=True sur **toutes** les couches sauf la dernière — cf. page Modélisation ▸ Sortie d'une couche RNN

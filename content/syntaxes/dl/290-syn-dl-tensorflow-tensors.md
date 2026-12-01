@@ -20,7 +20,7 @@ PyTorch:
 import torch
 torch.**tensor**([1, 2, 3])  # torch.ones((3, 3)), torch.zeros((3, 3))
 ```
-Résultat: un tf.Tensor — équivalent de np.array()/np.ones()/np.zeros(), PAS un ndarray
+Résultat: un tf.Tensor — équivalent de np.array()/np.ones()/np.zeros(), **pas** un ndarray
 
 ## Reconvertir un tensor en tableau Numpy
 TensorFlow: x.**numpy**()
@@ -29,7 +29,7 @@ PyTorch:
 x.**numpy**()  # sur GPU : x.cpu().numpy()
 # avec gradient : x.detach().numpy()
 ```
-Résultat: ndarray — pour inspecter/afficher un résultat EN DEHORS du graphe, jamais dans une loss/metric/layer custom (cf. [Pourquoi tf.* et pas Numpy/Pandas](#dl-tf-ops-required))
+Résultat: ndarray — pour inspecter/afficher un résultat **en dehors** du graphe, jamais dans une loss/metric/layer custom (cf. [Pourquoi tf.* et pas Numpy/Pandas](#dl-tf-ops-required))
 
 ## Élever au carré
 TensorFlow: **tf**.square(x)
@@ -119,4 +119,4 @@ PyTorch:
 torch.**cat**([t1, t2], dim=0)
 t.**repeat**(50, 1)
 ```
-Résultat: concat assemble des tensors déjà existants ; tile répète UN SEUL tensor plusieurs fois
+Résultat: concat assemble des tensors déjà existants ; tile répète **un seul** tensor plusieurs fois

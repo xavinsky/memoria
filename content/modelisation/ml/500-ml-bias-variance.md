@@ -4,7 +4,7 @@ subgroup: Test
 ---
 
 :::compare
-- **Bias (underfitting)** : le modèle est trop simple pour capter les patterns des données — scores train ET test bas
+- **Bias (underfitting)** : le modèle est trop simple pour capter les patterns des données — scores train **et** test bas
 - **Variance (overfitting)** : le modèle capte le bruit en plus du signal — score train haut, score test bas
 :::
 

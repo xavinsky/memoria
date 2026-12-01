@@ -55,7 +55,7 @@ def precision_classe_2(y_true, y_pred):
 search = RandomizedSearchCV(model, grid, **scoring**=make_scorer(precision_classe_2))
 ```
 Params: -
-Explication: une fonction brute `(y_true, y_pred) -> score` n'est PAS un scorer sklearn valide — make_scorer() l'enveloppe pour la rendre utilisable partout où sklearn attend un `scoring` (cross_validate, GridSearchCV...)
+Explication: une fonction brute `(y_true, y_pred) -> score` n'est **pas** un scorer sklearn valide — make_scorer() l'enveloppe pour la rendre utilisable partout où sklearn attend un `scoring` (cross_validate, GridSearchCV...)
 
 ## Grilles différentes selon une valeur catégorielle (ex: kernel)
 Syntaxe:
@@ -67,4 +67,4 @@ param_distributions = [
 RandomizedSearchCV(SVC(), param_distributions, n_iter=400)
 ```
 Params: une LISTE de dicts au lieu d'un seul
-Explication: chaque dict ne contient que les hyperparamètres pertinents pour SA valeur (ex: gamma n'a pas de sens pour un kernel linéaire) — à chaque tirage, un dict est choisi au hasard puis échantillonné
+Explication: chaque dict ne contient que les hyperparamètres pertinents pour **sa** valeur (ex: gamma n'a pas de sens pour un kernel linéaire) — à chaque tirage, un dict est choisi au hasard puis échantillonné

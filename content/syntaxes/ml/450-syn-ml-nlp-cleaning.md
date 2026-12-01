@@ -51,7 +51,7 @@ from unidecode import unidecode
 text = **unidecode**(text)  # pip install unidecode
 ```
 Params: -
-Explication: indispensable AVANT un regex `[^a-z]` sur du texte accentué (ex: français/portugais) — sinon 'ã'/'é' sont juste supprimés ("não" → "n o") au lieu de devenir 'a'/'e', ce qui casse la détection de mots
+Explication: indispensable **avant** un regex `[^a-z]` sur du texte accentué (ex: français/portugais) — sinon 'ã'/'é' sont juste supprimés ("não" → "n o") au lieu de devenir 'a'/'e', ce qui casse la détection de mots
 
 ## Extraire un pattern (ex: e-mails) par RegEx
 Syntaxe:

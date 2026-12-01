@@ -37,4 +37,4 @@ Modèle hiérarchique — sépare les données par une suite de décisions binai
 > ⚠️ `feature_importances_` **favorise les features continues ou à forte cardinalité**, qui offrent plus de seuils possibles. Pour comparer des features, préférer `permutation_importance` sur un jeu de validation.
 
 > [!TIP]
-> 👉 `predict_proba()` d'un arbre n'est PAS une vraie probabilité calibrée — c'est juste la proportion de chaque classe dans la feuille atteinte (contrairement à une régression logistique).
+> 👉 `predict_proba()` d'un arbre n'est **pas** une vraie probabilité calibrée — c'est juste la proportion de chaque classe dans la feuille atteinte (contrairement à une régression logistique).

@@ -32,7 +32,7 @@ Syntaxe:
 for appel in response.**function_calls** or []:
     appel.name, appel.args
 ```
-Résultat: l'appel n'est pas forcément la première partie de la réponse (un texte peut le précéder), et il peut y en avoir plusieurs. Le LLM ne fait qu'EXTRAIRE les arguments — c'est votre code qui appelle la fonction
+Résultat: l'appel n'est pas forcément la première partie de la réponse (un texte peut le précéder), et il peut y en avoir plusieurs. Le LLM ne fait qu'**extraire** les arguments — c'est votre code qui appelle la fonction
 
 ## Valider les arguments avant d'appeler
 Incorrect: my_function(**args)
@@ -45,7 +45,7 @@ class Args(BaseModel, extra="forbid"):
 valides = Args.**model_validate**(appel.args)
 my_function(**dict(valides))
 ```
-Résultat: les arguments produits par le modèle sont des données NON FIABLES (cf. [Prompt Injection](#aisec-prompt-injection)) : types, bornes et liste blanche vérifiés par le code ; une action sensible demande en plus une confirmation
+Résultat: les arguments produits par le modèle sont des données **non fiables** (cf. [Prompt Injection](#aisec-prompt-injection)) : types, bornes et liste blanche vérifiés par le code ; une action sensible demande en plus une confirmation
 
 ## Convertir une fonction Python en tool (LangChain)
 Syntaxe:

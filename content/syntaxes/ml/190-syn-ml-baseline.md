@@ -24,4 +24,4 @@ Résultat: strategy : most_frequent (prédit toujours la classe majoritaire), st
 
 ## Baseline séquence/série temporelle — persistence
 Syntaxe: y_pred_baseline = X_test[:, **-1**, 0]  # dernière valeur observée de la séquence
-Résultat: DummyRegressor ignore X (prédit une constante) — pour une séquence, une baseline plus dure à battre est "rien ne change" : prédire la DERNIÈRE valeur connue plutôt qu'une moyenne globale
+Résultat: DummyRegressor ignore X (prédit une constante) — pour une séquence, une baseline plus dure à battre est "rien ne change" : prédire la **dernière** valeur connue plutôt qu'une moyenne globale

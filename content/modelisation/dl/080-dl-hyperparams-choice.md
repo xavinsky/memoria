@@ -17,7 +17,7 @@ Tous les hyperparamètres Deep Learning vus jusqu'ici, regroupés au même endro
 **Optimizer** (`model.compile`, cf. [Choisir un optimizer](#dl-optimizer-choice))
 
 :::compare
-- **optimizer='adam'** : combine Momentum + RMSProp — le choix par défaut pour démarrer ; passer une INSTANCE (`optimizers.Adam(learning_rate=...)`) plutôt qu'un string pour personnaliser ses réglages.
+- **optimizer='adam'** : combine Momentum + RMSProp — le choix par défaut pour démarrer ; passer une **instance** (`optimizers.Adam(learning_rate=...)`) plutôt qu'un string pour personnaliser ses réglages.
 - **loss (model.compile)** : façon de comparer y_true à y_pred — ex: 'mse' (régression), 'binary_crossentropy' (classification binaire) ; cf. [Entraînement — loss & optimizer](#dl-training-loss-optim).
 :::
 

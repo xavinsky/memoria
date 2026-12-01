@@ -3,7 +3,7 @@ title: Métriques de régression
 subgroup: Métriques
 ---
 
-Mesurent l'écart entre prédiction et réalité pour une target continue — calculées après `.fit()`, pour ÉVALUER le modèle (cf. [Choisir sa métrique](#ml-choose-metric), pour le critère de choix).
+Mesurent l'écart entre prédiction et réalité pour une target continue — calculées après `.fit()`, pour **évaluer** le modèle (cf. [Choisir sa métrique](#ml-choose-metric), pour le critère de choix).
 
 **Mean Squared Error (MSE)** — moyenne des erreurs au carré : pénalise fortement les grosses erreurs, mais pas dans l'unité de la target (unité²) ; très sensible aux outliers.
 

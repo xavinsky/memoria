@@ -3,7 +3,7 @@ title: Lire ses résultats — analyse de sortie
 subgroup: Métriques
 ---
 
-Un score seul ne raconte jamais toute l'histoire (cf. [Error analysis](#ml-error-analysis)) — au-delà de la métrique choisie, chaque modèle expose des attributs différents pour comprendre CE QU'IL A APPRIS. Cette carte réunit les réflexes communs à tous les modèles, puis ce qui est spécifique à chaque famille.
+Un score seul ne raconte jamais toute l'histoire (cf. [Error analysis](#ml-error-analysis)) — au-delà de la métrique choisie, chaque modèle expose des attributs différents pour comprendre **ce qu'il a appris**. Cette carte réunit les réflexes communs à tous les modèles, puis ce qui est spécifique à chaque famille.
 
 **Partie commune — quel que soit le modèle**
 

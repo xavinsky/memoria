@@ -6,7 +6,7 @@ type: refs
 ### Recherche globale (tout le web)
 
 :::cards
-- [Google Dataset Search](https://datasetsearch.research.google.com/) : seul vrai moteur GLOBAL : indexe les datasets de tout le web, tous domaines, toutes sources
+- [Google Dataset Search](https://datasetsearch.research.google.com/) : seul vrai moteur **global** : indexe les datasets de tout le web, tous domaines, toutes sources
 :::
 
 ### Recherche fédérée (agrège des milliers de dépôts, pas le web entier)
@@ -19,8 +19,8 @@ type: refs
 ### Recherche au sein d'un catalogue (leur propre univers de données)
 
 :::cards
-- [Zenodo](https://zenodo.org/) : dépôt de données de recherche multidisciplinaire (CERN / OpenAIRE) — recherche limitée à SON propre catalogue
-- [Kaggle Datasets](https://www.kaggle.com/datasets) : catalogue de datasets réels, tous domaines — recherche limitée à SON propre catalogue
+- [Zenodo](https://zenodo.org/) : dépôt de données de recherche multidisciplinaire (CERN / OpenAIRE) — recherche limitée à **son** propre catalogue
+- [Kaggle Datasets](https://www.kaggle.com/datasets) : catalogue de datasets réels, tous domaines — recherche limitée à **son** propre catalogue
 :::
 
 :::cards

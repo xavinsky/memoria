@@ -6,7 +6,7 @@ subsubgroup: NLP
 
 [[P:LatentDirichletAllocation]]
 
-**Latent Dirichlet Allocation** — algorithme NON supervisé qui découvre des "topics" (thèmes) cachés (latents) dans un corpus de documents, sans labels fournis à l'avance.
+**Latent Dirichlet Allocation** — algorithme **non** supervisé qui découvre des "topics" (thèmes) cachés (latents) dans un corpus de documents, sans labels fournis à l'avance.
 
 Un document = mélange de topics ; un topic = mélange de mots (distribution de type Dirichlet pour les deux).
 
@@ -22,4 +22,4 @@ Les étapes ci-dessous en donnent l'intuition, proche de l'échantillonnage de G
 > 👉 LDA est un modèle **génératif probabiliste** : chaque document reçoit une distribution sur les topics, utilisable pour explorer un corpus sans labels. L'équivalent par factorisation de matrice est la **NMF**.
 
 > [!WARNING]
-> ⚠️ Vectoriser avec `CountVectorizer`, PAS `TfidfVectorizer` — LDA modélise des COMPTAGES bruts (loi multinomiale) ; passer du Tf-idf casse cette hypothèse.
+> ⚠️ Vectoriser avec `CountVectorizer`, **pas** `TfidfVectorizer` — LDA modélise des **comptages** bruts (loi multinomiale) ; passer du Tf-idf casse cette hypothèse.

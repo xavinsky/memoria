@@ -46,7 +46,7 @@ autoencoder = nn.**Sequential**(encoder, decoder)
 ```
 Résultat: Functional API (cf. [Architectures non-linéaires](#syn-dl-functional-api)) — encoder et decoder restent utilisables séparément après coup
 
-## Entraîner — la target EST l'input
+## Entraîner — la target est l'input
 Keras:
 ```
 autoencoder.compile(loss='mse', optimizer='adam')

@@ -13,7 +13,7 @@ Ex: $H_0$: μ=300s (le mode sombre ne change rien) — $H_a$: μ>300s (le mode s
 ```
 
 > [!WARNING]
-> ⚠️ La **p-value** (`1 - norm(mu0, sigma/np.sqrt(n)).cdf(valeur_observee)`) est la probabilité d'observer un résultat au moins aussi extrême que celui mesuré, EN SUPPOSANT que $H_0$ est vraie — ce n'est PAS la probabilité que $H_0$ soit vraie (piège d'interprétation classique).
+> ⚠️ La **p-value** (`1 - norm(mu0, sigma/np.sqrt(n)).cdf(valeur_observee)`) est la probabilité d'observer un résultat au moins aussi extrême que celui mesuré, **en supposant** que $H_0$ est vraie — ce n'est **pas** la probabilité que $H_0$ soit vraie (piège d'interprétation classique).
 
 > [!TIP]
 > 👉 Cette formule est **unilatérale** ($H_a$: μ>μ₀). Le cas le plus courant est **bilatéral** ($H_a$: μ≠μ₀), où les écarts dans les deux sens comptent : `2 * norm.sf(abs(z))`, avec z le score-z de la moyenne observée. Choisir avant l'expérience.
@@ -22,7 +22,7 @@ Ex: $H_0$: μ=300s (le mode sombre ne change rien) — $H_a$: μ>300s (le mode s
 \text{p-value} < \alpha \Rightarrow \text{on rejette } H_0 \text{ au profit de } H_a
 ```
 
-**Règle de décision** ($\alpha$ = seuil de significativité, choisi AVANT l'expérience, souvent 0.05) — "on ne rejette pas $H_0$" ne veut pas dire "on accepte $H_0$", on manque juste de preuve pour la rejeter. Ne jamais changer $\alpha$ après coup pour faire pencher la décision dans le sens voulu.
+**Règle de décision** ($\alpha$ = seuil de significativité, choisi **avant** l'expérience, souvent 0.05) — "on ne rejette pas $H_0$" ne veut pas dire "on accepte $H_0$", on manque juste de preuve pour la rejeter. Ne jamais changer $\alpha$ après coup pour faire pencher la décision dans le sens voulu.
 
 :::compare
 - **Type I (faux positif)** : rejeter $H_0$ alors qu'elle est vraie, proba = $\alpha$

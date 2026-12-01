@@ -12,9 +12,9 @@ subsubgroup: CNN
 Ré-entraîner depuis zéro un réseau au niveau des architectures de référence (ResNet, EfficientNet, ConvNeXt, Vision Transformer) est coûteux en temps de calcul et demande énormément de données. Le **Transfer Learning** réutilise à la place les couches de convolution d'un modèle déjà entraîné sur un très grand dataset d'images (ex: ImageNet) — ces couches savent déjà extraire des patterns visuels génériques.
 
 1. Charger un modèle pré-entraîné (ex: EfficientNet, ResNet50) et **freezer** (geler) ses couches de convolution — leurs poids ne sont plus mis à jour pendant `model.fit()`
-2. Retirer ses couches Dense d'origine (entraînées pour SA tâche de classification)
+2. Retirer ses couches Dense d'origine (entraînées pour **sa** tâche de classification)
 3. Ajouter de nouvelles couches Dense adaptées à la tâche courante
-4. N'entraîner (forward/backward propagation) QUE ces nouvelles couches Dense
+4. N'entraîner (forward/backward propagation) **que** ces nouvelles couches Dense
 5. **Fine-tuning** : dégeler ensuite les dernières couches de convolution et poursuivre avec un **learning rate faible** (les couches BatchNormalization restent en mode inférence)
 
 > [!TIP]

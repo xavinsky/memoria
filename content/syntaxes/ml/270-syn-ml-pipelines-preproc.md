@@ -26,7 +26,7 @@ from sklearn.compose import ColumnTransformer
 preproc = **ColumnTransformer**([('num', num_pipe, ['age','bmi']), ('cat', OneHotEncoder(), ['region'])], remainder='passthrough')
 ```
 Params: remainder='passthrough' : conserve les colonnes non listées telles quelles (sinon supprimées par défaut)
-Explication: applique des transformations différentes à des colonnes différentes EN PARALLÈLE (contrairement à Pipeline, séquentiel)
+Explication: applique des transformations différentes à des colonnes différentes **en parallèle** (contrairement à Pipeline, séquentiel)
 
 ## Récupérer les noms de colonnes après transformation
 Syntaxe: preproc.**get_feature_names_out**()
@@ -40,7 +40,7 @@ from sklearn.pipeline import FeatureUnion
 union = **FeatureUnion**([('preprocess', preproc), ('ratio', ratio_constructor)])
 ```
 Params: -
-Explication: contrairement à ColumnTransformer (colonnes différentes), applique plusieurs transformers au MÊME jeu de colonnes puis concatène — utile pour ajouter une feature entièrement nouvelle en plus du preprocessing
+Explication: contrairement à ColumnTransformer (colonnes différentes), applique plusieurs transformers au **même** jeu de colonnes puis concatène — utile pour ajouter une feature entièrement nouvelle en plus du preprocessing
 
 ## Raccourcis make_*** (noms d'étapes auto-générés)
 Syntaxe:

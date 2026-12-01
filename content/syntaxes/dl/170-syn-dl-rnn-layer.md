@@ -39,4 +39,4 @@ PyTorch:
 # entrée : (batch, n_observations, n_features)
 sortie, h = rnn(torch.zeros(8, n_observations, n_features))
 ```
-Résultat: shape = (longueur de séquence, nb de features par pas de temps) — PAS de dimension batch
+Résultat: shape = (longueur de séquence, nb de features par pas de temps) — **pas** de dimension batch

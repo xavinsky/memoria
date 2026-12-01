@@ -11,7 +11,7 @@ Même principe que Ridge/Lasso (cf. [Régularisation](#ml-regularization)) : la 
 Loss_{reg} = Loss + \alpha\sum_i|\theta_i| \ \ (L1) \qquad Loss_{reg} = Loss + \alpha\sum_i\theta_i^2 \ \ (L2)
 ```
 
-Nouveau par rapport à Sklearn : la régularisation se définit **couche par couche**, et on choisit QUELLE partie de la couche pénaliser.
+Nouveau par rapport à Sklearn : la régularisation se définit **couche par couche**, et on choisit **quelle** partie de la couche pénaliser.
 
 :::compare
 - **kernel_regularizer — les poids W** : équivalent direct de Ridge/Lasso — garde les poids petits (L2) ou en pousse certains à 0 (L1) ; le meilleur choix pour démarrer
@@ -20,4 +20,4 @@ Nouveau par rapport à Sklearn : la régularisation se définit **couche par cou
 :::
 
 > [!TIP]
-> 💡 La régularisation n'ajoute AUCUN paramètre entraînable au modèle — α est un hyperparamètre fixé à l'avance, pas appris (vérifiable avec `model.summary()`, cf. page Syntaxes).
+> 💡 La régularisation n'ajoute **aucun** paramètre entraînable au modèle — α est un hyperparamètre fixé à l'avance, pas appris (vérifiable avec `model.summary()`, cf. page Syntaxes).

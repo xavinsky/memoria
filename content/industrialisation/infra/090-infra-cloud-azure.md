@@ -4,13 +4,13 @@ subgroup: Cloud
 ---
 
 :::category Données & Analytics {#cat-azure-data}
-stocker, interroger et gouverner la donnée EN AMONT d'un modèle.
+stocker, interroger et gouverner la donnée **en amont** d'un modèle.
 :::
 
 :::compare
 - **Microsoft Fabric** : plateforme d'analytics unifiée (SaaS) — Data Warehouse, Lakehouse, Data Factory et Power BI autour d'un stockage commun (OneLake) — plateforme vers laquelle Microsoft oriente les utilisateurs d'**Azure Synapse Analytics** ; équivalent Azure de BigQuery/Lakehouse combinés — [doc officielle](https://learn.microsoft.com/en-us/fabric/)
 - **Azure Databricks** : plateforme Spark/lakehouse managée (partenariat Microsoft-Databricks) — équivalent Azure de Managed Service for Apache Spark/EMR, très utilisée sur Azure spécifiquement — [doc officielle](https://learn.microsoft.com/en-us/azure/databricks/)
-- **Azure Data Factory** : ETL managé + orchestration de pipelines (aussi intégré à Fabric) — équivalent Azure de Dataflow/Glue ET de Managed Service for Apache Airflow/MWAA côté orchestration — [doc officielle](https://learn.microsoft.com/en-us/azure/data-factory/)
+- **Azure Data Factory** : ETL managé + orchestration de pipelines (aussi intégré à Fabric) — équivalent Azure de Dataflow/Glue **et** de Managed Service for Apache Airflow/MWAA côté orchestration — [doc officielle](https://learn.microsoft.com/en-us/azure/data-factory/)
 - **Microsoft Purview** : gouvernance de données unifiée — catalogue, qualité, lignée, intégré nativement à Fabric — équivalent Azure de Knowledge Catalog/Lake Formation — [doc officielle](https://learn.microsoft.com/en-us/purview/)
 :::
 
@@ -20,11 +20,11 @@ stocker, interroger et gouverner la donnée EN AMONT d'un modèle.
 ---
 
 :::category Plateforme MLOps & Compute {#cat-azure-mlops}
-entraîner, déployer et monitorer VOS modèles.
+entraîner, déployer et monitorer **vos** modèles.
 :::
 
 :::compare
-- **Azure Machine Learning** : plateforme managée pour entraîner/déployer/monitorer VOS modèles — training, hosting/serving, Model Registry, pipelines, notebooks intégrés (studio) — équivalent Azure de la partie "MLOps classique" de Gemini Enterprise Agent Platform/SageMaker AI — [doc officielle](https://learn.microsoft.com/en-us/azure/machine-learning/)
+- **Azure Machine Learning** : plateforme managée pour entraîner/déployer/monitorer **vos** modèles — training, hosting/serving, Model Registry, pipelines, notebooks intégrés (studio) — équivalent Azure de la partie "MLOps classique" de Gemini Enterprise Agent Platform/SageMaker AI — [doc officielle](https://learn.microsoft.com/en-us/azure/machine-learning/)
 :::
 
 👉 Compute :
@@ -45,11 +45,11 @@ entraîner, déployer et monitorer VOS modèles.
 ---
 
 :::category Modèles & Agents {#cat-azure-models-agents}
-partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
+partir d'un modèle/agent **déjà** construit plutôt que de zéro.
 :::
 
 :::compare
-- **Microsoft Foundry** : plateforme pour CONSOMMER des modèles et construire des applications/agents — **Foundry Models** (catalogue de 10 000+ modèles : Azure OpenAI, Anthropic Claude, Meta, Mistral, Cohere...) + **Foundry Agent Service** (construction d'agents) — équivalent Azure de Model Garden/Bedrock ET d'Agent Studio-ADK/Bedrock AgentCore réunis ; anciennement Azure AI Studio puis Azure AI Foundry — [doc officielle](https://learn.microsoft.com/en-us/azure/foundry/)
+- **Microsoft Foundry** : plateforme pour **consommer** des modèles et construire des applications/agents — **Foundry Models** (catalogue de 10 000+ modèles : Azure OpenAI, Anthropic Claude, Meta, Mistral, Cohere...) + **Foundry Agent Service** (construction d'agents) — équivalent Azure de Model Garden/Bedrock **et** d'Agent Studio-ADK/Bedrock AgentCore réunis ; anciennement Azure AI Studio puis Azure AI Foundry — [doc officielle](https://learn.microsoft.com/en-us/azure/foundry/)
 :::
 
 > [!TIP]
@@ -58,15 +58,15 @@ partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
 ---
 
 :::category APIs IA pré-entraînées {#cat-azure-apis}
-appeler un modèle DÉJÀ entraîné par Microsoft pour une tâche standard (perception).
+appeler un modèle **déjà** entraîné par Microsoft pour une tâche standard (perception).
 :::
 
 :::compare
 - **Azure Document Intelligence** : OCR + extraction structurée de documents (anciennement **Form Recognizer**) — équivalent Azure de Document AI/Textract — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/)
-- **Azure Speech** : (ex-Azure AI Speech) reconnaissance ET synthèse vocale managées (audio ↔ texte) — équivalent Azure de Speech-to-Text/Transcribe (+ Text-to-Speech intégré) — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/)
+- **Azure Speech** : (ex-Azure AI Speech) reconnaissance **et** synthèse vocale managées (audio ↔ texte) — équivalent Azure de Speech-to-Text/Transcribe (+ Text-to-Speech intégré) — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/)
 - **Azure Vision** : (ex-Azure AI Vision) vision par ordinateur managée, dont l'API Image Analysis 4.0 est retirée le 25 septembre 2028 — équivalent Azure de Vision AI/Rekognition — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/)
 - **Azure Language** : (ex-Azure AI Language) analyse de texte managée (entités, détection de langue) ; analyse de sentiment, expressions clés, résumé et classification personnalisée sont retirés le 31 mars 2029 au profit des modèles Foundry — équivalent Azure de Comprehend — [doc officielle](https://learn.microsoft.com/en-us/azure/ai-services/language-service/)
 :::
 
 > [!TIP]
-> 👉 Ces 4 API (regroupées sous la bannière **Foundry Tools**, ex-Azure AI Services, ex-Cognitive Services) sont des modèles DÉJÀ entraînés par Microsoft, appelés via API — pas de training/fine-tuning à faire, à l'opposé de la plateforme MLOps ci-dessus. Bon réflexe : les essayer en premier pour un besoin standard (facture, image, audio, texte) avant d'envisager d'entraîner un modèle custom.
+> 👉 Ces 4 API (regroupées sous la bannière **Foundry Tools**, ex-Azure AI Services, ex-Cognitive Services) sont des modèles **déjà** entraînés par Microsoft, appelés via API — pas de training/fine-tuning à faire, à l'opposé de la plateforme MLOps ci-dessus. Bon réflexe : les essayer en premier pour un besoin standard (facture, image, audio, texte) avant d'envisager d'entraîner un modèle custom.

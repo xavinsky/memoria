@@ -2,13 +2,13 @@
 title: Chaînes de Markov
 ---
 
-Modélise un système qui passe d'un **état** à un autre selon des probabilités de transition FIXES — **propriété de Markov** : seul l'état ACTUEL détermine les probabilités futures, peu importe comment on y est arrivé (pas de mémoire du passé).
+Modélise un système qui passe d'un **état** à un autre selon des probabilités de transition **fixes** — **propriété de Markov** : seul l'état **actuel** détermine les probabilités futures, peu importe comment on y est arrivé (pas de mémoire du passé).
 
 ```math
 Q_{ij} = P(\text{état } j \text{ demain} \mid \text{état } i \text{ aujourd'hui})
 ```
 
-**Matrice de transition Q** — chaque ligne i liste les probabilités de passer de l'état i vers chaque autre état ; chaque ligne SOMME À 1 (l'état suivant est certain, même si on ne sait pas lequel).
+**Matrice de transition Q** — chaque ligne i liste les probabilités de passer de l'état i vers chaque autre état ; chaque ligne **somme à 1** (l'état suivant est certain, même si on ne sait pas lequel).
 
 ```math
 P_{t+1} = P_t \cdot Q \qquad P_{t+n} = P_0 \cdot Q^n

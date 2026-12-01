@@ -22,7 +22,7 @@ PyTorch:
 X = X.**reshape**(len(X), 1, 28, 28)
 # canaux EN PREMIER : (n, C, H, L)
 ```
-Résultat: Conv2D exige (n_images, hauteur, largeur, CANAUX) — un dataset grayscale (n, h, w) n'a pas cette 4e dimension, à ajouter avant de fitter
+Résultat: Conv2D exige (n_images, hauteur, largeur, **canaux**) — un dataset grayscale (n, h, w) n'a pas cette 4e dimension, à ajouter avant de fitter
 
 ## Ajouter une couche de convolution
 Keras: model.add(layers.**Conv2D**(16, kernel_size=(3, 3), activation='relu'))

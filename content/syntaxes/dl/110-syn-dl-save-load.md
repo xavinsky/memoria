@@ -32,7 +32,7 @@ model.eval()
 ```
 Résultat: renvoie un modèle directement utilisable avec .predict()/.evaluate()
 
-## Sauvegarder/charger UNIQUEMENT les poids
+## Sauvegarder/charger uniquement les poids
 Keras:
 ```
 model.**save_weights**('weights.h5')

@@ -43,7 +43,7 @@ Formule / Syntaxe: y_pred = (model.**predict**(df) > 0.5).astype(int)
 Params: 0.5 : seuil de décision par défaut
 Explication: au-dessus du seuil → classe 1, en dessous → classe 0 ; le seuil peut être ajusté selon le coût respectif des faux positifs / faux négatifs (cf. [Test d'hypothèse](#inference-test-hypothese))
 
-## La chaîne concrète, une valeur PAR LIGNE : de Xβ à la probabilité
+## La chaîne concrète, une valeur par ligne : de Xβ à la probabilité
 Formule / Syntaxe:
 ```
 $$\text{odds} = \dfrac{p}{1-p} \qquad \text{logit}(p) = \log(\text{odds}) = X\beta$$
@@ -54,7 +54,7 @@ odds    = p / (1 - p)                # = repasse de p aux odds
 Params: logit_p, p, odds : trois Series de même longueur que df, un trio de valeurs par ligne — juste 3 façons d'exprimer la même chose
 Explication: le modèle apprend une droite sur l'échelle logit (comme une régression linéaire classique) ; predict() applique la sigmoïde pour la ramener en probabilité (bornée 0-1, interprétable) ; repasser en odds est optionnel, seulement utile pour retrouver le lien direct avec les coefficients (ligne suivante)
 
-## Interpréter un coefficient, une valeur PAR FEATURE : l'effet de βᵢ sur les odds
+## Interpréter un coefficient, une valeur par feature : l'effet de βᵢ sur les odds
 Formule / Syntaxe:
 ```
 $$\text{OR}_i = \dfrac{\text{odds}(x_i+1)}{\text{odds}(x_i)} = e^{\beta_i}$$

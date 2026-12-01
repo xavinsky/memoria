@@ -12,7 +12,7 @@ features numériques/catégorielles en colonnes, comme pour du ML classique — 
 Toujours un réseau **Dense (DNN)**, cf. [Neurone, Layer, Réseau](#dl-neuron-network) — la tâche ne détermine que la couche de sortie (cf. [Construire l'architecture — règles de choix](#dl-architecture-rules)), jamais l'architecture elle-même.
 
 > [!TIP]
-> 👉 Sur du tabulaire, le Machine Learning classique (Random Forest, Gradient Boosting...) reste souvent PLUS performant et bien plus rapide à entraîner qu'un DNN — le Deep Learning brille surtout sur des données non structurées (image/séquence/texte). Cf. [Choisir son modèle](#ml-model-selection), avant de partir sur un DNN par défaut.
+> 👉 Sur du tabulaire, le Machine Learning classique (Random Forest, Gradient Boosting...) reste souvent **plus** performant et bien plus rapide à entraîner qu'un DNN — le Deep Learning brille surtout sur des données non structurées (image/séquence/texte). Cf. [Choisir son modèle](#ml-model-selection), avant de partir sur un DNN par défaut.
 
 ---
 

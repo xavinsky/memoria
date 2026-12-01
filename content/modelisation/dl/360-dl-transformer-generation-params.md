@@ -4,7 +4,7 @@ subgroup: LLM
 subsubgroup: Transformers
 ---
 
-Un modèle decoder-only choisit toujours son prochain token en fonction des probabilités du dernier softmax — ces paramètres contrôlent COMMENT ce token est choisi parmi ces probabilités, pas le modèle lui-même.
+Un modèle decoder-only choisit toujours son prochain token en fonction des probabilités du dernier softmax — ces paramètres contrôlent **comment** ce token est choisi parmi ces probabilités, pas le modèle lui-même.
 
 :::compare
 - **Temperature** : contrôle le hasard du choix : basse = déterministe/répétitif, haute = créatif/aléatoire (typiquement entre 0 et 1 ou 2)

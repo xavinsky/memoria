@@ -6,8 +6,8 @@ subgroup: Reinforcement Learning
 Le **Reinforcement Learning (RL)** est une branche du ML où un **agent** apprend à prendre des décisions en interagissant avec un **environnement**, pour atteindre un objectif.
 
 :::compare
-- **Supervised Learning** : apprend à partir de données ÉTIQUETÉES (une bonne réponse connue pour chaque exemple)
-- **Unsupervised Learning** : trouve des patterns dans des données NON étiquetées
+- **Supervised Learning** : apprend à partir de données **étiquetées** (une bonne réponse connue pour chaque exemple)
+- **Unsupervised Learning** : trouve des patterns dans des données **non** étiquetées
 - **Reinforcement Learning** : apprend par ESSAI-ERREUR pour maximiser une récompense — pas de "bonne réponse" donnée, seulement de l'expérience
 :::
 

@@ -33,7 +33,7 @@ model.fit(X_train, y_train)
 result = **permutation_importance**(model, X_val, y_val, n_repeats=10)
 result.importances_mean
 ```
-Résultat: mélange une feature et mesure la chute de score — grosse chute = feature importante. À calculer sur un jeu TENU À L'ÉCART : sur le train, une feature de bruit apprise par cœur paraît importante
+Résultat: mélange une feature et mesure la chute de score — grosse chute = feature importante. À calculer sur un jeu **tenu à l'écart** : sur le train, une feature de bruit apprise par cœur paraît importante
 
 ## Éliminer les features faibles et re-valider
 Incorrect: choisir les features sur tout X, puis cross_validate sur ce même X

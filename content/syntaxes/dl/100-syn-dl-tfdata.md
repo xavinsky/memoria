@@ -59,4 +59,4 @@ loader = **DataLoader**(ds, batch_size=64, shuffle=True,
                     drop_last=True, num_workers=2,
                     pin_memory=True)
 ```
-Résultat: shuffle = mélange par blocs de buffer_size (pas tout le dataset d'un coup) ; prefetch prépare le batch suivant PENDANT que le GPU traite le batch courant
+Résultat: shuffle = mélange par blocs de buffer_size (pas tout le dataset d'un coup) ; prefetch prépare le batch suivant **pendant** que le GPU traite le batch courant

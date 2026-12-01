@@ -4,12 +4,12 @@ subgroup: Cloud
 ---
 
 :::category Données & Analytics {#cat-aws-data}
-stocker, interroger et gouverner la donnée EN AMONT d'un modèle.
+stocker, interroger et gouverner la donnée **en amont** d'un modèle.
 :::
 
 :::compare
 - **Amazon Redshift** : data warehouse managé interrogé en SQL — équivalent AWS de BigQuery — [doc officielle](https://docs.aws.amazon.com/redshift/)
-- **Redshift ML** : entraîne un modèle ML DIRECTEMENT en SQL sur des données déjà dans Redshift — équivalent AWS de BigQuery ML — [doc officielle](https://docs.aws.amazon.com/redshift/latest/dg/machine_learning.html)
+- **Redshift ML** : entraîne un modèle ML **directement** en SQL sur des données déjà dans Redshift — équivalent AWS de BigQuery ML — [doc officielle](https://docs.aws.amazon.com/redshift/latest/dg/machine_learning.html)
 - **Amazon Athena** : requêtage SQL serverless directement sur des fichiers S3, sans charger dans un warehouse — complète Redshift ; pas d'équivalent GCP aussi net (le plus proche : BigQuery en mode tables externes) — [doc officielle](https://docs.aws.amazon.com/athena/)
 - **Amazon EMR** : clusters Spark/Hadoop managés — équivalent AWS de Managed Service for Apache Spark — [doc officielle](https://docs.aws.amazon.com/emr/)
 - **AWS Glue** : ETL managé (jobs Spark serverless) + Glue Data Catalog (métadonnées) — équivalent AWS combiné de Dataflow (ETL) et d'une partie de Knowledge Catalog (catalogue) — [doc officielle](https://docs.aws.amazon.com/glue/)
@@ -22,12 +22,12 @@ stocker, interroger et gouverner la donnée EN AMONT d'un modèle.
 ---
 
 :::category Plateforme MLOps & Compute {#cat-aws-mlops}
-entraîner, déployer et monitorer VOS modèles.
+entraîner, déployer et monitorer **vos** modèles.
 :::
 
 :::compare
 - **Amazon SageMaker AI** : plateforme managée qui centralise tout le cycle de vie ML — training, hosting/serving, Model Registry, pipelines — équivalent AWS de [Gemini Enterprise Agent Platform](#infra-cloud-gcp) ; anciennement « Amazon SageMaker », nom qui désigne maintenant l'environnement unifié (cf. ci-dessous) — [doc officielle](https://docs.aws.amazon.com/sagemaker/)
-- **Amazon SageMaker (Unified Studio)** : environnement de développement UNIFIÉ qui regroupe Redshift/Athena/EMR/Glue/MWAA/Bedrock/SageMaker AI dans UNE seule interface — porte maintenant le nom "SageMaker" tout court ; pas d'équivalent GCP aussi intégré (le plus proche : BigQuery Studio, plus limité) — [doc officielle](https://docs.aws.amazon.com/sagemaker-unified-studio/latest/userguide/what-is-sagemaker-unified-studio.html)
+- **Amazon SageMaker (Unified Studio)** : environnement de développement **unifié** qui regroupe Redshift/Athena/EMR/Glue/MWAA/Bedrock/SageMaker AI dans **une** seule interface — porte maintenant le nom "SageMaker" tout court ; pas d'équivalent GCP aussi intégré (le plus proche : BigQuery Studio, plus limité) — [doc officielle](https://docs.aws.amazon.com/sagemaker-unified-studio/latest/userguide/what-is-sagemaker-unified-studio.html)
 :::
 
 👉 Plusieurs niveaux d'accès au calcul GPU/accélérateur IA, du plus géré au plus bas niveau :
@@ -49,7 +49,7 @@ entraîner, déployer et monitorer VOS modèles.
 ---
 
 :::category Modèles & Agents {#cat-aws-models-agents}
-partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
+partir d'un modèle/agent **déjà** construit plutôt que de zéro.
 :::
 
 :::compare
@@ -62,7 +62,7 @@ partir d'un modèle/agent DÉJÀ construit plutôt que de zéro.
 ---
 
 :::category APIs IA pré-entraînées {#cat-aws-apis}
-appeler un modèle DÉJÀ entraîné par AWS pour une tâche standard (perception).
+appeler un modèle **déjà** entraîné par AWS pour une tâche standard (perception).
 :::
 
 :::compare
@@ -74,4 +74,4 @@ appeler un modèle DÉJÀ entraîné par AWS pour une tâche standard (perceptio
 :::
 
 > [!TIP]
-> 👉 Ces 5 API sont des modèles DÉJÀ entraînés par AWS, appelés via API — pas de training/fine-tuning à faire, à l'opposé de la plateforme MLOps ci-dessus (qui entraîne/héberge VOS modèles). Bon réflexe : les essayer en premier pour un besoin standard (facture, image, audio, texte) avant d'envisager d'entraîner un modèle custom.
+> 👉 Ces 5 API sont des modèles **déjà** entraînés par AWS, appelés via API — pas de training/fine-tuning à faire, à l'opposé de la plateforme MLOps ci-dessus (qui entraîne/héberge **vos** modèles). Bon réflexe : les essayer en premier pour un besoin standard (facture, image, audio, texte) avant d'envisager d'entraîner un modèle custom.

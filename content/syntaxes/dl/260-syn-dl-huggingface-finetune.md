@@ -12,7 +12,7 @@ from transformers import AutoTokenizer
 nom = "distilbert/distilbert-base-uncased"
 tokenizer = AutoTokenizer.**from_pretrained**(nom)
 ```
-Résultat: le tokenizer DOIT correspondre exactement au modèle choisi (même vocabulaire) — sinon les tokens ne veulent plus rien dire pour lui
+Résultat: le tokenizer **doit** correspondre exactement au modèle choisi (même vocabulaire) — sinon les tokens ne veulent plus rien dire pour lui
 
 ## Tokeniser un batch de textes
 Syntaxe:
@@ -62,4 +62,4 @@ for epoch in range(3):
         optimizer.**step**()
         optimizer.zero_grad()
 ```
-Résultat: RÉENTRAÎNE tous les poids (contrairement à l'extraction de features) ; la loss est calculée par le modèle quand le batch contient labels ; peu d'epochs (2 à 4)
+Résultat: **réentraîne** tous les poids (contrairement à l'extraction de features) ; la loss est calculée par le modèle quand le batch contient labels ; peu d'epochs (2 à 4)

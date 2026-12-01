@@ -42,4 +42,4 @@ def embed_sentence(word2vec, sentence):
 X_train_embedded = [embed_sentence(word2vec, s) for s in X_train]
 X_train_pad = pad_sequences(X_train_embedded, dtype='float32', padding='post')
 ```
-Résultat: transforme chaque phrase en matrice (n_mots, vector_size) AVANT de la passer au RNN — alternative à layers.Embedding : le vecteur de chaque mot est déjà figé par Word2Vec, pas appris pendant model.fit() ; ignorer les mots absents du vocabulaire (min_count, ou mot inconnu du train)
+Résultat: transforme chaque phrase en matrice (n_mots, vector_size) **avant** de la passer au RNN — alternative à layers.Embedding : le vecteur de chaque mot est déjà figé par Word2Vec, pas appris pendant model.fit() ; ignorer les mots absents du vocabulaire (min_count, ou mot inconnu du train)

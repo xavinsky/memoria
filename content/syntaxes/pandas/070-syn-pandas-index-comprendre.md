@@ -14,7 +14,7 @@ Résultat: aussi un objet Index (même type d'objet que df.index, mais sur l'axe
 
 ## Vérifier que l'index n'a pas de doublons
 Syntaxe: df.**index.is_unique**
-Résultat: bool — l'index n'est PAS unique par nature (contrairement à une clé primaire SQL) : rien n'empêche deux lignes de porter le même label sauf si on le vérifie soi-même
+Résultat: bool — l'index n'est **pas** unique par nature (contrairement à une clé primaire SQL) : rien n'empêche deux lignes de porter le même label sauf si on le vérifie soi-même
 
 ## Nombre de lignes portant un label donné
 Syntaxe: (df.index == 0).**sum**()

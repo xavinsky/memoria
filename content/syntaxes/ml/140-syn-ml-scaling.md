@@ -39,7 +39,7 @@ from sklearn.preprocessing import **RobustScaler**
 Params: IQR : écart interquartile Q3 − Q1
 Explication: utilise médiane + IQR au lieu de moyenne + écart-type → moins sensible aux outliers que Standard/MinMax
 
-## Fit sur train seulement, transform sur train ET test
+## Fit sur train seulement, transform sur train et test
 Formule / Syntaxe:
 ```
 scaler.**fit**(X_train)
@@ -67,7 +67,7 @@ X_scaled = scaler.fit_transform(X_num)  # DataFrame, colonnes/index conservés
 Params: -
 Explication: évite de ré-assembler soi-même noms de colonnes et index après transform() — marche pour n'importe quel transformer Sklearn (scaler, encoder...)
 
-## Même réglage, pour TOUS les transformers d'un coup
+## Même réglage, pour tous les transformers d'un coup
 Formule / Syntaxe:
 ```
 from sklearn import set_config

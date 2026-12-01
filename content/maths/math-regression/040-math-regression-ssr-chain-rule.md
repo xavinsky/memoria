@@ -48,7 +48,7 @@ Pour appliquer la règle de la chaîne, il faut d'abord décider ce qu'on appell
 
 :::compare
 - {outer} **Extérieur — f** : f(u) = u² — "mettre au carré". Elle ne sait rien de β₀, elle prend juste un nombre u et le met au carré.
-- {inner} **Intérieur — g** : g(β₀) = yᵢ − ŷᵢ — le résidu. C'est LUI qui dépend de β₀, puisque ŷᵢ est la prédiction du modèle.
+- {inner} **Intérieur — g** : g(β₀) = yᵢ − ŷᵢ — le résidu. C'est **lui** qui dépend de β₀, puisque ŷᵢ est la prédiction du modèle.
 :::
 
 Autrement dit : u = g(β₀), et le terme de la SSR c'est f(g(β₀)). On va dériver chacune séparément, dans l'ordre.
@@ -64,7 +64,7 @@ f'(g(\beta_0)) = 2\,\textcolor{#2E6F82}{(y_i - \hat y_i)}
 ```
 
 > [!TIP]
-> 👉 ŷᵢ reste tel quel — à cette étape, on ne dérive PAS ŷᵢ, on l'utilise juste comme une valeur. On n'a aucune raison de la remplacer par sa formule ici, parce qu'on n'est pas en train de calculer "comment ŷᵢ varie" — on calcule juste la pente de la fonction "carré", évaluée à l'endroit où se trouve le résidu actuel.
+> 👉 ŷᵢ reste tel quel — à cette étape, on ne dérive **pas** ŷᵢ, on l'utilise juste comme une valeur. On n'a aucune raison de la remplacer par sa formule ici, parce qu'on n'est pas en train de calculer "comment ŷᵢ varie" — on calcule juste la pente de la fonction "carré", évaluée à l'endroit où se trouve le résidu actuel.
 
 :::
 

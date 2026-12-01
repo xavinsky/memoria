@@ -11,7 +11,7 @@ Syntaxe:
 from transformers import pipeline
 pipe = **pipeline**("sentiment-analysis", model="nlptown/bert-base-multilingual-uncased-sentiment")
 ```
-Résultat: combine automatiquement le tokenizer ET le modèle adaptés à la tâche et au modèle choisis
+Résultat: combine automatiquement le tokenizer **et** le modèle adaptés à la tâche et au modèle choisis
 
 ## Exécuter le pipeline
 Syntaxe:
@@ -27,7 +27,7 @@ Syntaxe:
 pipe = pipeline("sentiment-analysis")
 pipe("Transformers are awesome!")
 ```
-Résultat: pratique pour prototyper ; le modèle par défaut est ANGLAIS, peu fiable sur du français — préciser model=
+Résultat: pratique pour prototyper ; le modèle par défaut est **anglais**, peu fiable sur du français — préciser model=
 
 ## Générer du texte (traduction, résumé, question-réponse)
 Incorrect: pipeline("translation") / pipeline("summarization") / pipeline("question-answering")

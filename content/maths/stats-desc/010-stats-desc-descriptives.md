@@ -51,4 +51,4 @@ Cov(X,Y) = \dfrac{1}{n-1}\sum_{i=1}^n (x_i-\bar x)(y_i-\bar y)
 r = Corr(X,Y) = \dfrac{\sum_{i=1}^n (x_i-\bar x)(y_i-\bar y)}{n\,\sigma_x\,\sigma_y}
 ```
 
-**Corrélation de Pearson** (`df["col1"].corr(df["col2"])`, $r\in[-1,1]$) mesure la dépendance **linéaire** entre deux variables. X,Y indépendants ⇒ r=0, mais r=0 n'implique PAS indépendant — r ne capture que le lien linéaire (cf. Datasaurus / quartet d'Anscombe : mêmes stats, formes de nuage de points totalement différentes).
+**Corrélation de Pearson** (`df["col1"].corr(df["col2"])`, $r\in[-1,1]$) mesure la dépendance **linéaire** entre deux variables. X,Y indépendants ⇒ r=0, mais r=0 n'implique **pas** indépendant — r ne capture que le lien linéaire (cf. Datasaurus / quartet d'Anscombe : mêmes stats, formes de nuage de points totalement différentes).

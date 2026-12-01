@@ -11,9 +11,9 @@ output = f\Big(\sum_{k=1}^{n} w_k x_k + b\Big)
 
 $w_k$ = poids, $b$ = biais (constante, équivalent de l'intercept β₀ d'une régression), $f$ = fonction d'activation.
 
-Un **layer (couche)** = plusieurs neurones EN PARALLÈLE, recevant tous le même input X — chaque neurone du layer a ses propres poids, mais généralement la même fonction d'activation.
+Un **layer (couche)** = plusieurs neurones **en parallèle**, recevant tous le même input X — chaque neurone du layer a ses propres poids, mais généralement la même fonction d'activation.
 
-Empiler les sorties d'un layer comme input du layer suivant = un **réseau de neurones**. Le **Deep Learning** ne désigne rien de plus qu'un réseau de neurones avec BEAUCOUP de layers.
+Empiler les sorties d'un layer comme input du layer suivant = un **réseau de neurones**. Le **Deep Learning** ne désigne rien de plus qu'un réseau de neurones avec **beaucoup** de layers.
 
 ```math
 \hat y = f_\theta(x)

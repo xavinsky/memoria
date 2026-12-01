@@ -119,7 +119,7 @@ y=1 \Rightarrow LogLoss = -\log(\hat y) \qquad y=0 \Rightarrow LogLoss = -\log(1
 | LogLoss = −log(ŷ) | 0.01 | 0.22 | 0.69 | 2.30 | 4.61 | → +∞ |
 
 > [!WARNING]
-> ⚠️ Quand le modèle est confiant et correct (ŷ proche de 1), la pénalité est presque nulle. Mais quand le modèle est confiant et FAUX (ŷ proche de 0 alors que la vraie classe est 1), la pénalité explose vers l'infini — log(0) = −∞. C'est une différence fondamentale avec l'accuracy : le Log Loss ne se contente pas de compter les erreurs, il punit sévèrement les erreurs confiantes.
+> ⚠️ Quand le modèle est confiant et correct (ŷ proche de 1), la pénalité est presque nulle. Mais quand le modèle est confiant et **faux** (ŷ proche de 0 alors que la vraie classe est 1), la pénalité explose vers l'infini — log(0) = −∞. C'est une différence fondamentale avec l'accuracy : le Log Loss ne se contente pas de compter les erreurs, il punit sévèrement les erreurs confiantes.
 
 :::
 

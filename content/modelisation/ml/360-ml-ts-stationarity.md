@@ -4,7 +4,7 @@ subgroup: Modèles
 subsubgroup: Time Series
 ---
 
-**Stationnarité** — une Time Series est stationnaire quand le temps n'influence PAS ses propriétés statistiques (moyenne, variance, autocorrélation). La plupart des méthodes de prévision (AR, MA, ARMA...) sont conçues pour des séries stationnaires : elles capturent des propriétés statistiques et les extrapolent dans le futur, ce qui suppose que ces propriétés restent valables.
+**Stationnarité** — une Time Series est stationnaire quand le temps n'influence **pas** ses propriétés statistiques (moyenne, variance, autocorrélation). La plupart des méthodes de prévision (AR, MA, ARMA...) sont conçues pour des séries stationnaires : elles capturent des propriétés statistiques et les extrapolent dans le futur, ce qui suppose que ces propriétés restent valables.
 
 ```math
 H_0 : \text{la série n'est PAS stationnaire}
@@ -19,4 +19,4 @@ H_0 : \text{la série n'est PAS stationnaire}
 :::
 
 > [!TIP]
-> 👉 Ces trois méthodes se combinent : ex. déseasonnaliser (décomposition) PUIS linéariser (log) PUIS différencier une fois — cf. `ndiffs` (page Syntaxes) pour estimer automatiquement l'ordre de differencing nécessaire.
+> 👉 Ces trois méthodes se combinent : ex. déseasonnaliser (décomposition) **puis** linéariser (log) **puis** différencier une fois — cf. `ndiffs` (page Syntaxes) pour estimer automatiquement l'ordre de differencing nécessaire.

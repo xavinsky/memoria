@@ -45,4 +45,4 @@ model.fit(train, **future_covariates**=weather_ts)
 model.predict(len(val), future_covariates=weather_ts)
 ```
 Params: -
-Explication: même principe que exog= pour SARIMAX (cf. ci-dessus) — covariables PASSÉES (connues seulement dans le passé) vs FUTURES (ex: prévisions météo) vs STATIQUES (constantes, ex: ID produit)
+Explication: même principe que exog= pour SARIMAX (cf. ci-dessus) — covariables **passées** (connues seulement dans le passé) vs **futures** (ex: prévisions météo) vs **statiques** (constantes, ex: ID produit)

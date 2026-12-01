@@ -28,7 +28,7 @@ df[['col']] = imputer.**transform**(df[['col']])
 imputer.**statistics_**
 ```
 Params: -
-Explication: strategy : mean, median, most_frequent, constant — .fit() apprend la valeur de remplacement, .transform() l'applique (logique commune à tous les transformers Sklearn) — garder les doubles crochets df[['col']] des DEUX côtés (et pas df['col'] à gauche) marche pour toutes les colonnes, numériques ou catégorielles
+Explication: strategy : mean, median, most_frequent, constant — .fit() apprend la valeur de remplacement, .transform() l'applique (logique commune à tous les transformers Sklearn) — garder les doubles crochets df[['col']] des **deux** côtés (et pas df['col'] à gauche) marche pour toutes les colonnes, numériques ou catégorielles
 
 ## Piège (si jamais assigné en simple crochet df['col'])
 Syntaxe: df['col'] = imputer.transform(df[['col']]).**ravel**()  # ou .flatten()
@@ -43,4 +43,4 @@ imputer = **KNNImputer**(n_neighbors=5)
 df[cols] = imputer.fit_transform(df[cols])
 ```
 Params: n_neighbors : nb de voisins utilisés pour la moyenne
-Explication: remplace par la moyenne des k plus proches voisins (sur les AUTRES colonnes) au lieu d'une statistique globale — scaler les features avant (sensible à l'échelle, comme tout KNN)
+Explication: remplace par la moyenne des k plus proches voisins (sur les **autres** colonnes) au lieu d'une statistique globale — scaler les features avant (sensible à l'échelle, comme tout KNN)

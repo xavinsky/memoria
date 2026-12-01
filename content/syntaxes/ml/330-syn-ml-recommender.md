@@ -9,7 +9,7 @@ columns:
   Explication: col-explication
 ---
 
-## Réduire une matrice CREUSE (comptage de mots, notes...)
+## Réduire une matrice creuse (comptage de mots, notes...)
 Syntaxe:
 ```
 from sklearn.decomposition import TruncatedSVD
@@ -17,7 +17,7 @@ svd = **TruncatedSVD**(n_components=25, random_state=42)
 latent = svd.fit_transform(count_matrix)
 ```
 Params: n_components : dimensions gardées
-Explication: équivalent de PCA mais NE CENTRE PAS les données — utilisable directement sur une matrice creuse (Bag-of-Words, pivot de notes), contrairement à PCA qui exige un centrage préalable
+Explication: équivalent de PCA mais **ne centre pas** les données — utilisable directement sur une matrice creuse (Bag-of-Words, pivot de notes), contrairement à PCA qui exige un centrage préalable
 
 ## Calculer une similarité item-à-tous
 Syntaxe:

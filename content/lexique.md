@@ -88,7 +88,7 @@ réseau encodeur+décodeur entraîné à reconstruire son propre input via un es
 
 ## AutoTokenizer
 
-classe Hugging Face qui charge le tokenizer EXACTEMENT associé à un modèle pré-entraîné (from_pretrained) — doit toujours correspondre au modèle utilisé, sous peine de tokens incohérents. [Modélisation ▸ Tokenization — du texte aux entiers](#dl-tokenization)
+classe Hugging Face qui charge le tokenizer **exactement** associé à un modèle pré-entraîné (from_pretrained) — doit toujours correspondre au modèle utilisé, sous peine de tokens incohérents. [Modélisation ▸ Tokenization — du texte aux entiers](#dl-tokenization)
 
 ## Average Precision (PR-AUC)
 
@@ -104,7 +104,7 @@ représentation vectorielle d'un texte par comptage des occurrences de chaque mo
 
 ## Bagging (Bootstrap Aggregating)
 
-entraîne plusieurs weak learners EN PARALLÈLE sur des échantillons bootstrap, puis moyenne/vote leurs prédictions — réduit la variance. [Modélisation ▸ Ensemble Methods](#ml-ensemble-methods)
+entraîne plusieurs weak learners **en parallèle** sur des échantillons bootstrap, puis moyenne/vote leurs prédictions — réduit la variance. [Modélisation ▸ Ensemble Methods](#ml-ensemble-methods)
 
 ## Baseline (Baseline Score)
 
@@ -140,7 +140,7 @@ mesure la proportion de n-grammes du texte généré présents dans la référen
 
 ## Boosting
 
-entraîne les weak learners EN SÉQUENCE, chacun corrigeant les erreurs du précédent — réduit le biais. [Modélisation ▸ Ensemble Methods](#ml-ensemble-methods)
+entraîne les weak learners **en séquence**, chacun corrigeant les erreurs du précédent — réduit le biais. [Modélisation ▸ Ensemble Methods](#ml-ensemble-methods)
 
 ## Bootstrap
 
@@ -188,7 +188,7 @@ applique en parallèle un traitement différent selon le type de colonne (numér
 
 ## Concept Drift
 
-la relation entre features et cible change dans le temps (P(y|X) évolue) — un modèle entraîné sur l'ancienne relation devient FAUX, même si la distribution des features reste stable. [Industrialisation ▸ Data Drift vs Concept Drift](#infra-drift)
+la relation entre features et cible change dans le temps (P(y|X) évolue) — un modèle entraîné sur l'ancienne relation devient **faux**, même si la distribution des features reste stable. [Industrialisation ▸ Data Drift vs Concept Drift](#infra-drift)
 
 ## Confusion Matrix
 
@@ -208,7 +208,7 @@ opération qui fait glisser un kernel sur une image, en multipliant terme à ter
 
 ## Corrélation de Pearson
 
-mesure la dépendance LINÉAIRE entre deux variables (r∈[-1,1]) — r=0 n'implique pas indépendance, seulement l'absence de lien linéaire. [Maths ▸ Statistiques descriptives](#stats-desc-descriptives)
+mesure la dépendance **linéaire** entre deux variables (r∈[-1,1]) — r=0 n'implique pas indépendance, seulement l'absence de lien linéaire. [Maths ▸ Statistiques descriptives](#stats-desc-descriptives)
 
 ## Cosine Similarity
 
@@ -256,7 +256,7 @@ sépare une série en Trend + Seasonal + Résidus (additive) ou Trend × Seasona
 
 ## Deep Learning
 
-réseau de neurones avec BEAUCOUP de layers — pas pertinent sur toute donnée : voir quand le choisir plutôt qu'un modèle ML classique. [Modélisation ▸ ML, DL ou RL ?](#intro-ml-dl-choice)
+réseau de neurones avec **beaucoup** de layers — pas pertinent sur toute donnée : voir quand le choisir plutôt qu'un modèle ML classique. [Modélisation ▸ ML, DL ou RL ?](#intro-ml-dl-choice)
 
 ## Delta Lake
 
@@ -272,7 +272,7 @@ hauteur de la courbe d'une loi continue en un point x — ce n'est pas directeme
 
 ## Déterminant
 
-scalaire caractérisant une matrice carrée — déterminant = 0 ⇔ matrice NON inversible (colonnes colinéaires), même information que rang < nb de colonnes. [Maths ▸ Résoudre un système linéaire par inversion de matrice](#algebre-systeme-lineaire-matriciel)
+scalaire caractérisant une matrice carrée — déterminant = 0 ⇔ matrice **non** inversible (colonnes colinéaires), même information que rang < nb de colonnes. [Maths ▸ Résoudre un système linéaire par inversion de matrice](#algebre-systeme-lineaire-matriciel)
 
 ## Discretizing
 
@@ -376,7 +376,7 @@ réduction du nombre de features utilisées par le modèle, pour limiter l'overf
 
 ## FeatureUnion
 
-applique plusieurs transformers EN PARALLÈLE sur le même jeu de colonnes puis concatène les résultats — utile pour ajouter une feature calculée en plus du preprocessing existant. [Modélisation ▸ Transformers personnalisés](#ml-custom-transformer-choice)
+applique plusieurs transformers **en parallèle** sur le même jeu de colonnes puis concatène les résultats — utile pour ajouter une feature calculée en plus du preprocessing existant. [Modélisation ▸ Transformers personnalisés](#ml-custom-transformer-choice)
 
 ## Fenêtrage (Windowing)
 
@@ -388,7 +388,7 @@ convertit un signal du domaine temporel (amplitude vs. temps) vers le domaine fr
 
 ## Filtre (CNN)
 
-ensemble de kernels (1 par channel de l'input) dont les sorties sont sommées pour produire UNE feature map — une couche de convolution applique plusieurs filtres en parallèle. [Modélisation ▸ Convolution — kernel, filtre, feature map](#dl-cnn-convolution)
+ensemble de kernels (1 par channel de l'input) dont les sorties sont sommées pour produire **une** feature map — une couche de convolution applique plusieurs filtres en parallèle. [Modélisation ▸ Convolution — kernel, filtre, feature map](#dl-cnn-convolution)
 
 ## Fine-tuning
 
@@ -404,7 +404,7 @@ alternative à Sequential pour construire un modèle : on appelle les couches co
 
 ## FunctionTransformer
 
-encapsule une transformation STATELESS (qui n'apprend rien pendant le fit) dans un objet compatible Pipeline, sans écrire de classe. [Modélisation ▸ Transformers personnalisés](#ml-custom-transformer-choice)
+encapsule une transformation **stateless** (qui n'apprend rien pendant le fit) dans un objet compatible Pipeline, sans écrire de classe. [Modélisation ▸ Transformers personnalisés](#ml-custom-transformer-choice)
 
 ## Gini Index
 
@@ -428,7 +428,7 @@ recherche exhaustive des meilleurs hyperparamètres en testant toutes les combin
 
 ## Grounding
 
-connecte un LLM à des données externes AU MOMENT DE L'USAGE (typiquement via RAG), sans ré-entraîner le modèle. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
+connecte un LLM à des données externes **au moment de l'usage** (typiquement via RAG), sans ré-entraîner le modèle. [Industrialisation ▸ Adapter un LLM — Training, Fine-tuning, Grounding](#aieng-llm-adapt)
 
 ## GRU (Gated Recurrent Unit)
 
@@ -604,7 +604,7 @@ borne l'erreur individuelle la plus grave d'un modèle de régression — utile 
 
 ## MCP (Model Context Protocol)
 
-protocole standard (Anthropic) pour exposer un outil/une source de données à N'IMPORTE QUEL agent compatible, sans code de connexion sur-mesure par paire agent-outil. [Industrialisation ▸ MCP (Model Context Protocol) — standardiser l'accès aux outils](#aieng-mcp)
+protocole standard (Anthropic) pour exposer un outil/une source de données à **n'importe quel** agent compatible, sans code de connexion sur-mesure par paire agent-outil. [Industrialisation ▸ MCP (Model Context Protocol) — standardiser l'accès aux outils](#aieng-mcp)
 
 ## Médiane
 
@@ -648,7 +648,7 @@ moyenne des erreurs au carré — pénalise fortement les grosses erreurs, très
 
 ## MSLE (Mean Squared Log Error)
 
-MSE calculé sur le log de la prédiction/target — pénalise l'erreur RELATIVE plutôt que l'écart absolu, adapté à une target positive très étalée (ex: prix). [Modélisation ▸ Loss Functions — régression](#ml-loss-functions)
+MSE calculé sur le log de la prédiction/target — pénalise l'erreur **relative** plutôt que l'écart absolu, adapté à une target positive très étalée (ex: prix). [Modélisation ▸ Loss Functions — régression](#ml-loss-functions)
 
 ## Multi-Agent System
 
@@ -744,7 +744,7 @@ enchaînement d'étapes de preprocessing puis de modélisation en un seul objet 
 
 ## PMF (Probability Mass Function)
 
-probabilité P(X=xᵢ) qu'une variable aléatoire DISCRÈTE prenne une valeur précise — équivalent discret de la pdf (densité) d'une variable continue. [Maths ▸ Variable aléatoire](#proba-variable-aleatoire)
+probabilité P(X=xᵢ) qu'une variable aléatoire **discrète** prenne une valeur précise — équivalent discret de la pdf (densité) d'une variable continue. [Maths ▸ Variable aléatoire](#proba-variable-aleatoire)
 
 ## Policy (RL)
 
@@ -844,11 +844,11 @@ callback Keras qui réduit le learning rate quand une métrique surveillée stag
 
 ## return_sequences (Keras)
 
-argument d'une couche RNN — renvoie la sortie à CHAQUE pas de temps (au lieu du seul dernier état), nécessaire pour prédire une séquence ou empiler un autre RNN. [Modélisation ▸ Sortie d'une couche RNN](#dl-rnn-return-sequences)
+argument d'une couche RNN — renvoie la sortie à **chaque** pas de temps (au lieu du seul dernier état), nécessaire pour prédire une séquence ou empiler un autre RNN. [Modélisation ▸ Sortie d'une couche RNN](#dl-rnn-return-sequences)
 
 ## Règle du produit (chain rule, probabilités)
 
-P(A∩B) = P(A|B)·P(B) = P(B|A)·P(A) — reste valable même si A et B ne sont PAS indépendants. [Maths ▸ Théorie des ensembles & probabilités](#proba-ensembles-base)
+P(A∩B) = P(A|B)·P(B) = P(B|A)·P(A) — reste valable même si A et B ne sont **pas** indépendants. [Maths ▸ Théorie des ensembles & probabilités](#proba-ensembles-base)
 
 ## Régression
 
@@ -860,7 +860,7 @@ modèle de référence en régression — combine linéairement les features, so
 
 ## Régression logistique (LogisticRegression)
 
-modèle de référence en classification binaire — sortie = probabilité via la sigmoïde, coefficients estimés par MLE (pas de solution fermée), régularisée L2 PAR DÉFAUT (hyperparamètre C). [Modélisation ▸ Régression linéaire & logistique](#ml-linear-logistic)
+modèle de référence en classification binaire — sortie = probabilité via la sigmoïde, coefficients estimés par MLE (pas de solution fermée), régularisée L2 **par défaut** (hyperparamètre C). [Modélisation ▸ Régression linéaire & logistique](#ml-linear-logistic)
 
 ## Régularisation
 
@@ -944,7 +944,7 @@ librairie d'implémentations fiables d'algorithmes RL (DQN, PPO, A2C...) — ent
 
 ## Stacking
 
-entraîne des modèles DIFFÉRENTS qui capturent chacun une structure différente des données, puis agrège leurs prédictions (vote/moyenne, ou modèle final entraîné sur leurs prédictions). [Modélisation ▸ Ensemble Methods](#ml-ensemble-methods)
+entraîne des modèles **différents** qui capturent chacun une structure différente des données, puis agrège leurs prédictions (vote/moyenne, ou modèle final entraîné sur leurs prédictions). [Modélisation ▸ Ensemble Methods](#ml-ensemble-methods)
 
 ## Stationnarité
 
@@ -1028,7 +1028,7 @@ ancienne classe Keras de vectorisation mot→entier (`fit_on_texts`, `texts_to_s
 
 ## Tool Calling (Function Calling)
 
-traduit une requête en langage naturel en appel de fonction avec les bons arguments — le LLM identifie QUOI appeler, il n'exécute rien lui-même. [Industrialisation ▸ Tool Calling (Function Calling)](#aieng-tool-calling)
+traduit une requête en langage naturel en appel de fonction avec les bons arguments — le LLM identifie **quoi** appeler, il n'exécute rien lui-même. [Industrialisation ▸ Tool Calling (Function Calling)](#aieng-tool-calling)
 
 ## Top-k / Top-p
 
@@ -1048,19 +1048,19 @@ réutilise les couches de convolution d'un modèle pré-entraîné (freezées) p
 
 ## Transformer
 
-architecture qui traite toute une séquence EN PARALLÈLE via un mécanisme d'attention, sans état interne séquentiel — à la base des LLM actuels. [Modélisation ▸ Pourquoi remplacer le RNN — les limites du traitement séquentiel](#dl-transformer-why)
+architecture qui traite toute une séquence **en parallèle** via un mécanisme d'attention, sans état interne séquentiel — à la base des LLM actuels. [Modélisation ▸ Pourquoi remplacer le RNN — les limites du traitement séquentiel](#dl-transformer-why)
 
 ## TruncatedSVD
 
-réduction de dimension équivalente à PCA mais SANS centrer les données — utilisable directement sur une matrice creuse (comptage de mots, notes utilisateurs). [Modélisation ▸ Systèmes de recommandation](#ml-recommender-systems)
+réduction de dimension équivalente à PCA mais **sans** centrer les données — utilisable directement sur une matrice creuse (comptage de mots, notes utilisateurs). [Modélisation ▸ Systèmes de recommandation](#ml-recommender-systems)
 
 ## Underfitting (sous-apprentissage)
 
-le modèle est trop simple pour capter les patterns des données — scores train ET test bas. [Modélisation ▸ Bias/Variance tradeoff](#ml-bias-variance)
+le modèle est trop simple pour capter les patterns des données — scores train **et** test bas. [Modélisation ▸ Bias/Variance tradeoff](#ml-bias-variance)
 
 ## Universal Approximation Theorem
 
-un réseau dense avec une seule couche cachée peut en théorie approximer n'importe quelle fonction continue — ne garantit PAS qu'on puisse facilement trouver ces paramètres optimaux. [Modélisation ▸ Entraînement — loss & optimizer](#dl-training-loss-optim)
+un réseau dense avec une seule couche cachée peut en théorie approximer n'importe quelle fonction continue — ne garantit **pas** qu'on puisse facilement trouver ces paramètres optimaux. [Modélisation ▸ Entraînement — loss & optimizer](#dl-training-loss-optim)
 
 ## Vanishing Gradient
 

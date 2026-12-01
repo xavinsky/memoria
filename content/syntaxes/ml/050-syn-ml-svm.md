@@ -25,7 +25,7 @@ from sklearn.svm import SVR
 model = **SVR**(kernel='rbf', C=1, epsilon=0.1)
 ```
 Params: epsilon : largeur de la "rue" dans laquelle les points ne sont pas pénalisés
-Explication: même principe que SVC, inversé : fitter le plus de points possible DANS la marge plutôt qu'en dehors
+Explication: même principe que SVC, inversé : fitter le plus de points possible **dans** la marge plutôt qu'en dehors
 
 ## Équivalent SGD (kernel linéaire uniquement)
 Syntaxe:
@@ -43,9 +43,9 @@ model.**n_support_**       # nb de vecteurs de support par classe
 model.**decision_function**(X)  # distance signée à l'hyperplan
 ```
 Params: -
-Explication: n_support_ élevé = frontière complexe (beaucoup de points proches de la marge) ; decision_function() renvoie la distance AVANT application du seuil (contrairement à predict())
+Explication: n_support_ élevé = frontière complexe (beaucoup de points proches de la marge) ; decision_function() renvoie la distance **avant** application du seuil (contrairement à predict())
 
 ## ⚠️ Éviter un blocage du solveur (kernel linéaire + C élevé)
 Syntaxe: SVC(kernel='linear', C=100, **max_iter**=10_000)
 Params: -
-Explication: sur des données pas parfaitement séparables, libsvm peut ne JAMAIS converger (bloqué indéfiniment, pas juste lent) — max_iter force un arrêt propre (ConvergenceWarning) au lieu d'un blocage
+Explication: sur des données pas parfaitement séparables, libsvm peut ne **jamais** converger (bloqué indéfiniment, pas juste lent) — max_iter force un arrêt propre (ConvergenceWarning) au lieu d'un blocage

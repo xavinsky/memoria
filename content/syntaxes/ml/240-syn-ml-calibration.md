@@ -16,7 +16,7 @@ from sklearn.calibration import CalibrationDisplay
 **CalibrationDisplay**.from_estimator(model, X_test, y_test)
 ```
 Params: -
-Explication: à faire sur un jeu de TEST dédié (pas le train) — diagonale = bien calibré ; cf. page Modélisation ▸ [Calibration de probabilités](#ml-calibration)
+Explication: à faire sur un jeu de **test** dédié (pas le train) — diagonale = bien calibré ; cf. page Modélisation ▸ [Calibration de probabilités](#ml-calibration)
 
 ## Calculer les points de la courbe soi-même
 Syntaxe:
@@ -36,4 +36,4 @@ calibrated.fit(X_train, y_train)
 calibrated.predict_proba(X_new)
 ```
 Params: -
-Explication: entraîne des clones du modèle sur des sous-folds puis recalibre leurs probabilités — predict() renvoie la classe la plus probable APRÈS calibration : les classes prédites peuvent donc changer
+Explication: entraîne des clones du modèle sur des sous-folds puis recalibre leurs probabilités — predict() renvoie la classe la plus probable **après** calibration : les classes prédites peuvent donc changer

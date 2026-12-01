@@ -39,7 +39,7 @@ P(A \cap B) = P(A) \cdot P(B)
 P(A \cap B) = P(A \mid B)\,P(B) = P(B \mid A)\,P(A)
 ```
 
-**Règle du produit (chain rule)** — reste valable même si A et B ne sont PAS indépendants, contrairement à la formule précédente. Ex: deux tirages de carte sans remise sont dépendants.
+**Règle du produit (chain rule)** — reste valable même si A et B ne sont **pas** indépendants, contrairement à la formule précédente. Ex: deux tirages de carte sans remise sont dépendants.
 
 ```math
 P(A \mid B) = \dfrac{P(A \cap B)}{P(B)}

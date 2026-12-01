@@ -32,7 +32,7 @@ n = int(0.7 * len(X))  # 30 % de fin en validation
 X_tr, X_val = X[:n], X[n:]
 y_tr, y_val = y[:n], y[n:]
 ```
-Résultat: alternative : validation_split=0.3 (prend les 30% DERNIERS indices du train, AVANT le shuffle — pas de fuite de données)
+Résultat: alternative : validation_split=0.3 (prend les 30% **derniers** indices du train, **avant** le shuffle — pas de fuite de données)
 
 ## Entraîner avec beaucoup d'epochs
 Keras: model.**fit**(X_train, y_train, epochs=1000, callbacks=[es])

@@ -3,7 +3,7 @@ title: Agents LLM — de répondeur à exécutant
 subgroup: Agents
 ---
 
-Un **Agent LLM** utilise un LLM pour PRENDRE DES ACTIONS vers un objectif — pas seulement répondre à une question, mais raisonner et utiliser des outils pour l'atteindre.
+Un **Agent LLM** utilise un LLM pour **prendre des actions** vers un objectif — pas seulement répondre à une question, mais raisonner et utiliser des outils pour l'atteindre.
 
 ```math
 \text{Observe} \rightarrow \text{Think} \rightarrow \text{Act} \rightarrow \text{Repeat}

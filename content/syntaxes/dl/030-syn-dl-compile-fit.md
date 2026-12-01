@@ -63,7 +63,7 @@ scheduler = torch.optim.lr_scheduler.**ExponentialLR**(
 ```
 Résultat: decay_steps = nb d'iterations (mises à jour, pas epochs) avant chaque décroissance ; decay_rate = facteur multiplicatif appliqué ; partir d'un taux proche du défaut d'Adam (0.001), 100 fois plus fait souvent échouer l'entraînement
 
-## Compiler quand la dernière couche n'a PAS de softmax
+## Compiler quand la dernière couche n'a pas de softmax
 Keras:
 ```
 loss = keras.losses.SparseCategoricalCrossentropy(**from_logits**=True)
@@ -74,7 +74,7 @@ PyTorch:
 loss_fn = nn.**CrossEntropyLoss**()
 # attend toujours des logits
 ```
-Résultat: si la couche de sortie renvoie des logits bruts (pas d'activation), la loss doit le savoir (from_logits=True) pour appliquer elle-même le softmax en interne — sinon elle traite des logits comme des probabilités déjà normalisées et la loss est FAUSSÉE dès le départ
+Résultat: si la couche de sortie renvoie des logits bruts (pas d'activation), la loss doit le savoir (from_logits=True) pour appliquer elle-même le softmax en interne — sinon elle traite des logits comme des probabilités déjà normalisées et la loss est **faussée** dès le départ
 
 ## Entraîner
 Keras: model.**fit**(X_train, y_train, batch_size=32, epochs=10)

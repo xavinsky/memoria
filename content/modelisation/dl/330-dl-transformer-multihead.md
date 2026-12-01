@@ -6,7 +6,7 @@ subsubgroup: Transformers
 
 [[P:MultiHeadAttention]]
 
-Le **Multi-Head Attention** exécute PLUSIEURS mécanismes d'attention en parallèle (des "têtes"), chacune sur une portion de l'espace d'embedding — chaque tête peut ainsi se spécialiser sur un aspect différent (ex: relations sémantiques vs syntaxiques).
+Le **Multi-Head Attention** exécute **plusieurs** mécanismes d'attention en parallèle (des "têtes"), chacune sur une portion de l'espace d'embedding — chaque tête peut ainsi se spécialiser sur un aspect différent (ex: relations sémantiques vs syntaxiques).
 
 ```math
 d_{head} = d_{model} / n_{heads}

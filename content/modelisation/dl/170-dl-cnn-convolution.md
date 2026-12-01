@@ -14,7 +14,7 @@ Une **convolution** fait glisser un petit **kernel** (ex: 3×3) sur l'image : à
 
 Les valeurs du kernel ne sont pas choisies à la main : comme les poids d'un neurone Dense, elles sont initialisées aléatoirement puis **apprises** pendant `model.fit()` (forward/backward propagation, cf. [Forward & Backward Propagation](#dl-backpropagation)) — seule l'opération change (convolution au lieu de régression linéaire).
 
-Pour une image à plusieurs channels, un **filtre** regroupe un kernel PAR channel — leurs sorties sont sommées (+ un biais) pour ne produire qu'UNE seule feature map par filtre. Une couche de convolution applique plusieurs filtres en parallèle, exactement comme un layer Dense applique plusieurs neurones en parallèle sur le même input.
+Pour une image à plusieurs channels, un **filtre** regroupe un kernel **par** channel — leurs sorties sont sommées (+ un biais) pour ne produire qu'**une** seule feature map par filtre. Une couche de convolution applique plusieurs filtres en parallèle, exactement comme un layer Dense applique plusieurs neurones en parallèle sur le même input.
 
 ```math
 n_{param}(\text{1 filtre}) = (\text{channels} \times k_h \times k_w) + 1_{biais}

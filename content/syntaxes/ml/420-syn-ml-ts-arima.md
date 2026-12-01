@@ -31,7 +31,7 @@ Explication: grid search sur l'AIC — trace=True affiche chaque combinaison tes
 ## Prédire avec pmdarima (API différente de statsmodels)
 Syntaxe: preds, conf_int = smodel.**predict**(n_periods=len(test), return_conf_int=True)
 Params: n_periods (pas steps), return_conf_int=True (pas alpha=)
-Explication: le modèle retourné par auto_arima a sa PROPRE API .predict() — ne pas confondre avec .get_forecast() de statsmodels (ligne au-dessus), noms de paramètres différents
+Explication: le modèle retourné par auto_arima a sa **propre** API .predict() — ne pas confondre avec .get_forecast() de statsmodels (ligne au-dessus), noms de paramètres différents
 
 ## Résumé du modèle (AIC, coefficients)
 Syntaxe: arima.**summary**()
@@ -46,7 +46,7 @@ forecast = results.**predicted_mean**
 conf_int = results.**conf_int**()
 ```
 Params: -
-Explication: get_forecast expose la moyenne prédite ET l'intervalle de confiance ; forecast() seul ne renvoie que la moyenne
+Explication: get_forecast expose la moyenne prédite **et** l'intervalle de confiance ; forecast() seul ne renvoie que la moyenne
 
 ## SARIMA (saisonnalité intégrée)
 Syntaxe:
@@ -66,7 +66,7 @@ res = sarimax.fit()
 res.**get_forecast**(steps=48, exog=X_test[exog_cols])
 ```
 Params: exog : DataFrame de features externes (ex: météo, prix) — mêmes lignes/index que y
-Explication: le X, en plus du passé de y — exog doit être fourni à la fois au fit() ET au get_forecast() (les vraies valeurs futures si connues, ex: prévisions météo)
+Explication: le X, en plus du passé de y — exog doit être fourni à la fois au fit() **et** au get_forecast() (les vraies valeurs futures si connues, ex: prévisions météo)
 
 ## Chercher (p,d,q)(P,D,Q)[S] automatiquement
 Syntaxe: pm.auto_arima(train, seasonal=True, **m**=12, start_p=0, max_p=1, start_P=0, max_P=2, trace=True)

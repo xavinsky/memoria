@@ -3,7 +3,7 @@ title: Schéma d'infrastructure — Inférence
 subgroup: Architectures de référence
 ---
 
-Exemple d'architecture LOCALE pour servir un modèle en inférence — la réponse repasse par les mêmes Guardrails (filtrage de sortie) avant de revenir au Client (flux retour non représenté sur le schéma).
+Exemple d'architecture **locale** pour servir un modèle en inférence — la réponse repasse par les mêmes Guardrails (filtrage de sortie) avant de revenir au Client (flux retour non représenté sur le schéma).
 
 ![](../../diagrams/infra-arch-inference-1.svg)
 

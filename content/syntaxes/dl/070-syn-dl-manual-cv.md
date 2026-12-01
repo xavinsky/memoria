@@ -9,7 +9,7 @@ columns:
   Résultat: col-resultat
 ---
 
-## Découper les INDICES en K folds
+## Découper les indices en K folds
 Keras:
 ```
 from sklearn.model_selection import KFold

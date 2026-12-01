@@ -40,4 +40,4 @@ history["val_loss"] = []
 history["val_loss"].append(evaluate(X_val, y_val))
 plt.plot(history["**val_loss**"])
 ```
-Résultat: les clés val_* n'existent QUE si validation_data (ou validation_split) est passé à .fit() — mêmes clés pour une métrique : val_accuracy, etc.
+Résultat: les clés val_* n'existent **que** si validation_data (ou validation_split) est passé à .fit() — mêmes clés pour une métrique : val_accuracy, etc.

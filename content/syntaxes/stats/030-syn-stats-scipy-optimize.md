@@ -9,7 +9,7 @@ columns:
   Explication: col-explication
 ---
 
-## Minimiser une fonction depuis un point de départ (minimum LOCAL)
+## Minimiser une fonction depuis un point de départ (minimum local)
 Formule / Syntaxe:
 ```
 from scipy import optimize
@@ -21,7 +21,7 @@ Params:
 f : fonction à minimiser (accepte un scalaire ou un array)
 x0 : point de départ
 ```
-Explication: ne trouve qu'un minimum LOCAL — reste bloqué dedans si f n'est pas convexe, sauf si x0 est déjà proche du minimum global (cf. minimum local, [Descente de gradient](#ml-gradient-descent))
+Explication: ne trouve qu'un minimum **local** — reste bloqué dedans si f n'est pas convexe, sauf si x0 est déjà proche du minimum global (cf. minimum local, [Descente de gradient](#ml-gradient-descent))
 
 ## Minimiser sous contraintes et bornes
 Formule / Syntaxe: optimize.minimize(h, X0, **method**="SLSQP", **bounds**=((1,5),)*4, **constraints**=[{"type":"eq","fun":c1}, {"type":"ineq","fun":c2}])
@@ -30,9 +30,9 @@ Params:
 bounds : une paire (min,max) par variable
 constraints : liste de dicts — type "eq" (=0 requis) ou "ineq" (≥0 requis)
 ```
-Explication: SLSQP est la méthode qui supporte contraintes ET bornes simultanément ; une contrainte d'égalité s'écrit comme une fonction qui doit valoir 0 à la solution, une inégalité comme une fonction qui doit rester ≥0
+Explication: SLSQP est la méthode qui supporte contraintes **et** bornes simultanément ; une contrainte d'égalité s'écrit comme une fonction qui doit valoir 0 à la solution, une inégalité comme une fonction qui doit rester ≥0
 
-## Trouver le minimum GLOBAL (recherche multi-départs)
+## Trouver le minimum global (recherche multi-départs)
 Formule / Syntaxe:
 ```
 optimize.**shgo**(g, bounds)

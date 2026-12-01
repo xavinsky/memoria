@@ -11,7 +11,7 @@ Pour entraîner un agent sur une tâche qui n'existe pas déjà dans le catalogu
 4. **`render()`** (optionnel) : affichage visuel de l'état courant, pour debug/démo
 
 > [!WARNING]
-> ⚠️ Si `observation_space` est un `Dict` (plusieurs entrées combinées), la policy `"MlpPolicy"` (réseau Dense classique, cf. [DQN](#rl-dqn)) ne fonctionne PAS — elle lève une `ValueError`. Utiliser `"MultiInputPolicy"` à la place, qui sait traiter une observation composée de plusieurs sous-tableaux.
+> ⚠️ Si `observation_space` est un `Dict` (plusieurs entrées combinées), la policy `"MlpPolicy"` (réseau Dense classique, cf. [DQN](#rl-dqn)) ne fonctionne **pas** — elle lève une `ValueError`. Utiliser `"MultiInputPolicy"` à la place, qui sait traiter une observation composée de plusieurs sous-tableaux.
 
 > [!TIP]
-> 👉 Un `VecEnv` (`make_vec_env`/`DummyVecEnv`) fait un AUTO-RESET silencieux dès que `done=True` : l'`observation` renvoyée par `.step()` appartient déjà au NOUVEL épisode, alors que `reward`/`done`/`info` décrivent encore l'ancien — l'observation réellement terminale reste accessible dans `info[0]['terminal_observation']`.
+> 👉 Un `VecEnv` (`make_vec_env`/`DummyVecEnv`) fait un AUTO-RESET silencieux dès que `done=True` : l'`observation` renvoyée par `.step()` appartient déjà au **nouvel** épisode, alors que `reward`/`done`/`info` décrivent encore l'ancien — l'observation réellement terminale reste accessible dans `info[0]['terminal_observation']`.

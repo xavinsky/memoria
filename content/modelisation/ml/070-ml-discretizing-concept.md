@@ -3,7 +3,7 @@ title: Discretizing — pourquoi/quand discrétiser
 subgroup: Data Preparation
 ---
 
-Transforme une variable continue en catégories (ex: prix → Low/High) — change la NATURE du problème : une tâche de régression devient une tâche de classification.
+Transforme une variable continue en catégories (ex: prix → Low/High) — change la **nature** du problème : une tâche de régression devient une tâche de classification.
 
 :::compare
 - **Pourquoi discrétiser** : simplifie l'interprétation ("prix élevé" plutôt qu'un chiffre précis), robustesse à des variations continues sans grande importance métier, ou tâche métier naturellement catégorielle (ex: churn oui/non plutôt qu'une probabilité).

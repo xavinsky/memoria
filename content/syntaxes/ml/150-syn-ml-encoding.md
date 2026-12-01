@@ -36,7 +36,7 @@ Explication: crée une colonne binaire par catégorie — attention à la cardin
 ## OneHotEncoder — limiter la cardinalité & gérer l'inconnu
 Syntaxe: OneHotEncoder(**max_categories**=10, **handle_unknown**='ignore')
 Params: max_categories : regroupe les catégories les moins fréquentes au-delà de N ; handle_unknown='ignore' : ne plante pas si le test set contient une catégorie absente du train (met 0 partout au lieu d'une erreur)
-Explication: fit() reste sur le TRAIN uniquement — indispensable pour ne pas planter au .transform() du test set
+Explication: fit() reste sur le **train** uniquement — indispensable pour ne pas planter au .transform() du test set
 
 ## LabelEncoder — encoder la target (classification)
 Syntaxe:

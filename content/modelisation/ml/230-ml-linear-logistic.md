@@ -12,12 +12,12 @@ Les deux modèles les plus simples, et les premiers à essayer avant d'aller ver
 ```
 
 :::compare
-- **LinearRegression — régression** : target continue, sortie non bornée ; solution EXACTE en une étape ($\hat\beta=(X^\top X)^{-1}X^\top y$, cf. [Régression linéaire (OLS) — solution mathématique](#math-regression-ols-theorie-fermee)), pas de descente de gradient nécessaire ; Loss = MSE
-- **LogisticRegression — classification** : target binaire, sortie = probabilité bornée [0,1] via la sigmoïde ; PAS de solution fermée, coefficients estimés par MLE de façon itérative (cf. [Régression logistique — MLE](#math-regression-logit-theorie)) ; Loss = Log Loss
+- **LinearRegression — régression** : target continue, sortie non bornée ; solution **exacte** en une étape ($\hat\beta=(X^\top X)^{-1}X^\top y$, cf. [Régression linéaire (OLS) — solution mathématique](#math-regression-ols-theorie-fermee)), pas de descente de gradient nécessaire ; Loss = MSE
+- **LogisticRegression — classification** : target binaire, sortie = probabilité bornée [0,1] via la sigmoïde ; **pas** de solution fermée, coefficients estimés par MLE de façon itérative (cf. [Régression logistique — MLE](#math-regression-logit-theorie)) ; Loss = Log Loss
 :::
 
 > [!WARNING]
-> ⚠️ **Piège** : contrairement à LinearRegression (aucune régularisation par défaut), `LogisticRegression` est régularisée L2 PAR DÉFAUT (hyperparamètre `C`, cf. [Hyperparamètres](#ml-hyperparams-choice)) — un `LogisticRegression()` "nu" n'est donc pas un pur MLE, sauf à passer explicitement `penalty=None`.
+> ⚠️ **Piège** : contrairement à LinearRegression (aucune régularisation par défaut), `LogisticRegression` est régularisée L2 **par défaut** (hyperparamètre `C`, cf. [Hyperparamètres](#ml-hyperparams-choice)) — un `LogisticRegression()` "nu" n'est donc pas un pur MLE, sauf à passer explicitement `penalty=None`.
 
 :::compare
 - **Avantages** : rapides à entraîner, coefficients directement interprétables (effet de chaque feature, toutes choses égales par ailleurs), bons baselines avant d'essayer un modèle plus complexe

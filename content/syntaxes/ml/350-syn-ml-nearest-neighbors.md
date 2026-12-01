@@ -17,7 +17,7 @@ nn = **NearestNeighbors**(n_neighbors=11)
 nn.fit(X)
 ```
 Params: n_neighbors : k+1 si on interroge un point déjà dans X (le point lui-même sera son propre plus proche voisin, distance 0)
-Explication: non supervisé : pas de .predict(), .fit() ne fait que STOCKER les données — contrairement à KNeighborsRegressor/Classifier, ne prédit ni ne classe rien
+Explication: non supervisé : pas de .predict(), .fit() ne fait que **stocker** les données — contrairement à KNeighborsRegressor/Classifier, ne prédit ni ne classe rien
 
 ## Trouver les k plus proches voisins d'un point
 Syntaxe: distances, indices = nn.**kneighbors**(X_query)

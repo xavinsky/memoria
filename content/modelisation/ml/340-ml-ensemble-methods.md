@@ -8,15 +8,15 @@ subgroup: Modèles
 **Ensemble learning** = combiner plusieurs modèles de base (souvent des arbres de décision) pour obtenir une prédiction plus robuste qu'un seul modèle.
 
 :::compare
-- **Bagging (Bootstrap Aggregating) — parallèle** : entraîne plusieurs "weak learners" EN PARALLÈLE, chacun sur un échantillon bootstrap (tirage aléatoire AVEC remise) du dataset, puis moyenne (régression) ou vote (classification) leurs prédictions. Réduit la VARIANCE. **Random Forest** = bagging d'arbres de décision.
-- **Boosting — séquentiel** : entraîne les weak learners EN SÉQUENCE, chacun corrigeant les erreurs du précédent (plus de poids sur les observations mal prédites) ; les meilleurs weak learners pèsent plus dans le vote final. Réduit le BIAIS.
-- **Stacking** : entraîne des modèles DIFFÉRENTS (KNN, LogReg, arbre...) qui capturent chacun une structure différente des données, puis agrège leurs prédictions — par simple vote/moyenne (Voting) ou en entraînant un modèle final sur leurs prédictions (Stacking à proprement parler).
+- **Bagging (Bootstrap Aggregating) — parallèle** : entraîne plusieurs "weak learners" **en parallèle**, chacun sur un échantillon bootstrap (tirage aléatoire **avec** remise) du dataset, puis moyenne (régression) ou vote (classification) leurs prédictions. Réduit la **variance**. **Random Forest** = bagging d'arbres de décision.
+- **Boosting — séquentiel** : entraîne les weak learners **en séquence**, chacun corrigeant les erreurs du précédent (plus de poids sur les observations mal prédites) ; les meilleurs weak learners pèsent plus dans le vote final. Réduit le **biais**.
+- **Stacking** : entraîne des modèles **différents** (KNN, LogReg, arbre...) qui capturent chacun une structure différente des données, puis agrège leurs prédictions — par simple vote/moyenne (Voting) ou en entraînant un modèle final sur leurs prédictions (Stacking à proprement parler).
 :::
 
-**Bootstrapping** — les échantillons d'entraînement de chaque weak learner sont tirés aléatoirement AVEC remise dans le dataset d'origine. **Random Forest** ajoute le point clé : à **chaque coupure**, seul un sous-ensemble de features tiré au hasard est examiné (`max_features`), ce qui décorrèle les arbres.
+**Bootstrapping** — les échantillons d'entraînement de chaque weak learner sont tirés aléatoirement **avec** remise dans le dataset d'origine. **Random Forest** ajoute le point clé : à **chaque coupure**, seul un sous-ensemble de features tiré au hasard est examiné (`max_features`), ce qui décorrèle les arbres.
 
 > [!TIP]
-> 👉 Le bagging s'applique à N'IMPORTE QUEL modèle (`BaggingClassifier`/`BaggingRegressor` avec n'importe quel estimator, pas seulement des arbres) — Random Forest n'est qu'un cas particulier optimisé pour les arbres.
+> 👉 Le bagging s'applique à **n'importe quel** modèle (`BaggingClassifier`/`BaggingRegressor` avec n'importe quel estimator, pas seulement des arbres) — Random Forest n'est qu'un cas particulier optimisé pour les arbres.
 
 **AdaBoost** — repondère les observations mal classées à chaque itération pour que le weak learner suivant s'y concentre davantage.
 
@@ -40,4 +40,4 @@ D(x) = d_0 + \eta \, \big( d_{tree\,1}(x) + d_{tree\,2}(x) + ... + d_{tree\,n}(x
 :::
 
 > [!WARNING]
-> ⚠️ Les modèles à base d'arbres (Random Forest, Gradient Boosting, XGBoost...) coupent sur des SEUILS (ordre, pas magnitude) — pas besoin de scaling, SAUF si on les combine à une PCA en amont (qui a besoin de features scalées) ou dans une pipeline où on veut pouvoir switcher facilement entre modèles.
+> ⚠️ Les modèles à base d'arbres (Random Forest, Gradient Boosting, XGBoost...) coupent sur des **seuils** (ordre, pas magnitude) — pas besoin de scaling, **sauf** si on les combine à une PCA en amont (qui a besoin de features scalées) ou dans une pipeline où on veut pouvoir switcher facilement entre modèles.

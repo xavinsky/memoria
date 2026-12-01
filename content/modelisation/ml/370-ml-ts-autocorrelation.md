@@ -13,7 +13,7 @@ ACF(k) = \dfrac{\sum_{t=k+1}^{n}(X_t-\bar X)(X_{t-k}-\bar X)}{\sum_{t=1}^{n}(X_t
 **ACF (Autocorrelation Function)** au lag k — le cône bleu affiché par `plot_acf` (page Syntaxes) représente un intervalle de confiance (95% par défaut) : un pic à l'intérieur n'est pas statistiquement significatif. Des pics tous les 12 lags révèlent une saisonnalité annuelle.
 
 > [!WARNING]
-> ⚠️ L'ACF mesure l'effet direct ET indirect d'un lag : la corrélation à t−2 inclut une partie de l'effet transmis via t−1. Elle décroît donc lentement, même quand seul le lag le plus récent a un effet réel.
+> ⚠️ L'ACF mesure l'effet direct **et** indirect d'un lag : la corrélation à t−2 inclut une partie de l'effet transmis via t−1. Elle décroît donc lentement, même quand seul le lag le plus récent a un effet réel.
 
 :::compare
 - **ACF — effet direct + indirect** : corrélation "brute" de la série avec elle-même — décroissance lente (image des étudiants qui copient sur leur voisin immédiat : l'info se propage de proche en proche jusqu'au bout de la rangée)

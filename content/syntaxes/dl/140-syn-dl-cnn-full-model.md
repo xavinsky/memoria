@@ -39,7 +39,7 @@ model = nn.Sequential(          # entrées (n, 1, 28, 28) / 255
     nn.Linear(50, 10),          # 10 logits
 )
 ```
-Résultat: Rescaling intégré au modèle (cf. [Preprocessing intégré au modèle](#syn-dl-preprocessing)) ; Flatten uniquement à la FIN, juste avant les couches Dense ; kernel_size decroît / filtres augmentent en profondeur — cf. page Modélisation ▸ [Architecture typique & Transfer Learning](#dl-cnn-transfer-learning)
+Résultat: Rescaling intégré au modèle (cf. [Preprocessing intégré au modèle](#syn-dl-preprocessing)) ; Flatten uniquement à la **fin**, juste avant les couches Dense ; kernel_size decroît / filtres augmentent en profondeur — cf. page Modélisation ▸ [Architecture typique & Transfer Learning](#dl-cnn-transfer-learning)
 
 ## Compiler sans One-Hot Encoder la target
 Keras: model.compile(loss='**sparse_categorical_crossentropy**', optimizer='adam', metrics=['accuracy'])

@@ -26,7 +26,7 @@ Syntaxe:
 from stable_baselines3 import **PPO**
 model = PPO("MlpPolicy", env)
 ```
-Résultat: même API que DQN (.learn/.save/.predict) — ajuste la policy directement plutôt qu'une Q-table/Q-network ; gère les actions discrètes et CONTINUES (comme A2C ; SAC, TD3 et DDPG sont réservés aux continues) — cf. page Modélisation ▸ Deep Q-Network (DQN)
+Résultat: même API que DQN (.learn/.save/.predict) — ajuste la policy directement plutôt qu'une Q-table/Q-network ; gère les actions discrètes et **continues** (comme A2C ; SAC, TD3 et DDPG sont réservés aux continues) — cf. page Modélisation ▸ Deep Q-Network (DQN)
 
 ## Entraîner l'agent
 Syntaxe: model.**learn**(total_timesteps=10_000, progress_bar=True)
@@ -52,7 +52,7 @@ Syntaxe:
 from stable_baselines3.common.evaluation import evaluate_policy
 evaluate_policy(model, env)
 ```
-Résultat: exécute plusieurs épisodes SANS apprendre — mesure récompense moyenne et longueur d'épisode
+Résultat: exécute plusieurs épisodes **sans** apprendre — mesure récompense moyenne et longueur d'épisode
 
 ## Sauvegarder / charger un modèle
 Syntaxe:
@@ -68,7 +68,7 @@ Syntaxe:
 action, info = model.**predict**(state)
 state, reward, terminated, truncated, info = env.step(action)
 ```
-Résultat: équivalent d'un .predict() — répéter jusqu'à terminated/truncated (environnement BRUT, non wrappé)
+Résultat: équivalent d'un .predict() — répéter jusqu'à terminated/truncated (environnement **brut**, non wrappé)
 
 ## Boucle complète sur un environnement wrappé DummyVecEnv
 Syntaxe:
@@ -79,4 +79,4 @@ while not done[0]:
     action, _ = model.predict(obs)
     obs, reward, done, info = env.**step**(action)
 ```
-Résultat: ⚠️ une fois wrappé par DummyVecEnv, .step() renvoie 4 éléments (terminated/truncated FUSIONNÉS en un seul done), contre 5 pour un environnement brut (ligne ci-dessus) — ne pas mélanger les deux formes
+Résultat: ⚠️ une fois wrappé par DummyVecEnv, .step() renvoie 4 éléments (terminated/truncated **fusionnés** en un seul done), contre 5 pour un environnement brut (ligne ci-dessus) — ne pas mélanger les deux formes

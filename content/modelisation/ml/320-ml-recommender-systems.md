@@ -6,8 +6,8 @@ subgroup: Modèles
 Deux familles : les méthodes **memory-based** (décrites ici : on précalcule des similarités entre items ou entre utilisateurs, réutilisées directement) et les méthodes **model-based**, surtout la **factorisation de matrice** (SVD, ALS), qui apprend un vecteur par utilisateur et par item à partir des seules notes observées.
 
 :::compare
-- **Content-based** : similarité calculée à partir des ATTRIBUTS des items (ex: genres/tags d'un film) — recommande des items similaires par leur contenu, même sans aucune interaction utilisateur
-- **Collaborative filtering** : similarité calculée à partir des INTERACTIONS/notes des utilisateurs (ex: matrice films × utilisateurs) — capture des similarités "de goût" invisibles dans le contenu, mais nécessite un historique d'interactions
+- **Content-based** : similarité calculée à partir des **attributs** des items (ex: genres/tags d'un film) — recommande des items similaires par leur contenu, même sans aucune interaction utilisateur
+- **Collaborative filtering** : similarité calculée à partir des **interactions**/notes des utilisateurs (ex: matrice films × utilisateurs) — capture des similarités "de goût" invisibles dans le contenu, mais nécessite un historique d'interactions
 - **Hybrid** : combine les deux (ex: moyenne des deux similarités) — plus robuste que chacune seule : le contenu ancre la recommandation dans la thématique, le collaboratif ajoute la popularité/le goût réel des utilisateurs
 :::
 

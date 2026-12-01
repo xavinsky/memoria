@@ -17,7 +17,7 @@ Résultat: équivalent d'un .fit() Sklearn — construit le vocabulaire à parti
 
 ## Convertir les phrases en séquences d'entiers
 Syntaxe: X_token = **vec**(X)
-Résultat: équivalent d'un .transform() — un entier par mot, complété par des 0 à la FIN jusqu'à output_sequence_length
+Résultat: équivalent d'un .transform() — un entier par mot, complété par des 0 à la **fin** jusqu'à output_sequence_length
 
 ## Consulter le vocabulaire
 Syntaxe: vec.**get_vocabulary**()

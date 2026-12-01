@@ -23,7 +23,7 @@ Y_t = \alpha + \beta_1 Y_{t-1} + \cdots + \beta_p Y_{t-p} + \phi_1 \epsilon_{t-1
 1. Rendre la série stationnaire (décomposition, transformation, differencing) — noter l'ordre d retenu
 2. Confirmer la stationnarité (visuellement, ACF, test ADF)
 3. Lire p et q sur les graphes PACF / ACF de la série stationnarisée
-4. Fitter un ARIMA(p,d,q) sur la série ORIGINALE (non différenciée manuellement — `d` s'en charge)
+4. Fitter un ARIMA(p,d,q) sur la série **originale** (non différenciée manuellement — `d` s'en charge)
 5. Essayer quelques valeurs voisines de p, q ; à AIC comparable, garder le modèle le plus simple
 6. Inspecter les résidus (ACF/PACF) : bruit blanc → terminé, sinon itérer
 

@@ -16,7 +16,7 @@ Plusieurs **Vector Database** existent pour stocker et interroger des embeddings
 La seule **similarity search** (cf. [Pipeline RAG](#aieng-rag-pipeline)) a une limite : elle rate parfois un document pertinent qui partage peu de vocabulaire avec la question (recherche purement sémantique). Deux techniques la complètent :
 
 :::compare
-- **Recherche hybride (hybrid search)** : combine la recherche sémantique (embeddings) ET la recherche lexicale classique (mots-clés, ex: BM25) — récupère plus large avant de filtrer ; les deux listes se fusionnent souvent par **RRF** (*Reciprocal Rank Fusion* : chaque document reçoit la somme des 1/(k + rang), k ≈ 60)
+- **Recherche hybride (hybrid search)** : combine la recherche sémantique (embeddings) **et** la recherche lexicale classique (mots-clés, ex: BM25) — récupère plus large avant de filtrer ; les deux listes se fusionnent souvent par **RRF** (*Reciprocal Rank Fusion* : chaque document reçoit la somme des 1/(k + rang), k ≈ 60)
 - **Reranking** : un second modèle, plus coûteux mais plus précis, re-classe les documents déjà récupérés (souvent trop nombreux/bruts) pour ne garder que les meilleurs avant de les injecter dans le prompt
 :::
 

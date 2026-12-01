@@ -10,7 +10,7 @@ Syntaxe:
 from sklearn.metrics import precision_recall_curve
 precision, recall, thresholds = **precision_recall_curve**(y_val, y_proba_val)
 ```
-Résultat: y_proba_val = model.predict_proba(X_val)[:,1] — precision et recall pour chaque seuil. Le seuil se choisit sur un jeu de VALIDATION (ou par CV), jamais sur le test : sinon le score annoncé est optimiste
+Résultat: y_proba_val = model.predict_proba(X_val)[:,1] — precision et recall pour chaque seuil. Le seuil se choisit sur un jeu de **validation** (ou par CV), jamais sur le test : sinon le score annoncé est optimiste
 
 ## Trouver le seuil garantissant un recall minimum
 Syntaxe:

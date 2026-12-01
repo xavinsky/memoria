@@ -7,13 +7,13 @@ subgroup: Modèles
 
 Modèle non-paramétrique (cf. [Choisir son modèle](#ml-model-selection)) utilisable aussi bien en régression qu'en classification — la seule chose qui change entre les deux est la façon d'agréger les voisins.
 
-1. Calculer la distance entre le nouveau point et TOUS les points du training set
+1. Calculer la distance entre le nouveau point et **tous** les points du training set
 2. Garder les K plus proches
 3. Régression : moyenne (éventuellement pondérée par la distance) de leurs valeurs cible
 4. Classification : vote majoritaire (ou proportion de chaque classe pour predict_proba)
 
 > [!TIP]
-> 👉 **"Lazy learner"** — `.fit()` ne fait que STOCKER les données d'entraînement, aucun calcul n'a lieu à cette étape (contrairement à un modèle paramétrique qui résout un système ou fait une descente de gradient) ; tout le coût de calcul est reporté à `.predict()`, qui doit comparer chaque nouveau point à l'ensemble du training set.
+> 👉 **"Lazy learner"** — `.fit()` ne fait que **stocker** les données d'entraînement, aucun calcul n'a lieu à cette étape (contrairement à un modèle paramétrique qui résout un système ou fait une descente de gradient) ; tout le coût de calcul est reporté à `.predict()`, qui doit comparer chaque nouveau point à l'ensemble du training set.
 
 :::compare
 - **K petit** : frontière de décision très sensible au bruit — un seul point isolé peut faire basculer la prédiction (overfitting)

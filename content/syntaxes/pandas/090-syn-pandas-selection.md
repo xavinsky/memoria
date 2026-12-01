@@ -34,4 +34,4 @@ Résultat: valeur unique
 
 ## Plage de lignes par label (bornes incluses des deux côtés)
 Syntaxe: df.**loc**[3:7]
-Résultat: lignes dont le label d'index va de 3 à 7 INCLUS — contrairement à .iloc[3:7] (borne de fin exclue), .loc inclut la borne de fin
+Résultat: lignes dont le label d'index va de 3 à 7 **inclus** — contrairement à .iloc[3:7] (borne de fin exclue), .loc inclut la borne de fin

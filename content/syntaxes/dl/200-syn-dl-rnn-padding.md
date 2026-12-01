@@ -22,7 +22,7 @@ from torch.nn.utils.rnn import pad_sequence
 X_pad = **pad_sequence**(sequences, batch_first=True,
                      padding_value=0.0)
 ```
-Résultat: padding='post' = ajoute le padding à LA FIN (requis par cuDNN avec Masking) ; value = valeur absente des vraies données
+Résultat: padding='post' = ajoute le padding à **la fin** (requis par cuDNN avec Masking) ; value = valeur absente des vraies données
 
 ## Ignorer le padding pendant l'entraînement
 Keras: model.add(layers.**Masking**(mask_value=-1000))

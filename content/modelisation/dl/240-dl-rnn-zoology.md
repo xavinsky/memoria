@@ -6,7 +6,7 @@ subsubgroup: RNN
 
 [[P:SimpleRNN]] · [[P:LSTM]] · [[P:GRU]]
 
-Un RNN simple souffre du vanishing gradient (cf. [Forward & Backward Propagation](#dl-backpropagation)) À TRAVERS LE TEMPS : en rétropropageant depuis le dernier pas de temps, le gradient s'atténue à mesure qu'il remonte vers les premiers pas de temps → mémoire courte, difficulté à apprendre des dépendances lointaines dans la séquence.
+Un RNN simple souffre du vanishing gradient (cf. [Forward & Backward Propagation](#dl-backpropagation)) **à travers le temps** : en rétropropageant depuis le dernier pas de temps, le gradient s'atténue à mesure qu'il remonte vers les premiers pas de temps → mémoire courte, difficulté à apprendre des dépendances lointaines dans la séquence.
 
 :::compare
 - **SimpleRNN** : le plus simple et le plus rapide à entraîner, mais mémoire courte (vanishing gradient marqué)

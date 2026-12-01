@@ -48,7 +48,7 @@ PyTorch:
 train_tf = v2.Compose([augmentation,
                        v2.ToDtype(torch.float32, scale=True)])
 ```
-Résultat: actives UNIQUEMENT pendant model.fit() (comme Dropout), inactives à la validation et à l'inférence — pas de logique séparée à maintenir
+Résultat: actives **uniquement** pendant model.fit() (comme Dropout), inactives à la validation et à l'inférence — pas de logique séparée à maintenir
 
 ## Entraîner
 Keras: model.**fit**(X_train, y_train, validation_data=(X_val, y_val), epochs=50)

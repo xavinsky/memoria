@@ -4,7 +4,7 @@ subgroup: Entraînement (fit)
 ---
 
 :::compare
-- **Batch Gradient Descent** : calcule le gradient sur TOUTES les observations à chaque epoch — précis mais coûteux quand n est grand
+- **Batch Gradient Descent** : calcule le gradient sur **toutes** les observations à chaque epoch — précis mais coûteux quand n est grand
 - **Mini-Batch Gradient Descent** : gradient approché sur un petit sous-ensemble (ex: 16 observations) à chaque itération — compromis vitesse/précision
 - **Stochastic Gradient Descent (SGD)** : mini-batch de taille 1 — moins stable (la loss ne décroît pas à chaque étape) mais beaucoup plus rapide sur les gros datasets (n à 6 chiffres ou plus), permet de sortir d'un minimum local
 :::
