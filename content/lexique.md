@@ -812,7 +812,7 @@ collecte et interroge des métriques de séries temporelles ; sert à surveiller
 
 ## Prompt Engineering
 
-formuler soigneusement l'instruction donnée à un LLM (zero-shot, few-shot, exemples...) pour obtenir de meilleurs résultats, sans changer les poids du modèle. [Modélisation ▸ Prompt Engineering — principes](#dl-prompt-engineering)
+formuler soigneusement l'instruction donnée à un LLM (zero-shot, few-shot, exemples...) pour obtenir de meilleurs résultats, sans changer les poids du modèle. [Industrialisation ▸ Prompt Engineering — principes](#aieng-prompt-engineering)
 
 ## Prophet (Facebook)
 
