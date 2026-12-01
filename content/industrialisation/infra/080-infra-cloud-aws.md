@@ -33,7 +33,7 @@ entraîner, déployer et monitorer VOS modèles.
 👉 Plusieurs niveaux d'accès au calcul GPU/accélérateur IA, du plus géré au plus bas niveau :
 
 :::compare
-- **EC2 + GPU** : instances à la demande avec GPU NVIDIA attaché — famille **P** (P4/P5, GPU haut de gamme A100/H100) pour l'entraînement lourd, famille **G** (G5, GPU A10G plus abordable) pour l'inférence — équivalent AWS de Compute Engine + GPU — [doc officielle](https://docs.aws.amazon.com/ec2/)
+- **EC2 + GPU** : instances à la demande avec GPU NVIDIA attaché — famille **P** (de P4d, GPU A100, à P6, GPU Blackwell B200 / B300) pour l'entraînement lourd, famille **G** (G5 à G7e, GPU plus abordables) pour l'inférence — équivalent AWS de Compute Engine + GPU — [doc officielle](https://docs.aws.amazon.com/ec2/)
 - **EC2 Trn/Inf (AWS Neuron)** : instances avec les accélérateurs propriétaires AWS — **Trainium** (entraînement, Trn) et **Inferentia** (inférence, Inf) — équivalent AWS du TPU — [doc officielle](https://awsdocs-neuron.readthedocs-hosted.com/en/latest/about-neuron/what-is-neuron.html)
 - **Amazon EKS** : déploie du training/inference distribué dans un cluster Kubernetes — équivalent AWS de GKE — [doc officielle](https://docs.aws.amazon.com/eks/)
 :::
