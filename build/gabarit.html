@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- seo -->
 <title>MemorIA : aide-mémoire IA, Machine Learning, Deep Learning et MLOps</title>
 <meta name="description" content="Aide-mémoire en français sur le Machine Learning, le Deep Learning, les maths associées, l'AI Engineering et le MLOps : concepts, syntaxes Python, lexique.">
 <link rel="canonical" href="https://tekio.org/memoria/">
@@ -25,6 +26,7 @@
   "isPartOf": {"@type": "WebSite", "name": "tekio.org", "url": "https://tekio.org/"}
 }
 </script>
+<!-- /seo -->
 <script>
 // Préférences mémorisées. Le navigateur peut refuser le stockage (cookies bloqués, certains modes
 // privés ou ouvertures en file://) : la page s'affiche alors avec les réglages par défaut.
@@ -524,6 +526,8 @@ var stockage = {
   .nav-subgroup-items .nav-subgroup-items .nav-item{padding-left:46px;}
 
   .nav-item{
+    box-sizing:border-box;
+    text-decoration:none;
     display:flex;
     align-items:baseline;
     gap:10px;
@@ -1694,6 +1698,11 @@ var stockage = {
 </div>
 
 <script src="data/content.js"></script>
+<script>
+// Chaque page porte une version statique de son contenu, pour les moteurs de recherche ; le moteur
+// la retire avant de construire le site complet.
+document.getElementById('statique')?.remove();
+</script>
 
 <script>
 /* ---------- Données : SITE (www/data/content.js, généré par build/build.py depuis content/) ---------- */
@@ -1877,13 +1886,19 @@ function buildPanelPage(sections, groupLabels, navRootEl, mainRootEl, renderPane
       subsubItemsWrapper = null;
     }
     const targetWrapper = subsubItemsWrapper || subItemsWrapper || itemsWrapper;
-    const btn = document.createElement('button');
+    const btn = document.createElement('a');
     btn.className = 'nav-item ' + sec.group;
+    btn.href = sec.id + '.html';
     btn.dataset.target = sec.id;
     const titleSpan = document.createElement('span');
     titleSpan.textContent = sec.title;
     btn.appendChild(titleSpan);
-    btn.addEventListener('click', () => showSection(sec.id));
+    // Clic simple : navigation sans rechargement ; clic modifié : le navigateur suit le lien
+    btn.addEventListener('click', e => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      showSection(sec.id);
+    });
     targetWrapper.appendChild(btn);
 
     const panel = document.createElement('section');
@@ -2336,7 +2351,8 @@ document.querySelectorAll('.top-tab').forEach(btn => {
 });
 
 function routeToHash(){
-  const id = window.location.hash ? window.location.hash.slice(1) : '';
+  // Sans hash, une page de section générée s'ouvre sur sa section (data-route sur <html>)
+  const id = window.location.hash.slice(1) || document.documentElement.dataset.route || '';
   if (id && idToPage[id]){
     showSection(id);
   } else if (DEFAULT_ID[id]){

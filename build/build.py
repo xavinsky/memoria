@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Compile le contenu Markdown de content/ en www/data/content.js, et écrit www/sitemap.xml.
+"""Compile le contenu Markdown de content/ en www/data/content.js, les pages HTML et sitemap.xml.
 
 Le site reste un fichier statique qui s'ouvre en file:// : les données sont chargées par
 <script src>, sous la forme `const SITE = {...}`, et non par fetch. Chaque section y porte son HTML
-déjà rendu, avec les classes CSS de www/index.html.
+déjà rendu, avec les classes CSS de build/gabarit.html.
+
+Pour le référencement, build/gabarit.html donne l'accueil www/index.html et une page www/<id>.html
+par section et pour le lexique, chacune avec son contenu et un plan du site en HTML statique.
 
 Format des fichiers (arborescence, front matter, Markdown étendu, Syntaxes, Refs, Lexique) :
 content/README.md.
@@ -30,6 +33,12 @@ OUTPUT = WWW / "data" / "content.js"
 SITEMAP = WWW / "sitemap.xml"
 # URL publique de www/ (GitHub Pages, domaine tekio.org, projet servi sous /memoria/)
 BASE_URL = "https://tekio.org/memoria/"
+SITE_NAME = "MemorIA"
+GENERATED_MARK = '<meta name="generator" content="memoria build/build.py">'
+SEO_BLOCK_RE = re.compile(r"<!-- seo -->.*?<!-- /seo -->", re.S)
+MAIN_TAG = '<main id="main-root">'
+RESERVED_PAGES = {"index", "sitemap"}
+DESCRIPTION_MAX = 160
 
 DEFAULT_COLUMNS = {"Objectif": "col-objectif", "Syntaxe": "col-syntaxe", "Résultat": "col-resultat"}
 # Colonnes affichées en police code : les crochets y sont du code, pas des liens
@@ -749,30 +758,133 @@ def git_date(*paths, fmt="%Y-%m-%d"):
     return out or datetime.datetime.now().astimezone().strftime(fmt)
 
 
-def write_sitemap():
-    """sitemap.xml : chaque page HTML de www/, en URL absolue, avec la date de son dernier commit
-    (ou de content/ pour index.html, dont le contenu vient du build)."""
-    urls = []
-    for page in sorted(WWW.rglob("*.html")):
-        rel = page.relative_to(WWW).as_posix()
-        loc = BASE_URL + (rel[:-len("index.html")] if rel.endswith("index.html") else rel)
-        sources = [str(page.relative_to(ROOT))] + (["content"] if rel == "index.html" else [])
-        urls.append(f"  <url>\n    <loc>{html.escape(loc)}</loc>\n"
-                    f"    <lastmod>{git_date(*sources)}</lastmod>\n  </url>\n")
+def describe(body_html):
+    """Texte du premier paragraphe, sans balises, coupé à DESCRIPTION_MAX caractères."""
+    m = re.search(r"<p\b[^>]*>(.*?)</p>", body_html, re.S)
+    if not m:
+        return ""
+    text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", m.group(1)))).strip()
+    if len(text) <= DESCRIPTION_MAX:
+        return text
+    return text[:DESCRIPTION_MAX - 1].rsplit(" ", 1)[0].rstrip(" ,;:.(") + "…"
+
+
+def seo_head(title, description, url):
+    title, description, url = (html.escape(v, quote=False).replace('"', "&quot;")
+                               for v in (title, description, url))
+    return (
+        f"{GENERATED_MARK}\n"
+        f"<title>{title}</title>\n"
+        f'<meta name="description" content="{description}">\n'
+        f'<link rel="canonical" href="{url}">\n'
+        '<meta property="og:type" content="article">\n'
+        '<meta property="og:site_name" content="tekio.org">\n'
+        f'<meta property="og:title" content="{title}">\n'
+        f'<meta property="og:description" content="{description}">\n'
+        f'<meta property="og:url" content="{url}">\n'
+        '<meta property="og:locale" content="fr_FR">\n'
+        '<meta name="twitter:card" content="summary">'
+    )
+
+
+def page_titles(site, sections):
+    """Titre unique de chaque section : précisé par l'onglet puis le groupe en cas d'homonymie."""
+    labels = {p["key"]: p for p in site["pages"]}
+    candidates = [lambda s: s["title"],
+                  lambda s: f"{s['title']} ({labels[s['page']]['label']})",
+                  lambda s: f"{s['title']} ({labels[s['page']]['label']}, {labels[s['page']]['groups'][s['group']]})",
+                  lambda s: f"{s['title']} ({s['id']})"]
+    titles = {}
+    for candidate in candidates:
+        rest = [s for s in sections if s["id"] not in titles]
+        names = [candidate(s) for s in rest]
+        titles.update({s["id"]: n for s, n in zip(rest, names) if names.count(n) == 1})
+    return titles
+
+
+def panel(title, body):
+    return (f'<section class="panel active"><div class="panel-header"><h2>{html.escape(title)}</h2></div>'
+            f"{body}</section>")
+
+
+def liens_statiques(body, page_id, cibles, urls, onglets):
+    """Remplace les liens `#ancre` vers une autre page par l'URL de cette page."""
+    def reecrire(m):
+        cible = cibles.get(m[2])
+        if cible in (None, page_id):
+            return m[0]
+        ancre = "" if m[2] == cible or m[2] in onglets else f"#{m[2]}"
+        return f'{m[1]}{urls[cible]}{ancre}"'
+    return re.sub(r'(<a\b[^>]*?\shref=")#([^"]+)"', reecrire, body)
+
+
+def write_pages(site, sections, lexique, accueil):
+    """Les pages HTML (une par section, une pour le lexique, et l'accueil) puis sitemap.xml. Chaque
+    page est le site complet (gabarit build/gabarit.html) ouvert sur sa section, avec ses
+    métadonnées, son contenu et un plan du site en HTML statique, lisibles sans JavaScript.
+    Retourne le nombre d'URL du sitemap."""
+    template = (ROOT / "build" / "gabarit.html").read_text(encoding="utf-8")
+    if not SEO_BLOCK_RE.search(template) or MAIN_TAG not in template:
+        raise BuildError("build/gabarit.html : bloc <!-- seo --> ou <main id=\"main-root\"> introuvable")
+    for old in WWW.glob("*.html"):
+        if old.name != "index.html" and GENERATED_MARK in old.read_text(encoding="utf-8"):
+            old.unlink()
+
+    titles = page_titles(site, sections)
+    labels = {p["key"]: p["label"] for p in site["pages"]}
+    pages = [(s["id"], titles[s["id"]], describe(s["html"])
+              or f"{titles[s['id']]} : {labels[s['page']]}, dans {SITE_NAME}.",
+              panel(s["title"], s["html"]), git_date(s["source"])) for s in sections]
+    entries = "".join(f'<div class="lex-entry" id="{e["id"]}"><div class="lex-term">{html.escape(e["t"])}</div>'
+                      f'<div class="lex-def">{e["html"]}</div></div>' for e in lexique)
+    pages.append(("lexique", "Lexique de l'IA et de la data science",
+                  f"Lexique de l'IA, du Machine Learning et du MLOps : {len(lexique)} termes et sigles définis.",
+                  panel("Lexique", entries), git_date("content/lexique.md")))
+
+    urls = {p[0]: f"{p[0]}.html" for p in pages}
+    urls["index"] = "./"
+    cibles = {ancre: p[0] for p in pages for ancre in re.findall(r'\bid="([^"]+)"', p[3])}
+    cibles.update({p[0]: p[0] for p in pages})
+    cibles["accueil"] = "index"
+    onglets = {p["key"] for p in site["pages"]} - {"lexique"}
+    for sec in sections:
+        cibles.setdefault(sec["page"], sec["id"])
+    plan = '<li><a href="./">Accueil</a></li>' + "".join(
+        f'<li><a href="{urls[p[0]]}">{html.escape(p[1])}</a></li>' for p in pages)
+    plan = f'<nav class="plan-statique"><h2>Toutes les pages</h2><ul>{plan}</ul></nav>'
+
+    def with_content(page, page_id, body):
+        static = f'<div id="statique">{liens_statiques(body, page_id, cibles, urls, onglets)}{plan}</div>'
+        return page.replace(MAIN_TAG, MAIN_TAG + static, 1)
+
+    for page_id, title, description, body, _ in pages:
+        if page_id in RESERVED_PAGES:
+            raise BuildError(f"id `{page_id}` réservé : il donnerait la page www/{page_id}.html")
+        head = seo_head(f"{title} | {SITE_NAME}", description, f"{BASE_URL}{page_id}.html")
+        out = SEO_BLOCK_RE.sub(lambda _: head, template)
+        out = out.replace('<html lang="fr">', f'<html lang="fr" data-route="{page_id}">', 1)
+        (WWW / f"{page_id}.html").write_text(with_content(out, page_id, body), encoding="utf-8")
+    home = with_content(template, "index", panel(accueil["title"], accueil["html"]))
+    (WWW / "index.html").write_text(home, encoding="utf-8")
+
+    entries = [(BASE_URL, git_date("content"))] + [(f"{BASE_URL}{p[0]}.html", p[4]) for p in pages]
     SITEMAP.write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                       + "".join(urls) + "</urlset>\n", encoding="utf-8")
-    return len(urls)
+                       + "".join(f"  <url><loc>{html.escape(u)}</loc><lastmod>{d}</lastmod></url>\n"
+                                 for u, d in entries)
+                       + "</urlset>\n", encoding="utf-8")
+    return len(entries)
 
 
 def main():
-    """Compile content/, écrit www/data/content.js et www/sitemap.xml."""
+    """Compile content/, écrit www/data/content.js, les pages HTML et www/sitemap.xml."""
     site = yaml.safe_load((CONTENT / "site.yml").read_text(encoding="utf-8"))
     renderer = Renderer()
     sections = load_sections(site, renderer)
     lexique = load_lexique(renderer)
     accueil = load_accueil(renderer)
     check(site, sections, lexique, renderer)
+    url_count = write_pages(site, sections, lexique, accueil)
     for sec in sections:
         del sec["source"]
     data = {"title": site["title"], "updated": last_updated(), "pages": site["pages"],
@@ -781,7 +893,7 @@ def main():
     OUTPUT.write_text("// Généré par build/build.py depuis content/ : ne pas éditer à la main.\n"
                       "const SITE = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
     print(f"{OUTPUT.relative_to(ROOT)} : {len(sections)} sections, {len(lexique)} termes")
-    print(f"{SITEMAP.relative_to(ROOT)} : {write_sitemap()} page(s)")
+    print(f"www/*.html et {SITEMAP.relative_to(ROOT)} : {url_count} pages")
 
 
 if __name__ == "__main__":

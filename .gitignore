@@ -1,3 +1,4 @@
 www/data/
 __pycache__/
 www/sitemap.xml
+www/*.html
