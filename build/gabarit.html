@@ -239,8 +239,8 @@ var stockage = {
     letter-spacing:-0.01em;
   }
   #topnav .brand .marque a{color:inherit; text-decoration:none;}
-  #topnav .brand .home-link{font-size:11px; color:rgba(255,255,255,.7); text-decoration:none; white-space:nowrap;}
-  #topnav .brand .home-link:hover{color:#fff; text-decoration:underline;}
+  #topnav .brand .home-link{display:flex; flex:none; margin:-7px 0; filter:drop-shadow(0 0 2px rgba(255,255,255,.65));}
+  #topnav .brand .home-link:hover{filter:brightness(1.15);}
   #topnav .brand .marque sup{
     font-size:0.85em;
     font-weight:700;
@@ -1575,8 +1575,8 @@ var stockage = {
 <header id="topnav">
   <div class="brand">
     <button type="button" id="sidebar-show" aria-label="Afficher le menu latéral" title="Afficher le menu (touche M)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m14 9 3 3-3 3"/></svg></button>
+    <a class="home-link" href="https://tekio.org/" title="Retour à tekio.org"><img src="tux.png" width="36" height="36" alt="tekio.org"></a>
     <div class="marque"><a href="./" title="Accueil">Memoℝ<sup>IA</sup></a></div>
-    <a class="home-link" href="https://tekio.org/" title="Retour à tekio.org">tekio.org</a>
   </div>
   <div class="top-tabs">
     <div class="top-tab-col">
