@@ -32,7 +32,7 @@ content/
   pouvoir en intercaler un (`015-...`).
 - **Id** : le reste du nom de fichier. Il est unique sur tout le site, c'est la cible des liens
   `[texte](#id)` et l'ancre de l'URL. Renommer un fichier change son id : mettre à jour les liens,
-  les badges et les `showSection` des schémas (le build signale ceux qui cassent).
+  les badges et les liens `href="#id"` des schémas (le build signale ceux qui cassent).
 - **Règle de nommage** : l'id dit où se trouve la section, puis son sujet.
 
   | Onglet | Forme | Exemple |

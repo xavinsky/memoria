@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.png" sizes="192x192" type="image/png">
 <!-- seo -->
 <title>MemorIA : aide-mémoire IA, Machine Learning, Deep Learning et MLOps</title>
 <meta name="description" content="Aide-mémoire en français sur le Machine Learning, le Deep Learning, les maths associées, l'AI Engineering et le MLOps : concepts, syntaxes Python, lexique.">
@@ -229,7 +230,7 @@ var stockage = {
     padding-left:20px;
     padding-top:7px;
   }
-  #topnav .brand h1{
+  #topnav .brand .marque{
     font-family:var(--font-display);
     font-size:16px;
     font-weight:600;
@@ -237,10 +238,10 @@ var stockage = {
     margin:0;
     letter-spacing:-0.01em;
   }
-  #topnav .brand h1 a{color:inherit; text-decoration:none;}
+  #topnav .brand .marque a{color:inherit; text-decoration:none;}
   #topnav .brand .home-link{font-size:11px; color:rgba(255,255,255,.7); text-decoration:none; white-space:nowrap;}
   #topnav .brand .home-link:hover{color:#fff; text-decoration:underline;}
-  #topnav .brand h1 sup{
+  #topnav .brand .marque sup{
     font-size:0.85em;
     font-weight:700;
     color:var(--tone-bright);
@@ -265,6 +266,8 @@ var stockage = {
     align-items:stretch;
   }
   .top-tab{
+    text-decoration:none;
+    text-align:center;
     padding:7px 14px;
     border-radius:0;
     font-family:var(--font-mono);
@@ -620,7 +623,7 @@ var stockage = {
   .panel{display:none;}
   .panel.active{display:block;}
   .panel-header{margin-bottom:14px;}
-  .panel-header h2{
+  .panel-header h1{
     font-family:var(--font-display);
     font-size:26px;
     font-weight:700;
@@ -1144,7 +1147,7 @@ var stockage = {
     margin-bottom:8px;
   }
   .page-eyebrow .dot{width:7px; height:7px; border-radius:50%; background:var(--lex); display:inline-block;}
-  .page-header h2{
+  .page-header h1, .page-header h2{
     font-family:var(--font-display);
     font-size:26px;
     font-weight:700;
@@ -1572,33 +1575,33 @@ var stockage = {
 <header id="topnav">
   <div class="brand">
     <button type="button" id="sidebar-show" aria-label="Afficher le menu latéral" title="Afficher le menu (touche M)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m14 9 3 3-3 3"/></svg></button>
-    <h1><a href="#accueil" title="Accueil">Memoℝ<sup>IA</sup></a></h1>
+    <div class="marque"><a href="./" title="Accueil">Memoℝ<sup>IA</sup></a></div>
     <a class="home-link" href="https://tekio.org/" title="Retour à tekio.org">tekio.org</a>
   </div>
   <div class="top-tabs">
     <div class="top-tab-col">
-      <button type="button" class="top-tab active" data-page="accueil">Accueil</button>
+      <a class="top-tab active" data-page="accueil">Accueil</a>
     </div>
     <div class="top-tab-col">
-      <button type="button" class="top-tab" data-page="modelisation">Modélisation</button>
+      <a class="top-tab" data-page="modelisation">Modélisation</a>
     </div>
     <div class="top-tab-col">
-      <button type="button" class="top-tab" data-page="maths">Maths</button>
+      <a class="top-tab" data-page="maths">Maths</a>
     </div>
     <div class="top-tab-col">
-      <button type="button" class="top-tab" data-page="industrialisation">Industrialisation</button>
+      <a class="top-tab" data-page="industrialisation">Industrialisation</a>
     </div>
     <div class="top-tab-col">
-      <button type="button" class="top-tab" data-page="code">Code</button>
+      <a class="top-tab" data-page="code">Code</a>
     </div>
     <div class="top-tab-col">
-      <button type="button" class="top-tab" data-page="syntaxes">Syntaxes</button>
+      <a class="top-tab" data-page="syntaxes">Syntaxes</a>
     </div>
     <div class="top-tab-col">
-      <button type="button" class="top-tab" data-page="lexique">Lexique</button>
+      <a class="top-tab" data-page="lexique">Lexique</a>
     </div>
     <div class="top-tab-col">
-      <button type="button" class="top-tab" data-page="references">Refs</button>
+      <a class="top-tab" data-page="references">Refs</a>
     </div>
   </div>
   <div class="topnav-search">
@@ -1654,7 +1657,7 @@ var stockage = {
 
 <main id="main-root">
   <div id="mainpage-accueil" class="page-main active">
-    <div class="panel-header"><h2 id="accueil-title"></h2></div>
+    <div class="panel-header"><div data-titre id="accueil-title"></div></div>
     <div id="accueil-content"></div>
   </div>
   <div id="mainpage-modelisation" class="page-main"></div>
@@ -1662,7 +1665,7 @@ var stockage = {
   <div id="mainpage-industrialisation" class="page-main"></div>
   <div id="mainpage-code" class="page-main">
     <div class="page-header">
-      <h2>SkeletonIA</h2>
+      <div data-titre>SkeletonIA</div>
     </div>
 
     <div class="page-header code-section-header">
@@ -1699,6 +1702,7 @@ var stockage = {
   </div>
   <div id="mainpage-syntaxes" class="page-main"></div>
   <div id="mainpage-lexique" class="page-main">
+    <div class="page-header"><div data-titre>Lexique</div></div>
     <div class="page-header">
       <h2>Groupe</h2>
     </div>
@@ -1715,9 +1719,36 @@ var stockage = {
 
 <script src="data/content.js"></script>
 <script>
-// Chaque page porte une version statique de son contenu, pour les moteurs de recherche ; le moteur
-// la retire avant de construire le site complet.
-document.getElementById('statique')?.remove();
+// Chaque page HTML porte le contenu de sa seule section, écrit par le build : le moteur le reprend pour
+// l'habiller. Les autres sections sont d'autres pages, atteintes par de vrais liens.
+const CURRENT = document.documentElement.dataset.route || 'index';
+function urlOf(id){
+  if (id !== 'index') return id + '.html';
+  return location.protocol === 'file:' ? 'index.html' : './';
+}
+(function(){
+  const statique = document.getElementById('statique');
+  const courante = SITE.sections.find(s => s.id === CURRENT) || (CURRENT === 'index' ? SITE.accueil : null);
+  const panel = statique && statique.querySelector('.panel');
+  if (courante && panel){
+    panel.querySelector('.panel-header').remove();
+    courante.html = panel.innerHTML;
+  }
+  if (statique) statique.remove();
+  // Le titre de la page affichée devient son titre de niveau 1
+  document.querySelectorAll('#mainpage-' + (CURRENT === 'index' ? 'accueil' : CURRENT) + ' [data-titre]').forEach(bloc => {
+    const h1 = document.createElement('h1');
+    h1.id = bloc.id;
+    h1.textContent = bloc.textContent;
+    bloc.replaceWith(h1);
+  });
+  if (CURRENT !== 'index') document.getElementById('mainpage-accueil').innerHTML = '';
+  if (CURRENT !== 'lexique') document.getElementById('mainpage-lexique').innerHTML = '';
+  if (CURRENT !== 'code'){
+    document.getElementById('mainpage-code').innerHTML = '';
+    document.getElementById('code-form').innerHTML = '';
+  }
+})();
 </script>
 
 <script>
@@ -1923,13 +1954,8 @@ function buildPanelPage(sections, groupLabels, navRootEl, mainRootEl, renderPane
     const titleSpan = document.createElement('span');
     titleSpan.textContent = sec.title;
     btn.appendChild(titleSpan);
-    // Clic simple : navigation sans rechargement ; clic modifié : le navigateur suit le lien
-    btn.addEventListener('click', e => {
-      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
-      e.preventDefault();
-      showSection(sec.id);
-    });
     targetWrapper.appendChild(btn);
+    if (sec.id !== CURRENT) return;
 
     const panel = document.createElement('section');
     panel.className = 'panel';
@@ -1937,9 +1963,9 @@ function buildPanelPage(sections, groupLabels, navRootEl, mainRootEl, renderPane
 
     const header = document.createElement('div');
     header.className = 'panel-header';
-    const h2 = document.createElement('h2');
-    h2.textContent = sec.title;
-    header.appendChild(h2);
+    const h1 = document.createElement('h1');
+    h1.textContent = sec.title;
+    header.appendChild(h1);
     panel.appendChild(header);
 
     renderPanelBody(panel, sec);
@@ -1964,8 +1990,10 @@ buildPanelPage(SYNTAXES_SECTIONS, SYNTAXES_GROUP_LABELS, document.getElementById
 buildPanelPage(REFERENCES_SECTIONS, REFERENCES_GROUP_LABELS, document.getElementById('navbody-references'), document.getElementById('mainpage-references'), renderPanelHtml);
 
 /* ---------- Accueil : carte rendue au build, menu latéral = autres projets IA (site.yml) ---------- */
-document.getElementById('accueil-title').textContent = SITE.accueil.title;
-document.getElementById('accueil-content').innerHTML = SITE.accueil.html;
+if (CURRENT === 'index'){
+  document.getElementById('accueil-title').textContent = SITE.accueil.title;
+  document.getElementById('accueil-content').innerHTML = SITE.accueil.html;
+}
 SITE.projets.forEach(p => {
   const a = document.createElement('a');
   a.className = 'nav-item nav-projet';
@@ -1981,7 +2009,7 @@ function firstLetter(term){
   return term.replace(/[^A-Za-zÀ-ÿ].*$/, '').charAt(0).toUpperCase();
 }
 const navLettersEl = document.getElementById('nav-letters');
-const lexContentEl = document.getElementById('lex-content');
+const lexContentEl = CURRENT === 'lexique' ? document.getElementById('lex-content') : document.createElement('div');
 let currentLetter = null;
 let letterSection = null;
 function slugify(s){
@@ -2016,6 +2044,7 @@ function scrollMainRootToId(id){
 // vers des ids absents de idToPage — sans ceci, chacune retomberait sur le saut d'ancre natif du
 // navigateur (cf. scrollElementIntoMainRoot ci-dessus pour le bug que ça cause).
 function wireLexAnchor(a, targetId){
+  if (CURRENT !== 'lexique'){ a.href = 'lexique.html#' + targetId; return; }
   a.addEventListener('click', (e) => {
     e.preventDefault();
     // history.pushState plutôt que location.hash= : assigner .hash déclenche le même algorithme natif
@@ -2205,7 +2234,7 @@ LEXIQUE_TERMS.forEach(entry => {
 });
 
 const navLexGroupsEl = document.getElementById('nav-lex-groups');
-const lexGroupedEl = document.getElementById('lex-grouped');
+const lexGroupedEl = CURRENT === 'lexique' ? document.getElementById('lex-grouped') : document.createElement('div');
 lexGroupOrder.filter(g => lexByGroup[g]).forEach(group => {
   // Nuage de tags de la sidebar, sur 2 niveaux : le groupe (tag plein), puis ses sous-groupes
   // (petits tags juste en dessous) — toujours visibles, pas d'accordéon à déplier.
@@ -2355,90 +2384,77 @@ function showSection(id){
       box.classList.remove('collapsed');
     }
   }
-  // history.replaceState plutôt que location.hash= : cette dernière déclenche un événement
-  // hashchange (même si c'est CE code-ci, via showSection, qui vient de le causer) — routeToHash()
-  // se relance alors en cascade et écrase par son propre `main-root.scrollTo(0,0)` tout défilement
-  // qu'un appelant de showSection() aurait positionné juste après (cf. routeToHash, cas générique,
-  // qui appelle showSection PUIS scrollElementIntoMainRoot — le second scroll serait annulé par
-  // ce rappel en cascade, de façon asynchrone donc invisible en testant pas à pas).
-  if (window.location.hash.slice(1) !== id) history.replaceState(null, '', '#' + id);
   document.getElementById('main-root').scrollTo(0, 0);
   window.scrollTo(0, 0);
 }
 
-document.querySelectorAll('.top-tab').forEach(btn => {
-  btn.addEventListener('click', () => {
-    const page = btn.dataset.page;
-    if (!DEFAULT_ID[page]){
-      // Pages sans "sections" (Accueil, Code, Lexique : pas d'entrée dans idToPage) : afficher la
-      // page — un hash générique ('#accueil'/'#lexique'/'#code') suffit, pas d'id de section.
-      if (window.location.hash.slice(1) === page) showPage(page);
-      else window.location.hash = page;
-    } else {
-      window.location.hash = lastSectionForPage[page] || DEFAULT_ID[page];
-    }
-  });
+document.querySelectorAll('.top-tab').forEach(tab => {
+  const page = tab.dataset.page;
+  tab.href = urlOf(DEFAULT_ID[page] || (page === 'accueil' ? 'index' : page));
 });
 
-function routeToHash(){
-  // Sans hash, une page de section générée s'ouvre sur sa section (data-route sur <html>)
-  const id = window.location.hash.slice(1) || document.documentElement.dataset.route || '';
-  if (id && idToPage[id]){
-    showSection(id);
-  } else if (DEFAULT_ID[id]){
-    // Onglet à sections visé par son nom (liens de l'Accueil) : sa dernière section vue.
-    showSection(lastSectionForPage[id] || DEFAULT_ID[id]);
-  } else if (PAGES.includes(id)){
-    showPage(id);
-    document.getElementById('main-root').scrollTo(0, 0);
-  } else if (id){
-    // Ancre SANS entrée dans idToPage (seuls les ids de section top-niveau Modélisation/Maths/
-    // Industrialisation/Syntaxes/Refs y sont) : terme/cadre de groupe du Lexique, OU sous-étape à
-    // l'intérieur d'une carte (ex: "wf0-split" dans Workflow ML) — sans ce cas, un lien vers une
-    // telle ancre (ou un reload/bookmark dessus) ne correspondait à aucune branche ci-dessus : la
-    // page restait sur son état par défaut (sidebar repliée, aucun panel actif) au lieu de
-    // rester/revenir sur la bonne page et défiler jusqu'à la bonne ancre. Générique : marche pour
-    // n'importe quelle page, pas que le Lexique.
-    const target = document.getElementById(id);
-    if (target){
-      const panelEl = target.closest('.panel');
-      if (panelEl && panelEl.id.startsWith('panel-')){
-        showSection(panelEl.id.slice('panel-'.length));
-      } else {
-        const pageMainEl = target.closest('.page-main');
-        if (pageMainEl) showPage(pageMainEl.id.replace('mainpage-', ''));
-      }
-      scrollElementIntoMainRoot(target);
-      // Filet de sécurité : sur un chargement direct / retour arrière-avant / hash tapé à la main,
-      // le navigateur a déjà tenté SON PROPRE "scroll to fragment" natif avant que ce handler ne
-      // s'exécute (cf. scrollElementIntoMainRoot ci-dessus) — on l'annule après coup.
-      window.scrollTo(0, 0);
-    }
-  } else {
-    showPage('accueil');
-  }
+// Page qui porte une cible : section, onglet, lexique, accueil ou ancre interne
+function pageOf(id){
+  if (idToPage[id]) return id;
+  if (SITE.ancres[id]) return SITE.ancres[id];
+  if (DEFAULT_ID[id]) return DEFAULT_ID[id];
+  if (id === 'accueil') return 'index';
+  if (id === 'code') return 'code';
+  return id.startsWith('lex') ? 'lexique' : null;
 }
-window.addEventListener('hashchange', routeToHash);
+function adresse(id){
+  const pid = pageOf(id);
+  return urlOf(pid) + (id === pid || PAGES.includes(id) ? '' : '#' + id);
+}
+function scrollToAnchor(id){
+  const target = id && document.getElementById(id);
+  if (!target){ document.getElementById('main-root').scrollTo(0, 0); window.scrollTo(0, 0); return; }
+  if (petitEcran.matches) target.scrollIntoView();
+  else { scrollElementIntoMainRoot(target); window.scrollTo(0, 0); }
+}
+// Cible d'une autre page : on y va ; sinon on défile jusqu'à elle
+function go(id){
+  const pid = pageOf(id);
+  if (!pid) return;
+  if (pid !== CURRENT){ location.assign(adresse(id)); return; }
+  history.pushState(null, '', id === CURRENT ? location.pathname : '#' + id);
+  scrollToAnchor(id);
+}
+const lireAncre = () => decodeURIComponent(location.hash.slice(1));
+window.addEventListener('hashchange', () => scrollToAnchor(lireAncre()));
 
-// Liens internes du contenu (href="#id", générés par le build) : routés sans saut d'ancre natif,
-// qui décalerait la fenêtre (cf. scrollElementIntoMainRoot). Les liens qui gèrent déjà leur clic
-// (Lexique, schémas) ont appelé preventDefault avant.
+// Liens `#id` (Lexique, schémas) : l'adresse de leur page quand elle est ailleurs
+document.querySelectorAll('#main-root a[href^="#"]').forEach(a => {
+  const id = decodeURIComponent(a.getAttribute('href').slice(1));
+  const pid = id && pageOf(id);
+  if (pid && pid !== CURRENT) a.setAttribute('href', adresse(id));
+});
+if (location.protocol === 'file:')
+  document.querySelectorAll('#main-root a[href^="./"]').forEach(a => a.setAttribute('href', a.getAttribute('href').replace('./', 'index.html')));
+// Les liens qui gèrent déjà leur clic (Lexique, schémas) ont appelé preventDefault avant.
 document.addEventListener('click', e => {
   if (e.defaultPrevented) return;
   const a = e.target.closest('a[href^="#"]');
   const id = a ? decodeURIComponent(a.getAttribute('href').slice(1)) : '';
   if (!id) return;
   e.preventDefault();
-  if (window.location.hash.slice(1) !== id) history.pushState(null, '', '#' + id);
-  routeToHash();
+  go(id);
 });
-routeToHash();
+
+// Une adresse « #section » d'une autre page mène à cette page
+const ancreInitiale = lireAncre();
+if (ancreInitiale && pageOf(ancreInitiale) && pageOf(ancreInitiale) !== CURRENT) location.replace(adresse(ancreInitiale));
+else {
+  if (idToPage[CURRENT]) showSection(CURRENT);
+  else showPage(CURRENT === 'index' ? 'accueil' : CURRENT);
+  if (ancreInitiale) scrollToAnchor(ancreInitiale);
+}
 </script>
 
 <script>
 /* ---------- Recherche globale (moteur et présentation de memoria-gcp) ----------
-   Index construit au chargement à partir du contenu déjà rendu, avant le passage de KaTeX : les
-   formules y figurent sous leur forme source. Le texte est normalisé caractère par caractère
+   Index construit à partir de data/search.js, chargé à la première recherche : les formules y
+   figurent sous leur forme source. Le texte est normalisé caractère par caractère
    (minuscules, sans accents) en gardant la même longueur que l'original, pour que les positions
    trouvées dans le texte normalisé servent directement à l'extrait et au surlignage. */
 (function(){
@@ -2468,19 +2484,26 @@ routeToHash();
 
   const pageLabel = Object.fromEntries(SITE.pages.map(p => [p.key, p.label]));
   const searchIndex = [];
-  function indexEntry(id, page, title, textEl){
-    const text = (textEl ? plainMathText(textEl) : "").replace(/\s+/g, " ").trim();
+  function indexEntry(id, page, title){
+    const brut = el("div", "", SEARCH[id] || "");
+    const text = plainMathText(brut).replace(/\s+/g, " ").trim();
     searchIndex.push({id, page, title, titleN: norm(title), text, textN: norm(text)});
   }
-  document.querySelectorAll(".panel").forEach(panel => {
-    const id = panel.id.slice("panel-".length);
-    const body = panel.cloneNode(true);
-    body.querySelector(".panel-header").remove();
-    indexEntry(id, idToPage[id], panel.querySelector(".panel-header h2").textContent, body);
-  });
-  document.querySelectorAll("#lex-content .lex-entry").forEach(entry => {
-    indexEntry(entry.id, "lexique", entry.querySelector(".lex-term").textContent, entry.querySelector(".lex-def"));
-  });
+  let indexState = 0;   // 0 : à charger, 1 : en cours, 2 : prêt
+  function loadIndex(){
+    if (indexState) return;
+    indexState = 1;
+    const script = document.createElement("script");
+    script.src = "data/search.js";
+    script.onload = () => {
+      SITE.sections.forEach(s => indexEntry(s.id, s.page, s.title));
+      SITE.lexique.forEach(e => indexEntry("lexterm-" + slugify(e.t), "lexique", e.t));
+      indexState = 2;
+      if (searchInput.value.trim()) renderResults();
+    };
+    script.onerror = () => { indexState = 0; };
+    document.head.appendChild(script);
+  }
 
   function queryTerms(q){
     return norm(q).split(/\s+/).filter(Boolean);
@@ -2582,6 +2605,7 @@ routeToHash();
   function renderResults(){
     const q = searchInput.value.trim();
     if (!q){ resultsEl.hidden = true; return; }
+    if (indexState !== 2){ loadIndex(); return; }
     currentResults = search(q);
     selected = 0;
     const terms = queryTerms(q);
@@ -2620,21 +2644,29 @@ routeToHash();
     const zoom = parseFloat(document.documentElement.style.zoom) || 1;
     sidebar.scrollTop += ((r.top + r.height / 2) - (view.top + view.height / 2)) / zoom;
   }
-  function openResult(i){
-    const r = currentResults[i];
-    if (!r) return;
-    clearMarks();
-    if (window.location.hash.slice(1) !== r.entry.id) history.pushState(null, "", "#" + r.entry.id);
-    routeToHash();
-    focusNav(r.entry.id);
-    const target = r.entry.page === "lexique" ? document.getElementById(r.entry.id) : document.getElementById("panel-" + r.entry.id);
-    highlightIn(target, queryTerms(searchInput.value));
+  function highlightResult(id, q){
+    const target = document.getElementById("panel-" + id) || document.getElementById(id);
+    if (!target) return;
+    highlightIn(target, queryTerms(q));
     if (marks.length){
       marks[0].classList.add("current");
       scrollElementIntoMainRoot(marks[0], {center: true});
     }
+  }
+  function openResult(i){
+    const r = currentResults[i];
+    if (!r) return;
+    clearMarks();
+    const q = searchInput.value;
     resultsEl.hidden = true;
     searchInput.blur();
+    if (pageOf(r.entry.id) !== CURRENT){
+      try { sessionStorage.setItem("recherche", q); } catch (e) {}
+      go(r.entry.id);
+      return;
+    }
+    go(r.entry.id);
+    highlightResult(r.entry.id, q);
   }
 
   function majResultats(){
@@ -2652,7 +2684,7 @@ routeToHash();
     clearTimeout(searchTimer);
     searchTimer = setTimeout(majResultats, 120);
   });
-  searchInput.addEventListener("focus", () => { if (searchInput.value.trim()) renderResults(); });
+  searchInput.addEventListener("focus", () => { loadIndex(); if (searchInput.value.trim()) renderResults(); });
   searchInput.addEventListener("blur", () => { resultsEl.hidden = true; });
   searchInput.addEventListener("keydown", e => {
     if (e.key === "ArrowDown"){ e.preventDefault(); if (!majEnAttente()) selectResult(selected + 1); }
@@ -2673,6 +2705,19 @@ routeToHash();
       e.preventDefault();
       searchInput.focus();
     }
+  });
+
+  // Menu déroulé sur la page courante ; surlignage à l'arrivée depuis un résultat d'une autre page
+  if (idToPage[CURRENT]) focusNav(CURRENT);
+  window.addEventListener("load", () => {
+    try {
+      const q = sessionStorage.getItem("recherche");
+      if (q){
+        sessionStorage.removeItem("recherche");
+        searchInput.value = q;
+        highlightResult(lireAncre() || CURRENT, q);
+      }
+    } catch (e) {}
   });
 })();
 </script>
@@ -2712,6 +2757,7 @@ routeToHash();
 <script>
 /* ---------- Générateur de code — Workflow ML/DL ---------- */
 (function(){
+  if (CURRENT !== 'code') return;
   const state = {
     kind: 'ml',                 // 'ml' | 'dl'
     task: 'classification',     // 'regression' | 'classification' | 'clustering' (clustering: ml only)

@@ -28,8 +28,9 @@ Recherche plein texte sur tout le site, liens croisés entre onglets, thème cla
 ## Fonctionnement
 
 Le contenu s'écrit en Markdown dans `content/` (format décrit dans
-[`content/README.md`](content/README.md)). `build/build.py` le compile en `www/data/content.js`,
-chargé par les pages HTML que le build tire de `build/gabarit.html`, qui s'ouvre aussi en `file://` sans serveur.
+[`content/README.md`](content/README.md)). `build/build.py` en tire, avec `build/gabarit.html`,
+une page HTML par section, `www/data/content.js` (plan du site) et `www/data/search.js` (recherche). Le site
+s'ouvre aussi en `file://` sans serveur.
 
 ```bash
 pip install -r requirements.txt

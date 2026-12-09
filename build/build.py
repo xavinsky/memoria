@@ -2,8 +2,9 @@
 """Compile le contenu Markdown de content/ en www/data/content.js, les pages HTML et sitemap.xml.
 
 Le site reste un fichier statique qui s'ouvre en file:// : les données sont chargées par
-<script src>, sous la forme `const SITE = {...}`, et non par fetch. Chaque section y porte son HTML
-déjà rendu, avec les classes CSS de build/gabarit.html.
+<script src>, sous la forme `const SITE = {...}`, et non par fetch. content.js donne le plan du site,
+search.js le texte de la recherche ; le HTML de chaque section, aux classes CSS de build/gabarit.html,
+est dans sa page.
 
 Pour le référencement, build/gabarit.html donne l'accueil www/index.html et une page www/<id>.html
 par section et pour le lexique, chacune avec son contenu et un plan du site en HTML statique.
@@ -505,7 +506,6 @@ class Renderer:
             raise BuildError(f"{path}: schéma introuvable {img.attrGet('src')}")
         content = target.read_text(encoding="utf-8").strip()
         self.links += [(path, h) for h in re.findall(r'href="#([^"]+)"', content)]
-        self.links += [(path, h) for h in re.findall(r"showSection\('([^']+)'\)", content)]
         return content
 
     # ----- Syntaxes -----
@@ -758,12 +758,15 @@ def git_date(*paths, fmt="%Y-%m-%d"):
     return out or datetime.datetime.now().astimezone().strftime(fmt)
 
 
-def describe(body_html):
-    """Texte du premier paragraphe, sans balises, coupé à DESCRIPTION_MAX caractères."""
+def describe(body_html, title=""):
+    """Texte du premier paragraphe, sans balises, coupé à DESCRIPTION_MAX caractères. Un paragraphe qui
+    commence par une minuscule (résumé d'une catégorie) est précédé du titre de la page."""
     m = re.search(r"<p\b[^>]*>(.*?)</p>", body_html, re.S)
     if not m:
         return ""
     text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", m.group(1)))).strip()
+    if title and text[:1].islower():
+        text = f"{title} : {text}"
     if len(text) <= DESCRIPTION_MAX:
         return text
     return text[:DESCRIPTION_MAX - 1].rsplit(" ", 1)[0].rstrip(" ,;:.(") + "…"
@@ -803,8 +806,13 @@ def page_titles(site, sections):
 
 
 def panel(title, body):
-    return (f'<section class="panel active"><div class="panel-header"><h2>{html.escape(title)}</h2></div>'
+    return (f'<section class="panel active"><div class="panel-header"><h1>{html.escape(title)}</h1></div>'
             f"{body}</section>")
+
+
+def texte(body_html):
+    """Texte brut d'un contenu HTML, pour la recherche."""
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", body_html))).strip()
 
 
 def liens_statiques(body, page_id, cibles, urls, onglets):
@@ -820,8 +828,8 @@ def liens_statiques(body, page_id, cibles, urls, onglets):
 
 def write_pages(site, sections, lexique, accueil):
     """Les pages HTML (une par section, une pour le lexique, et l'accueil) puis sitemap.xml. Chaque
-    page est le site complet (gabarit build/gabarit.html) ouvert sur sa section, avec ses
-    métadonnées, son contenu et un plan du site en HTML statique, lisibles sans JavaScript.
+    page (gabarit build/gabarit.html) porte ses métadonnées, le contenu de sa seule section et un
+    plan du site en HTML statique, lisibles sans JavaScript.
     Retourne le nombre d'URL du sitemap."""
     template = (ROOT / "build" / "gabarit.html").read_text(encoding="utf-8")
     if not SEO_BLOCK_RE.search(template) or MAIN_TAG not in template:
@@ -832,7 +840,7 @@ def write_pages(site, sections, lexique, accueil):
 
     titles = page_titles(site, sections)
     labels = {p["key"]: p["label"] for p in site["pages"]}
-    pages = [(s["id"], titles[s["id"]], describe(s["html"])
+    pages = [(s["id"], titles[s["id"]], describe(s["html"], s["title"])
               or f"{titles[s['id']]} : {labels[s['page']]}, dans {SITE_NAME}.",
               panel(s["title"], s["html"]), git_date(s["source"])) for s in sections]
     entries = "".join(f'<div class="lex-entry" id="{e["id"]}"><div class="lex-term">{html.escape(e["t"])}</div>'
@@ -841,11 +849,17 @@ def write_pages(site, sections, lexique, accueil):
                   f"Lexique de l'IA, du Machine Learning et du MLOps : {len(lexique)} termes et sigles définis.",
                   panel("Lexique", entries), git_date("content/lexique.md")))
 
+    pages.append(("code", "SkeletonIA : générateur de code Machine Learning et Deep Learning",
+                  "Générateur de squelettes Python pour un projet de Machine Learning, de Deep Learning ou de séries "
+                  "temporelles : tâche, modèle, métriques et requirements.",
+                  panel("SkeletonIA", "<p>Configure ton projet (tâche, modèle, métriques) : le code Python correspondant "
+                        "se génère, prêt à copier dans un notebook.</p>"), git_date("build/gabarit.html")))
     urls = {p[0]: f"{p[0]}.html" for p in pages}
     urls["index"] = "./"
     cibles = {ancre: p[0] for p in pages for ancre in re.findall(r'\bid="([^"]+)"', p[3])}
     cibles.update({p[0]: p[0] for p in pages})
     cibles["accueil"] = "index"
+    cibles.update({ancre: "index" for ancre in re.findall(r'\bid="([^"]+)"', accueil["html"])})
     onglets = {p["key"] for p in site["pages"]} - {"lexique"}
     for sec in sections:
         cibles.setdefault(sec["page"], sec["id"])
@@ -873,7 +887,7 @@ def write_pages(site, sections, lexique, accueil):
                        + "".join(f"  <url><loc>{html.escape(u)}</loc><lastmod>{d}</lastmod></url>\n"
                                  for u, d in entries)
                        + "</urlset>\n", encoding="utf-8")
-    return len(entries)
+    return len(entries), cibles
 
 
 def main():
@@ -884,12 +898,17 @@ def main():
     lexique = load_lexique(renderer)
     accueil = load_accueil(renderer)
     check(site, sections, lexique, renderer)
-    url_count = write_pages(site, sections, lexique, accueil)
+    url_count, ancres = write_pages(site, sections, lexique, accueil)
+    recherche = {s["id"]: texte(s.pop("html")) for s in sections}
+    recherche.update({e["id"]: texte(e["html"]) for e in lexique})
+    del accueil["html"]
     for sec in sections:
         del sec["source"]
-    data = {"title": site["title"], "updated": last_updated(), "pages": site["pages"],
+    data = {"title": site["title"], "updated": last_updated(), "pages": site["pages"], "ancres": ancres,
             "accueil": accueil, "projets": site.get("projets", []), "sections": sections, "lexique": lexique}
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT.with_name("search.js").write_text("const SEARCH = " + json.dumps(recherche, ensure_ascii=False) + ";\n",
+                                             encoding="utf-8")
     OUTPUT.write_text("// Généré par build/build.py depuis content/ : ne pas éditer à la main.\n"
                       "const SITE = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
     print(f"{OUTPUT.relative_to(ROOT)} : {len(sections)} sections, {len(lexique)} termes")
