@@ -232,11 +232,11 @@ var stockage = {
   }
   #topnav .brand .marque{
     font-family:var(--font-display);
-    font-size:16px;
-    font-weight:600;
+    font-size:16.74px;
+    font-weight:700;
     color:#fff;
     margin:0;
-    letter-spacing:-0.01em;
+    letter-spacing:0;
   }
   #topnav .brand .marque a{color:inherit; text-decoration:none;}
   #topnav .brand .home-link{display:flex; flex:none; margin:-7px 0; filter:drop-shadow(0 0 2px rgba(255,255,255,.65));}
@@ -270,9 +270,9 @@ var stockage = {
     text-align:center;
     padding:7px 14px;
     border-radius:0;
-    font-family:var(--font-mono);
-    font-size:11.5px;
-    letter-spacing:0.04em;
+    font-family:var(--font-body);
+    font-size:15.5px;
+    letter-spacing:0;
     color:rgba(255,255,255,0.7);
     background:transparent;
     text-decoration:none;
@@ -281,7 +281,7 @@ var stockage = {
     transition:background 0.15s ease, color 0.15s ease;
   }
   .top-tab:hover{ background:var(--sidebar-hover); color:#fff; }
-  .top-tab.active{ background:var(--topnav-tab-active-bg); color:var(--topnav-tab-active-text); font-weight:600; }
+  .top-tab.active{ background:var(--topnav-tab-active-bg); color:var(--topnav-tab-active-text); font-weight:700; }
   /* Barre resserrée, puis onglets sur leur propre rangée quand le titre, les onglets et la recherche
      ne tiennent plus sur une ligne. */
   @media (max-width:1540px){
@@ -1562,7 +1562,7 @@ var stockage = {
   #theme-toggle{order:2;}
   .topnav-search{order:3; flex-basis:100%;}
   .top-tabs{order:4; flex-basis:100%; flex-wrap:wrap; gap:2px; padding-left:0;}
-  .top-tab{padding:5px 8px; font-size:12px;}
+  .top-tab{padding:5px 8px;}
   #sidebar-show{display:flex;}
   #sidebar{display:none;}
   html.menu-ouvert #sidebar{display:flex;}
