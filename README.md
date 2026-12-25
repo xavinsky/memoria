@@ -18,7 +18,6 @@ sont traitées.
 | Modélisation | ML, DL, RL : algorithmes, architectures, entraînement, métriques |
 | Maths | Statistiques, probabilités, inférence, algèbre linéaire, régression, signal |
 | Industrialisation | LLM, RAG, agents, sécurité des modèles, MLOps, infrastructure et GPU |
-| Code | Générateur de squelette Python d'un projet ML/DL/Time Series |
 | Syntaxes | Appels de fonctions par librairie : NumPy, Pandas, Scikit-learn, Keras, LangChain... |
 | Lexique | Glossaire des termes et sigles, chacun lié à sa carte |
 | Refs | Documentation officielle, cheat sheets, articles, sources de données |

@@ -29,9 +29,6 @@ pages:
     aisec: Sécurité & Gouvernance des Modèles
     mlops: MLOps
     infra: Infrastructure
-- key: code
-  label: Code
-  type: code
 - key: syntaxes
   label: Syntaxes
   groups:
@@ -65,6 +62,9 @@ projets:
 - nom: AmeliorIA
   url: https://tekio.org/amelioria/
   desc: Améliorer un modèle existant sans réentraîner de zéro — 20 méthodes, exemples mesurés.
+- nom: Codia
+  url: https://tekio.org/codia/
+  desc: Générateur de squelettes Python pour un projet de Machine Learning ou de Deep Learning.
 - nom: MemorIA GCP
   url: https://tekio.org/memoria-gcp/
   desc: Aide-mémoire data, IA et DevOps sur Google Cloud.

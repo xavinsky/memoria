@@ -34,6 +34,7 @@ OUTPUT = WWW / "data" / "content.js"
 SITEMAP = WWW / "sitemap.xml"
 # URL publique de www/ (GitHub Pages, domaine tekio.org, projet servi sous /memoria/)
 BASE_URL = "https://tekio.org/memoria/"
+CODIA_URL = "https://tekio.org/codia/"
 SITE_NAME = "MemorIA"
 GENERATED_MARK = '<meta name="generator" content="memoria build/build.py">'
 SEO_BLOCK_RE = re.compile(r"<!-- seo -->.*?<!-- /seo -->", re.S)
@@ -849,11 +850,6 @@ def write_pages(site, sections, lexique, accueil):
                   f"Lexique de l'IA, du Machine Learning et du MLOps : {len(lexique)} termes et sigles définis.",
                   panel("Lexique", entries), git_date("content/lexique.md")))
 
-    pages.append(("code", "SkeletonIA : générateur de code Machine Learning et Deep Learning",
-                  "Générateur de squelettes Python pour un projet de Machine Learning, de Deep Learning ou de séries "
-                  "temporelles : tâche, modèle, métriques et requirements.",
-                  panel("SkeletonIA", "<p>Configure ton projet (tâche, modèle, métriques) : le code Python correspondant "
-                        "se génère, prêt à copier dans un notebook.</p>"), git_date("build/gabarit.html")))
     urls = {p[0]: f"{p[0]}.html" for p in pages}
     urls["index"] = "./"
     cibles = {ancre: p[0] for p in pages for ancre in re.findall(r'\bid="([^"]+)"', p[3])}
@@ -880,6 +876,12 @@ def write_pages(site, sections, lexique, accueil):
         (WWW / f"{page_id}.html").write_text(with_content(out, page_id, body), encoding="utf-8")
     home = with_content(template, "index", panel(accueil["title"], accueil["html"]))
     (WWW / "index.html").write_text(home, encoding="utf-8")
+
+    # Le générateur de code vit dans Codia : son adresse dans MemorIA y renvoie.
+    (WWW / "code.html").write_text(
+        f'<!DOCTYPE html>\n<!-- {GENERATED_MARK} -->\n<html lang="fr">\n<meta charset="UTF-8">\n'
+        f'<title>Codia : générateur de code</title>\n<link rel="canonical" href="{CODIA_URL}">\n'
+        f'<meta http-equiv="refresh" content="0; url={CODIA_URL}">\n<a href="{CODIA_URL}">Codia</a>\n', encoding="utf-8")
 
     entries = [(BASE_URL, git_date("content"))] + [(f"{BASE_URL}{p[0]}.html", p[4]) for p in pages]
     SITEMAP.write_text('<?xml version="1.0" encoding="UTF-8"?>\n'

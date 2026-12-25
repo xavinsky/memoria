@@ -72,7 +72,6 @@ Suivre les expériences, déployer, optimiser l'inférence, surveiller la dériv
 | [Modélisation](#modelisation) | Machine Learning, Deep Learning, Reinforcement Learning : algorithmes, architectures, entraînement, métriques | comprendre comment un modèle se construit et se choisit |
 | [Maths](#maths) | statistiques, probabilités, inférence, algèbre linéaire, régression, signal | retrouver la fondation mathématique d'une notion |
 | [Industrialisation](#industrialisation) | LLM, RAG, agents, sécurité des modèles, MLOps, infrastructure et GPU | utiliser, déployer et surveiller un modèle entraîné |
-| [Code](#code) | générateur de squelette Python d'un projet ML/DL/Time Series | démarrer un notebook à partir de quelques choix |
 | [Syntaxes](#syntaxes) | appels de fonctions par librairie : NumPy, Pandas, Scikit-learn, Keras, LangChain... | copier la bonne syntaxe |
 | [Lexique](#lexique) | glossaire des termes et sigles, chacun lié à sa carte | une définition en une phrase |
 | [Refs](#references) | documentation officielle, cheat sheets, articles, sources de données | aller plus loin |
