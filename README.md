@@ -33,7 +33,6 @@ s'ouvre aussi en `file://` sans serveur.
 
 ```bash
 pip install -r requirements.txt
-pip install -r requirements.txt
 python3 build/build.py      # puis ouvrir www/index.html
 ```
 
