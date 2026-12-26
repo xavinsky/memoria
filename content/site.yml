@@ -2,6 +2,24 @@
 # content/<key>/) dans l'ordre du menu latéral. type : sections (défaut), accueil, code, lexique.
 
 title: MemorIA
+
+# Réglages du moteur de publication (moteur-publication). Les chemins sont relatifs à la racine du dépôt.
+moteur:
+  format: cartes
+  groupe: groupe_tekio
+  nom: MemorIA
+  cle: memo                       # préfixe des préférences du navigateur (zoom, thème, menu)
+  depot: .
+  generateur: memoria build/build.py
+  url: https://tekio.org/memoria/
+  titre: "MemorIA : aide-mémoire IA, Machine Learning, Deep Learning et MLOps"
+  description: "Aide-mémoire en français sur le Machine Learning, le Deep Learning, les maths associées, l'AI Engineering et le MLOps : concepts, syntaxes Python, lexique."
+  description_donnees: "Aide-mémoire en français sur le Machine Learning, le Deep Learning, les maths associées, l'AI Engineering et le MLOps : concepts, syntaxes Python, lexique."
+  marque: "<div class=\"marque\"><a href=\"./\" title=\"Accueil\">Memoℝ<sup>IA</sup></a></div>"
+  lexique_titre: Lexique de l'IA et de la data science
+  lexique_description: "Lexique de l'IA, du Machine Learning et du MLOps : {n} termes et sigles définis."
+  redirections:
+    code.html: {url: "https://tekio.org/codia/", titre: "Codia : générateur de code", libelle: Codia}
 pages:
 - key: accueil
   label: Accueil

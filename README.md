@@ -27,11 +27,12 @@ Recherche plein texte sur tout le site, liens croisés entre onglets, thème cla
 ## Fonctionnement
 
 Le contenu s'écrit en Markdown dans `content/` (format décrit dans
-[`content/README.md`](content/README.md)). `build/build.py` en tire, avec `build/gabarit.html`,
+[`content/README.md`](content/README.md)). `build/build.py` en tire, par [moteur-publication](https://github.com/xavinsky/moteur-publication) (format `cartes`, réglages sous la clé `moteur` de `content/site.yml`),
 une page HTML par section, `www/data/content.js` (plan du site) et `www/data/search.js` (recherche). Le site
 s'ouvre aussi en `file://` sans serveur.
 
 ```bash
+pip install -r requirements.txt
 pip install -r requirements.txt
 python3 build/build.py      # puis ouvrir www/index.html
 ```

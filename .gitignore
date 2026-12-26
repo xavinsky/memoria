@@ -2,3 +2,7 @@ www/data/
 __pycache__/
 www/sitemap.xml
 www/*.html
+
+# Produit par moteur-publication
+www/tux.png
+www/code.html
