@@ -22,8 +22,16 @@ Obtenir le modèle, c'est trouver les coefficients $\beta$ à partir d'observati
 
 ![Observations, droite et écarts](../../diagrams/ml-linear-regression.svg)
 
-Chaque observation est à une certaine distance de la droite : l'écart. L'erreur du modèle est la moyenne des écarts au
-carré ([MSE](#ml-metrics-regression)), et la meilleure droite est celle qui la rend la plus petite.
+Chaque observation est à une certaine distance de la droite : l'écart. Pour juger une droite, il faut résumer tous les
+écarts en un seul nombre. **Cette page prend en exemple** la moyenne des écarts au carré
+([MSE](#ml-metrics-regression)) : la meilleure droite est alors celle qui la rend la plus petite (méthode des *moindres
+carrés*).
+
+> [!NOTE]
+> La MSE est le choix le plus courant, pas une obligation. Le carré fait peser lourd les grands écarts, donc les points
+> aberrants. On peut choisir une autre [fonction de perte](#ml-loss-functions), comme la MAE (écarts en valeur absolue)
+> ou Huber (carré pour les petits écarts, valeur absolue pour les grands) : la meilleure droite n'est alors plus la
+> même, le gradient change, et la formule de la solution exacte ne s'applique plus.
 
 **Le graphe montre un modèle à une variable** ($p = 1$) : une entrée $x$, une sortie $y$, et deux coefficients,
 $\beta_0$ et $\beta_1$. Avec deux variables, la droite devient un plan ; au-delà, un hyperplan, qui ne se dessine plus
@@ -58,6 +66,11 @@ déjà juste dans cet exemple.
 Vu du côté de l'erreur, chaque correction est un pas vers le fond d'une courbe en forme de bol : la pente de cette
 courbe, le gradient, indique dans quel sens avancer, et de combien. Ici seule la pente de la droite varie.
 `SGDRegressor`, ou un neurone sans activation, procèdent ainsi.
+
+> [!NOTE]
+> **Ce qui est simplifié ici** : chaque correction utilise tous les points à la fois, alors que `SGDRegressor` corrige
+> après chaque observation (descente *stochastique*) et applique par défaut une
+> [régularisation](#ml-regularization) L2 ; le départ à 0 et la valeur de $\alpha$ sont choisis pour l'exemple.
 
 #### L'algorithme
 
