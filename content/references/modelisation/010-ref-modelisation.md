@@ -35,6 +35,8 @@ type: refs
 - [Réseaux convolutifs (CNN) — comment ça marche ? (Blent.ai)](https://blent.ai/blog/a/cnn-comment-ca-marche)
 - [Grand modèle de langage (Wikipédia)](https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage)
 - [Comment fonctionnent les LLM ? (Kami Labs, d'après 3Blue1Brown)](https://kami-labs.fr/ia/comment-fonctionnent-les-grands-modeles-de-langage-llm-lexplication-de-3blue1brown/)
+- [The Neural Network Zoo (Asimov Institute)](https://www.asimovinstitute.org/neural-network-zoo/) : les architectures de réseaux en schémas (en anglais)
+- [TensorFlow Playground](https://playground.tensorflow.org) : un petit réseau qu'on règle et qu'on voit apprendre (en anglais)
 
 ### Reinforcement Learning
 
