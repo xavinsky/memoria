@@ -147,7 +147,7 @@ Texte, formules, code...
 ### Badges de modèle
 
 `[[P:Classe]]` (modèle paramétrique) ou `[[NP:Classe]]` (non paramétrique), avec deux segments
-facultatifs : `[[P:LogisticRegression|Régression logistique|ml-linear-logistic]]`. Le 2ᵉ segment
+facultatifs : `[[P:LogisticRegression|Régression logistique|ml-logistic-regression]]`. Le 2ᵉ segment
 s'affiche en infobulle, le 3ᵉ fait du badge un lien vers cette section. Dans une cellule de
 tableau, écrire `\|` au lieu de `|`.
 

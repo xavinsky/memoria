@@ -884,11 +884,11 @@ tâche de prédiction d'une quantité continue (target numérique). [Modélisati
 
 ## Régression linéaire (LinearRegression)
 
-modèle de référence en régression — combine linéairement les features, solution exacte en une étape ($\hat\beta=(X^\top X)^{-1}X^\top y$), aucune régularisation par défaut. [Modélisation ▸ Régression linéaire & logistique](#ml-linear-logistic)
+modèle de référence en régression — combine linéairement les features, solution exacte en une étape ($\hat\beta=(X^\top X)^{-1}X^\top y$), aucune régularisation par défaut. [Modélisation ▸ Régression linéaire](#ml-linear-regression)
 
 ## Régression logistique (LogisticRegression)
 
-modèle de référence en classification binaire — sortie = probabilité via la sigmoïde, coefficients estimés par MLE (pas de solution fermée), régularisée L2 **par défaut** (hyperparamètre C). [Modélisation ▸ Régression linéaire & logistique](#ml-linear-logistic)
+modèle de référence en classification binaire — sortie = probabilité via la sigmoïde, coefficients estimés par MLE (pas de solution fermée), régularisée L2 **par défaut** (hyperparamètre C). [Modélisation ▸ Régression logistique](#ml-logistic-regression)
 
 ## Régularisation
 

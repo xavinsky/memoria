@@ -1,0 +1,41 @@
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Régression linéaire : observations, droite et écarts">
+<line x1="90.0" y1="30.0" x2="90.0" y2="260.0" style="stroke:var(--muted);stroke-width:1.2"/>
+<line x1="90.0" y1="260.0" x2="640.0" y2="260.0" style="stroke:var(--muted);stroke-width:1.2"/>
+<text x="640" y="278" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">x : la variable connue</text>
+<text x="96" y="30" text-anchor="start" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">y : la valeur à prédire</text>
+<line x1="117.0" y1="224.8" x2="117.0" y2="230.6" style="stroke:var(--sec3);stroke-width:1.6"/>
+<line x1="154.8" y1="229.2" x2="154.8" y2="217.8" style="stroke:var(--sec3);stroke-width:1.6"/>
+<line x1="192.6" y1="194.0" x2="192.6" y2="205.1" style="stroke:var(--sec3);stroke-width:1.6"/>
+<line x1="230.4" y1="200.6" x2="230.4" y2="192.3" style="stroke:var(--sec3);stroke-width:1.6"/>
+<line x1="268.2" y1="167.6" x2="268.2" y2="179.6" style="stroke:var(--sec3);stroke-width:1.6"/>
+<line x1="311.4" y1="180.8" x2="311.4" y2="165.0" style="stroke:var(--sec3);stroke-width:1.6"/>
+<line x1="349.2" y1="141.2" x2="349.2" y2="152.3" style="stroke:var(--sec3);stroke-width:1.6"/>
+<line x1="392.4" y1="150.0" x2="392.4" y2="137.7" style="stroke:var(--sec3);stroke-width:1.6"/>
+<line x1="430.2" y1="114.8" x2="430.2" y2="124.9" style="stroke:var(--sec3);stroke-width:1.6"/>
+<line x1="468.0" y1="121.4" x2="468.0" y2="112.2" style="stroke:var(--sec3);stroke-width:1.6"/>
+<line x1="505.8" y1="86.2" x2="505.8" y2="99.4" style="stroke:var(--sec3);stroke-width:1.6"/>
+<line x1="549.0" y1="97.2" x2="549.0" y2="84.8" style="stroke:var(--sec3);stroke-width:1.6"/>
+<line x1="592.2" y1="64.2" x2="592.2" y2="70.3" style="stroke:var(--sec3);stroke-width:1.6"/>
+<line x1="90.0" y1="239.7" x2="630.0" y2="57.5" style="stroke:var(--accent);stroke-width:2.6;fill:none"/>
+<circle cx="117.0" cy="224.8" r="5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="154.8" cy="229.2" r="5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="192.6" cy="194.0" r="5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="230.4" cy="200.6" r="5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="268.2" cy="167.6" r="5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="311.4" cy="180.8" r="5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="349.2" cy="141.2" r="5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="392.4" cy="150.0" r="5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="430.2" cy="114.8" r="5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="468.0" cy="121.4" r="5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="505.8" cy="86.2" r="5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="549.0" cy="97.2" r="5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="592.2" cy="64.2" r="5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<text x="258.2" y="159.6" text-anchor="end" style="fill:var(--sec3);font-size:13px;font-family:var(--font-body);font-weight:700">écart</text>
+<text x="626" y="45.5128" text-anchor="end" style="fill:var(--accent);font-size:14px;font-family:var(--font-body);font-weight:700">ŷ = β₀ + β₁x</text>
+<circle cx="130.0" cy="304.0" r="5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<text x="142" y="308" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Observation</text>
+<line x1="270.0" y1="304.0" x2="294.0" y2="304.0" style="stroke:var(--accent);stroke-width:2.6;fill:none"/>
+<text x="300" y="308" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Modèle : la droite</text>
+<line x1="470.0" y1="304.0" x2="494.0" y2="304.0" style="stroke:var(--sec3);stroke-width:1.6"/>
+<text x="500" y="308" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Écart à la droite</text>
+</svg>

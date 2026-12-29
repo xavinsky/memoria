@@ -21,6 +21,7 @@ moteur:
   lexique_description: "Lexique de l'IA, du Machine Learning et du MLOps : {n} termes et sigles définis."
   redirections:
     code.html: {url: "https://tekio.org/codia/", titre: "Codia : générateur de code", libelle: Codia}
+    ml-linear-logistic.html: {url: "https://tekio.org/memoria/ml-linear-regression.html", titre: "Régression linéaire", libelle: Régression linéaire}
 pages:
 - key: accueil
   label: Accueil

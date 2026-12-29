@@ -11,13 +11,13 @@ un besoin concret, le type de problème qu'il pose, et par quoi commencer.
 
 | Besoin | Type de problème | Essayer d'abord | Si insuffisant |
 |---|---|---|---|
-| Prédire le départ d'un client, accorder un crédit, détecter un défaut connu | [Classification](#cat-classification) | [[P:LogisticRegression\|Régression logistique\|ml-linear-logistic]] | boosting ([[NP:HistGradientBoostingClassifier\|HistGradientBoosting\|ml-ensemble-methods]]) |
+| Prédire le départ d'un client, accorder un crédit, détecter un défaut connu | [Classification](#cat-classification) | [[P:LogisticRegression\|Régression logistique\|ml-logistic-regression]] | boosting ([[NP:HistGradientBoostingClassifier\|HistGradientBoosting\|ml-ensemble-methods]]) |
 | Estimer un prix, une durée, une consommation | [Régression](#cat-regression) | [[P:Ridge\|Régression linéaire régularisée\|ml-regularization]] | boosting ([[NP:HistGradientBoostingRegressor\|HistGradientBoosting\|ml-ensemble-methods]]) |
 | Prévoir les ventes ou la fréquentation des prochains mois | [Séries temporelles](#cat-ts) | [[P:ARIMA\|ARIMA, SARIMA\|ml-ts-arima]] | [[P:SARIMAX\|SARIMAX\|ml-ts-arima]] avec des variables externes |
 | Repérer une fraude, une panne, une intrusion sans exemples étiquetés | [Anomalies](#cat-anomalies) | [[NP:IsolationForest\|Isolation Forest\|ml-anomaly-detection]] | [[NP:LocalOutlierFactor\|Local Outlier Factor\|ml-anomaly-detection]] |
 | Recommander des produits, des films, des articles | [Recommandation](#cat-reco) | [[NP:NearestNeighbors\|Plus proches voisins (similarité cosinus)\|ml-recommender-systems]] | [[P:ALS\|Factorisation de matrice\|ml-recommender-systems]], [approche hybride](#ml-recommender-systems) |
 | Segmenter des clients sans catégories connues | [Clustering](#cat-clustering) | [[P:KMeans\|K-Means\|ml-kmeans]] | [clustering hiérarchique](#ml-hierarchical-clustering), [[NP:HDBSCAN\|HDBSCAN\|ml-dbscan]] |
-| Classer des messages, des avis, des tickets | [Classification](#cat-classification) de texte | [TF-IDF](#ml-nlp-vectorizing) puis [[P:LogisticRegression\|régression logistique\|ml-linear-logistic]] ou [[P:MultinomialNB\|Naive Bayes\|ml-nlp-naive-bayes]] | modèle pré-entraîné ([Transformers](#dl-transformer-families)) |
+| Classer des messages, des avis, des tickets | [Classification](#cat-classification) de texte | [TF-IDF](#ml-nlp-vectorizing) puis [[P:LogisticRegression\|régression logistique\|ml-logistic-regression]] ou [[P:MultinomialNB\|Naive Bayes\|ml-nlp-naive-bayes]] | modèle pré-entraîné ([Transformers](#dl-transformer-families)) |
 | Découvrir les thèmes d'un ensemble de documents | [Clustering](#cat-clustering) de texte | [[P:LatentDirichletAllocation\|LDA\|ml-nlp-lda]] | [[P:NMF]] |
 | Voir en 2D des données à nombreuses colonnes | [Réduction de dimension](#cat-reddim) | [[P:PCA\|PCA\|ml-pca]] | [[NP:TSNE\|t-SNE\|ml-tsne-umap]], [[NP:UMAP\|UMAP\|ml-tsne-umap]] |
 | Justifier chaque décision devant un métier ou un régulateur | contrainte, en plus du problème | modèle linéaire ou [[NP:DecisionTreeClassifier\|arbre peu profond\|ml-decision-tree]] | un modèle plus fort, avec des [outils d'explicabilité](#ml-explainability) |
@@ -40,7 +40,7 @@ prédire une catégorie parmi un nombre fini de classes connues : target discrè
 | Échantillons | Données textuelles ? | Modèle(s) à essayer d'abord | Si insuffisant |
 |---|---|---|---|
 | <100K | Oui | [[P:MultinomialNB\|Naive Bayes\|ml-nlp-naive-bayes]] | \- |
-| <100K | Non | [[P:LogisticRegression\|Régression logistique\|ml-linear-logistic]] / [[P:LinearSVC\|SVM linéaire]] | [[NP:KNeighborsClassifier\|KNN\|ml-knn]] → [[NP:DecisionTreeClassifier\|Arbre de décision\|ml-decision-tree]] → [[NP:RandomForestClassifier\|Random Forest\|ml-ensemble-methods]] → boosting ([[NP:HistGradientBoostingClassifier\|HistGradientBoosting\|ml-ensemble-methods]]) / [[NP:SVC\|SVM à noyau\|ml-svm-kernels]] |
+| <100K | Non | [[P:LogisticRegression\|Régression logistique\|ml-logistic-regression]] / [[P:LinearSVC\|SVM linéaire]] | [[NP:KNeighborsClassifier\|KNN\|ml-knn]] → [[NP:DecisionTreeClassifier\|Arbre de décision\|ml-decision-tree]] → [[NP:RandomForestClassifier\|Random Forest\|ml-ensemble-methods]] → boosting ([[NP:HistGradientBoostingClassifier\|HistGradientBoosting\|ml-ensemble-methods]]) / [[NP:SVC\|SVM à noyau\|ml-svm-kernels]] |
 | ≥100K | \- | [[P:SGDClassifier\|SGD linéaire\|ml-solvers]] | [[P:Nystroem\|Approximation de kernel]] |
 
 ---
@@ -52,7 +52,7 @@ prédire une quantité continue : target numérique, labels disponibles.
 | Échantillons | Peu de features vraiment importantes ? | Modèle(s) à essayer d'abord | Si insuffisant |
 |---|---|---|---|
 | <100K | Oui | [[P:Lasso\|Régularisation L1\|ml-regularization]] / [[P:ElasticNet\|Régularisation L1+L2\|ml-regularization]] | \- |
-| <100K | Non | [[P:LinearRegression\|Régression linéaire (OLS)\|ml-linear-logistic]] / [[P:Ridge\|Régularisation L2\|ml-regularization]] / [[P:SVR(kernel='linear')\|SVM linéaire\|ml-svm-margin]] | [[NP:DecisionTreeRegressor\|Arbre de décision\|ml-decision-tree]] → [[NP:SVR(kernel='rbf')\|SVM à noyau\|ml-svm-margin]] / [[NP:RandomForestRegressor\|Random Forest\|ml-ensemble-methods]] → boosting ([[NP:HistGradientBoostingRegressor\|HistGradientBoosting\|ml-ensemble-methods]]) / [[NP:KNeighborsRegressor\|KNN\|ml-knn]] |
+| <100K | Non | [[P:LinearRegression\|Régression linéaire (OLS)\|ml-linear-regression]] / [[P:Ridge\|Régularisation L2\|ml-regularization]] / [[P:SVR(kernel='linear')\|SVM linéaire\|ml-svm-margin]] | [[NP:DecisionTreeRegressor\|Arbre de décision\|ml-decision-tree]] → [[NP:SVR(kernel='rbf')\|SVM à noyau\|ml-svm-margin]] / [[NP:RandomForestRegressor\|Random Forest\|ml-ensemble-methods]] → boosting ([[NP:HistGradientBoostingRegressor\|HistGradientBoosting\|ml-ensemble-methods]]) / [[NP:KNeighborsRegressor\|KNN\|ml-knn]] |
 | ≥100K | \- | [[P:SGDRegressor\|SGD linéaire\|ml-solvers]] | \- |
 
 > [!TIP]
