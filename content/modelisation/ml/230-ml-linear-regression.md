@@ -42,6 +42,24 @@ carré ([MSE](#ml-metrics-regression)), et la meilleure droite est celle qui la 
 activation) y va par corrections : la pente de la courbe des écarts indique dans quel sens corriger, et de combien.
 Ici seule la pente de la droite varie.
 
+#### Redresser la droite, pas à pas
+
+À chaque étape, on refait quatre choses :
+
+1. **Mesurer l'écart** de chaque point : $e_i = \hat y_i - y_i$, négatif quand la droite passe sous le point.
+2. **Voir dans quel sens tourner.** Chaque point tire la droite vers lui, d'autant plus fort que son écart est grand et
+   qu'il est loin du centre. Au départ, à plat, les points de droite sont au-dessus et ceux de gauche en dessous : tous
+   demandent de relever la droite à droite.
+3. **Résumer ces tractions en un nombre**, le gradient : $g = \frac{2}{n} \sum_i e_i \,(x_i - \bar x)$. Négatif, la
+   pente doit monter ; positif, elle doit descendre.
+4. **Corriger** la pente : $\beta_1 \leftarrow \beta_1 - \alpha \, g$, avec ici $\alpha = 0,033$.
+
+![La droite à chaque étape](../../diagrams/ml-gradient-steps.svg)
+
+Plus la droite est proche du but, plus le gradient est petit, et plus la correction l'est aussi : ici chaque pas comble
+la moitié du chemin restant. La constante $\beta_0$ se corrige de la même façon, avec la moyenne des écarts ; elle est
+déjà juste dans cet exemple.
+
 ![Les deux algorithmes](../../diagrams/ml-linear-algorithm.svg)
 
 La formule de la solution exacte est détaillée dans [Régression linéaire (OLS)](#math-regression-ols-theorie-fermee).

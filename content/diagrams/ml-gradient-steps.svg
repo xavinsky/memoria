@@ -1,0 +1,140 @@
+<svg viewBox="0 0 720 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="La droite se redresse à chaque correction">
+<text x="180" y="20" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Départ</text>
+<text x="180" y="37" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">pente 0,00  ·  erreur 5,39</text>
+<line x1="40.0" y1="46.0" x2="40.0" y2="200.0" style="stroke:var(--muted);stroke-width:1.2"/>
+<line x1="40.0" y1="200.0" x2="340.0" y2="200.0" style="stroke:var(--muted);stroke-width:1.2"/>
+<line x1="55.0" y1="174.4" x2="55.0" y2="121.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="76.0" y1="177.6" x2="76.0" y2="121.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="97.0" y1="152.0" x2="97.0" y2="121.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="118.0" y1="156.8" x2="118.0" y2="121.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="139.0" y1="132.8" x2="139.0" y2="121.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="163.0" y1="142.4" x2="163.0" y2="121.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="184.0" y1="113.6" x2="184.0" y2="121.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="208.0" y1="120.0" x2="208.0" y2="121.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="229.0" y1="94.4" x2="229.0" y2="121.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="250.0" y1="99.2" x2="250.0" y2="121.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="271.0" y1="73.6" x2="271.0" y2="121.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="295.0" y1="81.6" x2="295.0" y2="121.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="319.0" y1="57.6" x2="319.0" y2="121.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="40.0" y1="121.2" x2="340.0" y2="121.2" style="stroke:var(--muted);stroke-width:2.6"/>
+<circle cx="55.0" cy="174.4" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="76.0" cy="177.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="97.0" cy="152.0" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="118.0" cy="156.8" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="139.0" cy="132.8" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="163.0" cy="142.4" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="184.0" cy="113.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="208.0" cy="120.0" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="229.0" cy="94.4" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="250.0" cy="99.2" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="271.0" cy="73.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="295.0" cy="81.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="319.0" cy="57.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="184.9" cy="121.2" r="4" style="fill:var(--ink);stroke:var(--ink);stroke-width:.7"/>
+<text x="180" y="221" text-anchor="middle" style="fill:var(--sec3);font-size:12px;font-family:var(--font-body);font-weight:700">gradient −12,42  →  pente + 0,41</text>
+<text x="540" y="20" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Après 1 correction</text>
+<text x="540" y="37" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">pente 0,41  ·  erreur 1,54</text>
+<line x1="400.0" y1="46.0" x2="400.0" y2="200.0" style="stroke:var(--muted);stroke-width:1.2"/>
+<line x1="400.0" y1="200.0" x2="700.0" y2="200.0" style="stroke:var(--muted);stroke-width:1.2"/>
+<line x1="415.0" y1="174.4" x2="415.0" y2="149.9" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="436.0" y1="177.6" x2="436.0" y2="145.3" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="457.0" y1="152.0" x2="457.0" y2="140.6" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="478.0" y1="156.8" x2="478.0" y2="136.0" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="499.0" y1="132.8" x2="499.0" y2="131.4" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="523.0" y1="142.4" x2="523.0" y2="126.1" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="544.0" y1="113.6" x2="544.0" y2="121.4" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="568.0" y1="120.0" x2="568.0" y2="116.1" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="589.0" y1="94.4" x2="589.0" y2="111.5" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="610.0" y1="99.2" x2="610.0" y2="106.9" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="631.0" y1="73.6" x2="631.0" y2="102.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="655.0" y1="81.6" x2="655.0" y2="96.9" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="679.0" y1="57.6" x2="679.0" y2="91.6" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="400.0" y1="153.2" x2="700.0" y2="87.0" style="stroke:var(--sec4);stroke-width:2.6"/>
+<circle cx="415.0" cy="174.4" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="436.0" cy="177.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="457.0" cy="152.0" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="478.0" cy="156.8" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="499.0" cy="132.8" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="523.0" cy="142.4" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="544.0" cy="113.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="568.0" cy="120.0" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="589.0" cy="94.4" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="610.0" cy="99.2" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="631.0" cy="73.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="655.0" cy="81.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="679.0" cy="57.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="544.9" cy="121.2" r="4" style="fill:var(--ink);stroke:var(--ink);stroke-width:.7"/>
+<text x="540" y="221" text-anchor="middle" style="fill:var(--sec3);font-size:12px;font-family:var(--font-body);font-weight:700">gradient −6,21  →  pente + 0,21</text>
+<text x="180" y="270" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Après 2 corrections</text>
+<text x="180" y="287" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">pente 0,62  ·  erreur 0,57</text>
+<line x1="40.0" y1="296.0" x2="40.0" y2="450.0" style="stroke:var(--muted);stroke-width:1.2"/>
+<line x1="40.0" y1="450.0" x2="340.0" y2="450.0" style="stroke:var(--muted);stroke-width:1.2"/>
+<line x1="55.0" y1="424.4" x2="55.0" y2="414.3" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="76.0" y1="427.6" x2="76.0" y2="407.3" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="97.0" y1="402.0" x2="97.0" y2="400.4" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="118.0" y1="406.8" x2="118.0" y2="393.4" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="139.0" y1="382.8" x2="139.0" y2="386.4" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="163.0" y1="392.4" x2="163.0" y2="378.5" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="184.0" y1="363.6" x2="184.0" y2="371.5" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="208.0" y1="370.0" x2="208.0" y2="363.6" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="229.0" y1="344.4" x2="229.0" y2="356.6" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="250.0" y1="349.2" x2="250.0" y2="349.7" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="271.0" y1="323.6" x2="271.0" y2="342.7" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="295.0" y1="331.6" x2="295.0" y2="334.8" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="319.0" y1="307.6" x2="319.0" y2="326.8" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="40.0" y1="419.2" x2="340.0" y2="319.9" style="stroke:var(--sec3);stroke-width:2.6"/>
+<circle cx="55.0" cy="424.4" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="76.0" cy="427.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="97.0" cy="402.0" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="118.0" cy="406.8" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="139.0" cy="382.8" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="163.0" cy="392.4" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="184.0" cy="363.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="208.0" cy="370.0" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="229.0" cy="344.4" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="250.0" cy="349.2" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="271.0" cy="323.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="295.0" cy="331.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="319.0" cy="307.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="184.9" cy="371.2" r="4" style="fill:var(--ink);stroke:var(--ink);stroke-width:.7"/>
+<text x="180" y="471" text-anchor="middle" style="fill:var(--sec3);font-size:12px;font-family:var(--font-body);font-weight:700">gradient −3,11  →  pente + 0,10</text>
+<text x="540" y="270" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Après 3 corrections</text>
+<text x="540" y="287" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">pente 0,72  ·  erreur 0,33</text>
+<line x1="400.0" y1="296.0" x2="400.0" y2="450.0" style="stroke:var(--muted);stroke-width:1.2"/>
+<line x1="400.0" y1="450.0" x2="700.0" y2="450.0" style="stroke:var(--muted);stroke-width:1.2"/>
+<line x1="415.0" y1="424.4" x2="415.0" y2="421.4" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="436.0" y1="427.6" x2="436.0" y2="413.3" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="457.0" y1="402.0" x2="457.0" y2="405.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="478.0" y1="406.8" x2="478.0" y2="397.1" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="499.0" y1="382.8" x2="499.0" y2="389.0" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="523.0" y1="392.4" x2="523.0" y2="379.7" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="544.0" y1="363.6" x2="544.0" y2="371.6" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="568.0" y1="370.0" x2="568.0" y2="362.3" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="589.0" y1="344.4" x2="589.0" y2="354.2" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="610.0" y1="349.2" x2="610.0" y2="346.1" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="631.0" y1="323.6" x2="631.0" y2="338.0" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="655.0" y1="331.6" x2="655.0" y2="328.7" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="679.0" y1="307.6" x2="679.0" y2="319.4" style="stroke:var(--sec3);stroke-width:1.8"/>
+<line x1="400.0" y1="427.2" x2="700.0" y2="311.3" style="stroke:var(--sec2);stroke-width:2.6"/>
+<circle cx="415.0" cy="424.4" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="436.0" cy="427.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="457.0" cy="402.0" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="478.0" cy="406.8" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="499.0" cy="382.8" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="523.0" cy="392.4" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="544.0" cy="363.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="568.0" cy="370.0" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="589.0" cy="344.4" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="610.0" cy="349.2" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="631.0" cy="323.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="655.0" cy="331.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="679.0" cy="307.6" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<circle cx="544.9" cy="371.2" r="4" style="fill:var(--ink);stroke:var(--ink);stroke-width:.7"/>
+<text x="540" y="471" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">gradient −1,55 : on approche du minimum (0,83)</text>
+<circle cx="80.0" cy="506.0" r="4.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.7"/>
+<text x="92" y="510" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Observation</text>
+<circle cx="210.0" cy="506.0" r="4" style="fill:var(--ink);stroke:var(--ink);stroke-width:.7"/>
+<text x="222" y="510" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Centre des points : la droite pivote autour</text>
+<line x1="510.0" y1="506.0" x2="536.0" y2="506.0" style="stroke:var(--sec3);stroke-width:1.8"/>
+<text x="544" y="510" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Écart à la droite</text>
+</svg>
