@@ -8,7 +8,7 @@ Un **Autoencoder** est un réseau à deux parties : un **encodeur** qui compress
 
 ![Le goulot central force la compression.](../../diagrams/nn-autoencodeur.svg)
 
-Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
+Le goulot central force la compression. Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
 
 ```math
 X \xrightarrow{\text{Encoder}} z\ (\text{latent},\ \dim(z) \ll \dim(X)) \xrightarrow{\text{Decoder}} \hat X

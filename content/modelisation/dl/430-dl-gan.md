@@ -7,7 +7,7 @@ Deux réseaux entraînés l'un contre l'autre : le **générateur** $G$ fabrique
 
 ![Les deux réseaux s'entraînent l'un contre l'autre.](../../diagrams/nn-gan.svg)
 
-Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
+Les deux réseaux s'entraînent l'un contre l'autre. Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
 
 ```math
 \min_G \max_D \; E_x[\log D(x)] + E_z[\log(1 - D(G(z)))]

@@ -7,7 +7,7 @@ Un **neurone** = une régression linéaire suivie d'une fonction d'activation no
 
 ![Quelques neurones par couche.](../../diagrams/nn-dense.svg)
 
-Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
+Quelques neurones par couche. Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
 
 ```math
 output = f\Big(\sum_{k=1}^{n} w_k x_k + b\Big)

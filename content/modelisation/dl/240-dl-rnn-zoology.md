@@ -8,7 +8,7 @@ subsubgroup: RNN
 
 ![La boucle : la cellule se relit au pas de temps suivant.](../../diagrams/nn-rnn.svg)
 
-Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
+La boucle : la cellule se relit au pas de temps suivant. Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
 
 Un RNN simple souffre du vanishing gradient (cf. [Forward & Backward Propagation](#dl-backpropagation)) **à travers le temps** : en rétropropageant depuis le dernier pas de temps, le gradient s'atténue à mesure qu'il remonte vers les premiers pas de temps → mémoire courte, difficulté à apprendre des dépendances lointaines dans la séquence.
 

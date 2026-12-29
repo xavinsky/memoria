@@ -8,7 +8,7 @@ Un token perd son ordre dans la séquence dès qu'on le traite en parallèle (co
 
 ![Schéma simplifié : une position par token.](../../diagrams/nn-transformer.svg)
 
-Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
+Schéma simplifié : une position par token. Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
 
 > [!TIP]
 > La plupart des LLM utilisent plutôt **RoPE** (*Rotary Position Embedding*) : rien n'est ajouté à l'embedding, les vecteurs Q et K sont **tournés** d'un angle qui dépend de la position.
