@@ -1,0 +1,94 @@
+<svg viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GAN : générateur et discriminateur">
+<line x1="80" y1="80" x2="175" y2="50" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="80" x2="175" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="80" x2="175" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="80" x2="175" y2="140" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="110" x2="175" y2="50" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="110" x2="175" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="110" x2="175" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="110" x2="175" y2="140" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="50" x2="270" y2="39" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="50" x2="270" y2="67" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="50" x2="270" y2="95" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="50" x2="270" y2="123" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="50" x2="270" y2="151" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="80" x2="270" y2="39" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="80" x2="270" y2="67" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="80" x2="270" y2="95" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="80" x2="270" y2="123" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="80" x2="270" y2="151" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="110" x2="270" y2="39" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="110" x2="270" y2="67" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="110" x2="270" y2="95" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="110" x2="270" y2="123" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="110" x2="270" y2="151" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="140" x2="270" y2="39" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="140" x2="270" y2="67" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="140" x2="270" y2="95" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="140" x2="270" y2="123" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="175" y1="140" x2="270" y2="151" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="270" y1="39" x2="420" y2="39" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:4 3"/>
+<line x1="270" y1="67" x2="420" y2="67" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:4 3"/>
+<line x1="270" y1="95" x2="420" y2="95" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:4 3"/>
+<line x1="270" y1="123" x2="420" y2="123" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:4 3"/>
+<line x1="270" y1="151" x2="420" y2="151" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:4 3"/>
+<line x1="420" y1="39" x2="520" y2="50" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="39" x2="520" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="39" x2="520" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="39" x2="520" y2="140" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="67" x2="520" y2="50" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="67" x2="520" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="67" x2="520" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="67" x2="520" y2="140" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="95" x2="520" y2="50" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="95" x2="520" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="95" x2="520" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="95" x2="520" y2="140" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="123" x2="520" y2="50" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="123" x2="520" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="123" x2="520" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="123" x2="520" y2="140" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="151" x2="520" y2="50" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="151" x2="520" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="151" x2="520" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="420" y1="151" x2="520" y2="140" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="520" y1="50" x2="620" y2="95" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="520" y1="80" x2="620" y2="95" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="520" y1="110" x2="620" y2="95" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="520" y1="140" x2="620" y2="95" style="stroke:var(--muted);stroke-width:1"/>
+<circle cx="80" cy="80" r="8" style="fill:var(--sec4);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="80" cy="110" r="8" style="fill:var(--sec4);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="175" cy="50" r="8" style="fill:var(--sec2);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="175" cy="80" r="8" style="fill:var(--sec2);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="175" cy="110" r="8" style="fill:var(--sec2);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="175" cy="140" r="8" style="fill:var(--sec2);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="270" cy="39" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="270" cy="67" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="270" cy="95" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="270" cy="123" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="270" cy="151" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="420" cy="39" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="420" cy="67" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="420" cy="95" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="420" cy="123" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="420" cy="151" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="520" cy="50" r="8" style="fill:var(--sec2);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="520" cy="80" r="8" style="fill:var(--sec2);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="520" cy="110" r="8" style="fill:var(--sec2);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="520" cy="140" r="8" style="fill:var(--sec2);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="620" cy="95" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="148.6" cy="214" r="8" style="fill:var(--sec4);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="282.4" cy="214" r="8" style="fill:var(--sec2);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="416.2" cy="214" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="503.8" cy="214" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<text x="175" y="18" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Générateur</text>
+<text x="520" y="18" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Discriminateur</text>
+<text x="80" y="190" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">bruit</text>
+<text x="270" y="190" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">faux</text>
+<text x="420" y="190" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">faux ou vrais</text>
+<text x="620" y="122" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">vrai ?</text>
+<text x="162.6" y="218" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Espace latent</text>
+<text x="296.4" y="218" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Neurone caché</text>
+<text x="430.2" y="218" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Sortie</text>
+<text x="517.8" y="218" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Entrée</text>
+</svg>

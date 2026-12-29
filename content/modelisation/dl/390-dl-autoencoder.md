@@ -6,6 +6,10 @@ subsubgroup: Autoencoder
 
 Un **Autoencoder** est un réseau à deux parties : un **encodeur** qui compresse l'input dans un espace de faible dimension (l'**espace latent**, ou bottleneck), et un **décodeur** qui tente de **reconstruire** l'input original à partir de cette représentation compressée.
 
+![Le goulot central force la compression.](../../diagrams/nn-autoencodeur.svg)
+
+Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
+
 ```math
 X \xrightarrow{\text{Encoder}} z\ (\text{latent},\ \dim(z) \ll \dim(X)) \xrightarrow{\text{Decoder}} \hat X
 ```

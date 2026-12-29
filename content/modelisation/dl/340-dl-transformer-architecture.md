@@ -6,6 +6,10 @@ subsubgroup: Transformers
 
 Un token perd son ordre dans la séquence dès qu'on le traite en parallèle (contrairement à un RNN) — le **Positional Encoding** (appris, ou construit via des sinusoïdes) est donc **additionné** à l'embedding de chaque token pour réintroduire l'information de position.
 
+![Schéma simplifié : une position par token.](../../diagrams/nn-transformer.svg)
+
+Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
+
 > [!TIP]
 > La plupart des LLM utilisent plutôt **RoPE** (*Rotary Position Embedding*) : rien n'est ajouté à l'embedding, les vecteurs Q et K sont **tournés** d'un angle qui dépend de la position.
 

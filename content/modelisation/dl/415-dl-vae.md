@@ -6,6 +6,10 @@ subsubgroup: Autoencoder
 
 Un [autoencodeur](#dl-autoencoder) dont l'encodeur produit non pas un point mais une **loi** (moyenne $\mu$, écart-type $\sigma$) dans l'espace latent. L'espace devient continu : on peut y tirer un point et le décoder pour **générer**.
 
+![L'encodeur produit une loi, dans laquelle on tire z.](../../diagrams/nn-vae.svg)
+
+Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
+
 La loss additionne la **reconstruction** et un terme [KL](#proba-entropie-kl) qui rapproche chaque loi latente de la loi normale centrée réduite.
 
 ```math

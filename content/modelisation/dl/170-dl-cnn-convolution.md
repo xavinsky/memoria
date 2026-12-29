@@ -6,6 +6,10 @@ subsubgroup: CNN
 
 [[P:Conv2D]]
 
+![Chaque neurone de convolution ne voit qu'une partie de l'entrée.](../../diagrams/nn-cnn.svg)
+
+Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
+
 Une **convolution** fait glisser un petit **kernel** (ex: 3×3) sur l'image : à chaque position, elle multiplie terme à terme (≠ produit matriciel) le kernel et la portion d'image qu'il recouvre, puis somme le résultat — ce qui produit une valeur en sortie par position.
 
 1. Multiplication élément par élément entre le kernel et la sous-partie de l'image qu'il recouvre
