@@ -1,0 +1,60 @@
+<svg viewBox="0 0 720 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Word2Vec : CBOW et Skip-gram">
+<line x1="80" y1="60" x2="185" y2="75" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="60" x2="185" y2="105" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="60" x2="185" y2="135" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="90" x2="185" y2="75" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="90" x2="185" y2="105" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="90" x2="185" y2="135" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="120" x2="185" y2="75" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="120" x2="185" y2="105" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="120" x2="185" y2="135" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="150" x2="185" y2="75" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="150" x2="185" y2="105" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="80" y1="150" x2="185" y2="135" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="185" y1="75" x2="290" y2="105" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="185" y1="105" x2="290" y2="105" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="185" y1="135" x2="290" y2="105" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="430" y1="105" x2="535" y2="75" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="430" y1="105" x2="535" y2="105" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="430" y1="105" x2="535" y2="135" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="535" y1="75" x2="640" y2="60" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="535" y1="75" x2="640" y2="90" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="535" y1="75" x2="640" y2="120" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="535" y1="75" x2="640" y2="150" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="535" y1="105" x2="640" y2="60" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="535" y1="105" x2="640" y2="90" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="535" y1="105" x2="640" y2="120" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="535" y1="105" x2="640" y2="150" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="535" y1="135" x2="640" y2="60" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="535" y1="135" x2="640" y2="90" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="535" y1="135" x2="640" y2="120" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="535" y1="135" x2="640" y2="150" style="stroke:var(--muted);stroke-width:1"/>
+<circle cx="80" cy="60" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="80" cy="90" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="80" cy="120" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="80" cy="150" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="185" cy="75" r="8" style="fill:var(--sec4);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="185" cy="105" r="8" style="fill:var(--sec4);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="185" cy="135" r="8" style="fill:var(--sec4);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="290" cy="105" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="430" cy="105" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="535" cy="75" r="8" style="fill:var(--sec4);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="535" cy="105" r="8" style="fill:var(--sec4);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="535" cy="135" r="8" style="fill:var(--sec4);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="640" cy="60" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="640" cy="90" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="640" cy="120" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="640" cy="150" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="175.9" cy="209" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="263.5" cy="209" r="8" style="fill:var(--sec4);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="476.5" cy="209" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<text x="185" y="18" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">CBOW</text>
+<text x="535" y="18" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Skip-gram</text>
+<text x="80" y="185" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">voisins</text>
+<text x="290" y="185" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">mot</text>
+<text x="430" y="185" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">mot</text>
+<text x="640" y="185" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">voisins</text>
+<text x="189.9" y="213" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Entrée</text>
+<text x="277.5" y="213" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Couche cachée = embedding</text>
+<text x="490.5" y="213" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Sortie</text>
+</svg>

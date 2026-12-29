@@ -6,6 +6,10 @@ subsubgroup: NLP
 
 [[P:Word2Vec]]
 
+![CBOW devine le mot à partir des voisins, skip-gram l'inverse.](../../diagrams/nn-word2vec.svg)
+
+CBOW devine le mot à partir des voisins, skip-gram l'inverse. Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
+
 Option 2 : apprendre (ou charger) un embedding **indépendant** de la tâche, entraîné une fois pour toutes sur un grand corpus, puis le réutiliser tel quel ([Transfer Learning](#dl-cnn-transfer-learning)).
 
 **Word2Vec** entraîne ce type d'embedding à partir des voisins immédiats de chaque mot (la **fenêtre**, ou window) : **CBOW** prédit le mot à partir de ses voisins, **skip-gram** les voisins à partir du mot — la couche cachée de ce réseau auxiliaire, une fois entraînée, **est** l'embedding : chaque mot y est représenté par son vecteur de poids appris.

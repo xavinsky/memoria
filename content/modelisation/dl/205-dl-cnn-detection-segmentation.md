@@ -11,6 +11,10 @@ subsubgroup: CNN
 - **Segmentation d'instances** : un masque par objet
 :::
 
+![U-Net : les traits pointillés recopient les détails d'un même niveau vers le décodeur.](../../diagrams/nn-unet.svg)
+
+U-Net : les traits pointillés recopient les détails d'un même niveau vers le décodeur. Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
+
 | Famille | Exemples | Idée |
 |---|---|---|
 | Détecteur en une étape | **YOLO**, SSD | boîtes et classes prédites en une passe ; rapide |

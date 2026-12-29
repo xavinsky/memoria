@@ -1,0 +1,90 @@
+<svg viewBox="0 0 720 228" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Transfer learning : couches figées, couches dégelées et nouvelle tête">
+<line x1="90" y1="39" x2="200" y2="39" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="90" y1="39" x2="200" y2="67" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="90" y1="67" x2="200" y2="39" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="90" y1="67" x2="200" y2="67" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="90" y1="67" x2="200" y2="95" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="90" y1="95" x2="200" y2="67" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="90" y1="95" x2="200" y2="95" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="90" y1="95" x2="200" y2="123" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="90" y1="123" x2="200" y2="95" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="90" y1="123" x2="200" y2="123" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="90" y1="123" x2="200" y2="151" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="90" y1="151" x2="200" y2="123" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="90" y1="151" x2="200" y2="151" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="200" y1="39" x2="300" y2="50" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="200" y1="39" x2="300" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="200" y1="67" x2="300" y2="50" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="200" y1="67" x2="300" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="200" y1="67" x2="300" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="200" y1="95" x2="300" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="200" y1="95" x2="300" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="200" y1="95" x2="300" y2="140" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="200" y1="123" x2="300" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="200" y1="123" x2="300" y2="140" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="200" y1="151" x2="300" y2="140" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="300" y1="50" x2="400" y2="50" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="300" y1="50" x2="400" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="300" y1="80" x2="400" y2="50" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="300" y1="80" x2="400" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="300" y1="80" x2="400" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="300" y1="110" x2="400" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="300" y1="110" x2="400" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="300" y1="110" x2="400" y2="140" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="300" y1="140" x2="400" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="300" y1="140" x2="400" y2="140" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="400" y1="50" x2="510" y2="65" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="400" y1="50" x2="510" y2="95" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="400" y1="50" x2="510" y2="125" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="400" y1="80" x2="510" y2="65" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="400" y1="80" x2="510" y2="95" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="400" y1="80" x2="510" y2="125" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="400" y1="110" x2="510" y2="65" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="400" y1="110" x2="510" y2="95" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="400" y1="110" x2="510" y2="125" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="400" y1="140" x2="510" y2="65" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="400" y1="140" x2="510" y2="95" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="400" y1="140" x2="510" y2="125" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="510" y1="65" x2="610" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="510" y1="65" x2="610" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="510" y1="95" x2="610" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="510" y1="95" x2="610" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="510" y1="125" x2="610" y2="80" style="stroke:var(--muted);stroke-width:1"/>
+<line x1="510" y1="125" x2="610" y2="110" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="178" y="22" width="244" height="146" style="fill:none;stroke:var(--muted);stroke-dasharray:3 3"/>
+<circle cx="90" cy="39" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="90" cy="67" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="90" cy="95" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="90" cy="123" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="90" cy="151" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="200" cy="39" r="8" style="fill:var(--muted);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="200" cy="67" r="8" style="fill:var(--muted);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="200" cy="95" r="8" style="fill:var(--muted);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="200" cy="123" r="8" style="fill:var(--muted);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="200" cy="151" r="8" style="fill:var(--muted);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="300" cy="50" r="8" style="fill:var(--muted);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="300" cy="80" r="8" style="fill:var(--muted);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="300" cy="110" r="8" style="fill:var(--muted);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="300" cy="140" r="8" style="fill:var(--muted);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="400" cy="50" r="8" style="fill:var(--sec3);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="400" cy="80" r="8" style="fill:var(--sec3);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="400" cy="110" r="8" style="fill:var(--sec3);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="400" cy="140" r="8" style="fill:var(--sec3);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="510" cy="65" r="8" style="fill:var(--sec4);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="510" cy="95" r="8" style="fill:var(--sec4);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="510" cy="125" r="8" style="fill:var(--sec4);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="610" cy="80" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="610" cy="110" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="42.1" cy="212" r="8" style="fill:var(--sec1);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="129.7" cy="212" r="8" style="fill:var(--muted);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="204.1" cy="212" r="8" style="fill:var(--sec3);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="390.7" cy="212" r="8" style="fill:var(--sec4);stroke:var(--ink);stroke-width:.8"/>
+<circle cx="610.3" cy="212" r="8" style="fill:var(--accent);stroke:var(--ink);stroke-width:.8"/>
+<text x="300" y="183" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">convolutions du modèle pré-entraîné</text>
+<text x="510" y="183" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">tête remplacée</text>
+<text x="56.1" y="216" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Entrée</text>
+<text x="143.7" y="216" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Figé</text>
+<text x="218.1" y="216" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Dégelé au fine-tuning</text>
+<text x="404.7" y="216" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Nouvelle couche, entraînée</text>
+<text x="624.3" y="216" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">Sortie</text>
+</svg>

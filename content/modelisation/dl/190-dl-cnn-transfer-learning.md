@@ -9,6 +9,10 @@ subsubgroup: CNN
 - **Dernières couches de convolution** : voient une zone plus large de l'image (champ récepteur) et capturent des motifs plus globaux et abstraits (parties d'objets) — plus de filtres (128, 256...)
 :::
 
+![On réutilise les convolutions et on remplace la tête de classification.](../../diagrams/nn-transfert.svg)
+
+On réutilise les convolutions et on remplace la tête de classification. Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
+
 Ré-entraîner depuis zéro un réseau au niveau des architectures de référence (ResNet, EfficientNet, ConvNeXt, Vision Transformer) est coûteux en temps de calcul et demande énormément de données. Le **Transfer Learning** réutilise à la place les couches de convolution d'un modèle déjà entraîné sur un très grand dataset d'images (ex: ImageNet) — ces couches savent déjà extraire des patterns visuels génériques.
 
 1. Charger un modèle pré-entraîné (ex: EfficientNet, ResNet50) et **freezer** (geler) ses couches de convolution — leurs poids ne sont plus mis à jour pendant `model.fit()`
