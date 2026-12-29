@@ -129,6 +129,51 @@ Sur les 13 points des dessins de la [régression linéaire](#ml-linear-regressio
 $\bar y \approx 4{,}92$, $\hat\beta_1 = 80{,}75 / 97{,}51 \approx 0{,}83$ et $\hat\beta_0 \approx 0{,}92$. La pente 0,83
 est bien celle que la descente de gradient approche.
 
+### Exemple d'application
+
+La formule se calcule en une suite d'opérations, sans boucle ni essais. Sur quatre points :
+
+| $x$ | $y$ |
+|---|---|
+| 1 | 2 |
+| 2 | 3 |
+| 3 | 5 |
+| 4 | 6 |
+
+**1. Construire $X$ et $y$.** À $x$ s'ajoute une colonne de 1, pour la constante $\beta_0$.
+
+```math
+X = \begin{pmatrix}1 & 1\\ 1 & 2\\ 1 & 3\\ 1 & 4\end{pmatrix}
+\qquad
+y = \begin{pmatrix}2\\ 3\\ 5\\ 6\end{pmatrix}
+```
+
+**2. Calculer $X^\top X$ et $X^\top y$.** Ce ne sont que des sommes.
+
+```math
+X^\top X = \begin{pmatrix}n & \sum x_i\\ \sum x_i & \sum x_i^2\end{pmatrix} = \begin{pmatrix}4 & 10\\ 10 & 30\end{pmatrix}
+\qquad
+X^\top y = \begin{pmatrix}\sum y_i\\ \sum x_i y_i\end{pmatrix} = \begin{pmatrix}16\\ 47\end{pmatrix}
+```
+
+**3. Inverser $X^\top X$.** Pour un tableau 2 × 2, on échange les termes de la diagonale, on change le signe des deux
+autres et on divise par le déterminant, $4 \times 30 - 10 \times 10 = 20$.
+
+```math
+(X^\top X)^{-1} = \frac{1}{20}\begin{pmatrix}30 & -10\\ -10 & 4\end{pmatrix}
+```
+
+**4. Multiplier les deux résultats.**
+
+```math
+\hat\beta = \frac{1}{20}\begin{pmatrix}30 & -10\\ -10 & 4\end{pmatrix}\begin{pmatrix}16\\ 47\end{pmatrix}
+= \frac{1}{20}\begin{pmatrix}10\\ 28\end{pmatrix} = \begin{pmatrix}0{,}5\\ 1{,}4\end{pmatrix}
+```
+
+Le modèle est $\hat y = 0{,}5 + 1{,}4\,x$ : pour $x = 5$, il prédit 7,5.
+
+Avec plusieurs variables, les étapes sont les mêmes sur un tableau plus grand.
+
 ### En pratique
 
 `.fit()` calcule le même résultat **sans inverser** $X^\top X$ (décomposition SVD : `lstsq` dans scikit-learn,
