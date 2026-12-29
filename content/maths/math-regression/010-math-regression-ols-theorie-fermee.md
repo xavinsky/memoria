@@ -56,6 +56,8 @@ Posons $a = X^\top y$ et $M = X^\top X$, une matrice symétrique. On dérive par
 \frac{\partial}{\partial \beta_j} \Big( \sum_k \sum_l \beta_k M_{kl} \beta_l \Big) = \sum_l M_{jl}\beta_l + \sum_k \beta_k M_{kj} = 2\,(M\beta)_j
 ```
 
+Le même gradient, obtenu terme par terme avec un exemple chiffré : [règle de la chaîne sur la SSR](#math-regression-ssr-chain-rule).
+
 Le terme $y^\top y$ ne dépend pas de $\beta$. En rangeant toutes les dérivées dans un vecteur, le gradient est :
 
 ```math

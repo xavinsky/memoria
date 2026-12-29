@@ -4,6 +4,8 @@ intro: Pourquoi ŷᵢ reste tel quel à une étape de la dérivation, puis se re
 notations: true
 ---
 
+Cette page calcule le gradient. Pour aller jusqu'aux coefficients qui l'annulent : [solution exacte](#math-regression-ols-theorie-fermee).
+
 ::::derivation
 
 :::step Rappel — la règle de la chaîne, en plus simple
