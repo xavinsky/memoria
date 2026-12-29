@@ -1,7 +1,7 @@
 <svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Régression linéaire : observations, droite et écarts">
 <line x1="90.0" y1="30.0" x2="90.0" y2="260.0" style="stroke:var(--muted);stroke-width:1.2"/>
 <line x1="90.0" y1="260.0" x2="640.0" y2="260.0" style="stroke:var(--muted);stroke-width:1.2"/>
-<text x="640" y="278" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">x : la variable connue</text>
+<text x="640" y="278" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">x : la seule variable du modèle</text>
 <text x="96" y="30" text-anchor="start" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">y : la valeur à prédire</text>
 <line x1="117.0" y1="224.8" x2="117.0" y2="230.6" style="stroke:var(--sec3);stroke-width:1.6"/>
 <line x1="154.8" y1="229.2" x2="154.8" y2="217.8" style="stroke:var(--sec3);stroke-width:1.6"/>

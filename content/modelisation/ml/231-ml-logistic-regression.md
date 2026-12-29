@@ -11,6 +11,9 @@ la même somme pondérée que la [régression linéaire](#ml-linear-regression),
 
 ![La régression linéaire et la régression logistique côte à côte](../../diagrams/ml-linear-logistic.svg)
 
+**Les graphes montrent des modèles à une variable** : avec deux variables, le seuil de décision devient une droite
+dans le plan ; au-delà, un hyperplan.
+
 La sigmoïde donne une probabilité ; au seuil de 0,5, elle tranche entre les deux classes. Les points entourés sont mal
 classés.
 

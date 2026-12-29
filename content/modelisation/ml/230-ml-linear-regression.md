@@ -21,6 +21,10 @@ Obtenir le modèle, c'est trouver les coefficients $\beta$ à partir d'observati
 
 ![Observations, droite et écarts](../../diagrams/ml-linear-regression.svg)
 
+**Le graphe montre un modèle à une variable** ($p = 1$) : une entrée $x$, une sortie $y$, et deux coefficients,
+$\beta_0$ et $\beta_1$. Avec deux variables, la droite devient un plan ; au-delà, un hyperplan, qui ne se dessine plus
+mais se calcule de la même façon.
+
 Chaque observation est à une certaine distance de la droite : l'écart. L'erreur du modèle est la moyenne des écarts au
 carré ([MSE](#ml-metrics-regression)), et la meilleure droite est celle qui la rend la plus petite.
 
