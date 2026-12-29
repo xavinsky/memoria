@@ -48,6 +48,8 @@ part de chaque pénalité dans ElasticNet.
 |---|---|---|
 | $X^\top$ | X transposé | $X$ dont les lignes deviennent les colonnes |
 | $(X^\top X)^{-1}$ | | l'inverse de la matrice $X^\top X$, l'équivalent de « diviser par » pour un tableau |
+| $\lVert v \rVert^2$ | norme de v au carré | la somme des carrés des éléments de $v$, égale à $v^\top v$ |
+| $u$ | | le vecteur des erreurs, $y - X\beta$ |
 
 ### Classification
 
