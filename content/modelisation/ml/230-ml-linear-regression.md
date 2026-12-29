@@ -17,26 +17,7 @@ premier modèle à essayer avant d'aller vers plus complexe.
 
 Obtenir le modèle, c'est trouver les coefficients $\beta$ à partir d'observations dont on connaît la réponse.
 
-#### Les notations
-
-| Symbole | Se lit | Ce que c'est |
-|---|---|---|
-| $n$ | | le nombre d'observations (les lignes du tableau de données) |
-| $p$ | | le nombre de variables |
-| $x$ | | une variable connue, par exemple la surface ; $x_1, x_2$ quand il y en a plusieurs |
-| $x_i$ | x indice i | la valeur de $x$ pour l'observation numéro $i$ |
-| $\bar x$ | x barre | la moyenne des $x$ |
-| $X$ | grand X | le tableau de toutes les variables : $n$ lignes, et $p + 1$ colonnes avec la colonne de 1 |
-| $y$ | | la vraie valeur, celle qu'on veut apprendre à prédire (le prix) |
-| $\hat y$ | y chapeau | la valeur prédite par le modèle |
-| $e_i$ | | l'écart de l'observation $i$ : $\hat y_i - y_i$ |
-| $\beta_0$ | bêta zéro | la constante, ou ordonnée à l'origine : la valeur prédite quand les variables valent 0 |
-| $\beta_1$ | bêta un | le coefficient de $x_1$ : la pente, quand il n'y a qu'une variable |
-| $\beta$ | bêta | tous les coefficients réunis, de $\beta_0$ à $\beta_p$ |
-| $g$ | | le gradient : dans quel sens et à quel point l'erreur change quand on modifie un coefficient |
-| $\alpha$ | alpha | le taux d'apprentissage : la longueur du pas à chaque correction |
-| $X^\top$ | X transposé | $X$ dont les lignes deviennent les colonnes |
-| $(X^\top X)^{-1}$ | | l'inverse de la matrice $X^\top X$, l'équivalent de « diviser par » pour un tableau |
+Les symboles des formules sont définis dans [Notations](#math-notations).
 
 ### 2. Mesurer l'erreur
 

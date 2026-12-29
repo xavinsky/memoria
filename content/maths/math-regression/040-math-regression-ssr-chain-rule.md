@@ -3,6 +3,8 @@ title: Chain rule appliquée à la SSR — pas à pas
 intro: Pourquoi ŷᵢ reste tel quel à une étape de la dérivation, puis se retrouve remplacé par β₀+β₁X₁ juste après — sans que ce soit une incohérence.
 ---
 
+Les symboles des formules sont définis dans [Notations](#math-notations).
+
 ::::derivation
 
 :::step Rappel — la règle de la chaîne, en plus simple

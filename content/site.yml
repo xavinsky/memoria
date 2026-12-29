@@ -36,6 +36,7 @@ pages:
 - key: maths
   label: Maths
   groups:
+    notations: Notations
     stats-desc: Statistiques descriptives
     proba: Probabilités & lois
     inference: Inférence statistique

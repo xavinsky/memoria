@@ -2,6 +2,8 @@
 title: Régression logistique — MLE et log-vraisemblance
 ---
 
+Les symboles des formules sont définis dans [Notations](#math-notations).
+
 ```math
 L(\beta) = \prod_{i=1}^n \hat p_i^{\,y_i}(1-\hat p_i)^{1-y_i}
 ```

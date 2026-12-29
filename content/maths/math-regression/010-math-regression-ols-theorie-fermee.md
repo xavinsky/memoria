@@ -2,6 +2,8 @@
 title: Régression linéaire (OLS) — solution mathématique
 ---
 
+Les symboles des formules sont définis dans [Notations](#math-notations).
+
 ```math
 Y = X\beta + u
 ```

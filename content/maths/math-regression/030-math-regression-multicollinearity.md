@@ -2,6 +2,8 @@
 title: Multicolinéarité — VIF
 ---
 
+Les symboles des formules sont définis dans [Notations](#math-notations).
+
 **Multicolinéarité** — redondance entre **plusieurs** features, au-delà des simples paires détectées par une matrice de corrélation classique (deux features peuvent être peu corrélées entre elles individuellement, mais l'une être presque entièrement prédite par une **combinaison** des autres).
 
 > [!WARNING]

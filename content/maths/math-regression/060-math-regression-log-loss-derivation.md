@@ -3,6 +3,8 @@ title: Log Loss / Cross-Entropy — dérivation pas à pas
 intro: D'où vient la formule −1/n Σ [yᵢ log(ŷᵢ) + (1−yᵢ) log(1−ŷᵢ)], et pourquoi yᵢ et (1−yᵢ) y jouent le rôle d'interrupteurs.
 ---
 
+Les symboles des formules sont définis dans [Notations](#math-notations).
+
 ::::derivation
 
 :::step Le problème posé
