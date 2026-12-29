@@ -5,7 +5,8 @@ title: MemorIA
 
 # Réglages du moteur de publication (moteur-publication). Les chemins sont relatifs à la racine du dépôt.
 moteur:
-  format: cartes
+  habillage: blocs
+  blocs: [maths, badges, compare, categorie, derivation, refs, syntaxes]
   groupe: groupe_tekio
   nom: MemorIA
   cle: memo                       # préfixe des préférences du navigateur (zoom, thème, menu)
