@@ -42,9 +42,10 @@ carré ([MSE](#ml-metrics-regression)), et la meilleure droite est celle qui la 
 activation) y va par corrections : la pente de la courbe des écarts indique dans quel sens corriger, et de combien.
 Ici seule la pente de la droite varie.
 
-#### Redresser la droite, pas à pas
+#### La descente de gradient : redresser la droite pas à pas
 
-À chaque étape, on refait quatre choses :
+La solution exacte donne la droite d'un coup ; la descente de gradient, elle, avance par étapes. À chacune, on refait
+quatre choses :
 
 1. **Mesurer l'écart** de chaque point : $e_i = \hat y_i - y_i$, négatif quand la droite passe sous le point.
 2. **Voir dans quel sens tourner.** Chaque point tire la droite vers lui, d'autant plus fort que son écart est grand et
