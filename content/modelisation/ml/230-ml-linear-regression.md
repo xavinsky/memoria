@@ -25,6 +25,12 @@ Obtenir le modèle, c'est trouver les coefficients $\beta$ à partir d'observati
 $\beta_0$ et $\beta_1$. Avec deux variables, la droite devient un plan ; au-delà, un hyperplan, qui ne se dessine plus
 mais se calcule de la même façon.
 
+![Deux variables : le modèle est un plan](../../diagrams/ml-linear-regression-2d.svg)
+
+Exemple à deux variables, avec des données inventées : le prix d'un logement selon sa surface et son nombre de pièces.
+Chaque coefficient se lit à variable voisine constante : $\beta_1$ est le prix d'une unité de surface en plus, à nombre
+de pièces égal.
+
 Chaque observation est à une certaine distance de la droite : l'écart. L'erreur du modèle est la moyenne des écarts au
 carré ([MSE](#ml-metrics-regression)), et la meilleure droite est celle qui la rend la plus petite.
 
