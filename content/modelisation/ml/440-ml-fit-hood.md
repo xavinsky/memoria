@@ -1,6 +1,7 @@
 ---
 title: Que fait .fit() ? — hypothèse, loss, solver
 subgroup: Entraînement (fit)
+notations: true
 ---
 
 Tout modèle s'écrit comme une fonction d'**hypothèse h** appliquée à X, paramétrée par β.

@@ -1,6 +1,7 @@
 ---
 title: Métriques de régression
 subgroup: Métriques
+notations: true
 ---
 
 Mesurent l'écart entre prédiction et réalité pour une target continue — calculées après `.fit()`, pour **évaluer** le modèle (cf. [Choisir sa métrique](#ml-choose-metric), pour le critère de choix).

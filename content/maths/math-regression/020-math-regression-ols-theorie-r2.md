@@ -1,8 +1,7 @@
 ---
 title: Régression linéaire (OLS) — R² et diagnostic des résidus
+notations: true
 ---
-
-Les symboles des formules sont définis dans [Notations](#math-notations).
 
 ```math
 R^2 = 1 - \dfrac{\sum (y_i - \hat y_i)^2}{\sum (y_i - \bar y)^2}

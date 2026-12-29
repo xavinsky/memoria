@@ -34,6 +34,13 @@ Les coefficients sont parfois notés $\theta$ (thêta) au lieu de $\beta$.
 |---|---|---|
 | $g$ | | le gradient : dans quel sens et à quel point l'erreur change quand on modifie un coefficient |
 | $\alpha$ | alpha | le taux d'apprentissage : la longueur du pas à chaque correction |
+| $\eta$ | êta | autre nom du taux d'apprentissage |
+| $L$ | | la fonction de perte (*loss*) : le nombre qui mesure l'erreur du modèle |
+| $\nabla L$ | nabla L | le gradient de la perte, pour tous les coefficients à la fois |
+| $\beta^{(k)}$ | | les coefficients après $k$ corrections |
+
+Dans la régularisation (Ridge, Lasso), $\alpha$ désigne autre chose : la force de la pénalité ; et $\lambda$ (lambda) la
+part de chaque pénalité dans ElasticNet.
 
 ### Matrices
 

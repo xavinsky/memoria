@@ -1,6 +1,7 @@
 ---
 title: Log loss — classification
 subgroup: Entraînement (fit)
+notations: true
 ---
 
 ```math

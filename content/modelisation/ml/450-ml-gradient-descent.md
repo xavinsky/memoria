@@ -1,6 +1,7 @@
 ---
 title: Descente de gradient
 subgroup: Entraînement (fit)
+notations: true
 ---
 
 Descend itérativement la Loss Function en suivant la pente inverse de son gradient.

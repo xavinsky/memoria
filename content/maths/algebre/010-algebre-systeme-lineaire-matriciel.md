@@ -1,5 +1,6 @@
 ---
 title: Résoudre un système linéaire par inversion de matrice
+notations: true
 ---
 
 ```math

@@ -2,6 +2,7 @@
 title: Régression linéaire
 subgroup: Modèles
 subsubgroup: Modèles linéaires
+notations: true
 ---
 
 [[P:LinearRegression]]
@@ -16,8 +17,6 @@ premier modèle à essayer avant d'aller vers plus complexe.
 ```
 
 Obtenir le modèle, c'est trouver les coefficients $\beta$ à partir d'observations dont on connaît la réponse.
-
-Les symboles des formules sont définis dans [Notations](#math-notations).
 
 ### 2. Mesurer l'erreur
 

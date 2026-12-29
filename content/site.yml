@@ -19,6 +19,7 @@ moteur:
   marque: "<div class=\"marque\"><a href=\"./\" title=\"Accueil\">Memoℝ<sup>IA</sup></a></div>"
   lexique_titre: Lexique de l'IA et de la data science
   lexique_description: "Lexique de l'IA, du Machine Learning et du MLOps : {n} termes et sigles définis."
+  notations: math-notations
   redirections:
     code.html: {url: "https://tekio.org/codia/", titre: "Codia : générateur de code", libelle: Codia}
     ml-linear-logistic.html: {url: "https://tekio.org/memoria/ml-linear-regression.html", titre: "Régression linéaire", libelle: Régression linéaire}

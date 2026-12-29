@@ -1,6 +1,7 @@
 ---
 title: Fonctions de perte (loss) — régression
 subgroup: Entraînement (fit)
+notations: true
 ---
 
 > [!TIP]

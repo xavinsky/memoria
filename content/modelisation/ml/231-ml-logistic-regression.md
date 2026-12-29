@@ -2,6 +2,7 @@
 title: Régression logistique
 subgroup: Modèles
 subsubgroup: Modèles linéaires
+notations: true
 ---
 
 [[P:LogisticRegression]]
@@ -20,8 +21,6 @@ classés.
 ```math
 \hat p = \sigma(X\beta) = \dfrac{1}{1+e^{-X\beta}}
 ```
-
-Les symboles ($\hat p$, $\sigma$, $X\beta$) sont définis dans [Notations](#math-notations).
 
 ### Ce qui change par rapport à la régression linéaire
 
