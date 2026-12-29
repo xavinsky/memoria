@@ -6,6 +6,11 @@ subsubgroup: Modèles linéaires
 
 [[P:LinearRegression]] · [[P:LogisticRegression]]
 
+![Droite des moindres carrés et sigmoïde](../../diagrams/ml-linear-logistic.svg)
+
+La droite est celle qui rend les écarts au carré les plus petits. La sigmoïde donne une probabilité ; au seuil de 0,5,
+elle tranche entre les deux classes. Les points entourés sont mal classés.
+
 Les deux modèles les plus simples, et les premiers à essayer avant d'aller vers plus complexe — combinent tous deux linéairement les features ($X\beta$), mais diffèrent dans la façon de passer de cette combinaison à la prédiction.
 
 ```math
