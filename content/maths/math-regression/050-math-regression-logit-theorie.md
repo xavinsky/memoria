@@ -7,6 +7,8 @@ notations: true
 L(\beta) = \prod_{i=1}^n \hat p_i^{\,y_i}(1-\hat p_i)^{1-y_i}
 ```
 
+La probabilité prédite est $\hat p_i = \sigma(x_i \beta)$, où $\sigma$ est la [sigmoïde](#math-regression-sigmoide).
+
 **Vraisemblance (likelihood)** d'un modèle de Bernoulli ($y_i\in\{0,1\}$ : classe réelle, $\hat p_i$ : probabilité prédite) — produit des probabilités de Bernoulli de chaque observation. Contrairement à l'OLS (minimiser une somme de carrés), la régression logistique n'a pas de solution fermée : les coefficients sont estimés en maximisant cette vraisemblance (MLE, cf. [Théorème de Bayes](#proba-bayes-naive-bayes)), par une méthode itérative.
 
 ```math

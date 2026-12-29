@@ -22,6 +22,8 @@ classés.
 \hat p = \sigma(X\beta) = \dfrac{1}{1+e^{-X\beta}}
 ```
 
+D'où vient cette formule, et sa dérivée : [Sigmoïde](#math-regression-sigmoide).
+
 ### Ce qui change par rapport à la régression linéaire
 
 | | Régression linéaire | Régression logistique |
