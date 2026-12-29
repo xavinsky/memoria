@@ -21,6 +21,14 @@ classés.
 \hat p = \sigma(X\beta) = \dfrac{1}{1+e^{-X\beta}}
 ```
 
+| Symbole | Se lit | Ce que c'est |
+|---|---|---|
+| $y$ | | la vraie classe : 0 ou 1 |
+| $\hat p$ | p chapeau | la probabilité prédite d'être dans la classe 1 |
+| $X\beta$ | | la somme pondérée des variables, la même qu'en [régression linéaire](#ml-linear-regression) |
+| $\sigma$ | sigma | la sigmoïde, qui ramène tout nombre entre 0 et 1 |
+| $e$ | | la constante d'Euler, environ 2,718 |
+
 ### Ce qui change par rapport à la régression linéaire
 
 | | Régression linéaire | Régression logistique |
