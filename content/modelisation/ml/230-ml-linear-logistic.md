@@ -17,6 +17,8 @@ elle tranche entre les deux classes. Les points entourés sont mal classés.
 activation) y va par corrections : la pente de la courbe des écarts indique dans quel sens corriger, et de combien.
 Ici seule la pente de la droite varie.
 
+![Les deux algorithmes](../../diagrams/ml-linear-algorithm.svg)
+
 Les deux modèles les plus simples, et les premiers à essayer avant d'aller vers plus complexe — combinent tous deux linéairement les features ($X\beta$), mais diffèrent dans la façon de passer de cette combinaison à la prédiction.
 
 ```math

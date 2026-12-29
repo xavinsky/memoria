@@ -1,0 +1,74 @@
+<svg viewBox="0 0 720 655" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Algorithmes de la régression linéaire : solution exacte et descente de gradient">
+<text x="175" y="22" text-anchor="middle" style="fill:var(--accent);font-size:14px;font-family:var(--font-body);font-weight:700">Solution exacte</text>
+<text x="535" y="22" text-anchor="middle" style="fill:var(--sec3);font-size:14px;font-family:var(--font-body);font-weight:700">Descente de gradient</text>
+<rect x="20.0" y="40" width="310" height="58" style="fill:none;stroke:var(--accent);stroke-width:1.5"/>
+<text x="175" y="59" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Données X et y</text>
+<text x="175" y="75" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">Un tableau des variables, une ligne par observation,</text>
+<text x="175" y="90" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">et la valeur à prédire pour chacune.</text>
+<path d="M 175 98 V 120" style="stroke:var(--muted);stroke-width:1.3;fill:none"/>
+<path d="M 175 120 l -4 -8 l 8 0 z" style="fill:var(--muted)"/>
+<rect x="20.0" y="120" width="310" height="58" style="fill:none;stroke:var(--accent);stroke-width:1.5"/>
+<text x="175" y="139" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Ajouter une colonne de 1</text>
+<text x="175" y="155" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">Elle permet à la droite de ne pas passer</text>
+<text x="175" y="170" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">par zéro : c’est l’ordonnée à l’origine.</text>
+<path d="M 175 178 V 200" style="stroke:var(--muted);stroke-width:1.3;fill:none"/>
+<path d="M 175 200 l -4 -8 l 8 0 z" style="fill:var(--muted)"/>
+<rect x="20.0" y="200" width="310" height="58" style="fill:none;stroke:var(--accent);stroke-width:1.5"/>
+<text x="175" y="219" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">β = (XᵀX)⁻¹ Xᵀy</text>
+<text x="175" y="235" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">La formule donne directement les coefficients</text>
+<text x="175" y="250" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">aux écarts au carré les plus petits.</text>
+<path d="M 175 258 V 280" style="stroke:var(--muted);stroke-width:1.3;fill:none"/>
+<path d="M 175 280 l -4 -8 l 8 0 z" style="fill:var(--muted)"/>
+<rect x="20.0" y="280" width="310" height="58" style="fill:none;stroke:var(--accent);stroke-width:1.5"/>
+<text x="175" y="299" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Modèle prêt : ŷ = Xβ</text>
+<text x="175" y="315" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">Un seul calcul, sans réglage. Il devient lourd</text>
+<text x="175" y="330" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">quand les variables sont très nombreuses.</text>
+<rect x="380.0" y="40" width="310" height="58" style="fill:none;stroke:var(--sec3);stroke-width:1.5"/>
+<text x="535" y="59" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Données X et y, avec la colonne de 1</text>
+<text x="535" y="75" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">Les variables sont mises à la même échelle,</text>
+<text x="535" y="90" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">sinon la descente avance mal.</text>
+<path d="M 535 98 V 120" style="stroke:var(--muted);stroke-width:1.3;fill:none"/>
+<path d="M 535 120 l -4 -8 l 8 0 z" style="fill:var(--muted)"/>
+<rect x="380.0" y="120" width="310" height="43" style="fill:none;stroke:var(--sec3);stroke-width:1.5"/>
+<text x="535" y="139" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Partir de β = 0</text>
+<text x="535" y="155" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">Une droite quelconque sert de départ.</text>
+<path d="M 535 163 V 185" style="stroke:var(--muted);stroke-width:1.3;fill:none"/>
+<path d="M 535 185 l -4 -8 l 8 0 z" style="fill:var(--muted)"/>
+<rect x="380.0" y="185" width="310" height="58" style="fill:none;stroke:var(--sec3);stroke-width:1.5"/>
+<text x="535" y="204" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Prédire : ŷ = Xβ</text>
+<text x="535" y="220" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">Ce que la droite actuelle répond</text>
+<text x="535" y="235" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">pour chaque observation.</text>
+<path d="M 535 243 V 265" style="stroke:var(--muted);stroke-width:1.3;fill:none"/>
+<path d="M 535 265 l -4 -8 l 8 0 z" style="fill:var(--muted)"/>
+<rect x="380.0" y="265" width="310" height="58" style="fill:none;stroke:var(--sec3);stroke-width:1.5"/>
+<text x="535" y="284" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Mesurer les écarts : e = ŷ − y</text>
+<text x="535" y="300" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">Positif si le modèle vise trop haut,</text>
+<text x="535" y="315" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">négatif s’il vise trop bas.</text>
+<path d="M 535 323 V 345" style="stroke:var(--muted);stroke-width:1.3;fill:none"/>
+<path d="M 535 345 l -4 -8 l 8 0 z" style="fill:var(--muted)"/>
+<rect x="380.0" y="345" width="310" height="58" style="fill:none;stroke:var(--sec3);stroke-width:1.5"/>
+<text x="535" y="364" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Gradient : g = (2/n) Xᵀe</text>
+<text x="535" y="380" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">Il dit comment l’erreur change quand on</text>
+<text x="535" y="395" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">modifie chaque coefficient.</text>
+<path d="M 535 403 V 425" style="stroke:var(--muted);stroke-width:1.3;fill:none"/>
+<path d="M 535 425 l -4 -8 l 8 0 z" style="fill:var(--muted)"/>
+<rect x="380.0" y="425" width="310" height="58" style="fill:none;stroke:var(--sec3);stroke-width:1.5"/>
+<text x="535" y="444" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Corriger : β = β − α g</text>
+<text x="535" y="460" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">On avance à l’opposé du gradient. α, le taux</text>
+<text x="535" y="475" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">d’apprentissage, fixe la longueur du pas.</text>
+<path d="M 535 483 V 505" style="stroke:var(--muted);stroke-width:1.3;fill:none"/>
+<path d="M 535 505 l -4 -8 l 8 0 z" style="fill:var(--muted)"/>
+<rect x="380.0" y="505" width="310" height="58" style="fill:none;stroke:var(--sec3);stroke-width:1.5"/>
+<text x="535" y="524" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">g presque nul ?</text>
+<text x="535" y="540" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">Le fond de la courbe est atteint quand</text>
+<text x="535" y="555" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">les corrections ne changent presque plus rien.</text>
+<path d="M 690 534.0 H 708 V 214.0 H 692" style="stroke:var(--muted);stroke-width:1.3;fill:none"/><path d="M 690 214.0 l 8 -4 l 0 8 z" style="fill:var(--muted)"/>
+<text x="701" y="550" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body);font-weight:700">non</text>
+<path d="M 535 563 V 587" style="stroke:var(--muted);stroke-width:1.3;fill:none"/>
+<path d="M 535 587 l -4 -8 l 8 0 z" style="fill:var(--muted)"/>
+<text x="550" y="578" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body);font-weight:700">oui</text>
+<rect x="380.0" y="587" width="310" height="58" style="fill:none;stroke:var(--sec3);stroke-width:1.5"/>
+<text x="535" y="606" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Modèle prêt : ŷ = Xβ</text>
+<text x="535" y="622" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">Le même résultat que la solution exacte,</text>
+<text x="535" y="637" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">à la précision près.</text>
+</svg>
