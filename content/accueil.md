@@ -73,13 +73,13 @@ Suivre les expériences, déployer, optimiser l'inférence, surveiller la dériv
 | [Maths](#maths) | statistiques, probabilités, inférence, algèbre linéaire, régression, signal | retrouver la fondation mathématique d'une notion |
 | [Industrialisation](#industrialisation) | LLM, RAG, agents, sécurité des modèles, MLOps, infrastructure et GPU | utiliser, déployer et surveiller un modèle entraîné |
 | [Syntaxes](#syntaxes) | appels de fonctions par librairie : NumPy, Pandas, Scikit-learn, Keras, LangChain... | copier la bonne syntaxe |
-| [Lexique](#lexique) | glossaire des termes et sigles, chacun lié à sa carte | une définition en une phrase |
+| [LexiquIA](#lexique) | glossaire des termes et sigles, chacun lié à sa carte | une définition en une phrase |
 | [Refs](#references) | documentation officielle, cheat sheets, articles, sources de données | aller plus loin |
 
 Python, SQL, Linux et le cloud sont supposés connus : seules leurs spécificités liées à l'IA sont traitées.
 
 ## Comment s'en servir
 
-- **Recherche** sur tout le site depuis le champ en haut à droite (touche `/`), y compris le Lexique.
+- **Recherche** sur tout le site depuis le champ en haut à droite (touche `/`), y compris les termes de LexiquIA.
 - **Liens croisés** : une carte renvoie vers les notions qu'elle utilise, d'un onglet à l'autre.
 - **Menu latéral** masquable (touche `M`), zoom et thème clair/sombre réglables.
