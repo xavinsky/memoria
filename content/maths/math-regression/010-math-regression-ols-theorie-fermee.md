@@ -104,7 +104,7 @@ SSR(\beta) = SSR(\hat\beta) + \lVert X(\beta - \hat\beta) \rVert^2 \;\geq\; SSR(
 ```
 
 Aucun $\beta$ ne fait mieux que $\hat\beta$, et l'égalité n'a lieu que pour $\beta = \hat\beta$. **C'est le minimum, et
-il est unique.** $\qquad\blacksquare$
+il est unique.**
 :::
 
 ::::

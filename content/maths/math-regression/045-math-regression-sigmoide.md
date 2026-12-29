@@ -50,7 +50,7 @@ p\,(1 + e^{X\beta}) = e^{X\beta}
 p = \frac{e^{X\beta}}{1 + e^{X\beta}} = \frac{1}{1 + e^{-X\beta}} = \sigma(X\beta)
 ```
 
-La sigmoïde est l'inverse du logit. $\qquad\blacksquare$
+La sigmoïde est l'inverse du logit.
 :::
 
 ::::
