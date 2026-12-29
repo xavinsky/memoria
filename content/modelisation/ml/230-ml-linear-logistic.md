@@ -11,6 +11,12 @@ subsubgroup: Modèles linéaires
 La droite est celle qui rend les écarts au carré les plus petits. La sigmoïde donne une probabilité ; au seuil de 0,5,
 elle tranche entre les deux classes. Les points entourés sont mal classés.
 
+![Deux façons de trouver la droite](../../diagrams/ml-gradient-descent.svg)
+
+`LinearRegression` calcule directement le minimum. La descente de gradient (`SGDRegressor`, ou un neurone sans
+activation) y va par corrections : la pente de la courbe des écarts indique dans quel sens corriger, et de combien.
+Ici seule la pente de la droite varie.
+
 Les deux modèles les plus simples, et les premiers à essayer avant d'aller vers plus complexe — combinent tous deux linéairement les features ($X\beta$), mais diffèrent dans la façon de passer de cette combinaison à la prédiction.
 
 ```math
