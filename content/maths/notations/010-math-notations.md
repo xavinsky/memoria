@@ -81,3 +81,17 @@ part de chaque pénalité dans ElasticNet.
 | $C_j$, $\lvert C_j \rvert$ | | le groupe $j$, son nombre de points |
 | $\Sigma$ | Sigma | la matrice de covariance (à ne pas confondre avec le signe de somme $\sum$) |
 | $\lambda$ | lambda | une valeur propre (PCA), un multiplicateur de Lagrange, un dosage selon la page |
+
+### Réseaux de neurones
+
+| Symbole | Se lit | Ce que c'est |
+|---|---|---|
+| $W_l$, $b_l$ | | les poids et les biais de la couche $l$ |
+| $z_l$, $a_l$ | | la somme pondérée et la sortie (après activation) de la couche $l$ |
+| $\theta$ | thêta | tous les paramètres du réseau |
+| $f$, $f'$ | | la fonction d'activation et sa dérivée |
+| $\delta_l$ | delta | la dérivée de la perte par rapport à $z_l$ |
+| $\odot$ | | le produit élément par élément |
+| $g_t$, $m_t$, $v_t$ | | le gradient à l'étape $t$, sa moyenne glissante, celle de son carré |
+| $\epsilon$ | epsilon | un très petit nombre, ou un bruit selon la page |
+| $\Phi$ | Phi | la fonction de répartition de la loi normale centrée réduite |

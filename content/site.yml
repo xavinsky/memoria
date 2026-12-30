@@ -44,6 +44,7 @@ pages:
     algebre: Algèbre linéaire
     math-regression: Régression
     math-ml: Modèles de ML
+    math-dl: Réseaux de neurones
     signal: Signal & Fourier
 - key: industrialisation
   label: Industrialisation

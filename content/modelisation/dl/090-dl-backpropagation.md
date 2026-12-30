@@ -1,18 +1,40 @@
 ---
 title: Forward & Backward Propagation
 subgroup: Optimisation
+notations: true
 ---
 
-Entraîner un réseau applique la même mécanique que [Gradient Descent](#ml-gradient-descent) à θ = **tous** les poids/biais du réseau — mais calculer $\nabla L$ pour des millions de paramètres demande une méthode spécifique : la **backpropagation**.
+Pour corriger les poids, il faut savoir comment la perte change avec **chacun** d'eux. La **rétropropagation** calcule
+toutes ces dérivées en une seule passe, de la sortie vers l'entrée.
 
-1. **Forward propagation** : le batch traverse le réseau couche par couche, produit $\hat y = f_{\theta^{(k)}}(X_{batch})$ puis la Loss $L(\theta^{(k)})$ — les calculs intermédiaires de chaque couche sont gardés en mémoire
-2. **Backward propagation** : le gradient $\nabla L$ est calculé en repartant de la sortie vers l'entrée, couche par couche, via la règle de la chaîne (dérivées composées)
-3. Mise à jour des poids : $\theta^{(k+1)} \leftarrow \text{Update}(\theta^{(k)}, \nabla L)$ — cf. [Gradient Descent](#ml-gradient-descent)
+![Aller et retour sur un petit réseau](../../diagrams/dl-backprop.svg)
 
-Calculer chaque dérivée partielle $\partial L/\partial\theta_i$ séparément demanderait un forward pass **par** paramètre. En repartant de la sortie, la règle de la chaîne permet de **réutiliser** les termes déjà calculés à la couche suivante — une seule passe backward donne **toutes** les dérivées, pour un coût proche d'un simple forward pass.
+### L'algorithme
 
-> [!TIP]
-> Popularisée en 1986 (Rumelhart, Hinton et Williams), cette astuce de calcul est à l'origine de l'essor des réseaux de neurones : elle rend entraînable un modèle à des millions de paramètres.
+1. **Aller** : calculer chaque couche à partir de la précédente et garder les valeurs intermédiaires.
+2. Calculer la dérivée de la perte par rapport à la sortie.
+3. **Retour** : pour chaque couche, de la dernière à la première, multiplier par la dérivée de l'activation puis par les
+   poids ([règle de la chaîne](#math-dl-backprop)).
+4. Mettre à jour tous les poids : $\theta \leftarrow \theta - \eta\, \nabla_\theta L$.
+
+### L'exemple en chiffres
+
+Entrée $x = 1$, cible $y = 1$, poids $w_1 = 0{,}5$, $b_1 = 0$, $w_2 = 2$, $b_2 = -0{,}5$, perte $\tfrac12(\hat y - y)^2$.
+
+| Dérivée | Calcul | Valeur |
+|---|---|---|
+| $\partial L / \partial \hat y$ | $\hat y - y$ | −0,255 |
+| $\partial L / \partial w_2$ | $(\hat y - y)\, h$ | −0,159 |
+| $\partial L / \partial h$ | $(\hat y - y)\, w_2$ | −0,510 |
+| $\partial L / \partial z$ | $\partial L/\partial h \times h(1-h)$ | −0,120 |
+| $\partial L / \partial w_1$ | $\partial L/\partial z \times x$ | −0,120 |
+
+Une mise à jour avec $\eta = 0{,}5$ donne $w_1 = 0{,}560$, $b_1 = 0{,}060$, $w_2 = 2{,}079$, $b_2 = -0{,}372$, et la
+perte tombe de 0,0325 à 0,0002.
+
+Calculer chaque dérivée séparément demanderait une passe par paramètre. En repartant de la sortie, chaque résultat sert
+au suivant : le tout coûte à peu près deux passes.
 
 > [!WARNING]
-> **Vanishing gradient** — en repartant de la sortie, chaque multiplication de la règle de la chaîne peut réduire la magnitude du gradient. Les poids des **premières** couches (les plus loin de la sortie) reçoivent donc un gradient plus faible et sont plus difficiles à mettre à jour que ceux des dernières couches.
+> **Gradient qui s'éteint** : multipliées couche après couche, les dérivées peuvent devenir minuscules, et les premières
+> couches n'apprennent plus ([pourquoi](#math-dl-activations)).

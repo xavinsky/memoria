@@ -1,29 +1,56 @@
 ---
 title: Neurone, Layer, Réseau de neurones
 subgroup: Fondamentaux
+notations: true
 ---
 
-Un **neurone** = une régression linéaire suivie d'une fonction d'activation non-linéaire — brique de base de tout réseau de neurones.
+Un **neurone** fait deux choses : une somme pondérée de ses entrées, comme une
+[régression linéaire](#ml-linear-regression), puis une fonction d'**activation** non linéaire.
+
+![Un neurone](../../diagrams/dl-neuron.svg)
+
+```math
+sortie = f\Big(\sum_{k=1}^{n} w_k x_k + b\Big)
+```
+
+$x_k$ sont les entrées, $w_k$ les **poids** (l'importance de chaque entrée), $b$ le **biais** (la constante), $f$
+l'[activation](#dl-activation).
+
+**Exemple** : avec $x = (2 ; 3)$, $w = (0{,}5 ; -1)$, $b = 1$ et l'activation ReLU, la somme vaut
+$0{,}5 \times 2 - 1 \times 3 + 1 = -1$ et la sortie $\max(0, -1) = 0$.
+
+### Des neurones au réseau
 
 ![Quelques neurones par couche.](../../diagrams/nn-dense.svg)
 
 Quelques neurones par couche. Dessin à la manière de [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/) (Asimov Institute).
 
-```math
-output = f\Big(\sum_{k=1}^{n} w_k x_k + b\Big)
-```
+- Une **couche** : des neurones en parallèle, qui reçoivent les mêmes entrées avec chacun ses poids.
+- Un **réseau** : des couches empilées, la sortie de l'une servant d'entrée à la suivante.
+- Le **Deep Learning** : un réseau à beaucoup de couches.
 
-$w_k$ = poids, $b$ = biais (constante, équivalent de l'intercept β₀ d'une régression), $f$ = fonction d'activation.
-
-Un **layer (couche)** = plusieurs neurones **en parallèle**, recevant tous le même input X — chaque neurone du layer a ses propres poids, mais généralement la même fonction d'activation.
-
-Empiler les sorties d'un layer comme input du layer suivant = un **réseau de neurones**. Le **Deep Learning** ne désigne rien de plus qu'un réseau de neurones avec **beaucoup** de layers.
+Une couche s'écrit d'un bloc, avec une matrice de poids $W$ :
 
 ```math
+h = f(Wx + b)
+\qquad\qquad
 \hat y = f_\theta(x)
 ```
 
-Un réseau de neurones entier n'est qu'une fonction $f_\theta$ paramétrée par θ (l'ensemble des poids et biais de tous les neurones) — exactement comme une régression linéaire est paramétrée par β, mais avec beaucoup plus de paramètres et une structure en couches.
+$\theta$ réunit tous les poids et biais. Une couche dense de $m$ neurones à $n$ entrées a $m \times n + m$ paramètres :
+100 entrées et 32 neurones en font 3232.
 
-> [!TIP]
-> Autrement dit : le Deep Learning n'est "rien de plus" que plusieurs régressions linéaires empilées, entrecoupées de fonctions non-linéaires (cf. [Fonctions d'activation](#dl-activation)).
+### Ce que les couches apportent : le XOR
+
+Sortie voulue : 1 si **une seule** des deux entrées vaut 1. Aucune droite ne sépare ces cas, donc aucun neurone seul n'y
+arrive. Deux neurones cachés suffisent :
+
+```math
+h_1 = ReLU(x_1 + x_2) \qquad h_2 = ReLU(x_1 + x_2 - 1) \qquad \hat y = h_1 - 2 h_2
+```
+
+| $x_1, x_2$ | $h_1$ | $h_2$ | $\hat y$ |
+|---|---|---|---|
+| 0, 0 | 0 | 0 | 0 |
+| 1, 0 ou 0, 1 | 1 | 0 | 1 |
+| 1, 1 | 2 | 1 | 0 |

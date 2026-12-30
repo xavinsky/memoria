@@ -1,0 +1,35 @@
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aller : calculer la sortie. Retour : propager le gradient">
+<rect x="8.0" y="90.0" width="124.0" height="62.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="70" y="114" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">x</text>
+<text x="70" y="138" text-anchor="middle" style="fill:var(--accent);font-size:14px;font-family:var(--font-body);font-weight:700">1,000</text>
+<rect x="188.0" y="90.0" width="124.0" height="62.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="250" y="114" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">z = w₁x + b₁</text>
+<text x="250" y="138" text-anchor="middle" style="fill:var(--accent);font-size:14px;font-family:var(--font-body);font-weight:700">0,500</text>
+<rect x="368.0" y="90.0" width="124.0" height="62.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="430" y="114" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">h = σ(z)</text>
+<text x="430" y="138" text-anchor="middle" style="fill:var(--accent);font-size:14px;font-family:var(--font-body);font-weight:700">0,622</text>
+<rect x="548.0" y="90.0" width="124.0" height="62.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="610" y="114" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">ŷ = w₂h + b₂</text>
+<text x="610" y="138" text-anchor="middle" style="fill:var(--accent);font-size:14px;font-family:var(--font-body);font-weight:700">0,745</text>
+<line x1="132.0" y1="108.0" x2="182.0" y2="108.0" style="stroke:var(--accent);stroke-width:2;opacity:1"/>
+<path d="M188.0 108.0 L179.0 112.5 L179.0 103.5 Z" style="fill:var(--accent)"/>
+<line x1="188.0" y1="134.0" x2="138.0" y2="134.0" style="stroke:var(--sec3);stroke-width:2;opacity:1"/>
+<path d="M132.0 134.0 L141.0 129.5 L141.0 138.5 Z" style="fill:var(--sec3)"/>
+<line x1="312.0" y1="108.0" x2="362.0" y2="108.0" style="stroke:var(--accent);stroke-width:2;opacity:1"/>
+<path d="M368.0 108.0 L359.0 112.5 L359.0 103.5 Z" style="fill:var(--accent)"/>
+<line x1="368.0" y1="134.0" x2="318.0" y2="134.0" style="stroke:var(--sec3);stroke-width:2;opacity:1"/>
+<path d="M312.0 134.0 L321.0 129.5 L321.0 138.5 Z" style="fill:var(--sec3)"/>
+<line x1="492.0" y1="108.0" x2="542.0" y2="108.0" style="stroke:var(--accent);stroke-width:2;opacity:1"/>
+<path d="M548.0 108.0 L539.0 112.5 L539.0 103.5 Z" style="fill:var(--accent)"/>
+<line x1="548.0" y1="134.0" x2="498.0" y2="134.0" style="stroke:var(--sec3);stroke-width:2;opacity:1"/>
+<path d="M492.0 134.0 L501.0 129.5 L501.0 138.5 Z" style="fill:var(--sec3)"/>
+<text x="360" y="40" text-anchor="middle" style="fill:var(--accent);font-size:13px;font-family:var(--font-body);font-weight:700">Aller (forward) : on calcule la prédiction et la perte</text>
+<text x="360" y="62" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">L = ½ (ŷ − y)² = 0,033  avec y = 1</text>
+<text x="360" y="196" text-anchor="middle" style="fill:var(--sec3);font-size:13px;font-family:var(--font-body);font-weight:700">Retour (backward) : on multiplie les dérivées de la sortie vers l’entrée</text>
+<text x="610" y="222" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">∂L/∂ŷ = −0,255</text>
+<text x="430" y="222" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">∂L/∂h = −0,510</text>
+<text x="250" y="222" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">∂L/∂z = −0,120</text>
+<text x="520" y="256" text-anchor="middle" style="fill:var(--sec3);font-size:13px;font-family:var(--font-body);font-weight:700">∂L/∂w₂ = −0,159</text>
+<text x="160" y="256" text-anchor="middle" style="fill:var(--sec3);font-size:13px;font-family:var(--font-body);font-weight:700">∂L/∂w₁ = −0,120</text>
+<text x="360" y="284" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Chaque dérivée réutilise celle calculée juste avant.</text>
+</svg>
