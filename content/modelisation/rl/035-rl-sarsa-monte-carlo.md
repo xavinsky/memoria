@@ -27,5 +27,7 @@ choisit ensuite *gauche*. Avec $\gamma = 0{,}9$ :
 | Q-Learning | $0 + 0{,}9 \times 0{,}8 = 0{,}72$ (la meilleure action) |
 | Monte Carlo | attend la fin de l'épisode et prend le retour réel |
 
+![L’exemple de la falaise](../../diagrams/rl-cliff.svg)
+
 > [!TIP]
 > SARSA apprend la valeur de la politique **suivie**, exploration comprise : plus prudent près des états dangereux. Q-Learning apprend la valeur de la politique **gloutonne**, quelle que soit celle qui explore.

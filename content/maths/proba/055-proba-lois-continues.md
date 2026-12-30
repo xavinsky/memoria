@@ -20,6 +20,8 @@ P(T > t) = e^{-\lambda t}
 
 **Loi exponentielle(λ)** : temps d'attente avant le prochain événement d'un processus de Poisson de taux λ. Ex: 3 requêtes par seconde → attente moyenne 1/3 s, et $P(T>1\,s)\approx 0.05$. **Sans mémoire** : avoir déjà attendu ne change rien à la suite (`scipy.stats.expon(scale=1/λ)`).
 
+![Trois lois](../../diagrams/proba-lois-continues.svg)
+
 ```math
 Var(X) = \mathbb{E}\big[(X-\mathbb{E}[X])^2\big] = \mathbb{E}[X^2] - \mathbb{E}[X]^2
 ```

@@ -15,5 +15,7 @@ VIF_j = \dfrac{1}{1 - R_j^2}
 
 Pour détecter laquelle des features pose problème (feature par feature, contrairement au Cond. No. qui est un signal global) : régresser la feature $j$ sur **toutes** les autres features, $R_j^2$ = variance de $j$ expliquée par les autres. Si $j$ est presque entièrement redondante avec les autres, $R_j^2 \to 1$ et $VIF_j \to +\infty$.
 
+![Le VIF s’emballe](../../diagrams/reg-vif.svg)
+
 > [!TIP]
 > **Repère pratique** : VIF > 5 (parfois 10 selon les sources) signale une multicolinéarité problématique — retirer une des features redondantes, ou régulariser (Ridge gère nativement les features corrélées, cf. Régularisation, groupe ML).

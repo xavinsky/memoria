@@ -36,5 +36,7 @@ $p$.
 
 ::::
 
+![Marge selon le nombre de cas](../../diagrams/math-proportion.svg)
+
 La marge diminue comme $1/\sqrt{n}$ : la diviser par 2 demande 4 fois plus de cas. L'approximation est mauvaise pour $n$
 petit ou $\hat p$ proche de 0 ou 1 ; l'intervalle de Wilson est alors préférable.

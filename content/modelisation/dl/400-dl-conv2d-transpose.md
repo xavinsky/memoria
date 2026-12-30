@@ -10,6 +10,8 @@ Un décodeur d'images doit faire l'inverse d'un CNN classique : partir d'un vect
 
 **Conv2DTranspose** fait cela : avec `strides > 1`, elle **double** (ou plus) la taille spatiale à chaque couche, au lieu de la réduire.
 
+![Le noyau tamponné](../../diagrams/dl-conv-transpose.svg)
+
 Chaque valeur d'entrée « tamponne » le kernel sur la sortie, pondéré par cette valeur ; les tampons qui se recouvrent
 s'additionnent. Avec `padding='same'`, la taille est multipliée par le stride :
 

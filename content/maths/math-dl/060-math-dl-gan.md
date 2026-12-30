@@ -38,5 +38,7 @@ $D^* = 1/2$ partout, il ne sait plus distinguer.
 
 ::::
 
+![Le discriminateur optimal](../../diagrams/math-gan.svg)
+
 Ce raisonnement suppose des réseaux sans limite et un $D$ optimal à chaque pas. En pratique, rien ne garantit que
 l'entraînement atteigne cet équilibre.

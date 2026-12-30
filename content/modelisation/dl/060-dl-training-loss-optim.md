@@ -18,6 +18,8 @@ Entraîner un réseau, c'est chercher les poids $\theta$ qui rendent la **perte*
 
 Avec 10 000 exemples et des lots de 32, une époque fait 313 mises à jour.
 
+![La boucle](../../diagrams/dl-training-loop.svg)
+
 ### Les deux réglages de `model.compile`
 
 | Tâche | Sortie | Perte |

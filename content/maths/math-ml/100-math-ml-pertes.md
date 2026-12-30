@@ -27,5 +27,7 @@ L'(c) = \frac{n_{<} - n_{>}}{n}
 $n_<$ compte les valeurs sous $c$, $n_>$ celles au-dessus (formule valable quand $c$ n'est égal à aucune valeur). La perte
 baisse tant qu'il y a plus de valeurs au-dessus qu'en dessous, puis monte : le minimum est la **médiane**.
 
+![Les deux pertes](../../diagrams/math-mse-mae.svg)
+
 Déplacer la valeur 100 vers 1 000 change la moyenne, pas la médiane : d'où la sensibilité de la MSE aux valeurs
 extrêmes.

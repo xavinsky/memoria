@@ -21,6 +21,8 @@ anticonstitutionnellement        →  ▁anti c onstitutionnelle ment
 
 Un token n'est donc pas un mot : une phrase compte en général plus de tokens que de mots, et c'est en tokens que se mesurent le contexte et le coût d'un LLM.
 
+![Fusions de sous-mots](../../diagrams/dl-bpe.svg)
+
 ### Comment les sous-mots sont appris (BPE)
 
 1. Découper chaque mot en caractères, avec un signe de fin `_`.

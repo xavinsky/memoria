@@ -1,0 +1,19 @@
+<svg viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Augmentation d’images : le même objet transformé">
+<rect x="40.0" y="20.0" width="130.0" height="130.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<path d="M75.0 118.0 L75.0 83.0 L105.0 53.0 L135.0 83.0 L135.0 118.0 Z" style="fill:var(--accent);stroke:var(--accent);stroke-width:2.4;fill-opacity:0.2"/>
+<path d="M113.0 118.0 L113.0 96.0 L127.0 96.0 L127.0 118.0" style="fill:none;stroke:var(--sec3);stroke-width:2.4;fill-opacity:1"/>
+<text x="105" y="176" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">original</text>
+<rect x="210.0" y="20.0" width="130.0" height="130.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<path d="M305.0 118.0 L305.0 83.0 L275.0 53.0 L245.0 83.0 L245.0 118.0 Z" style="fill:var(--accent);stroke:var(--accent);stroke-width:2.4;fill-opacity:0.2"/>
+<path d="M267.0 118.0 L267.0 96.0 L253.0 96.0 L253.0 118.0" style="fill:none;stroke:var(--sec3);stroke-width:2.4;fill-opacity:1"/>
+<text x="275" y="176" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">miroir</text>
+<rect x="380.0" y="20.0" width="130.0" height="130.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<path d="M407.2 107.3 L418.0 74.0 L455.8 54.7 L475.1 92.5 L464.3 125.8 Z" style="fill:var(--accent);stroke:var(--accent);stroke-width:2.4;fill-opacity:0.2"/>
+<path d="M443.3 119.0 L450.1 98.1 L463.5 102.4 L456.7 123.3" style="fill:none;stroke:var(--sec3);stroke-width:2.4;fill-opacity:1"/>
+<text x="445" y="176" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">rotation</text>
+<rect x="550.0" y="20.0" width="130.0" height="130.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<path d="M571.5 131.5 L571.5 80.8 L615.0 37.2 L658.5 80.8 L658.5 131.5 Z" style="fill:var(--accent);stroke:var(--accent);stroke-width:2.4;fill-opacity:0.2"/>
+<path d="M626.6 131.5 L626.6 99.6 L646.9 99.6 L646.9 131.5" style="fill:none;stroke:var(--sec3);stroke-width:2.4;fill-opacity:1"/>
+<text x="615" y="176" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">zoom</text>
+<text x="360" y="210" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Quatre images différentes pour le réseau, une seule étiquette : « maison ».</text>
+</svg>

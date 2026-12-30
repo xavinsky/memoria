@@ -1,0 +1,29 @@
+<svg viewBox="0 0 720 134" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Boucle d’entraînement d’un réseau">
+<rect x="20.0" y="8.0" width="118.4" height="62.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.8;fill-opacity:1"/>
+<text x="79.2" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Lot</text>
+<text x="79.2" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">quelques exemples</text>
+<line x1="138.4" y1="39.0" x2="154.4" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M160.4 39.0 L151.4 43.5 L151.4 34.5 Z" style="fill:var(--muted)"/>
+<rect x="160.4" y="8.0" width="118.4" height="62.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="219.6" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Aller</text>
+<text x="219.6" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">prédiction</text>
+<line x1="278.8" y1="39.0" x2="294.8" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M300.8 39.0 L291.8 43.5 L291.8 34.5 Z" style="fill:var(--muted)"/>
+<rect x="300.8" y="8.0" width="118.4" height="62.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:1.8;fill-opacity:1"/>
+<text x="360" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Perte</text>
+<text x="360" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">écart à la cible</text>
+<line x1="419.2" y1="39.0" x2="435.2" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M441.2 39.0 L432.2 43.5 L432.2 34.5 Z" style="fill:var(--muted)"/>
+<rect x="441.2" y="8.0" width="118.4" height="62.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.8;fill-opacity:1"/>
+<text x="500.4" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Retour</text>
+<text x="500.4" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">gradients</text>
+<line x1="559.6" y1="39.0" x2="575.6" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M581.6 39.0 L572.6 43.5 L572.6 34.5 Z" style="fill:var(--muted)"/>
+<rect x="581.6" y="8.0" width="118.4" height="62.0" style="fill:var(--card);stroke:var(--sec4);stroke-width:1.8;fill-opacity:1"/>
+<text x="640.8" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Mise à jour</text>
+<text x="640.8" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">poids corrigés</text>
+<path d="M640.8 70.0 L640.8 94.0 L79.2 94.0 L79.2 76.0" style="fill:none;stroke:var(--sec3);stroke-width:2.2;fill-opacity:1"/>
+<line x1="79.2" y1="86.0" x2="79.2" y2="76.0" style="stroke:var(--sec3);stroke-width:2.2;opacity:1"/>
+<path d="M79.2 70.0 L83.7 79.0 L74.7 79.0 Z" style="fill:var(--sec3)"/>
+<text x="360" y="112" text-anchor="middle" style="fill:var(--sec3);font-size:12px;font-family:var(--font-body);font-weight:700">lot suivant</text>
+</svg>

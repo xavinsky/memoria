@@ -12,6 +12,8 @@ Combler les valeurs manquantes (NaN) avant `.fit()` — la plupart des modèles 
 - **KNNImputer** : remplace par la moyenne des k plus proches voisins (calculée sur les autres colonnes) — plus précis qu'une moyenne globale, mais plus coûteux et sensible à l'échelle des features (scaler les colonnes avant).
 :::
 
+![Moyenne ou médiane](../../diagrams/ml-imputation.svg)
+
 **Exemple** : des âges 20, 22, ?, 24, 90. La moyenne des valeurs connues est 39, la médiane 23 : la seconde ressemble
 bien plus aux autres âges.
 

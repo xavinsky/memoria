@@ -22,6 +22,8 @@ f(x) = E[f(X)] + \sum_i \phi_i(x)
 
 $f(x)$ est la prédiction pour l'observation $x$ et $E[f(X)]$ la prédiction moyenne.
 
+![Contributions des variables](../../diagrams/ml-shap-waterfall.svg)
+
 **Exemple** : un prix moyen prédit de 200, une maison prédite à 260. SHAP peut répartir l'écart de 60 ainsi : surface
 $+50$, quartier $+25$, âge $-15$.
 

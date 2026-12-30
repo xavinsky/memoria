@@ -43,4 +43,6 @@ E\big[(y - \hat f)^2\big] = \underbrace{\big(f - E[\hat f]\big)^2}_{\text{biais}
 
 ::::
 
+![Le compromis](../../diagrams/math-biais-variance.svg)
+
 Un modèle trop simple se trompe en moyenne (biais). Un modèle trop souple change beaucoup d'un jeu à l'autre (variance).

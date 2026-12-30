@@ -5,6 +5,8 @@ notations: true
 
 $S^+$ est le score d'un positif tiré au hasard, $S^-$ celui d'un négatif. Modèle : [ROC-AUC](#ml-roc-auc).
 
+![Deux distributions de scores](../../diagrams/math-auc.svg)
+
 ::::derivation {start=1}
 
 :::step Décrire la courbe

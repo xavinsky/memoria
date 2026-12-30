@@ -1,0 +1,32 @@
+<svg viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Convolution transposée : chaque entrée dépose le noyau sur la sortie">
+<text x="120" y="40" text-anchor="end" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">entrée</text>
+<rect x="260.0" y="14.0" width="56.0" height="40.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:2;fill-opacity:1"/>
+<text x="288" y="40" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-family:var(--font-body);font-weight:700">3</text>
+<rect x="316.0" y="14.0" width="56.0" height="40.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="344" y="40" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-family:var(--font-body);font-weight:700">5</text>
+<text x="120" y="112" text-anchor="end" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">tampons [1 1], stride 2</text>
+<text x="120" y="190" text-anchor="end" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">sortie</text>
+<rect x="200.0" y="86.0" width="56.0" height="40.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:2;fill-opacity:1"/>
+<text x="228" y="112" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-family:var(--font-body);font-weight:700">3</text>
+<rect x="200.0" y="164.0" width="56.0" height="40.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:2;fill-opacity:1"/>
+<text x="228" y="190" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-family:var(--font-body);font-weight:700">3</text>
+<rect x="260.0" y="86.0" width="56.0" height="40.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:2;fill-opacity:1"/>
+<text x="288" y="112" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-family:var(--font-body);font-weight:700">3</text>
+<rect x="260.0" y="164.0" width="56.0" height="40.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:2;fill-opacity:1"/>
+<text x="288" y="190" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-family:var(--font-body);font-weight:700">3</text>
+<rect x="320.0" y="86.0" width="56.0" height="40.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="348" y="112" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-family:var(--font-body);font-weight:700">5</text>
+<rect x="320.0" y="164.0" width="56.0" height="40.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="348" y="190" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-family:var(--font-body);font-weight:700">5</text>
+<rect x="380.0" y="86.0" width="56.0" height="40.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="408" y="112" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-family:var(--font-body);font-weight:700">5</text>
+<rect x="380.0" y="164.0" width="56.0" height="40.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="408" y="190" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-family:var(--font-body);font-weight:700">5</text>
+<line x1="286.0" y1="54.0" x2="263.8" y2="81.3" style="stroke:var(--sec1);stroke-width:1.4;opacity:1"/>
+<path d="M260.0 86.0 L262.2 76.2 L269.2 81.9 Z" style="fill:var(--sec1)"/>
+<line x1="346.0" y1="54.0" x2="368.2" y2="81.3" style="stroke:var(--sec3);stroke-width:1.4;opacity:1"/>
+<path d="M372.0 86.0 L362.8 81.9 L369.8 76.2 Z" style="fill:var(--sec3)"/>
+<line x1="316.0" y1="128.0" x2="316.0" y2="156.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M316.0 162.0 L311.5 153.0 L320.5 153.0 Z" style="fill:var(--muted)"/>
+<text x="480" y="190" text-anchor="start" style="fill:var(--muted);font-size:12.5px;font-family:var(--font-body)">taille doublée</text>
+</svg>

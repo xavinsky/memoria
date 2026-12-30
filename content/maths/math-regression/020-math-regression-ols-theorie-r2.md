@@ -9,6 +9,11 @@ R^2 = 1 - \dfrac{\sum (y_i - \hat y_i)^2}{\sum (y_i - \bar y)^2}
 
 **R-squared** (variance expliquée par le modèle) — compare le modèle à la prédiction naïve "toujours la moyenne" : R²=1 (parfait), R²=0 (aussi bon que la moyenne), et R² peut être négatif si le modèle est pire que prédire juste la moyenne (ex: sur de nouvelles données, en overfitting). Adj. R-squared pénalise l'ajout de features inutiles, à préférer pour comparer deux modèles avec un nombre de features différent.
 
+![Deux sommes d’écarts](../../diagrams/reg-r2.svg)
+
+**Exemple** : les points (1, 2), (2, 4), (3, 5), (4, 4), (5, 5) ont pour droite des moindres carrés $\hat y = 2{,}2 + 0{,}6\,x$.
+Autour de la moyenne 4, la somme des carrés vaut 6 ; autour de la droite, 2,4 : $R^2 = 0{,}6$.
+
 > [!WARNING]
 > **Piège** : en régression simple (une seule feature), R² = Corr(X,Y)² — mais en régression multivariée, cette égalité ne tient plus : le R² dépend de l'ensemble des features et de leurs corrélations croisées, pas d'une seule corrélation isolée.
 
@@ -17,6 +22,8 @@ se(\beta_1) = \dfrac{1}{\sqrt{n-2}} \cdot \dfrac{s_{résidus}}{s_x}
 ```
 
 **Erreur standard d'un coefficient** (régression simple) — explique la colonne "std err" de `.summary()` : plus les résidus sont dispersés (mauvais fit) ou x peu varié, plus l'incertitude sur $\beta_1$ est grande.
+
+![Allures de résidus](../../diagrams/reg-residus-allures.svg)
 
 > [!WARNING]
 > **Hétéroscédasticité** (variance des résidus non constante) : motif en "entonnoir" sur un scatter résidus vs. valeurs prédites — invalide l'hypothèse de variance constante de l'OLS : le R² reste valide, mais les p-values et IC des coefficients ne sont plus fiables. Remède courant : des **erreurs standard robustes**, `smf.ols(...).fit(cov_type="HC3")`.

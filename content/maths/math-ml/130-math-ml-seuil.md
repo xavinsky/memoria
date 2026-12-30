@@ -33,5 +33,9 @@ p > \frac{c_{FP}}{c_{FP} + c_{FN}}
 
 ::::
 
+![Les deux coûts](../../diagrams/math-seuil.svg)
+
+Le schéma prend $c_{FP} = 5$ et $c_{FN} = 100$.
+
 Des coûts égaux redonnent 0,5. La règle demande de vraies probabilités : un modèle mal
 [calibré](#ml-calibration) se recalibre d'abord, ou le seuil se choisit sur un jeu de validation.

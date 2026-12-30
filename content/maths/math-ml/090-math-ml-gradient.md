@@ -50,6 +50,8 @@ L'écart tend vers 0 si $\lvert 1 - \eta a \rvert < 1$, c'est-à-dire si $0 < \e
 
 ::::
 
+![Trois taux d’apprentissage](../../diagrams/math-gradient-taux.svg)
+
 Plus la courbure $a$ est forte, plus le pas doit être petit. Avec des features d'échelles très différentes, la courbure
 change d'une direction à l'autre : le pas est dicté par la pire, et les autres avancent lentement. C'est pourquoi on met
 les features à la même échelle.

@@ -1,0 +1,53 @@
+<svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Masques d’attention : qui regarde qui">
+<text x="222" y="20" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Encodeur : tout le monde voit tout</text>
+<text x="142" y="72" text-anchor="end" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">le</text>
+<text x="168" y="44" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">le</text>
+<rect x="150.0" y="50.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="186.0" y="50.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="222.0" y="50.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="258.0" y="50.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<text x="142" y="108" text-anchor="end" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">chat</text>
+<text x="204" y="44" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">chat</text>
+<rect x="150.0" y="86.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="186.0" y="86.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="222.0" y="86.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="258.0" y="86.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<text x="142" y="144" text-anchor="end" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">dort</text>
+<text x="240" y="44" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">dort</text>
+<rect x="150.0" y="122.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="186.0" y="122.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="222.0" y="122.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="258.0" y="122.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<text x="142" y="180" text-anchor="end" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">ici</text>
+<text x="276" y="44" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">ici</text>
+<rect x="150.0" y="158.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="186.0" y="158.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="222.0" y="158.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="258.0" y="158.0" width="36.0" height="36.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<text x="522" y="20" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Décodeur : seulement le passé</text>
+<text x="442" y="72" text-anchor="end" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">le</text>
+<text x="468" y="44" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">le</text>
+<rect x="450.0" y="50.0" width="36.0" height="36.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="486.0" y="50.0" width="36.0" height="36.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<rect x="522.0" y="50.0" width="36.0" height="36.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<rect x="558.0" y="50.0" width="36.0" height="36.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="442" y="108" text-anchor="end" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">chat</text>
+<text x="504" y="44" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">chat</text>
+<rect x="450.0" y="86.0" width="36.0" height="36.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="486.0" y="86.0" width="36.0" height="36.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="522.0" y="86.0" width="36.0" height="36.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<rect x="558.0" y="86.0" width="36.0" height="36.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="442" y="144" text-anchor="end" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">dort</text>
+<text x="540" y="44" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">dort</text>
+<rect x="450.0" y="122.0" width="36.0" height="36.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="486.0" y="122.0" width="36.0" height="36.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="522.0" y="122.0" width="36.0" height="36.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="558.0" y="122.0" width="36.0" height="36.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="442" y="180" text-anchor="end" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">ici</text>
+<text x="576" y="44" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">ici</text>
+<rect x="450.0" y="158.0" width="36.0" height="36.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="486.0" y="158.0" width="36.0" height="36.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="522.0" y="158.0" width="36.0" height="36.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<rect x="558.0" y="158.0" width="36.0" height="36.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.5"/>
+<text x="360" y="222" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Ligne : le token qui regarde. Colonne : le token regardé.</text>
+</svg>

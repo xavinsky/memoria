@@ -22,6 +22,11 @@ $J(\theta)$ est le retour moyen de la politique. Le gradient s'obtient sans conn
 3. Pour chaque action jouée, augmenter $\log \pi_\theta(a_t \mid s_t)$ en proportion de $G_t$.
 4. Recommencer avec la nouvelle politique.
 
+![Avant et après](../../diagrams/rl-reinforce.svg)
+
+**Exemple** : trois actions équiprobables, l'action 2 jouée avec un retour de 1 et un pas de 1. Le gradient de
+$\log \pi$ sur les scores vaut $(-\tfrac13, \tfrac23, -\tfrac13)$, et la probabilité de l'action 2 passe de 0,33 à 0,58.
+
 **PPO** limite chaque mise à jour grâce au rapport $\rho_t$ entre la nouvelle et l'ancienne probabilité de l'action :
 
 ```math

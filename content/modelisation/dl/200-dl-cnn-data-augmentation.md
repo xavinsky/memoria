@@ -8,6 +8,8 @@ subsubgroup: CNN
 
 La **Data Augmentation** génère des variantes des images d'entraînement (rotation, décalage, zoom, miroir...) pour donner plus de diversité au modèle **sans** dupliquer physiquement le dataset — les variantes sont générées à la volée, batch par batch, jamais stockées en RAM.
 
+![Une image, plusieurs versions](../../diagrams/dl-augmentation.svg)
+
 ### Le principe
 
 1. À chaque époque, avant d'entrer dans le réseau, chaque image subit des transformations tirées au hasard.

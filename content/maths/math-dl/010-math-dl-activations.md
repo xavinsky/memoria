@@ -15,6 +15,8 @@ Modèle : [Fonctions d'activation](#dl-activation).
 
 La dérivée de la sigmoïde est démontrée dans [Sigmoïde](#math-regression-sigmoide).
 
+![Les trois dérivées](../../diagrams/math-activations-derivees.svg)
+
 ## Pourquoi le gradient s'éteint
 
 Dans un réseau à une unité par couche, $a_l = f(w_l a_{l-1} + b_l)$. La règle de la chaîne donne, de la sortie à la

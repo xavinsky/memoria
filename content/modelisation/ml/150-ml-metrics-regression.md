@@ -48,6 +48,8 @@ Quatre valeurs réelles 3, 5, 7, 9 (moyenne 6), prédites 2, 5, 8, 12. Les erreu
 | Max Error | | 3 |
 | R² | $1 - 11 / 20$ | 0,45 |
 
+![Les quatre erreurs](../../diagrams/ml-erreurs-regression.svg)
+
 Pourquoi R² compare le modèle à la moyenne : [démonstration](#math-regression-ols-theorie-r2).
 
 > [!TIP]
