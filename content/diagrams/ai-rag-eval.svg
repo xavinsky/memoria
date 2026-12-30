@@ -1,0 +1,23 @@
+<svg viewBox="0 0 720 118" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Deux points de mesure d’un RAG">
+<rect x="20.0" y="8.0" width="118.4" height="62.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.8;fill-opacity:1"/>
+<text x="79.2" y="44" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Question</text>
+<line x1="138.4" y1="39.0" x2="154.4" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M160.4 39.0 L151.4 43.5 L151.4 34.5 Z" style="fill:var(--muted)"/>
+<rect x="160.4" y="8.0" width="118.4" height="62.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.8;fill-opacity:1"/>
+<text x="219.6" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Recherche</text>
+<text x="219.6" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">rappel, MRR</text>
+<line x1="278.8" y1="39.0" x2="294.8" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M300.8 39.0 L291.8 43.5 L291.8 34.5 Z" style="fill:var(--muted)"/>
+<rect x="300.8" y="8.0" width="118.4" height="62.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.8;fill-opacity:1"/>
+<text x="360" y="44" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Passages</text>
+<line x1="419.2" y1="39.0" x2="435.2" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M441.2 39.0 L432.2 43.5 L432.2 34.5 Z" style="fill:var(--muted)"/>
+<rect x="441.2" y="8.0" width="118.4" height="62.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:1.8;fill-opacity:1"/>
+<text x="500.4" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Génération</text>
+<text x="500.4" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">fidélité, pertinence</text>
+<line x1="559.6" y1="39.0" x2="575.6" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M581.6 39.0 L572.6 43.5 L572.6 34.5 Z" style="fill:var(--muted)"/>
+<rect x="581.6" y="8.0" width="118.4" height="62.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.8;fill-opacity:1"/>
+<text x="640.8" y="44" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Réponse</text>
+<text x="360" y="106" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Une mauvaise réponse : d’abord vérifier que le bon passage était là.</text>
+</svg>

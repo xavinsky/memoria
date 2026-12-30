@@ -1,0 +1,40 @@
+<svg viewBox="0 0 720 318" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trois façons d’adapter un LLM">
+<text x="360" y="20" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Grounding (RAG)</text>
+<rect x="20.0" y="30.0" width="212.0" height="62.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.8;fill-opacity:1"/>
+<text x="126" y="56" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Modèle</text>
+<text x="126" y="76" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">poids inchangés</text>
+<line x1="232.0" y1="61.0" x2="248.0" y2="61.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M254.0 61.0 L245.0 65.5 L245.0 56.5 Z" style="fill:var(--muted)"/>
+<rect x="254.0" y="30.0" width="212.0" height="62.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.8;fill-opacity:1"/>
+<text x="360" y="56" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">+ documents dans le prompt</text>
+<text x="360" y="76" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">à chaque question</text>
+<line x1="466.0" y1="61.0" x2="482.0" y2="61.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M488.0 61.0 L479.0 65.5 L479.0 56.5 Z" style="fill:var(--muted)"/>
+<rect x="488.0" y="30.0" width="212.0" height="62.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.8;fill-opacity:1"/>
+<text x="594" y="66" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Réponse</text>
+<text x="360" y="124" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Fine-tuning</text>
+<rect x="20.0" y="134.0" width="212.0" height="62.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.8;fill-opacity:1"/>
+<text x="126" y="170" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Modèle pré-entraîné</text>
+<line x1="232.0" y1="165.0" x2="248.0" y2="165.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M254.0 165.0 L245.0 169.5 L245.0 160.5 Z" style="fill:var(--muted)"/>
+<rect x="254.0" y="134.0" width="212.0" height="62.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="360" y="160" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">+ exemples</text>
+<text x="360" y="180" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">quelques milliers</text>
+<line x1="466.0" y1="165.0" x2="482.0" y2="165.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M488.0 165.0 L479.0 169.5 L479.0 160.5 Z" style="fill:var(--muted)"/>
+<rect x="488.0" y="134.0" width="212.0" height="62.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="594" y="160" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Modèle ajusté</text>
+<text x="594" y="180" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">nouveaux poids</text>
+<text x="360" y="228" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Training</text>
+<rect x="20.0" y="238.0" width="212.0" height="62.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.8;fill-opacity:1"/>
+<text x="126" y="274" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Poids au hasard</text>
+<line x1="232.0" y1="269.0" x2="248.0" y2="269.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M254.0 269.0 L245.0 273.5 L245.0 264.5 Z" style="fill:var(--muted)"/>
+<rect x="254.0" y="238.0" width="212.0" height="62.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:1.8;fill-opacity:1"/>
+<text x="360" y="264" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">+ un corpus immense</text>
+<text x="360" y="284" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">des mois de GPU</text>
+<line x1="466.0" y1="269.0" x2="482.0" y2="269.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M488.0 269.0 L479.0 273.5 L479.0 264.5 Z" style="fill:var(--muted)"/>
+<rect x="488.0" y="238.0" width="212.0" height="62.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:1.8;fill-opacity:1"/>
+<text x="594" y="274" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Nouveau modèle</text>
+</svg>

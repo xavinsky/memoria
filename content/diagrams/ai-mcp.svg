@@ -1,0 +1,53 @@
+<svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sans MCP chaque paire a son connecteur ; avec MCP chacun se branche une fois">
+<text x="180" y="20" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Sans MCP : 3 × 4 = 12 connecteurs</text>
+<line x1="96.0" y1="60.0" x2="264.0" y2="45.0" style="stroke:var(--sec3);stroke-width:1.2;opacity:0.6"/>
+<line x1="96.0" y1="60.0" x2="264.0" y2="97.0" style="stroke:var(--sec3);stroke-width:1.2;opacity:0.6"/>
+<line x1="96.0" y1="60.0" x2="264.0" y2="149.0" style="stroke:var(--sec3);stroke-width:1.2;opacity:0.6"/>
+<line x1="96.0" y1="60.0" x2="264.0" y2="201.0" style="stroke:var(--sec3);stroke-width:1.2;opacity:0.6"/>
+<line x1="96.0" y1="120.0" x2="264.0" y2="45.0" style="stroke:var(--sec3);stroke-width:1.2;opacity:0.6"/>
+<line x1="96.0" y1="120.0" x2="264.0" y2="97.0" style="stroke:var(--sec3);stroke-width:1.2;opacity:0.6"/>
+<line x1="96.0" y1="120.0" x2="264.0" y2="149.0" style="stroke:var(--sec3);stroke-width:1.2;opacity:0.6"/>
+<line x1="96.0" y1="120.0" x2="264.0" y2="201.0" style="stroke:var(--sec3);stroke-width:1.2;opacity:0.6"/>
+<line x1="96.0" y1="180.0" x2="264.0" y2="45.0" style="stroke:var(--sec3);stroke-width:1.2;opacity:0.6"/>
+<line x1="96.0" y1="180.0" x2="264.0" y2="97.0" style="stroke:var(--sec3);stroke-width:1.2;opacity:0.6"/>
+<line x1="96.0" y1="180.0" x2="264.0" y2="149.0" style="stroke:var(--sec3);stroke-width:1.2;opacity:0.6"/>
+<line x1="96.0" y1="180.0" x2="264.0" y2="201.0" style="stroke:var(--sec3);stroke-width:1.2;opacity:0.6"/>
+<rect x="20.0" y="45.0" width="76.0" height="30.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.6;fill-opacity:1"/>
+<text x="58" y="65" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">agent 1</text>
+<rect x="20.0" y="105.0" width="76.0" height="30.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.6;fill-opacity:1"/>
+<text x="58" y="125" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">agent 2</text>
+<rect x="20.0" y="165.0" width="76.0" height="30.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.6;fill-opacity:1"/>
+<text x="58" y="185" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">agent 3</text>
+<rect x="264.0" y="30.0" width="76.0" height="30.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.6;fill-opacity:1"/>
+<text x="302" y="50" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">fichiers</text>
+<rect x="264.0" y="82.0" width="76.0" height="30.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.6;fill-opacity:1"/>
+<text x="302" y="102" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">base</text>
+<rect x="264.0" y="134.0" width="76.0" height="30.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.6;fill-opacity:1"/>
+<text x="302" y="154" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">agenda</text>
+<rect x="264.0" y="186.0" width="76.0" height="30.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.6;fill-opacity:1"/>
+<text x="302" y="206" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">tickets</text>
+<text x="540" y="20" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Avec MCP : 3 + 4 = 7 branchements</text>
+<line x1="456.0" y1="60.0" x2="540.0" y2="128.0" style="stroke:var(--sec1);stroke-width:1.8;opacity:1"/>
+<line x1="456.0" y1="120.0" x2="540.0" y2="128.0" style="stroke:var(--sec1);stroke-width:1.8;opacity:1"/>
+<line x1="456.0" y1="180.0" x2="540.0" y2="128.0" style="stroke:var(--sec1);stroke-width:1.8;opacity:1"/>
+<line x1="540.0" y1="128.0" x2="624.0" y2="45.0" style="stroke:var(--sec1);stroke-width:1.8;opacity:1"/>
+<line x1="540.0" y1="128.0" x2="624.0" y2="97.0" style="stroke:var(--sec1);stroke-width:1.8;opacity:1"/>
+<line x1="540.0" y1="128.0" x2="624.0" y2="149.0" style="stroke:var(--sec1);stroke-width:1.8;opacity:1"/>
+<line x1="540.0" y1="128.0" x2="624.0" y2="201.0" style="stroke:var(--sec1);stroke-width:1.8;opacity:1"/>
+<rect x="510.0" y="112.0" width="60.0" height="32.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:2.2;fill-opacity:1"/>
+<text x="540" y="133" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">MCP</text>
+<rect x="380.0" y="45.0" width="76.0" height="30.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.6;fill-opacity:1"/>
+<text x="418" y="65" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">agent 1</text>
+<rect x="380.0" y="105.0" width="76.0" height="30.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.6;fill-opacity:1"/>
+<text x="418" y="125" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">agent 2</text>
+<rect x="380.0" y="165.0" width="76.0" height="30.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.6;fill-opacity:1"/>
+<text x="418" y="185" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">agent 3</text>
+<rect x="624.0" y="30.0" width="76.0" height="30.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.6;fill-opacity:1"/>
+<text x="662" y="50" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">fichiers</text>
+<rect x="624.0" y="82.0" width="76.0" height="30.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.6;fill-opacity:1"/>
+<text x="662" y="102" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">base</text>
+<rect x="624.0" y="134.0" width="76.0" height="30.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.6;fill-opacity:1"/>
+<text x="662" y="154" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">agenda</text>
+<rect x="624.0" y="186.0" width="76.0" height="30.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.6;fill-opacity:1"/>
+<text x="662" y="206" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">tickets</text>
+</svg>

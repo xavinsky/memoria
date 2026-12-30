@@ -1,0 +1,42 @@
+<svg viewBox="0 0 720 214" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="RAG : indexation puis réponse">
+<text x="360" y="20" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Indexation (une fois, puis à chaque mise à jour)</text>
+<rect x="20.0" y="30.0" width="153.5" height="62.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.8;fill-opacity:1"/>
+<text x="96.75" y="66" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Documents</text>
+<line x1="173.5" y1="61.0" x2="189.5" y2="61.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M195.5 61.0 L186.5 65.5 L186.5 56.5 Z" style="fill:var(--muted)"/>
+<rect x="195.5" y="30.0" width="153.5" height="62.0" style="fill:var(--card);stroke:var(--sec4);stroke-width:1.8;fill-opacity:1"/>
+<text x="272.25" y="56" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Chunks</text>
+<text x="272.25" y="76" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">découpage</text>
+<line x1="349.0" y1="61.0" x2="365.0" y2="61.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M371.0 61.0 L362.0 65.5 L362.0 56.5 Z" style="fill:var(--muted)"/>
+<rect x="371.0" y="30.0" width="153.5" height="62.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="447.75" y="56" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Embeddings</text>
+<text x="447.75" y="76" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">un vecteur par chunk</text>
+<line x1="524.5" y1="61.0" x2="540.5" y2="61.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M546.5 61.0 L537.5 65.5 L537.5 56.5 Z" style="fill:var(--muted)"/>
+<rect x="546.5" y="30.0" width="153.5" height="62.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.8;fill-opacity:1"/>
+<text x="623.25" y="66" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Base vectorielle</text>
+<text x="360" y="124" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">À chaque question</text>
+<rect x="20.0" y="134.0" width="118.4" height="62.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.8;fill-opacity:1"/>
+<text x="79.2" y="170" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Question</text>
+<line x1="138.4" y1="165.0" x2="154.4" y2="165.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M160.4 165.0 L151.4 169.5 L151.4 160.5 Z" style="fill:var(--muted)"/>
+<rect x="160.4" y="134.0" width="118.4" height="62.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="219.6" y="160" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Embedding</text>
+<text x="219.6" y="180" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">même modèle</text>
+<line x1="278.8" y1="165.0" x2="294.8" y2="165.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M300.8 165.0 L291.8 169.5 L291.8 160.5 Z" style="fill:var(--muted)"/>
+<rect x="300.8" y="134.0" width="118.4" height="62.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.8;fill-opacity:1"/>
+<text x="360" y="160" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Recherche</text>
+<text x="360" y="180" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">k plus proches</text>
+<line x1="419.2" y1="165.0" x2="435.2" y2="165.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M441.2 165.0 L432.2 169.5 L432.2 160.5 Z" style="fill:var(--muted)"/>
+<rect x="441.2" y="134.0" width="118.4" height="62.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:1.8;fill-opacity:1"/>
+<text x="500.4" y="160" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">LLM</text>
+<text x="500.4" y="180" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">question + passages</text>
+<line x1="559.6" y1="165.0" x2="575.6" y2="165.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M581.6 165.0 L572.6 169.5 L572.6 160.5 Z" style="fill:var(--muted)"/>
+<rect x="581.6" y="134.0" width="118.4" height="62.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.8;fill-opacity:1"/>
+<text x="640.8" y="160" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Réponse</text>
+<text x="640.8" y="180" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">avec sources</text>
+</svg>

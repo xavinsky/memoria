@@ -1,8 +1,11 @@
 ---
 title: Choisir un LLM
+notations: true
 ---
 
 Il n'y a pas de meilleur modèle en général : il y a le **plus petit modèle qui passe l'évaluation** de la tâche, dans les contraintes du projet.
+
+![Trois filtres](../../diagrams/ai-llm-choose.svg)
 
 | Critère | La question à se poser |
 |---|---|
@@ -44,6 +47,18 @@ Nom du modèle en configuration, jeu d'évaluation rejoué à chaque changement 
 :::
 
 ::::
+
+### Estimer le coût avant de choisir
+
+Les fournisseurs facturent au **token** (un morceau de mot), l'entrée et la sortie à des prix différents :
+
+```math
+\text{coût mensuel} = N \times (t_{in}\, p_{in} + t_{out}\, p_{out})
+```
+
+$N$ requêtes par mois, $t$ tokens par requête, $p$ prix par token. **Exemple à prix fictifs** : 300 000 requêtes, 1 500
+tokens en entrée à 1 € le million, 300 en sortie à 5 € le million. Une requête coûte 0,003 €, le mois 900 €. Ici la
+sortie pèse autant que l'entrée, avec cinq fois moins de tokens.
 
 > [!WARNING]
 > Un classement public mesure des tâches qui ne sont pas les vôtres : il sert à dresser la liste des candidats, pas à choisir.

@@ -30,7 +30,7 @@
 <line x1="592.0" y1="80.0" x2="592.0" y2="230.0" style="stroke:var(--accent);stroke-width:1.8;opacity:1"/>
 <line x1="592.0" y1="230.0" x2="520.0" y2="230.0" style="stroke:var(--accent);stroke-width:1.8;opacity:1"/>
 <path d="M514.0 230.0 L523.0 225.5 L523.0 234.5 Z" style="fill:var(--accent)"/>
-<text x="598" y="160" text-anchor="start" style="fill:var(--accent);font-size:11.5px;font-family:var(--font-body)">tanh(cₜ)</text>
+<text x="589" y="160" text-anchor="end" style="fill:var(--accent);font-size:11.5px;font-family:var(--font-body)">tanh(cₜ)</text>
 <line x1="513.0" y1="230.0" x2="694.1" y2="255.2" style="stroke:var(--sec1);stroke-width:2.4;opacity:1"/>
 <path d="M700.0 256.0 L690.5 259.2 L691.7 250.3 Z" style="fill:var(--sec1)"/>
 <text x="700" y="280" text-anchor="end" style="fill:var(--sec1);font-size:13px;font-family:var(--font-body);font-weight:700">hₜ</text>

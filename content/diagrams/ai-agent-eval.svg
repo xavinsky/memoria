@@ -1,0 +1,21 @@
+<svg viewBox="0 0 720 118" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Évaluer la trajectoire et le résultat">
+<rect x="20.0" y="8.0" width="153.5" height="62.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.8;fill-opacity:1"/>
+<text x="96.75" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Tâche de test</text>
+<text x="96.75" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">avec l’attendu</text>
+<line x1="173.5" y1="39.0" x2="189.5" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M195.5 39.0 L186.5 43.5 L186.5 34.5 Z" style="fill:var(--muted)"/>
+<rect x="195.5" y="8.0" width="153.5" height="62.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="272.25" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Trajectoire</text>
+<text x="272.25" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">outils, arguments, ordre</text>
+<line x1="349.0" y1="39.0" x2="365.0" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M371.0 39.0 L362.0 43.5 L362.0 34.5 Z" style="fill:var(--muted)"/>
+<rect x="371.0" y="8.0" width="153.5" height="62.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.8;fill-opacity:1"/>
+<text x="447.75" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Résultat</text>
+<text x="447.75" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">objectif atteint ?</text>
+<line x1="524.5" y1="39.0" x2="540.5" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M546.5 39.0 L537.5 43.5 L537.5 34.5 Z" style="fill:var(--muted)"/>
+<rect x="546.5" y="8.0" width="153.5" height="62.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:1.8;fill-opacity:1"/>
+<text x="623.25" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Score</text>
+<text x="623.25" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">par code ou juge</text>
+<text x="360" y="106" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Les deux se mesurent : un bon résultat obtenu par une action interdite reste un échec.</text>
+</svg>

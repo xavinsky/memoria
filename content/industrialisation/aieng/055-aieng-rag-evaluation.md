@@ -1,9 +1,12 @@
 ---
 title: Évaluer un RAG — retrouver, puis répondre
 subgroup: RAG
+notations: true
 ---
 
 Un RAG échoue à deux endroits différents : le bon passage n'est **pas retrouvé**, ou la réponse n'est **pas fidèle** aux passages. Les mesurer séparément dit quoi corriger.
+
+![Les deux points de mesure](../../diagrams/ai-rag-eval.svg)
 
 | Mesure | Question posée | Se calcule |
 |---|---|---|
@@ -18,6 +21,15 @@ Un RAG échoue à deux endroits différents : le bon passage n'est **pas retrouv
 ```
 
 **Mean Reciprocal Rank** — moyenne, sur les questions, de l'inverse du rang du premier passage utile (0 s'il n'est pas retrouvé).
+
+**Exemple** : quatre questions, le passage attendu sort aux rangs 1, 3, absent, 2. Le rappel à 3 vaut 3/4 = 0,75 et le
+MRR $(1 + 1/3 + 0 + 1/2)/4 = 0{,}46$.
+
+| Constat | Où chercher |
+|---|---|
+| Rappel faible | découpage, modèle d'embedding, recherche hybride, k |
+| Rappel bon, MRR faible | reranker |
+| Recherche bonne, réponse infidèle | prompt, modèle, taille du contexte |
 
 1. Constituer un jeu de questions avec, pour chacune, le passage attendu et la réponse attendue
 2. Mesurer la **recherche** seule ; ne régler la génération qu'ensuite

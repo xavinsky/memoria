@@ -5,6 +5,12 @@ subgroup: RAG
 
 Un LLM ne connaît **que** ce qui était dans ses données d'entraînement — ses connaissances deviennent obsolètes, et il n'a jamais vu **vos** données privées. Le ré-entraîner ou le fine-tuner à chaque mise à jour est coûteux, lent, et redevient obsolète aussitôt.
 
+![Ordres de grandeur](../../diagrams/ai-context-size.svg)
+
+Trois raisons de ne pas tout donner au modèle : la place, le prix (chaque token injecté est payé à chaque question) et la
+qualité (le modèle se perd dans ce qui est hors sujet). Le RAG apporte aussi la **traçabilité** : on sait de quel
+passage vient la réponse, et on peut retirer un document.
+
 ✅ Solution : donner le contexte pertinent directement **dans le prompt** (grounding, cf. [Adapter un LLM](#aieng-llm-adapt)), plutôt que de le graver dans les poids du modèle.
 
 > [!WARNING]
