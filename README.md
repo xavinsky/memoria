@@ -1,6 +1,6 @@
 # Memoℝᴵᴬ
 
-**MemorIA** — aide-mémoire en français pour comprendre la modélisation IA et la mettre en œuvre :
+**MemorIA** : l'IA expliquée en français, pour comprendre la modélisation IA et la mettre en œuvre :
 Machine Learning, Deep Learning, Reinforcement Learning, maths associées, AI Engineering (LLM, RAG,
 agents), MLOps et infrastructure.
 
