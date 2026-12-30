@@ -1,0 +1,47 @@
+<svg viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fenêtrage : une série devient des couples (fenêtre, valeur suivante)">
+<rect x="150.0" y="20.0" width="54.0" height="32.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="177" y="41" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body);font-weight:700">12</text>
+<rect x="204.0" y="20.0" width="54.0" height="32.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="231" y="41" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body);font-weight:700">14</text>
+<rect x="258.0" y="20.0" width="54.0" height="32.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="285" y="41" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body);font-weight:700">13</text>
+<rect x="312.0" y="20.0" width="54.0" height="32.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="339" y="41" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body);font-weight:700">15</text>
+<rect x="366.0" y="20.0" width="54.0" height="32.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="393" y="41" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body);font-weight:700">17</text>
+<rect x="420.0" y="20.0" width="54.0" height="32.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="447" y="41" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body);font-weight:700">16</text>
+<rect x="474.0" y="20.0" width="54.0" height="32.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="501" y="41" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body);font-weight:700">18</text>
+<rect x="528.0" y="20.0" width="54.0" height="32.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="555" y="41" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body);font-weight:700">19</text>
+<text x="140" y="41" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">série</text>
+<rect x="150.0" y="80.0" width="54.0" height="32.0" style="fill:var(--sec1);stroke:var(--accent);stroke-width:1.4;fill-opacity:0.2"/>
+<text x="177" y="101" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">12</text>
+<rect x="204.0" y="80.0" width="54.0" height="32.0" style="fill:var(--sec1);stroke:var(--accent);stroke-width:1.4;fill-opacity:0.2"/>
+<text x="231" y="101" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">14</text>
+<rect x="258.0" y="80.0" width="54.0" height="32.0" style="fill:var(--sec1);stroke:var(--accent);stroke-width:1.4;fill-opacity:0.2"/>
+<text x="285" y="101" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">13</text>
+<rect x="312.0" y="80.0" width="54.0" height="32.0" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:2;fill-opacity:0.25"/>
+<text x="339" y="101" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body);font-weight:700">15</text>
+<text x="140" y="101" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">exemple 1</text>
+<rect x="204.0" y="126.0" width="54.0" height="32.0" style="fill:var(--sec1);stroke:var(--accent);stroke-width:1.4;fill-opacity:0.2"/>
+<text x="231" y="147" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">14</text>
+<rect x="258.0" y="126.0" width="54.0" height="32.0" style="fill:var(--sec1);stroke:var(--accent);stroke-width:1.4;fill-opacity:0.2"/>
+<text x="285" y="147" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">13</text>
+<rect x="312.0" y="126.0" width="54.0" height="32.0" style="fill:var(--sec1);stroke:var(--accent);stroke-width:1.4;fill-opacity:0.2"/>
+<text x="339" y="147" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">15</text>
+<rect x="366.0" y="126.0" width="54.0" height="32.0" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:2;fill-opacity:0.25"/>
+<text x="393" y="147" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body);font-weight:700">17</text>
+<text x="140" y="147" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">exemple 2</text>
+<rect x="258.0" y="172.0" width="54.0" height="32.0" style="fill:var(--sec1);stroke:var(--accent);stroke-width:1.4;fill-opacity:0.2"/>
+<text x="285" y="193" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">13</text>
+<rect x="312.0" y="172.0" width="54.0" height="32.0" style="fill:var(--sec1);stroke:var(--accent);stroke-width:1.4;fill-opacity:0.2"/>
+<text x="339" y="193" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">15</text>
+<rect x="366.0" y="172.0" width="54.0" height="32.0" style="fill:var(--sec1);stroke:var(--accent);stroke-width:1.4;fill-opacity:0.2"/>
+<text x="393" y="193" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">17</text>
+<rect x="420.0" y="172.0" width="54.0" height="32.0" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:2;fill-opacity:0.25"/>
+<text x="447" y="193" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body);font-weight:700">16</text>
+<text x="140" y="193" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">exemple 3</text>
+<text x="360" y="222" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">En bleu : 3 pas en entrée. En orange : la valeur à prédire. La fenêtre glisse d’un pas.</text>
+</svg>

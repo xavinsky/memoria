@@ -18,6 +18,16 @@ En amont, chaque phrase est **tokenisée** (mot → entier, via `TextVectorizati
 n_{param} = (vocab\_size + 1) \times embedding\_dim
 ```
 
+La couche n'est qu'une **table** : une ligne par entier du vocabulaire. Le mot d'entier 7 reçoit la ligne 7. Les lignes
+sont des poids, corrigés par la rétropropagation comme les autres.
+
+```
+entier   vecteur (dimension 3)
+  0    [ 0.0  0.0  0.0 ]   ← padding
+  1    [ 0.2 -0.5  0.1 ]
+  2    [ 0.9  0.3 -0.4 ]        phrase [2, 1, 0]  →  une matrice 3 × 3
+```
+
 Le "+1" correspond à l'entier 0 réservé au padding. Ex: 10 000 mots en 100 dimensions ≈ 1M de paramètres rien que pour cette couche.
 
 > [!WARNING]

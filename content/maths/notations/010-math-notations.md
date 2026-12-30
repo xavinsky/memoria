@@ -95,3 +95,8 @@ part de chaque pénalité dans ElasticNet.
 | $g_t$, $m_t$, $v_t$ | | le gradient à l'étape $t$, sa moyenne glissante, celle de son carré |
 | $\epsilon$ | epsilon | un très petit nombre, ou un bruit selon la page |
 | $\Phi$ | Phi | la fonction de répartition de la loi normale centrée réduite |
+| $h_t$, $c_t$ | | l'état caché et la mémoire d'un réseau récurrent au pas $t$ |
+| $f_t$, $i_t$, $o_t$, $z_t$ | | les portes d'un LSTM ou d'un GRU, entre 0 et 1 |
+| $q$, $k$, $v$ | query, key, value | les trois vecteurs d'un token pour l'attention |
+| $d_k$, $d_{model}$ | | la taille des keys d'une tête, celle des vecteurs du modèle |
+| $E[\cdot]$, $Var$ | | l'espérance (moyenne théorique) et la variance |

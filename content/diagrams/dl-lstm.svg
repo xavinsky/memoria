@@ -1,0 +1,41 @@
+<svg viewBox="0 0 720 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Une cellule LSTM : trois portes règlent la mémoire">
+<rect x="90.0" y="40.0" width="540.0" height="230.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.6;fill-opacity:1"/>
+<line x1="30.0" y1="80.0" x2="694.0" y2="80.0" style="stroke:var(--accent);stroke-width:3;opacity:1"/>
+<path d="M700.0 80.0 L691.0 84.5 L691.0 75.5 Z" style="fill:var(--accent)"/>
+<text x="32" y="66" text-anchor="start" style="fill:var(--accent);font-size:12px;font-family:var(--font-body);font-weight:700">mémoire cₜ₋₁</text>
+<text x="700" y="66" text-anchor="end" style="fill:var(--accent);font-size:13px;font-family:var(--font-body);font-weight:700">cₜ</text>
+<rect x="138.0" y="150.0" width="124.0" height="56.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="200" y="172" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">porte d’oubli</text>
+<text x="200" y="193" text-anchor="middle" style="fill:var(--sec3);font-size:13px;font-family:var(--font-body)">f = σ(…)</text>
+<line x1="200.0" y1="244.0" x2="200.0" y2="207.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<rect x="288.0" y="150.0" width="124.0" height="56.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="350" y="172" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">porte d’entrée</text>
+<text x="350" y="193" text-anchor="middle" style="fill:var(--sec3);font-size:13px;font-family:var(--font-body)">i = σ(…)</text>
+<line x1="350.0" y1="244.0" x2="350.0" y2="207.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<rect x="438.0" y="150.0" width="124.0" height="56.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="500" y="172" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">porte de sortie</text>
+<text x="500" y="193" text-anchor="middle" style="fill:var(--sec3);font-size:13px;font-family:var(--font-body)">o = σ(…)</text>
+<line x1="500.0" y1="244.0" x2="500.0" y2="207.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<circle cx="200.0" cy="80.0" r="13" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="200" y="85" text-anchor="middle" style="fill:var(--sec3);font-size:16px;font-family:var(--font-body);font-weight:700">×</text>
+<line x1="200.0" y1="149.0" x2="200.0" y2="100.0" style="stroke:var(--sec3);stroke-width:2;opacity:1"/>
+<path d="M200.0 94.0 L204.5 103.0 L195.5 103.0 Z" style="fill:var(--sec3)"/>
+<circle cx="350.0" cy="80.0" r="13" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="350" y="86" text-anchor="middle" style="fill:var(--sec3);font-size:17px;font-family:var(--font-body);font-weight:700">+</text>
+<line x1="350.0" y1="149.0" x2="350.0" y2="100.0" style="stroke:var(--sec3);stroke-width:2;opacity:1"/>
+<path d="M350.0 94.0 L354.5 103.0 L345.5 103.0 Z" style="fill:var(--sec3)"/>
+<text x="384" y="122" text-anchor="start" style="fill:var(--ink);font-size:11.5px;font-family:var(--font-body)">i × nouveau</text>
+<circle cx="500.0" cy="230.0" r="13" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="500" y="235" text-anchor="middle" style="fill:var(--sec3);font-size:16px;font-family:var(--font-body);font-weight:700">×</text>
+<line x1="592.0" y1="80.0" x2="592.0" y2="230.0" style="stroke:var(--accent);stroke-width:1.8;opacity:1"/>
+<line x1="592.0" y1="230.0" x2="520.0" y2="230.0" style="stroke:var(--accent);stroke-width:1.8;opacity:1"/>
+<path d="M514.0 230.0 L523.0 225.5 L523.0 234.5 Z" style="fill:var(--accent)"/>
+<text x="598" y="160" text-anchor="start" style="fill:var(--accent);font-size:11.5px;font-family:var(--font-body)">tanh(cₜ)</text>
+<line x1="513.0" y1="230.0" x2="694.1" y2="255.2" style="stroke:var(--sec1);stroke-width:2.4;opacity:1"/>
+<path d="M700.0 256.0 L690.5 259.2 L691.7 250.3 Z" style="fill:var(--sec1)"/>
+<text x="700" y="280" text-anchor="end" style="fill:var(--sec1);font-size:13px;font-family:var(--font-body);font-weight:700">hₜ</text>
+<line x1="30.0" y1="244.0" x2="500.0" y2="244.0" style="stroke:var(--sec1);stroke-width:2.4;opacity:1"/>
+<text x="32" y="262" text-anchor="start" style="fill:var(--sec1);font-size:12px;font-family:var(--font-body);font-weight:700">hₜ₋₁ et xₜ</text>
+<text x="360" y="300" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">f : ce qu’on efface ; i : ce qu’on écrit ; o : ce qu’on laisse voir.</text>
+<text x="360" y="320" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">La mémoire cₜ ne subit qu’une multiplication et une addition : le gradient y circule.</text>
+</svg>

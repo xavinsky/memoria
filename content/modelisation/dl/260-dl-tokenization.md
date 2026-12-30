@@ -21,6 +21,24 @@ anticonstitutionnellement        →  ▁anti c onstitutionnelle ment
 
 Un token n'est donc pas un mot : une phrase compte en général plus de tokens que de mots, et c'est en tokens que se mesurent le contexte et le coût d'un LLM.
 
+### Comment les sous-mots sont appris (BPE)
+
+1. Découper chaque mot en caractères, avec un signe de fin `_`.
+2. Compter les paires voisines dans le corpus.
+3. Fusionner la paire la plus fréquente en un nouveau symbole.
+4. Recommencer jusqu'à la taille de vocabulaire voulue.
+
+Corpus : « lent » 4 fois, « lente » 3 fois, « vent » 2 fois.
+
+| Fusion | Occurrences | « lente » devient |
+|---|---|---|
+| e + n → en | 9 | l, en, t, e, _ |
+| en + t → ent | 9 | l, ent, e, _ |
+| l + ent → lent | 7 | lent, e, _ |
+| lent + _ → lent_ | 4 | inchangé |
+
+Le symbole `ent` sert aussi à « vent » : les morceaux fréquents sont partagés.
+
 :::compare
 - **Vocabulaire construit sur son propre corpus** : TextVectorization (Keras) — le vocabulaire dépend entièrement des données d'entraînement fournies
 - **Vocabulaire figé du modèle pré-entraîné** : AutoTokenizer (Hugging Face) — **doit** correspondre exactement au modèle choisi (même vocabulaire, même découpage) ; en changer casse le modèle, les entiers ne veulent plus rien dire pour lui
