@@ -1,0 +1,14 @@
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="La perte de validation remonte quand le réseau apprend le bruit">
+<line x1="80.0" y1="230.0" x2="655.0" y2="230.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<line x1="80.0" y1="230.0" x2="80.0" y2="35.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<path d="M80.0 54.5 L91.5 71.1 L103.0 85.9 L114.5 99.1 L126.0 111.0 L137.5 121.6 L149.0 131.1 L160.5 139.6 L172.0 147.2 L183.5 154.1 L195.0 160.2 L206.5 165.6 L218.0 170.5 L229.5 174.8 L241.0 178.8 L252.5 182.3 L264.0 185.4 L275.5 188.2 L287.0 190.7 L298.5 192.9 L310.0 194.9 L321.5 196.7 L333.0 198.3 L344.5 199.8 L356.0 201.1 L367.5 202.2 L379.0 203.2 L390.5 204.2 L402.0 205.0 L413.5 205.7 L425.0 206.4 L436.5 207.0 L448.0 207.5 L459.5 208.0 L471.0 208.4 L482.5 208.8 L494.0 209.1 L505.5 209.4 L517.0 209.7 L528.5 209.9 L540.0 210.2 L551.5 210.3 L563.0 210.5 L574.5 210.7 L586.0 210.8 L597.5 210.9 L609.0 211.1 L620.5 211.2 L632.0 211.2 L643.5 211.3 L655.0 211.4" style="fill:none;stroke:var(--sec1);stroke-width:2.6;fill-opacity:1"/>
+<path d="M80.0 47.0 L91.5 63.6 L103.0 78.4 L114.5 91.6 L126.0 103.5 L137.5 114.1 L149.0 123.6 L160.5 132.1 L172.0 139.7 L183.5 142.5 L195.0 147.7 L206.5 152.1 L218.0 155.9 L229.5 159.0 L241.0 161.6 L252.5 163.6 L264.0 165.2 L275.5 166.4 L287.0 167.1 L298.5 167.6 L310.0 167.6 L321.5 167.4 L333.0 166.9 L344.5 166.1 L356.0 165.0 L367.5 163.8 L379.0 162.3 L390.5 160.6 L402.0 158.7 L413.5 156.6 L425.0 154.3 L436.5 151.9 L448.0 149.3 L459.5 146.6 L471.0 143.7 L482.5 140.6 L494.0 137.5 L505.5 134.2 L517.0 130.7 L528.5 127.1 L540.0 123.5 L551.5 119.6 L563.0 115.7 L574.5 111.6 L586.0 107.5 L597.5 103.2 L609.0 98.8 L620.5 94.3 L632.0 89.7 L643.5 85.0 L655.0 80.1" style="fill:none;stroke:var(--sec3);stroke-width:2.6;fill-opacity:1"/>
+<line x1="310.0" y1="230.0" x2="310.0" y2="50.0" style="stroke:var(--accent);stroke-width:1.8;opacity:1;stroke-dasharray:6 4"/>
+<line x1="425.0" y1="230.0" x2="425.0" y2="50.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1;stroke-dasharray:3 4"/>
+<text x="310" y="42" text-anchor="middle" style="fill:var(--accent);font-size:12px;font-family:var(--font-body);font-weight:700">meilleur modèle</text>
+<text x="431" y="72.5" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">arrêt après la patience</text>
+<text x="655" y="72.1411" text-anchor="end" style="fill:var(--sec3);font-size:12.5px;font-family:var(--font-body);font-weight:700">validation</text>
+<text x="655" y="203.391" text-anchor="end" style="fill:var(--sec1);font-size:12.5px;font-family:var(--font-body);font-weight:700">entraînement</text>
+<text x="655" y="248" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">époques</text>
+<text x="72" y="42.5" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">perte</text>
+</svg>

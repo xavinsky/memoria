@@ -21,6 +21,8 @@ U-Net : les traits pointillés recopient les détails d'un même niveau vers le 
 | Détecteur en deux étapes | Faster R-CNN | régions candidates, puis classement ; souvent plus lent |
 | Segmentation | **U-Net** | encodeur-décodeur avec des raccourcis entre niveaux de même résolution |
 
+![IoU de deux boîtes](../../diagrams/dl-iou.svg)
+
 **IoU** (*intersection over union*) : surface commune entre prédiction et vérité, divisée par la surface de leur réunion. Les détecteurs se comparent en **mAP**, la précision moyenne par classe à un ou plusieurs seuils d'IoU. Les boîtes redondantes s'éliminent par *non-maximum suppression*.
 
 > [!TIP]

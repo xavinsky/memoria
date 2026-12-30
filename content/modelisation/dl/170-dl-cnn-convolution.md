@@ -12,6 +12,14 @@ Chaque neurone de convolution ne voit qu'une partie de l'entrée. Dessin à la m
 
 Une **convolution** fait glisser un petit **kernel** (ex: 3×3) sur l'image : à chaque position, elle multiplie terme à terme (≠ produit matriciel) le kernel et la portion d'image qu'il recouvre, puis somme le résultat — ce qui produit une valeur en sortie par position.
 
+![Une convolution sur un bord](../../diagrams/dl-convolution.svg)
+
+```math
+S_{i,j} = \sum_{a=0}^{k-1}\sum_{b=0}^{k-1} I_{i+a,\, j+b}\; K_{a,b} + biais
+```
+
+$I$ est l'image, $K$ le kernel de côté $k$, $S$ la *feature map*.
+
 1. Multiplication élément par élément entre le kernel et la sous-partie de l'image qu'il recouvre
 2. Somme des produits → une valeur de sortie pour cette position
 3. Le kernel glisse (convolue) sur toutes les positions possibles de l'image → une **feature map** en sortie

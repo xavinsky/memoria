@@ -1,0 +1,24 @@
+<svg viewBox="0 0 720 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Un bloc résiduel ajoute son entrée à sa sortie">
+<text x="80" y="110" text-anchor="middle" style="fill:var(--ink);font-size:17px;font-family:var(--font-body);font-weight:700">x</text>
+<line x1="96.0" y1="105.0" x2="184.0" y2="105.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M190.0 105.0 L181.0 109.5 L181.0 100.5 Z" style="fill:var(--muted)"/>
+<rect x="190.0" y="82.0" width="140.0" height="46.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.6;fill-opacity:1"/>
+<text x="260" y="102" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">couche</text>
+<line x1="330.0" y1="105.0" x2="360.0" y2="105.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M366.0 105.0 L357.0 109.5 L357.0 100.5 Z" style="fill:var(--muted)"/>
+<rect x="366.0" y="82.0" width="140.0" height="46.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.6;fill-opacity:1"/>
+<text x="436" y="102" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">couche</text>
+<line x1="506.0" y1="105.0" x2="560.0" y2="105.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M566.0 105.0 L557.0 109.5 L557.0 100.5 Z" style="fill:var(--muted)"/>
+<circle cx="584.0" cy="105.0" r="17" style="fill:var(--card);stroke:var(--sec3);stroke-width:2.4;fill-opacity:1"/>
+<text x="584" y="112" text-anchor="middle" style="fill:var(--sec3);font-size:20px;font-family:var(--font-body);font-weight:700">+</text>
+<line x1="601.0" y1="105.0" x2="654.0" y2="105.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M660.0 105.0 L651.0 109.5 L651.0 100.5 Z" style="fill:var(--muted)"/>
+<text x="690" y="110" text-anchor="middle" style="fill:var(--ink);font-size:17px;font-family:var(--font-body);font-weight:700">y</text>
+<path d="M140.0 105.0 L140.0 40.0 L584.0 40.0 L584.0 87.0" style="fill:none;stroke:var(--sec3);stroke-width:2.4;fill-opacity:1"/>
+<line x1="584.0" y1="70.0" x2="584.0" y2="82.0" style="stroke:var(--sec3);stroke-width:2.4;opacity:1"/>
+<path d="M584.0 88.0 L579.5 79.0 L588.5 79.0 Z" style="fill:var(--sec3)"/>
+<text x="360" y="30" text-anchor="middle" style="fill:var(--sec3);font-size:12.5px;font-family:var(--font-body);font-weight:700">raccourci : x passe tel quel</text>
+<text x="348" y="158" text-anchor="middle" style="fill:var(--accent);font-size:14px;font-family:var(--font-body);font-weight:700">F(x)</text>
+<text x="360" y="196" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">y = x + F(x) : le réseau n’apprend que la correction à apporter à x</text>
+</svg>

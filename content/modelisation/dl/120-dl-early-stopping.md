@@ -7,6 +7,15 @@ subgroup: Optimisation
 
 Utiliser le **test set** pour décider quand arrêter l'entraînement revient à s'en servir pour **optimiser** le modèle — une fuite de données (cf. [Cross-Validation](#ml-cross-validation-concept)). On utilise à la place un sous-ensemble du train set dédié : le **jeu de validation**.
 
+![Perte d'entraînement et de validation](../../diagrams/dl-early-stopping.svg)
+
+### L'algorithme
+
+1. À la fin de chaque époque, mesurer la perte de validation.
+2. Si elle bat le meilleur score : garder ce score, sauvegarder les poids, remettre le compteur à 0.
+3. Sinon : augmenter le compteur.
+4. Quand le compteur atteint la **patience** : arrêter et reprendre les meilleurs poids.
+
 L'entraînement s'arrête quand la loss de validation cesse de s'améliorer d'une epoch à l'autre — mais la loss étant stochastique, il faut tolérer un nombre d'epochs sans amélioration avant de stopper : la **patience**.
 
 > [!WARNING]

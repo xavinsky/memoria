@@ -1,0 +1,9 @@
+<svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IoU : surface commune divisée par la surface de l’union">
+<rect x="200.0" y="20.0" width="192.0" height="144.0" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:2;fill-opacity:0.15"/>
+<rect x="296.0" y="56.0" width="192.0" height="144.0" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:2;fill-opacity:0.15"/>
+<rect x="296.0" y="56.0" width="96.0" height="108.0" style="fill:var(--accent);stroke:var(--accent);stroke-width:2.4;fill-opacity:0.35"/>
+<text x="208" y="38" text-anchor="start" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">vérité</text>
+<text x="480" y="192" text-anchor="end" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">prédiction</text>
+<text x="344" y="113.6" text-anchor="middle" style="fill:var(--ink);font-size:18px;font-family:var(--font-body);font-weight:700">6</text>
+<text x="360" y="240" text-anchor="middle" style="fill:var(--accent);font-size:14px;font-family:var(--font-body);font-weight:700">IoU = 6 / (16 + 16 − 6) = 0,23</text>
+</svg>

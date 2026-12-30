@@ -1,0 +1,95 @@
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Une convolution détecte un bord vertical">
+<rect x="40.0" y="60.0" width="34.0" height="34.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.28"/>
+<text x="57" y="82" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">10</text>
+<rect x="74.0" y="60.0" width="34.0" height="34.0" style="fill:var(--sec1);stroke:var(--accent);stroke-width:2;fill-opacity:0.28"/>
+<text x="91" y="82" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">10</text>
+<rect x="108.0" y="60.0" width="34.0" height="34.0" style="fill:var(--sec1);stroke:var(--accent);stroke-width:2;fill-opacity:0.28"/>
+<text x="125" y="82" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">10</text>
+<rect x="142.0" y="60.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--accent);stroke-width:2;fill-opacity:1"/>
+<text x="159" y="82" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">0</text>
+<rect x="176.0" y="60.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="193" y="82" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="40.0" y="94.0" width="34.0" height="34.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.28"/>
+<text x="57" y="116" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">10</text>
+<rect x="74.0" y="94.0" width="34.0" height="34.0" style="fill:var(--sec1);stroke:var(--accent);stroke-width:2;fill-opacity:0.28"/>
+<text x="91" y="116" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">10</text>
+<rect x="108.0" y="94.0" width="34.0" height="34.0" style="fill:var(--sec1);stroke:var(--accent);stroke-width:2;fill-opacity:0.28"/>
+<text x="125" y="116" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">10</text>
+<rect x="142.0" y="94.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--accent);stroke-width:2;fill-opacity:1"/>
+<text x="159" y="116" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">0</text>
+<rect x="176.0" y="94.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="193" y="116" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="40.0" y="128.0" width="34.0" height="34.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.28"/>
+<text x="57" y="150" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">10</text>
+<rect x="74.0" y="128.0" width="34.0" height="34.0" style="fill:var(--sec1);stroke:var(--accent);stroke-width:2;fill-opacity:0.28"/>
+<text x="91" y="150" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">10</text>
+<rect x="108.0" y="128.0" width="34.0" height="34.0" style="fill:var(--sec1);stroke:var(--accent);stroke-width:2;fill-opacity:0.28"/>
+<text x="125" y="150" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">10</text>
+<rect x="142.0" y="128.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--accent);stroke-width:2;fill-opacity:1"/>
+<text x="159" y="150" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">0</text>
+<rect x="176.0" y="128.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="193" y="150" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="40.0" y="162.0" width="34.0" height="34.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.28"/>
+<text x="57" y="184" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">10</text>
+<rect x="74.0" y="162.0" width="34.0" height="34.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.28"/>
+<text x="91" y="184" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">10</text>
+<rect x="108.0" y="162.0" width="34.0" height="34.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.28"/>
+<text x="125" y="184" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">10</text>
+<rect x="142.0" y="162.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="159" y="184" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="176.0" y="162.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="193" y="184" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="40.0" y="196.0" width="34.0" height="34.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.28"/>
+<text x="57" y="218" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">10</text>
+<rect x="74.0" y="196.0" width="34.0" height="34.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.28"/>
+<text x="91" y="218" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">10</text>
+<rect x="108.0" y="196.0" width="34.0" height="34.0" style="fill:var(--sec1);stroke:var(--line);stroke-width:1;fill-opacity:0.28"/>
+<text x="125" y="218" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">10</text>
+<rect x="142.0" y="196.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="159" y="218" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="176.0" y="196.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="193" y="218" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="300.0" y="94.0" width="34.0" height="34.0" style="fill:var(--sec3);stroke:var(--line);stroke-width:1;fill-opacity:0.22"/>
+<text x="317" y="116" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">1</text>
+<rect x="334.0" y="94.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="351" y="116" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="368.0" y="94.0" width="34.0" height="34.0" style="fill:var(--sec3);stroke:var(--line);stroke-width:1;fill-opacity:0.22"/>
+<text x="385" y="116" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">-1</text>
+<rect x="300.0" y="128.0" width="34.0" height="34.0" style="fill:var(--sec3);stroke:var(--line);stroke-width:1;fill-opacity:0.22"/>
+<text x="317" y="150" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">1</text>
+<rect x="334.0" y="128.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="351" y="150" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="368.0" y="128.0" width="34.0" height="34.0" style="fill:var(--sec3);stroke:var(--line);stroke-width:1;fill-opacity:0.22"/>
+<text x="385" y="150" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">-1</text>
+<rect x="300.0" y="162.0" width="34.0" height="34.0" style="fill:var(--sec3);stroke:var(--line);stroke-width:1;fill-opacity:0.22"/>
+<text x="317" y="184" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">1</text>
+<rect x="334.0" y="162.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="351" y="184" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="368.0" y="162.0" width="34.0" height="34.0" style="fill:var(--sec3);stroke:var(--line);stroke-width:1;fill-opacity:0.22"/>
+<text x="385" y="184" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">-1</text>
+<rect x="540.0" y="94.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="557" y="116" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="574.0" y="94.0" width="34.0" height="34.0" style="fill:var(--accent);stroke:var(--accent);stroke-width:2;fill-opacity:0.25"/>
+<text x="591" y="116" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">30</text>
+<rect x="608.0" y="94.0" width="34.0" height="34.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.25"/>
+<text x="625" y="116" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">30</text>
+<rect x="540.0" y="128.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="557" y="150" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="574.0" y="128.0" width="34.0" height="34.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.25"/>
+<text x="591" y="150" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">30</text>
+<rect x="608.0" y="128.0" width="34.0" height="34.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.25"/>
+<text x="625" y="150" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">30</text>
+<rect x="540.0" y="162.0" width="34.0" height="34.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="557" y="184" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="574.0" y="162.0" width="34.0" height="34.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.25"/>
+<text x="591" y="184" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">30</text>
+<rect x="608.0" y="162.0" width="34.0" height="34.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.25"/>
+<text x="625" y="184" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">30</text>
+<text x="125" y="46" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Image 5 × 5</text>
+<text x="351" y="80" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Kernel 3 × 3</text>
+<text x="591" y="80" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Feature map 3 × 3</text>
+<text x="253" y="150" text-anchor="middle" style="fill:var(--ink);font-size:24px;font-family:var(--font-body)">∗</text>
+<text x="470" y="150" text-anchor="middle" style="fill:var(--ink);font-size:22px;font-family:var(--font-body)">=</text>
+<text x="360" y="254" text-anchor="middle" style="fill:var(--accent);font-size:13px;font-family:var(--font-body);font-weight:700">Fenêtre encadrée : (10 + 10 + 10) × 1  +  (10 + 10 + 10) × 0  +  (0 + 0 + 0) × (−1) = 30</text>
+<text x="360" y="278" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Zone unie : 0. Passage du clair au sombre : 30. Le filtre répond au bord.</text>
+</svg>

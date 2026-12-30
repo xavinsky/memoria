@@ -24,6 +24,11 @@ Ré-entraîner depuis zéro un réseau au niveau des architectures de référenc
 > [!TIP]
 > **ResNet** doit sa profondeur aux **connexions résiduelles** : chaque bloc ajoute son entrée à sa sortie ($y = x + F(x)$), ce qui laisse passer le gradient. Les [Transformers](#dl-transformer-architecture) reprennent le même principe.
 
+![Un bloc résiduel](../../diagrams/dl-residual.svg)
+
+La dérivée de $y = x + F(x)$ vaut $1 + F'(x)$ : le terme 1 garde le gradient intact à travers des dizaines de couches,
+même quand $F'(x)$ est presque nul.
+
 > [!TIP]
 > Plusieurs modèles pré-entraînés sont disponibles directement dans Keras (`keras.applications` — ResNet50, EfficientNet, ConvNeXt, VGG16...), avec leurs poids ImageNet.
 
