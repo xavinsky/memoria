@@ -2,6 +2,7 @@
 title: AR & MA (processus autorégressifs et moyenne mobile)
 subgroup: Modèles
 subsubgroup: Séries temporelles
+notations: true
 ---
 
 [[P:AutoReg]] · [[P:ARIMA]] (statsmodels)
@@ -17,6 +18,16 @@ MA(q): \quad Y_t = \alpha + \epsilon_t + \phi_1 \epsilon_{t-1} + \phi_2 \epsilon
 ```
 
 **MA (Moving Average)** — combinaison linéaire de chocs aléatoires récents (pas des valeurs de Y). Un choc n'a d'effet que pendant q périodes puis disparaît complètement — toujours stationnaire (ex intuitif : un système de chauffage qui absorbe une perturbation ponctuelle en 2-3 minutes).
+
+![Réponse à un choc](../../diagrams/ml-ts-impulse.svg)
+
+$\epsilon_t$ est le choc imprévisible de l'instant $t$, de moyenne nulle. D'où viennent les formes de l'ACF :
+[démonstration](#math-ml-ar-ma).
+
+### Exemple
+
+Un AR(1) avec $\alpha = 2$, $\beta_1 = 0{,}7$ et $Y_{t-1} = 10$ prévoit $2 + 0{,}7 \times 10 = 9$. De proche en proche, la
+prévision rejoint la moyenne $\alpha / (1 - \beta_1) \approx 6{,}67$.
 
 :::compare
 - **AR(p) — mémoire longue** : lu sur la PACF (cutoff au lag p) — un choc influence indéfiniment, avec une décroissance progressive

@@ -1,0 +1,33 @@
+<svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Effet d’un choc : il s’éteint peu à peu en AR, disparaît net en MA">
+<text x="190" y="22" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">AR(1), β = 0,7 : mémoire longue</text>
+<line x1="30.0" y1="200.0" x2="350.0" y2="200.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<line x1="44.0" y1="200.0" x2="44.0" y2="200.0" style="stroke:var(--accent);stroke-width:7;opacity:1"/>
+<line x1="70.0" y1="200.0" x2="70.0" y2="200.0" style="stroke:var(--accent);stroke-width:7;opacity:1"/>
+<line x1="96.0" y1="200.0" x2="96.0" y2="60.0" style="stroke:var(--accent);stroke-width:7;opacity:1"/>
+<line x1="122.0" y1="200.0" x2="122.0" y2="102.0" style="stroke:var(--accent);stroke-width:7;opacity:1"/>
+<line x1="148.0" y1="200.0" x2="148.0" y2="131.4" style="stroke:var(--accent);stroke-width:7;opacity:1"/>
+<line x1="174.0" y1="200.0" x2="174.0" y2="152.0" style="stroke:var(--accent);stroke-width:7;opacity:1"/>
+<line x1="200.0" y1="200.0" x2="200.0" y2="166.4" style="stroke:var(--accent);stroke-width:7;opacity:1"/>
+<line x1="226.0" y1="200.0" x2="226.0" y2="176.5" style="stroke:var(--accent);stroke-width:7;opacity:1"/>
+<line x1="252.0" y1="200.0" x2="252.0" y2="183.5" style="stroke:var(--accent);stroke-width:7;opacity:1"/>
+<line x1="278.0" y1="200.0" x2="278.0" y2="188.5" style="stroke:var(--accent);stroke-width:7;opacity:1"/>
+<line x1="304.0" y1="200.0" x2="304.0" y2="191.9" style="stroke:var(--accent);stroke-width:7;opacity:1"/>
+<line x1="330.0" y1="200.0" x2="330.0" y2="194.4" style="stroke:var(--accent);stroke-width:7;opacity:1"/>
+<text x="96" y="220" text-anchor="middle" style="fill:var(--sec3);font-size:12px;font-family:var(--font-body);font-weight:700">choc</text>
+<text x="540" y="22" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">MA(1), φ = 0,7 : mémoire courte</text>
+<line x1="380.0" y1="200.0" x2="700.0" y2="200.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<line x1="394.0" y1="200.0" x2="394.0" y2="200.0" style="stroke:var(--sec1);stroke-width:7;opacity:1"/>
+<line x1="420.0" y1="200.0" x2="420.0" y2="200.0" style="stroke:var(--sec1);stroke-width:7;opacity:1"/>
+<line x1="446.0" y1="200.0" x2="446.0" y2="60.0" style="stroke:var(--sec1);stroke-width:7;opacity:1"/>
+<line x1="472.0" y1="200.0" x2="472.0" y2="102.0" style="stroke:var(--sec1);stroke-width:7;opacity:1"/>
+<line x1="498.0" y1="200.0" x2="498.0" y2="200.0" style="stroke:var(--sec1);stroke-width:7;opacity:1"/>
+<line x1="524.0" y1="200.0" x2="524.0" y2="200.0" style="stroke:var(--sec1);stroke-width:7;opacity:1"/>
+<line x1="550.0" y1="200.0" x2="550.0" y2="200.0" style="stroke:var(--sec1);stroke-width:7;opacity:1"/>
+<line x1="576.0" y1="200.0" x2="576.0" y2="200.0" style="stroke:var(--sec1);stroke-width:7;opacity:1"/>
+<line x1="602.0" y1="200.0" x2="602.0" y2="200.0" style="stroke:var(--sec1);stroke-width:7;opacity:1"/>
+<line x1="628.0" y1="200.0" x2="628.0" y2="200.0" style="stroke:var(--sec1);stroke-width:7;opacity:1"/>
+<line x1="654.0" y1="200.0" x2="654.0" y2="200.0" style="stroke:var(--sec1);stroke-width:7;opacity:1"/>
+<line x1="680.0" y1="200.0" x2="680.0" y2="200.0" style="stroke:var(--sec1);stroke-width:7;opacity:1"/>
+<text x="446" y="220" text-anchor="middle" style="fill:var(--sec3);font-size:12px;font-family:var(--font-body);font-weight:700">choc</text>
+<text x="360" y="244" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Réponse de la série à un seul choc de taille 1.</text>
+</svg>

@@ -2,9 +2,25 @@
 title: Stationnarité & test ADF
 subgroup: Modèles
 subsubgroup: Séries temporelles
+notations: true
 ---
 
 **Stationnarité** — une Time Series est stationnaire quand le temps n'influence **pas** ses propriétés statistiques (moyenne, variance, autocorrélation). La plupart des méthodes de prévision (AR, MA, ARMA...) sont conçues pour des séries stationnaires : elles capturent des propriétés statistiques et les extrapolent dans le futur, ce qui suppose que ces propriétés restent valables.
+
+![Avant et après différenciation](../../diagrams/ml-ts-stationarity.svg)
+
+**Exemple** : la série $10, 13, 16, 19$ monte sans cesse ; ses différences $3, 3, 3$ sont constantes.
+
+### Ce que teste ADF
+
+Il ajuste la régression des variations sur le niveau précédent (et sur quelques variations passées) :
+
+```math
+\Delta Y_t = c + \gamma\, Y_{t-1} + \sum_{i=1}^{m} \delta_i\, \Delta Y_{t-i} + \epsilon_t
+```
+
+$\Delta Y_t = Y_t - Y_{t-1}$. Si $\gamma = 0$ (l'hypothèse $H_0$), rien ne rappelle la série vers un niveau : elle dérive
+comme une marche au hasard. Si $\gamma < 0$, elle revient vers sa moyenne.
 
 ```math
 H_0 : \text{la série n'est PAS stationnaire}

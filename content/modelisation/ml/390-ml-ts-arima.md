@@ -2,6 +2,7 @@
 title: ARMA, ARIMA & SARIMA
 subgroup: Modèles
 subsubgroup: Séries temporelles
+notations: true
 ---
 
 [[P:ARIMA]] · [[P:SARIMAX]] (statsmodels)
@@ -19,6 +20,17 @@ Y_t = \alpha + \beta_1 Y_{t-1} + \cdots + \beta_p Y_{t-p} + \phi_1 \epsilon_{t-1
 - **d (I)** : nombre de différenciations pour stationnariser — via ADF test / `ndiffs`
 - **q (MA)** : nombre de lags d'erreurs — lu sur l'ACF
 :::
+
+### Choisir entre plusieurs modèles : l'AIC
+
+```math
+AIC = 2m - 2 \ln \hat L
+```
+
+$m$ est le nombre de paramètres et $\hat L$ la vraisemblance du modèle ajusté. L'AIC récompense l'ajustement et pénalise
+la complexité : le plus petit est le meilleur.
+
+### La démarche
 
 1. Rendre la série stationnaire (décomposition, transformation, differencing) — noter l'ordre d retenu
 2. Confirmer la stationnarité (visuellement, ACF, test ADF)

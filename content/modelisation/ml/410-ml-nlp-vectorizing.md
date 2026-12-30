@@ -2,6 +2,7 @@
 title: Vectorisation (bag-of-words, TF-IDF, n-grams)
 subgroup: Modèles
 subsubgroup: Texte
+notations: true
 ---
 
 [[P:CountVectorizer]] · [[P:TfidfVectorizer]]
@@ -26,6 +27,17 @@ w_{x,d} = \underbrace{tf_{x,d}}_{\text{tf}} \times \underbrace{\left[\log\!\left
 ```
 
 **Tf-idf** — pondère tf par l'**inverse document frequency (idf)** : un mot rare dans le corpus (petit $df_x$, ex: "concussion") pèse plus lourd qu'un mot omniprésent (grand $df_x$, ex: "football" dans un journal sportif) — l'idée étant qu'un mot présent partout n'aide pas à distinguer les documents entre eux.
+
+$N$ est le nombre de documents et $df_x$ le nombre de documents qui contiennent $x$.
+
+### Exemple
+
+![Matrice TF-IDF](../../diagrams/ml-nlp-tfidf.svg)
+
+1. Compter les mots de chaque document.
+2. Multiplier chaque compte par l'idf du mot : « le » est dans les 3 documents, $\ln(4/4) + 1 = 1$ ; « chien » dans un
+   seul, $\ln(4/2) + 1 = 1{,}69$.
+3. Diviser chaque ligne par sa longueur, $\sqrt{\sum w^2}$.
 
 **N-grams** — au lieu de compter des mots isolés (unigrams), compter des séquences de n mots consécutifs (bigrams n=2, trigrams n=3...) — restaure une partie du contexte perdu par le BoW/Tf-idf.
 

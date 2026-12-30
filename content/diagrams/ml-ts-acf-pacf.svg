@@ -1,0 +1,71 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ACF et PACF d’un processus AR(1) et d’un processus MA(1)">
+<text x="185" y="18" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">AR(1) : ACF décroît</text>
+<line x1="40.0" y1="130.0" x2="340.0" y2="130.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<rect x="40.0" y="112.0" width="300.0" height="36.0" style="fill:var(--muted);stroke:none;stroke-width:0;fill-opacity:0.1"/>
+<rect x="72.0" y="70.5" width="16.0" height="59.5" style="fill:var(--accent);stroke:var(--accent);stroke-width:1;fill-opacity:0.8"/>
+<text x="80" y="164" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">1</text>
+<rect x="108.0" y="88.4" width="16.0" height="41.6" style="fill:var(--accent);stroke:var(--accent);stroke-width:1;fill-opacity:0.8"/>
+<text x="116" y="164" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">2</text>
+<rect x="144.0" y="100.8" width="16.0" height="29.2" style="fill:var(--accent);stroke:var(--accent);stroke-width:1;fill-opacity:0.8"/>
+<text x="152" y="164" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">3</text>
+<rect x="180.0" y="109.6" width="16.0" height="20.4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1;fill-opacity:0.8"/>
+<text x="188" y="164" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">4</text>
+<rect x="216.0" y="115.7" width="16.0" height="14.3" style="fill:var(--accent);stroke:var(--accent);stroke-width:1;fill-opacity:0.8"/>
+<text x="224" y="164" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">5</text>
+<rect x="252.0" y="120.0" width="16.0" height="10.0" style="fill:var(--accent);stroke:var(--accent);stroke-width:1;fill-opacity:0.8"/>
+<text x="260" y="164" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">6</text>
+<rect x="288.0" y="123.0" width="16.0" height="7.0" style="fill:var(--accent);stroke:var(--accent);stroke-width:1;fill-opacity:0.8"/>
+<text x="296" y="164" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">7</text>
+<text x="535" y="18" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">AR(1) : PACF coupe après 1</text>
+<line x1="390.0" y1="130.0" x2="690.0" y2="130.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<rect x="390.0" y="112.0" width="300.0" height="36.0" style="fill:var(--muted);stroke:none;stroke-width:0;fill-opacity:0.1"/>
+<rect x="422.0" y="70.5" width="16.0" height="59.5" style="fill:var(--accent);stroke:var(--accent);stroke-width:1;fill-opacity:0.8"/>
+<text x="430" y="164" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">1</text>
+<rect x="458.0" y="130.0" width="16.0" height="0.0" style="fill:var(--accent);stroke:var(--accent);stroke-width:1;fill-opacity:0"/>
+<text x="466" y="164" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">2</text>
+<rect x="494.0" y="130.0" width="16.0" height="0.0" style="fill:var(--accent);stroke:var(--accent);stroke-width:1;fill-opacity:0"/>
+<text x="502" y="164" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">3</text>
+<rect x="530.0" y="130.0" width="16.0" height="0.0" style="fill:var(--accent);stroke:var(--accent);stroke-width:1;fill-opacity:0"/>
+<text x="538" y="164" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">4</text>
+<rect x="566.0" y="130.0" width="16.0" height="0.0" style="fill:var(--accent);stroke:var(--accent);stroke-width:1;fill-opacity:0"/>
+<text x="574" y="164" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">5</text>
+<rect x="602.0" y="130.0" width="16.0" height="0.0" style="fill:var(--accent);stroke:var(--accent);stroke-width:1;fill-opacity:0"/>
+<text x="610" y="164" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">6</text>
+<rect x="638.0" y="130.0" width="16.0" height="0.0" style="fill:var(--accent);stroke:var(--accent);stroke-width:1;fill-opacity:0"/>
+<text x="646" y="164" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">7</text>
+<text x="185" y="222" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">MA(1) : ACF coupe après 1</text>
+<line x1="40.0" y1="334.0" x2="340.0" y2="334.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<rect x="40.0" y="316.0" width="300.0" height="36.0" style="fill:var(--muted);stroke:none;stroke-width:0;fill-opacity:0.1"/>
+<rect x="72.0" y="294.1" width="16.0" height="39.9" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0.8"/>
+<text x="80" y="368" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">1</text>
+<rect x="108.0" y="334.0" width="16.0" height="0.0" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0"/>
+<text x="116" y="368" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">2</text>
+<rect x="144.0" y="334.0" width="16.0" height="0.0" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0"/>
+<text x="152" y="368" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">3</text>
+<rect x="180.0" y="334.0" width="16.0" height="0.0" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0"/>
+<text x="188" y="368" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">4</text>
+<rect x="216.0" y="334.0" width="16.0" height="0.0" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0"/>
+<text x="224" y="368" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">5</text>
+<rect x="252.0" y="334.0" width="16.0" height="0.0" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0"/>
+<text x="260" y="368" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">6</text>
+<rect x="288.0" y="334.0" width="16.0" height="0.0" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0"/>
+<text x="296" y="368" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">7</text>
+<text x="535" y="222" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">MA(1) : PACF décroît</text>
+<line x1="390.0" y1="334.0" x2="690.0" y2="334.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<rect x="390.0" y="316.0" width="300.0" height="36.0" style="fill:var(--muted);stroke:none;stroke-width:0;fill-opacity:0.1"/>
+<rect x="422.0" y="294.1" width="16.0" height="39.9" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0.8"/>
+<text x="430" y="368" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">1</text>
+<rect x="458.0" y="334.0" width="16.0" height="24.1" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0.8"/>
+<text x="466" y="368" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">2</text>
+<rect x="494.0" y="318.2" width="16.0" height="15.8" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0.8"/>
+<text x="502" y="368" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">3</text>
+<rect x="530.0" y="334.0" width="16.0" height="10.7" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0.8"/>
+<text x="538" y="368" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">4</text>
+<rect x="566.0" y="326.6" width="16.0" height="7.4" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0.8"/>
+<text x="574" y="368" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">5</text>
+<rect x="602.0" y="334.0" width="16.0" height="5.1" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0.8"/>
+<text x="610" y="368" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">6</text>
+<rect x="638.0" y="330.4" width="16.0" height="3.6" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0.8"/>
+<text x="646" y="368" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">7</text>
+<text x="360" y="412" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">En gris : la zone non significative. Numéros : le décalage (lag).</text>
+</svg>

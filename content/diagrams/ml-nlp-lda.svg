@@ -1,0 +1,35 @@
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LDA : chaque document mélange des thèmes, chaque thème mélange des mots">
+<text x="110" y="22" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Documents</text>
+<text x="380" y="22" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Thèmes</text>
+<text x="630" y="22" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Mots probables</text>
+<text x="30" y="68" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">doc 1</text>
+<rect x="80.0" y="52.0" width="126.0" height="24.0" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0.55"/>
+<rect x="206.0" y="52.0" width="14.0" height="24.0" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:1;fill-opacity:0.55"/>
+<line x1="222.0" y1="64.0" x2="318.0" y2="90.0" style="stroke:var(--sec1);stroke-width:3.7;opacity:0.6"/>
+<text x="30" y="142" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">doc 2</text>
+<rect x="80.0" y="126.0" width="70.0" height="24.0" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0.55"/>
+<rect x="150.0" y="126.0" width="70.0" height="24.0" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:1;fill-opacity:0.55"/>
+<line x1="222.0" y1="138.0" x2="318.0" y2="90.0" style="stroke:var(--sec1);stroke-width:2.5;opacity:0.6"/>
+<line x1="222.0" y1="138.0" x2="318.0" y2="200.0" style="stroke:var(--sec3);stroke-width:2.5;opacity:0.6"/>
+<text x="30" y="216" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">doc 3</text>
+<rect x="80.0" y="200.0" width="21.0" height="24.0" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1;fill-opacity:0.55"/>
+<rect x="101.0" y="200.0" width="119.0" height="24.0" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:1;fill-opacity:0.55"/>
+<line x1="222.0" y1="212.0" x2="318.0" y2="200.0" style="stroke:var(--sec3);stroke-width:3.55;opacity:0.6"/>
+<rect x="320.0" y="62.0" width="120.0" height="56.0" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:2;fill-opacity:0.18"/>
+<text x="380" y="95" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">« sport »</text>
+<text x="630" y="72" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">match</text>
+<line x1="442.0" y1="90.0" x2="585.0" y2="67.0" style="stroke:var(--sec1);stroke-width:1.6;opacity:0.5"/>
+<text x="630" y="92" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">but</text>
+<line x1="442.0" y1="90.0" x2="585.0" y2="87.0" style="stroke:var(--sec1);stroke-width:1.6;opacity:0.5"/>
+<text x="630" y="112" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">équipe</text>
+<line x1="442.0" y1="90.0" x2="585.0" y2="107.0" style="stroke:var(--sec1);stroke-width:1.6;opacity:0.5"/>
+<rect x="320.0" y="172.0" width="120.0" height="56.0" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:2;fill-opacity:0.18"/>
+<text x="380" y="205" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">« économie »</text>
+<text x="630" y="182" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">marché</text>
+<line x1="442.0" y1="200.0" x2="585.0" y2="177.0" style="stroke:var(--sec3);stroke-width:1.6;opacity:0.5"/>
+<text x="630" y="202" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">prix</text>
+<line x1="442.0" y1="200.0" x2="585.0" y2="197.0" style="stroke:var(--sec3);stroke-width:1.6;opacity:0.5"/>
+<text x="630" y="222" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">banque</text>
+<line x1="442.0" y1="200.0" x2="585.0" y2="217.0" style="stroke:var(--sec3);stroke-width:1.6;opacity:0.5"/>
+<text x="360" y="272" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">On observe les mots ; les thèmes et les mélanges sont à retrouver.</text>
+</svg>

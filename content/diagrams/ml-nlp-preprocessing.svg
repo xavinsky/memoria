@@ -1,0 +1,26 @@
+<svg viewBox="0 0 720 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Les étapes de préparation d’un texte">
+<rect x="6.0" y="40.0" width="132.0" height="70.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="72" y="66" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Brut</text>
+<text x="72" y="94" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">Les 3 chats dorment !</text>
+<line x1="138.0" y1="75.0" x2="144.0" y2="75.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M150.0 75.0 L141.0 79.5 L141.0 70.5 Z" style="fill:var(--muted)"/>
+<rect x="150.0" y="40.0" width="132.0" height="70.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="216" y="66" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Nettoyé</text>
+<text x="216" y="94" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">les chats dorment</text>
+<line x1="282.0" y1="75.0" x2="288.0" y2="75.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M294.0 75.0 L285.0 79.5 L285.0 70.5 Z" style="fill:var(--muted)"/>
+<rect x="294.0" y="40.0" width="132.0" height="70.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="360" y="66" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Découpé</text>
+<text x="360" y="94" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">les · chats · dorment</text>
+<line x1="426.0" y1="75.0" x2="432.0" y2="75.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M438.0 75.0 L429.0 79.5 L429.0 70.5 Z" style="fill:var(--muted)"/>
+<rect x="438.0" y="40.0" width="132.0" height="70.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="504" y="66" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Sans mots vides</text>
+<text x="504" y="94" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">chats · dorment</text>
+<line x1="570.0" y1="75.0" x2="576.0" y2="75.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M582.0 75.0 L573.0 79.5 L573.0 70.5 Z" style="fill:var(--muted)"/>
+<rect x="582.0" y="40.0" width="132.0" height="70.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="648" y="66" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Lemmes</text>
+<text x="648" y="94" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">chat · dormir</text>
+<text x="360" y="138" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Chaque étape réduit le vocabulaire.</text>
+</svg>

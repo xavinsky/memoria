@@ -6,6 +6,8 @@ subsubgroup: Texte
 
 Un modèle ML ne peut pas traiter du texte brut — comme pour toute donnée, un preprocessing est nécessaire, mais les étapes diffèrent du preprocessing numérique.
 
+![Les étapes sur une phrase](../../diagrams/ml-nlp-preprocessing.svg)
+
 1. Cleaning de base : minuscules, retirer chiffres/ponctuation/symboles (opérateurs Python natifs : `.strip()`, `.lower()`, `.replace()`, RegEx)
 2. Tokenizing : découper le texte en mots individuels (tokens)
 3. Retirer les stopwords : mots très fréquents porteurs de peu d'information ("the", "is"...)

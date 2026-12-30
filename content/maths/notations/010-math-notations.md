@@ -122,3 +122,16 @@ part de chaque pénalité dans ElasticNet.
 | $\varepsilon$ | epsilon | la probabilité d'explorer |
 | $\theta^-$ | | les poids du réseau cible |
 | $A_t$ | | l'avantage : ce que l'action a apporté de plus que prévu |
+
+### Séries temporelles et texte
+
+| Symbole | Se lit | Ce que c'est |
+|---|---|---|
+| $Y_t$ | | la valeur de la série à l'instant $t$ |
+| $\Delta Y_t$ | delta | la différence $Y_t - Y_{t-1}$ |
+| $\epsilon_t$ | epsilon | le choc imprévisible de l'instant $t$ |
+| $p$, $d$, $q$ | | les ordres d'un ARIMA : retards, différenciations, chocs |
+| $\gamma_k$ | gamma | l'autocovariance au lag $k$ (séries temporelles) |
+| $\phi$ | phi | un coefficient de moyenne mobile |
+| $tf$, $idf$, $df$ | | fréquence d'un mot dans un document, rareté dans le corpus, nombre de documents qui le contiennent |
+| $\theta_d$, $\varphi_t$ | | en LDA : les thèmes d'un document, les mots d'un thème |

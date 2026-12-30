@@ -2,6 +2,7 @@
 title: LDA (Topic Modeling non supervisé)
 subgroup: Modèles
 subsubgroup: Texte
+notations: true
 ---
 
 [[P:LatentDirichletAllocation]]
@@ -9,6 +10,14 @@ subsubgroup: Texte
 **Latent Dirichlet Allocation** — algorithme **non** supervisé qui découvre des "topics" (thèmes) cachés (latents) dans un corpus de documents, sans labels fournis à l'avance.
 
 Un document = mélange de topics ; un topic = mélange de mots (distribution de type Dirichlet pour les deux).
+
+![Documents, thèmes et mots](../../diagrams/ml-nlp-lda.svg)
+
+### Le modèle
+
+Chaque document a un mélange de thèmes $\theta_d$, chaque thème une loi sur les mots $\varphi_t$. Chaque mot d'un
+document est supposé produit ainsi : tirer un thème selon $\theta_d$, puis un mot selon le $\varphi$ de ce thème.
+Apprendre, c'est remonter des mots observés vers $\theta$ et $\varphi$.
 
 Les étapes ci-dessous en donnent l'intuition, proche de l'échantillonnage de Gibbs ; scikit-learn estime le modèle par **inférence variationnelle**.
 

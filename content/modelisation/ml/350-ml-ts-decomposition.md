@@ -27,6 +27,19 @@ Y = Y_{trend} \times Y_{season} \times Y_{resid} \qquad\text{(multiplicative)}
 > [!TIP]
 > **Repère rapide** : résidus qui semblent "perdre la notion du temps" (bruit stable, pas de forme résiduelle) → bon modèle. Comparer visuellement les résidus additifs vs multiplicatifs pour choisir (cf. [syntaxe `seasonal_decompose`](#syn-ml-ts-decomposition)).
 
+![Une série et ses trois composantes](../../diagrams/ml-ts-decomposition.svg)
+
+### Comment les composantes sont calculées
+
+1. **Tendance** : moyenne mobile centrée sur une période entière (12 mois), qui efface la saisonnalité.
+2. Retirer la tendance de la série.
+3. **Saisonnalité** : moyenne de ce qui reste pour chaque position (tous les janvier, tous les février…), recentrée.
+4. **Résidus** : ce qui n'est expliqué ni par l'une ni par l'autre.
+
+C'est la méthode de `seasonal_decompose`. **STL** permet en plus une saisonnalité qui évolue.
+
+### Utiliser la décomposition pour prévoir
+
 1. **Retirer la saisonnalité à la main** (alternative à SARIMA, qui la gère en interne) : soustraire (additif) ou diviser (multiplicatif) la série par sa composante `.seasonal` — la composante se répète à l'identique, ses 12 (ou S) premières valeurs suffisent à la caractériser pour n'importe quelle période future
 2. Modéliser/prédire sur la série **désaisonnalisée** (souvent avec un ARIMA simple, cf. page Syntaxes)
 3. **Réincorporer la saisonnalité** sur les prédictions : ré-additionner ou re-multiplier par la composante saisonnière du mois/période correspondant, avant de comparer aux vraies valeurs

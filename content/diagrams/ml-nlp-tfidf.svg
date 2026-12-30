@@ -1,0 +1,46 @@
+<svg viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Matrice TF-IDF de trois documents">
+<text x="260" y="30" text-anchor="middle" style="fill:var(--ink);font-size:13.5px;font-family:var(--font-body);font-weight:700">le</text>
+<text x="260" y="48" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">idf 1,00</text>
+<text x="348" y="30" text-anchor="middle" style="fill:var(--ink);font-size:13.5px;font-family:var(--font-body);font-weight:700">chat</text>
+<text x="348" y="48" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">idf 1,29</text>
+<text x="436" y="30" text-anchor="middle" style="fill:var(--ink);font-size:13.5px;font-family:var(--font-body);font-weight:700">chien</text>
+<text x="436" y="48" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">idf 1,69</text>
+<text x="524" y="30" text-anchor="middle" style="fill:var(--ink);font-size:13.5px;font-family:var(--font-body);font-weight:700">dort</text>
+<text x="524" y="48" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">idf 1,29</text>
+<text x="612" y="30" text-anchor="middle" style="fill:var(--ink);font-size:13.5px;font-family:var(--font-body);font-weight:700">mange</text>
+<text x="612" y="48" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">idf 1,69</text>
+<text x="206" y="88" text-anchor="end" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">« le chat dort »</text>
+<rect x="216.0" y="62.0" width="88.0" height="42.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1.2;fill-opacity:0.48133416873660545"/>
+<text x="260" y="88" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0,48</text>
+<rect x="304.0" y="62.0" width="88.0" height="42.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1.2;fill-opacity:0.6198053799406072"/>
+<text x="348" y="88" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0,62</text>
+<rect x="392.0" y="62.0" width="88.0" height="42.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1.2;fill-opacity:0.0"/>
+<text x="436" y="88" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="480.0" y="62.0" width="88.0" height="42.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1.2;fill-opacity:0.6198053799406072"/>
+<text x="524" y="88" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0,62</text>
+<rect x="568.0" y="62.0" width="88.0" height="42.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1.2;fill-opacity:0.0"/>
+<text x="612" y="88" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<text x="206" y="130" text-anchor="end" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">« le chien dort »</text>
+<rect x="216.0" y="104.0" width="88.0" height="42.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1.2;fill-opacity:0.4254405389711991"/>
+<text x="260" y="130" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0,43</text>
+<rect x="304.0" y="104.0" width="88.0" height="42.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1.2;fill-opacity:0.0"/>
+<text x="348" y="130" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="392.0" y="104.0" width="88.0" height="42.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1.2;fill-opacity:0.7203334490549893"/>
+<text x="436" y="130" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0,72</text>
+<rect x="480.0" y="104.0" width="88.0" height="42.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1.2;fill-opacity:0.5478321549274363"/>
+<text x="524" y="130" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0,55</text>
+<rect x="568.0" y="104.0" width="88.0" height="42.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1.2;fill-opacity:0.0"/>
+<text x="612" y="130" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<text x="206" y="172" text-anchor="end" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">« le chat mange »</text>
+<rect x="216.0" y="146.0" width="88.0" height="42.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1.2;fill-opacity:0.4254405389711991"/>
+<text x="260" y="172" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0,43</text>
+<rect x="304.0" y="146.0" width="88.0" height="42.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1.2;fill-opacity:0.5478321549274363"/>
+<text x="348" y="172" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0,55</text>
+<rect x="392.0" y="146.0" width="88.0" height="42.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1.2;fill-opacity:0.0"/>
+<text x="436" y="172" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="480.0" y="146.0" width="88.0" height="42.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1.2;fill-opacity:0.0"/>
+<text x="524" y="172" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0</text>
+<rect x="568.0" y="146.0" width="88.0" height="42.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1.2;fill-opacity:0.7203334490549893"/>
+<text x="612" y="172" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0,72</text>
+<text x="360" y="216" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">« le », présent partout, pèse moins que « chien » ou « mange ».</text>
+</svg>
