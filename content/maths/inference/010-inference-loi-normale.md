@@ -1,5 +1,6 @@
 ---
 title: Loi normale, LGN & Théorème Central Limite
+notations: true
 ---
 
 ```math
@@ -7,6 +8,11 @@ title: Loi normale, LGN & Théorème Central Limite
 ```
 
 **Densité de probabilité (pdf)** d'une loi Normale N(µ,σ²), notée par sa moyenne et sa **variance** (scipy, lui, prend l'écart-type : `norm(mu, sigma).pdf(x)`) — sert à tracer la courbe en cloche et calculer sa hauteur en un point x (ce n'est pas directement une probabilité). On note $X\sim\mathcal N(\mu,\sigma^2)$ pour dire que X suit cette loi, càd que sa densité est $f(x)$.
+
+![La règle 68, 95, 99,7](../../diagrams/inference-normal.svg)
+
+**Exemple** : des tailles de moyenne 170 cm et d'écart-type 10 cm. 190 cm correspond à $z = (190 - 170)/10 = 2$ ; 2,3 %
+des personnes sont plus grandes, puisque $1 - \Phi(2) = 0{,}023$.
 
 ```math
 \bar X = \dfrac{1}{n}\sum_{i=1}^{n} X_i \qquad \bar X \xrightarrow[n\to\infty]{} \mathbb{E}[X]

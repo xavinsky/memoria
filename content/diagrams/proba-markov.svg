@@ -1,0 +1,22 @@
+<svg viewBox="0 0 720 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chaîne de Markov à deux états : soleil et pluie">
+<circle cx="230.0" cy="100.0" r="48" style="fill:var(--sec4);stroke:var(--sec4);stroke-width:2.4;fill-opacity:0.2"/>
+<text x="230" y="106" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-family:var(--font-body);font-weight:700">soleil</text>
+<circle cx="490.0" cy="100.0" r="48" style="fill:var(--accent);stroke:var(--accent);stroke-width:2.4;fill-opacity:0.2"/>
+<text x="490" y="106" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-family:var(--font-body);font-weight:700">pluie</text>
+<path d="M272.0 74.0 L320.0 52.0 L400.0 52.0 L448.0 74.0" style="fill:none;stroke:var(--ink);stroke-width:2;fill-opacity:1"/>
+<line x1="432.0" y1="66.0" x2="442.6" y2="71.3" style="stroke:var(--ink);stroke-width:2;opacity:1"/>
+<path d="M448.0 74.0 L437.9 74.0 L442.0 66.0 Z" style="fill:var(--ink)"/>
+<text x="360" y="40" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body);font-weight:700">0,1</text>
+<path d="M448.0 126.0 L400.0 148.0 L320.0 148.0 L272.0 126.0" style="fill:none;stroke:var(--ink);stroke-width:2;fill-opacity:1"/>
+<line x1="288.0" y1="134.0" x2="277.4" y2="128.7" style="stroke:var(--ink);stroke-width:2;opacity:1"/>
+<path d="M272.0 126.0 L282.1 126.0 L278.0 134.0 Z" style="fill:var(--ink)"/>
+<text x="360" y="170" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body);font-weight:700">0,5</text>
+<path d="M188.0 76.0 L142.0 70.0 L142.0 130.0 L186.0 122.0" style="fill:none;stroke:var(--muted);stroke-width:2;fill-opacity:1"/>
+<line x1="174.0" y1="124.0" x2="180.1" y2="123.0" style="stroke:var(--muted);stroke-width:2;opacity:1"/>
+<path d="M186.0 122.0 L177.9 127.9 L176.4 119.0 Z" style="fill:var(--muted)"/>
+<text x="122" y="105" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body);font-weight:700">0,9</text>
+<path d="M532.0 76.0 L578.0 70.0 L578.0 130.0 L534.0 122.0" style="fill:none;stroke:var(--muted);stroke-width:2;fill-opacity:1"/>
+<line x1="546.0" y1="124.0" x2="539.9" y2="123.0" style="stroke:var(--muted);stroke-width:2;opacity:1"/>
+<path d="M534.0 122.0 L543.6 119.0 L542.1 127.9 Z" style="fill:var(--muted)"/>
+<text x="598" y="105" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body);font-weight:700">0,5</text>
+</svg>

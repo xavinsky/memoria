@@ -1,5 +1,6 @@
 ---
 title: Théorème de Bayes
+notations: true
 ---
 
 ```math
@@ -7,6 +8,18 @@ P(A \mid B) = \dfrac{P(B \mid A)\,P(A)}{P(B)}
 ```
 
 **Théorème de Bayes** — permet d'inverser une conditionnelle : passer de P(B|A) (facile à estimer) à P(A|B) (ce qu'on veut vraiment). Se déduit de la conditionnelle en y substituant la [règle du produit](#proba-ensembles-base) ; le $P(B)$ du dénominateur se calcule souvent via la loi des probabilités totales.
+
+![Le théorème en effectifs](../../diagrams/proba-bayes-tree.svg)
+
+### L'exemple du dépistage
+
+1 % des personnes sont malades ; le test détecte 99 % des malades et se trompe sur 5 % des sains.
+
+```math
+P(\text{malade} \mid +) = \frac{0{,}99 \times 0{,}01}{0{,}99 \times 0{,}01 + 0{,}05 \times 0{,}99} = \frac16
+```
+
+Un résultat positif ne donne qu'une chance sur six : les sains sont si nombreux que leurs fausses alertes dominent.
 
 :::compare
 - **P(A) — prior** : proba de A avant d'observer B

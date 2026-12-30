@@ -1,0 +1,15 @@
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Produit scalaire : angle entre deux vecteurs">
+<line x1="240.0" y1="250.0" x2="554.0" y2="250.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M560.0 250.0 L551.0 254.5 L551.0 245.5 Z" style="fill:var(--muted)"/>
+<line x1="240.0" y1="250.0" x2="240.0" y2="26.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M240.0 20.0 L244.5 29.0 L235.5 29.0 Z" style="fill:var(--muted)"/>
+<line x1="240.0" y1="250.0" x2="386.4" y2="54.8" style="stroke:var(--accent);stroke-width:3;opacity:1"/>
+<path d="M390.0 50.0 L388.2 59.9 L381.0 54.5 Z" style="fill:var(--accent)"/>
+<line x1="240.0" y1="250.0" x2="435.2" y2="103.6" style="stroke:var(--sec3);stroke-width:3;opacity:1"/>
+<path d="M440.0 100.0 L435.5 109.0 L430.1 101.8 Z" style="fill:var(--sec3)"/>
+<text x="382" y="44" text-anchor="end" style="fill:var(--accent);font-size:13px;font-family:var(--font-body);font-weight:700">a = (3, 4)</text>
+<text x="450" y="100" text-anchor="start" style="fill:var(--sec3);font-size:13px;font-family:var(--font-body);font-weight:700">b = (4, 3)</text>
+<path d="M288.0 214.0 L286.7 212.3 L285.3 210.7 L283.9 209.1 L282.4 207.6 L280.9 206.1 L279.3 204.7 L277.7 203.3 L276.0 202.0" style="fill:none;stroke:var(--ink);stroke-width:2;fill-opacity:1"/>
+<text x="316" y="194" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">θ</text>
+<text x="360" y="280" text-anchor="middle" style="fill:var(--muted);font-size:12.5px;font-family:var(--font-body)">a · b = 24, longueurs 5 et 5 : cos θ = 0,96.</text>
+</svg>

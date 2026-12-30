@@ -1,5 +1,6 @@
 ---
 title: Entropie, cross-entropy & divergence KL
+notations: true
 ---
 
 ```math
@@ -22,6 +23,12 @@ D_{KL}(P \parallel Q) = \sum_x P(x)\,\log\dfrac{P(x)}{Q(x)} = H(P,Q) - H(P)
 
 > [!WARNING]
 > **Pas une distance** : $D_{KL}(P \parallel Q) \ne D_{KL}(Q \parallel P)$. Et elle devient infinie si $Q(x)=0$ là où $P(x)>0$.
+
+![Trois entropies](../../diagrams/proba-entropy.svg)
+
+**Exemple** : $P = (0{,}5 ; 0{,}25 ; 0{,}25)$ a une entropie de 1,5 bit. Le décrire avec $Q$ uniforme coûte
+$\log_2 3 = 1{,}585$ bit ; la divergence KL vaut la différence, 0,085 bit. Pourquoi elle n'est jamais négative :
+[démonstration](#math-proba-kl).
 
 :::compare
 - **[Distillation](#mlops-model-compression)** : l'élève minimise sa KL avec la distribution du professeur

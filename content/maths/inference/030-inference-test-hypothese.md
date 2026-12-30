@@ -1,5 +1,6 @@
 ---
 title: Test d'hypothèse (p-value)
+notations: true
 ---
 
 ```math
@@ -28,6 +29,16 @@ Ex: $H_0$: μ=300s (le mode sombre ne change rien) — $H_a$: μ>300s (le mode s
 - **Type I (faux positif)** : rejeter $H_0$ alors qu'elle est vraie, proba = $\alpha$
 - **Type II (faux négatif)** : ne pas rejeter $H_0$ alors qu'elle est fausse, proba = $\beta$
 :::
+
+![La zone de rejet](../../diagrams/inference-test.svg)
+
+### Un test du début à la fin
+
+1. $H_0$ : $\mu = 300$ s ; $H_a$ : $\mu > 300$ s ; seuil $\alpha = 0{,}05$, choisi d'avance.
+2. On mesure $\bar x = 312$ s sur $n = 100$ personnes, avec $\sigma = 60$ s.
+3. Écart standardisé : $z = (312 - 300) / (60/\sqrt{100}) = 2$.
+4. p-value : $P(Z \geq 2) = 0{,}023$.
+5. Elle est sous 0,05 : on rejette $H_0$. Cela ne dit pas que l'écart de 12 s est important.
 
 ```math
 \text{Puissance} = 1 - \beta

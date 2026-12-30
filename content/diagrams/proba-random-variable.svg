@@ -1,0 +1,12 @@
+<svg viewBox="0 0 720 154" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Loi du nombre de piles en deux lancers">
+<text x="212" y="27" text-anchor="end" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">X = 0 (face, face)</text>
+<rect x="222.0" y="11.0" width="210.0" height="26.0" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.2;fill-opacity:0.45"/>
+<text x="440" y="29" text-anchor="start" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">0,25</text>
+<text x="212" y="65" text-anchor="end" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">X = 1</text>
+<rect x="222.0" y="49.0" width="420.0" height="26.0" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:1.2;fill-opacity:0.45"/>
+<text x="650" y="67" text-anchor="start" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">0,50</text>
+<text x="212" y="103" text-anchor="end" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">X = 2 (pile, pile)</text>
+<rect x="222.0" y="87.0" width="210.0" height="26.0" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.2;fill-opacity:0.45"/>
+<text x="440" y="105" text-anchor="start" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">0,25</text>
+<text x="360" y="144" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Quatre issues équiprobables, trois valeurs de X.</text>
+</svg>

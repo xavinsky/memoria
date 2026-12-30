@@ -1,0 +1,20 @@
+<svg viewBox="0 0 720 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ANOVA : dispersion entre les groupes et à l’intérieur">
+<circle cx="150.0" cy="36.0" r="7" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5;fill-opacity:0.7"/>
+<circle cx="240.0" cy="36.0" r="7" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5;fill-opacity:0.7"/>
+<circle cx="330.0" cy="36.0" r="7" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5;fill-opacity:0.7"/>
+<line x1="240.0" y1="22.0" x2="240.0" y2="50.0" style="stroke:var(--accent);stroke-width:3;opacity:1"/>
+<text x="696" y="40" text-anchor="end" style="fill:var(--accent);font-size:12px;font-family:var(--font-body);font-weight:700">moyenne 5</text>
+<circle cx="330.0" cy="76.0" r="7" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1.5;fill-opacity:0.7"/>
+<circle cx="420.0" cy="76.0" r="7" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1.5;fill-opacity:0.7"/>
+<circle cx="510.0" cy="76.0" r="7" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1.5;fill-opacity:0.7"/>
+<line x1="420.0" y1="62.0" x2="420.0" y2="90.0" style="stroke:var(--sec1);stroke-width:3;opacity:1"/>
+<text x="696" y="80" text-anchor="end" style="fill:var(--sec1);font-size:12px;font-family:var(--font-body);font-weight:700">moyenne 7</text>
+<circle cx="510.0" cy="116.0" r="7" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:1.5;fill-opacity:0.7"/>
+<circle cx="600.0" cy="116.0" r="7" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:1.5;fill-opacity:0.7"/>
+<circle cx="690.0" cy="116.0" r="7" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:1.5;fill-opacity:0.7"/>
+<line x1="600.0" y1="102.0" x2="600.0" y2="130.0" style="stroke:var(--sec3);stroke-width:3;opacity:1"/>
+<text x="696" y="120" text-anchor="end" style="fill:var(--sec3);font-size:12px;font-family:var(--font-body);font-weight:700">moyenne 9</text>
+<line x1="420.0" y1="16.0" x2="420.0" y2="140.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1;stroke-dasharray:6 4"/>
+<text x="420" y="162" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">moyenne générale 7</text>
+<text x="360" y="188" text-anchor="middle" style="fill:var(--muted);font-size:12.5px;font-family:var(--font-body)">Les moyennes s’écartent beaucoup plus que les points autour d’elles : F = 12.</text>
+</svg>

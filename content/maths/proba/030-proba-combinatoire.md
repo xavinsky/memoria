@@ -1,5 +1,6 @@
 ---
 title: Combinatoire (factorielle, combinaisons)
+notations: true
 ---
 
 ```math
@@ -19,6 +20,11 @@ A_n^k = \dfrac{n!}{(n-k)!}
 ```
 
 **Combinaisons de k parmi n** (`math.comb(n, k)`, choix non ordonné) — d'où $A_n^k = k!\,\dbinom{n}{k}$ : choisir les k éléments, puis les ordonner.
+
+![Avec ou sans ordre](../../diagrams/proba-combinatorics.svg)
+
+**Exemple** : un podium de 3 parmi 8 coureurs, $A_8^3 = 8 \times 7 \times 6 = 336$ ; une équipe de 3 parmi 8,
+$\binom{8}{3} = 336 / 6 = 56$.
 
 ```math
 2^n

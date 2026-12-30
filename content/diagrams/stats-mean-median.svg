@@ -1,0 +1,35 @@
+<svg viewBox="0 0 720 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Une valeur extrême tire la moyenne, pas la médiane">
+<line x1="40.0" y1="110.0" x2="680.0" y2="110.0" style="stroke:var(--ink);stroke-width:2;opacity:1"/>
+<line x1="40.0" y1="106.0" x2="40.0" y2="114.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<text x="40" y="132" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">0</text>
+<line x1="104.0" y1="106.0" x2="104.0" y2="114.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<text x="104" y="132" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">2</text>
+<line x1="168.0" y1="106.0" x2="168.0" y2="114.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<text x="168" y="132" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">4</text>
+<line x1="232.0" y1="106.0" x2="232.0" y2="114.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<text x="232" y="132" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">6</text>
+<line x1="296.0" y1="106.0" x2="296.0" y2="114.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<text x="296" y="132" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">8</text>
+<line x1="360.0" y1="106.0" x2="360.0" y2="114.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<text x="360" y="132" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">10</text>
+<line x1="424.0" y1="106.0" x2="424.0" y2="114.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<text x="424" y="132" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">12</text>
+<line x1="488.0" y1="106.0" x2="488.0" y2="114.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<text x="488" y="132" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">14</text>
+<line x1="552.0" y1="106.0" x2="552.0" y2="114.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<text x="552" y="132" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">16</text>
+<line x1="616.0" y1="106.0" x2="616.0" y2="114.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<text x="616" y="132" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">18</text>
+<line x1="680.0" y1="106.0" x2="680.0" y2="114.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<text x="680" y="132" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">20</text>
+<circle cx="104.0" cy="96.0" r="7" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="136.0" cy="96.0" r="7" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="136.0" cy="79.0" r="7" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="168.0" cy="96.0" r="7" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="616.0" cy="96.0" r="7" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<line x1="136.0" y1="30.0" x2="136.0" y2="110.0" style="stroke:var(--sec1);stroke-width:2.4;opacity:1"/>
+<text x="130" y="36" text-anchor="end" style="fill:var(--sec1);font-size:13px;font-family:var(--font-body);font-weight:700">médiane 3</text>
+<line x1="232.0" y1="30.0" x2="232.0" y2="110.0" style="stroke:var(--sec3);stroke-width:2.4;opacity:1"/>
+<text x="238" y="36" text-anchor="start" style="fill:var(--sec3);font-size:13px;font-family:var(--font-body);font-weight:700">moyenne 6</text>
+<text x="360" y="170" text-anchor="middle" style="fill:var(--muted);font-size:12.5px;font-family:var(--font-body)">Données : 2, 3, 3, 4, 18.</text>
+</svg>

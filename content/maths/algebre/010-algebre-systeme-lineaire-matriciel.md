@@ -9,6 +9,18 @@ y = X\theta
 
 Un système de n équations à n inconnues (ex: n appartements observés, n coefficients θ à trouver) s'écrit sous forme matricielle : X (n×n, une ligne par observation, une colonne par feature + une colonne de 1 pour l'intercept), θ (n×1, les coefficients cherchés), y (n×1, les cibles observées).
 
+![Un système à deux inconnues](../../diagrams/algebre-system.svg)
+
+**Exemple** : les points $(1, 3)$ et $(2, 5)$ donnent $\theta_0 + \theta_1 = 3$ et $\theta_0 + 2\theta_1 = 5$.
+
+```math
+X = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix}
+\qquad
+X^{-1} = \begin{pmatrix} 2 & -1 \\ -1 & 1 \end{pmatrix}
+\qquad
+\theta = X^{-1} \begin{pmatrix} 3 \\ 5 \end{pmatrix} = \begin{pmatrix} 1 \\ 2 \end{pmatrix}
+```
+
 ```math
 \theta = X^{-1} y
 ```

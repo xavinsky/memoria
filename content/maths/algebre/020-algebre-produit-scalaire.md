@@ -1,5 +1,6 @@
 ---
 title: Produit scalaire, normes & similarité cosinus
+notations: true
 ---
 
 ```math
@@ -7,6 +8,10 @@ a \cdot b = \sum_i a_i b_i = \|a\|\,\|b\|\,\cos\theta
 ```
 
 **Produit scalaire** (`a @ b`) — grand et positif quand deux vecteurs vont dans le même sens, nul quand ils sont orthogonaux. C'est l'opération de base d'un neurone et de l'[attention](#dl-transformer-attention).
+
+![L’angle entre deux vecteurs](../../diagrams/algebre-dot.svg)
+
+Avec $a = (3, 4)$ et $b = (4, 3)$ : $a \cdot b = 12 + 12 = 24$, les deux normes valent 5, le cosinus $24/25 = 0{,}96$.
 
 ```math
 \|a\|_2 = \sqrt{\sum_i a_i^2} \qquad \|a\|_1 = \sum_i |a_i|

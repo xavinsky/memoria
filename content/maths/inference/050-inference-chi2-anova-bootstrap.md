@@ -1,5 +1,6 @@
 ---
 title: χ², ANOVA & bootstrap
+notations: true
 ---
 
 Au-delà de la comparaison de deux moyennes (cf. [t-test](#inference-t-test)), trois outils couvrent les catégories, les moyennes de plusieurs groupes et les statistiques sans formule. Même logique de décision que tout [test d'hypothèse](#inference-test-hypothese).
@@ -13,11 +14,20 @@ Au-delà de la comparaison de deux moyennes (cf. [t-test](#inference-t-test)), t
 > [!WARNING]
 > Le χ² est une approximation : peu fiable quand des effectifs attendus sont inférieurs à 5 (test exact de Fisher). Il porte sur des **effectifs**, jamais sur des pourcentages.
 
+**Le calcul de l'exemple** : 270 conversions sur 2 000 en tout, donc 135 attendues et 865 non-conversions attendues par
+groupe. La somme $\sum (O-E)^2/E$ vaut 3,85 ; `scipy` applique par défaut la correction de Yates aux tableaux 2 × 2, qui
+la ramène à 3,60 et donne p ≈ 0,058.
+
 ```math
 F = \dfrac{SC_{inter}/(k-1)}{SC_{intra}/(N-k)}
 ```
 
 **ANOVA à un facteur** : $H_0$ = les $k$ groupes ont la même moyenne. $F$ rapporte la dispersion **entre** les groupes à la dispersion **à l'intérieur** des groupes. Ex: [4,5,6], [6,7,8], [8,9,10] → F = 12, p = 0,008.
+
+![Entre et à l’intérieur](../../diagrams/inference-anova.svg)
+
+Ici $SC_{inter} = 3 \times (4 + 0 + 4) = 24$ et $SC_{intra} = 3 \times 2 = 6$, d'où
+$F = \frac{24/2}{6/6} = 12$.
 
 > [!TIP]
 > L'ANOVA dit qu'**au moins une** moyenne diffère, pas laquelle : comparer ensuite deux à deux avec une correction (Tukey, Bonferroni). Elle suppose des résidus à peu près normaux et des variances voisines ; sinon, Kruskal-Wallis.

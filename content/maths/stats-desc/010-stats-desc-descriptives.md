@@ -1,6 +1,23 @@
 ---
 title: Statistiques descriptives (moyenne, dispersion, corrélation)
+notations: true
 ---
+
+![Moyenne et médiane](../../diagrams/stats-mean-median.svg)
+
+### Un exemple pour toutes les formules
+
+Données : 2, 3, 3, 4, 18.
+
+| Mesure | Calcul | Valeur |
+|---|---|---|
+| moyenne | $(2 + 3 + 3 + 4 + 18) / 5$ | 6 |
+| médiane | valeur du milieu | 3 |
+| mode | valeur la plus fréquente | 3 |
+| variance (population) | $(16 + 9 + 9 + 4 + 144) / 5$ | 36,4 |
+| variance (échantillon) | $182 / 4$ | 45,5 |
+
+La seule valeur 18 fait l'essentiel de la variance.
 
 ```math
 \mu = \dfrac{1}{N}\sum_{i=1}^{N} x_i \qquad \bar x = \dfrac{1}{n}\sum_{i=1}^{n} x_i

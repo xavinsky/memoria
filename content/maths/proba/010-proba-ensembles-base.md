@@ -1,6 +1,9 @@
 ---
 title: Théorie des ensembles & probabilités (base)
+notations: true
 ---
+
+![Union et intersection](../../diagrams/proba-venn.svg)
 
 :::compare
 - **Épreuve (trial)** : une réalisation de l'expérience
@@ -52,6 +55,10 @@ P(B) = \sum_i P(B \mid A_i)\,P(A_i)
 ```
 
 **Loi des probabilités totales** — sert à calculer P(B) quand on ne peut pas le mesurer directement, en le reconstruisant à partir des probas conditionnelles par scénario ($\{A_i\}$ = partition de l'univers, ex: malade/sain — sous-ensembles disjoints dont l'union couvre tout $\Omega$).
+
+**Exemple** sur le dé, $A$ = « pair » et $B$ = « plus de 3 » : $P(A \cup B) = \frac36 + \frac36 - \frac26 = \frac46$ et
+$P(A \mid B) = \frac{2/6}{3/6} = \frac23$. $A$ et $B$ ne sont pas indépendants : $P(A)\,P(B) = \frac14$, différent de
+$P(A \cap B) = \frac13$.
 
 > [!TIP]
 > C'est précisément le dénominateur utilisé dans le [théorème de Bayes](#proba-bayes-naive-bayes).

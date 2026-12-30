@@ -1,5 +1,6 @@
 ---
 title: Valeurs propres, SVD & rang faible
+notations: true
 ---
 
 ```math
@@ -13,6 +14,16 @@ X = U\,\Sigma\,V^\top
 ```
 
 **SVD (décomposition en valeurs singulières)** (`np.linalg.svd`) — vaut pour toute matrice, carrée ou non : $U$ et $V$ ont des colonnes orthonormées, $\Sigma$ est diagonale avec des **valeurs singulières** $\sigma_i \ge 0$ classées par ordre décroissant.
+
+![Les trois facteurs](../../diagrams/algebre-svd.svg)
+
+**Exemple de rang 1** :
+
+```math
+\begin{pmatrix} 2 & 4 \\ 1 & 2 \end{pmatrix} = \begin{pmatrix} 2 \\ 1 \end{pmatrix} \begin{pmatrix} 1 & 2 \end{pmatrix}
+```
+
+La seconde ligne est la moitié de la première : quatre nombres, mais une seule direction.
 
 ```math
 \dfrac{X^\top X}{n-1} = V\,\dfrac{\Sigma^2}{n-1}\,V^\top \qquad (X \text{ centrée})

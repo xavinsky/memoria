@@ -1,5 +1,6 @@
 ---
 title: Intervalle de confiance
+notations: true
 ---
 
 ```math
@@ -17,6 +18,19 @@ upper = mu_estim.**ppf**((1 + confidence) / 2)
 
 > [!TIP]
 > ✅ "si on répétait l'échantillonnage plein de fois, 95% des intervalles construits contiendraient la vraie valeur μ"<br>❌ **pas** "il y a 95% de chances que μ soit dans cet intervalle" — μ n'est pas aléatoire, c'est une valeur fixe (inconnue) ; c'est l'intervalle qui varie d'un échantillon à l'autre.
+
+![Vingt intervalles](../../diagrams/inference-ci.svg)
+
+### D'où vient la formule
+
+La moyenne $\bar X$ suit à peu près $\mathcal N(\mu, \sigma^2/n)$, donc dans 95 % des échantillons :
+
+```math
+-1{,}96 \leq \frac{\bar X - \mu}{\sigma/\sqrt n} \leq 1{,}96
+```
+
+En isolant $\mu$ : $\bar X - 1{,}96\,\sigma/\sqrt n \leq \mu \leq \bar X + 1{,}96\,\sigma/\sqrt n$. Ce sont les bornes qui
+sont aléatoires, d'où la lecture « 95 % des intervalles contiennent $\mu$ ».
 
 :::compare
 - **1σ (68%)** : "likely"
