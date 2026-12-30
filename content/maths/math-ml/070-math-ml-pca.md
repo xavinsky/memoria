@@ -1,5 +1,5 @@
 ---
-title: PCA — les composantes sont des vecteurs propres
+title: "PCA : les composantes sont des vecteurs propres"
 notations: true
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: Activations — dérivées et gradient qui s'éteint
+title: "Activations : dérivées et gradient qui s'éteint"
 notations: true
 ---
 

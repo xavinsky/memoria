@@ -1,5 +1,5 @@
 ---
-title: Ridge et Lasso — solutions
+title: "Ridge et Lasso : solutions"
 notations: true
 ---
 

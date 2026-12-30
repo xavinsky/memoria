@@ -1,5 +1,5 @@
 ---
-title: AUC — la probabilité de bien ordonner
+title: "AUC : la probabilité de bien ordonner"
 notations: true
 ---
 

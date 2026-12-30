@@ -1,5 +1,5 @@
 ---
-title: GAN — l'équilibre
+title: "GAN : l'équilibre"
 notations: true
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: VAE — le terme KL
+title: "VAE : le terme KL"
 notations: true
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: K-means — pourquoi il converge
+title: "K-means : pourquoi il converge"
 notations: true
 ---
 

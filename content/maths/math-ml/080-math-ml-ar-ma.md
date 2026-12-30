@@ -1,5 +1,5 @@
 ---
-title: AR et MA — d'où viennent les ACF
+title: "AR et MA : d'où viennent les ACF"
 notations: true
 ---
 

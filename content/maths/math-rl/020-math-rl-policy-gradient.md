@@ -1,5 +1,5 @@
 ---
-title: Policy gradient — le théorème
+title: "Policy gradient : le théorème"
 notations: true
 ---
 

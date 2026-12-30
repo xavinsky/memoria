@@ -1,5 +1,5 @@
 ---
-title: Ensembles — variance d'une moyenne, gradient boosting
+title: "Ensembles : variance d'une moyenne, gradient boosting"
 notations: true
 ---
 

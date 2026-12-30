@@ -1,5 +1,5 @@
 ---
-title: Descente de gradient — pourquoi elle descend
+title: "Descente de gradient : pourquoi elle descend"
 notations: true
 ---
 

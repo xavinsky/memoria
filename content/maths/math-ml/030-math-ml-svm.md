@@ -1,5 +1,5 @@
 ---
-title: SVM — marge, problème dual et noyau
+title: "SVM : marge, problème dual et noyau"
 notations: true
 ---
 

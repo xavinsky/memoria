@@ -1,5 +1,5 @@
 ---
-title: Softmax — de k scores à k probabilités
+title: "Softmax : de k scores à k probabilités"
 notations: true
 ---
 

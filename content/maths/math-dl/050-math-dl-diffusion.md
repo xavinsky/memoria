@@ -1,5 +1,5 @@
 ---
-title: Diffusion — sauter directement au pas t
+title: "Diffusion : sauter directement au pas t"
 notations: true
 ---
 

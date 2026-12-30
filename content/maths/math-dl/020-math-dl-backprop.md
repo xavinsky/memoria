@@ -1,5 +1,5 @@
 ---
-title: Rétropropagation — les équations
+title: "Rétropropagation : les équations"
 notations: true
 ---
 

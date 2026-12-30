@@ -1,5 +1,5 @@
 ---
-title: MSE et MAE — moyenne et médiane
+title: "MSE et MAE : moyenne et médiane"
 notations: true
 ---
 

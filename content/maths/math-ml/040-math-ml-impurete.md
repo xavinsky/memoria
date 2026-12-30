@@ -1,5 +1,5 @@
 ---
-title: Gini et entropie — mesurer le désordre
+title: "Gini et entropie : mesurer le désordre"
 notations: true
 ---
 
