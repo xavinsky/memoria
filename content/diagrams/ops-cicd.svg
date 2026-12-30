@@ -1,0 +1,34 @@
+<svg viewBox="0 0 720 134" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Le pipeline d’un modèle">
+<rect x="20.0" y="8.0" width="95.0" height="62.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.8;fill-opacity:1"/>
+<text x="67.5" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Données</text>
+<text x="67.5" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">contrôlées</text>
+<line x1="115.0" y1="39.0" x2="131.0" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M137.0 39.0 L128.0 43.5 L128.0 34.5 Z" style="fill:var(--muted)"/>
+<rect x="137.0" y="8.0" width="95.0" height="62.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="184.5" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Entraîner</text>
+<text x="184.5" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">run tracé</text>
+<line x1="232.0" y1="39.0" x2="248.0" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M254.0 39.0 L245.0 43.5 L245.0 34.5 Z" style="fill:var(--muted)"/>
+<rect x="254.0" y="8.0" width="95.0" height="62.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:1.8;fill-opacity:1"/>
+<text x="301.5" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Évaluer</text>
+<text x="301.5" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">contre l’actuel</text>
+<line x1="349.0" y1="39.0" x2="365.0" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M371.0 39.0 L362.0 43.5 L362.0 34.5 Z" style="fill:var(--muted)"/>
+<rect x="371.0" y="8.0" width="95.0" height="62.0" style="fill:var(--card);stroke:var(--sec4);stroke-width:1.8;fill-opacity:1"/>
+<text x="418.5" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Registry</text>
+<text x="418.5" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">promouvoir</text>
+<line x1="466.0" y1="39.0" x2="482.0" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M488.0 39.0 L479.0 43.5 L479.0 34.5 Z" style="fill:var(--muted)"/>
+<rect x="488.0" y="8.0" width="95.0" height="62.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="535.5" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Déployer</text>
+<text x="535.5" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">progressivement</text>
+<line x1="583.0" y1="39.0" x2="599.0" y2="39.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M605.0 39.0 L596.0 43.5 L596.0 34.5 Z" style="fill:var(--muted)"/>
+<rect x="605.0" y="8.0" width="95.0" height="62.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.8;fill-opacity:1"/>
+<text x="652.5" y="34" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Surveiller</text>
+<text x="652.5" y="54" text-anchor="middle" style="fill:var(--muted);font-size:10.5px;font-family:var(--font-body)">dérive</text>
+<path d="M652.5 70.0 L652.5 94.0 L67.5 94.0 L67.5 76.0" style="fill:none;stroke:var(--sec3);stroke-width:2.2;fill-opacity:1"/>
+<line x1="67.5" y1="86.0" x2="67.5" y2="76.0" style="stroke:var(--sec3);stroke-width:2.2;opacity:1"/>
+<path d="M67.5 70.0 L72.0 79.0 L63.0 79.0 Z" style="fill:var(--sec3)"/>
+<text x="360" y="112" text-anchor="middle" style="fill:var(--sec3);font-size:12px;font-family:var(--font-body);font-weight:700">nouvelles données ou dérive : on recommence</text>
+</svg>

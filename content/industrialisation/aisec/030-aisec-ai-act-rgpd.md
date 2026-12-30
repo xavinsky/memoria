@@ -4,6 +4,17 @@ title: AI Act & RGPD — ce qui s'applique à un projet d'IA
 
 Deux règlements européens se cumulent : l'**AI Act** (règlement 2024/1689) encadre les systèmes d'IA selon leur risque, le **RGPD** (règlement 2016/679) encadre les données personnelles, avec ou sans IA. Repères à confronter aux textes ; ce n'est pas un avis juridique.
 
+![Les niveaux de risque](../../diagrams/sec-ai-act.svg)
+
+### Situer un projet
+
+1. Est-ce un **système d'IA**, et quel est votre rôle : fournisseur (vous le mettez sur le marché) ou déployeur (vous
+   l'utilisez) ? Les obligations diffèrent.
+2. L'usage figure-t-il dans les **pratiques interdites** ?
+3. Relève-t-il du **haut risque** (annexes I et III) ?
+4. Parle-t-il à des personnes ou génère-t-il des contenus (**transparence**) ?
+5. Traite-t-il des **données personnelles** ? Alors le RGPD s'ajoute, quel que soit le niveau.
+
 | Niveau (AI Act) | Exemples | Conséquence |
 |---|---|---|
 | **Pratiques interdites** (art. 5) | manipulation causant un préjudice, notation sociale, deepfakes sexuels sans consentement | interdiction |

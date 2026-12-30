@@ -4,6 +4,8 @@ title: Model cards & licences des modèles
 
 Avant d'employer un modèle ou un jeu de données, deux questions : **à quoi sert-il, et avec quelles limites ?** puis **a-t-on le droit ?**
 
+![Ce qu’il faut vérifier](../../diagrams/sec-licence.svg)
+
 :::compare
 - **Model card** : fiche d'un modèle : usage prévu et usages à éviter, données d'entraînement, métriques (par sous-population quand c'est pertinent), limites et biais connus ([article fondateur](https://arxiv.org/abs/1810.03993)). Sur Hugging Face, c'est le `README.md` du dépôt, avec la licence dans son en-tête YAML
 - **Datasheet** : fiche d'un jeu de données : motivation, composition, collecte, traitements, usages recommandés ([article fondateur](https://arxiv.org/abs/1803.09010))

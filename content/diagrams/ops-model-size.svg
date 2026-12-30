@@ -1,0 +1,15 @@
+<svg viewBox="0 0 720 192" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mémoire des poids d’un modèle de 7 milliards de paramètres">
+<text x="212" y="27" text-anchor="end" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">32 bits</text>
+<rect x="222.0" y="11.0" width="420.0" height="26.0" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:1.2;fill-opacity:0.45"/>
+<text x="650" y="29" text-anchor="start" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">28 Go</text>
+<text x="212" y="65" text-anchor="end" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">16 bits</text>
+<rect x="222.0" y="49.0" width="210.0" height="26.0" style="fill:var(--sec4);stroke:var(--sec4);stroke-width:1.2;fill-opacity:0.45"/>
+<text x="440" y="67" text-anchor="start" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">14 Go</text>
+<text x="212" y="103" text-anchor="end" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">8 bits</text>
+<rect x="222.0" y="87.0" width="105.0" height="26.0" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.2;fill-opacity:0.45"/>
+<text x="335" y="105" text-anchor="start" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">7 Go</text>
+<text x="212" y="141" text-anchor="end" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">4 bits</text>
+<rect x="222.0" y="125.0" width="52.5" height="26.0" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1.2;fill-opacity:0.45"/>
+<text x="282.5" y="143" text-anchor="start" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">3.5 Go</text>
+<text x="360" y="182" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Poids seuls, en Go : ajouter le KV-cache et les tampons.</text>
+</svg>

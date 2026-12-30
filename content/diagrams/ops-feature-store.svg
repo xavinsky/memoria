@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Un feature store sert le même calcul à l’entraînement et à la production">
+<rect x="20.0" y="86.0" width="140.0" height="58.0" style="fill:var(--card);stroke:var(--muted);stroke-width:1.6;fill-opacity:1"/>
+<text x="90" y="106" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Données brutes</text>
+<text x="90" y="124" text-anchor="middle" style="fill:var(--muted);font-size:11.5px;font-family:var(--font-body)">événements</text>
+<rect x="193.0" y="86.0" width="150.0" height="58.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.6;fill-opacity:1"/>
+<text x="268" y="106" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Calcul des features</text>
+<text x="268" y="124" text-anchor="middle" style="fill:var(--muted);font-size:11.5px;font-family:var(--font-body)">écrit une seule fois</text>
+<line x1="160.0" y1="115.0" x2="186.0" y2="115.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M192.0 115.0 L183.0 119.5 L183.0 110.5 Z" style="fill:var(--muted)"/>
+<rect x="381.0" y="26.0" width="170.0" height="58.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.6;fill-opacity:1"/>
+<text x="466" y="46" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Offline store</text>
+<text x="466" y="64" text-anchor="middle" style="fill:var(--muted);font-size:11.5px;font-family:var(--font-body)">tout l’historique</text>
+<rect x="381.0" y="146.0" width="170.0" height="58.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:1.6;fill-opacity:1"/>
+<text x="466" y="166" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Online store</text>
+<text x="466" y="184" text-anchor="middle" style="fill:var(--muted);font-size:11.5px;font-family:var(--font-body)">dernière valeur</text>
+<line x1="343.0" y1="105.0" x2="375.3" y2="64.7" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M379.0 60.0 L376.9 69.8 L369.9 64.2 Z" style="fill:var(--muted)"/>
+<line x1="343.0" y1="125.0" x2="375.3" y2="165.3" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M379.0 170.0 L369.9 165.8 L376.9 160.2 Z" style="fill:var(--muted)"/>
+<rect x="581.0" y="26.0" width="130.0" height="58.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.6;fill-opacity:1"/>
+<text x="646" y="46" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Entraînement</text>
+<rect x="581.0" y="146.0" width="130.0" height="58.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:1.6;fill-opacity:1"/>
+<text x="646" y="166" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Inférence</text>
+<line x1="551.0" y1="55.0" x2="573.0" y2="55.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M579.0 55.0 L570.0 59.5 L570.0 50.5 Z" style="fill:var(--muted)"/>
+<line x1="551.0" y1="175.0" x2="573.0" y2="175.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M579.0 175.0 L570.0 179.5 L570.0 170.5 Z" style="fill:var(--muted)"/>
+</svg>
