@@ -6,8 +6,8 @@ agents), MLOps et infrastructure.
 
 **Site : https://tekio.org/memoria/**
 
-Des rappels condensés plutôt qu'un cours : chaque notion tient en une carte et renvoie vers celles
-dont elle dépend. Python, SQL, Linux et le cloud sont supposés connus ; seules leurs spécificités IA
+Chaque notion tient en une carte qui l'explique (schéma, algorithme, formules, exemple) et renvoie
+vers celles dont elle dépend ; les démonstrations sont dans Maths. Python, SQL, Linux et le cloud sont supposés connus ; seules leurs spécificités IA
 sont traitées.
 
 ## Contenu

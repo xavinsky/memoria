@@ -1,6 +1,6 @@
 ---
 title: Bienvenue sur MemorIA
-intro: "Aide-mémoire en français pour comprendre la modélisation IA et la mettre en œuvre, du choix d'un modèle à sa mise en production. Des rappels condensés, pas un cours : chaque notion tient en une carte et renvoie vers celles dont elle dépend."
+intro: "Aide-mémoire en français pour comprendre la modélisation IA et la mettre en œuvre, du choix d'un modèle à sa mise en production. Chaque notion tient en une carte qui l'explique (schéma, algorithme, formules, exemple) et renvoie vers celles dont elle dépend."
 ---
 
 ## Modéliser, c'est quoi ?
