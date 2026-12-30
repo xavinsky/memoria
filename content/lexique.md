@@ -314,6 +314,10 @@ remplace la Q-table par un réseau de neurones qui prédit les Q-values à parti
 
 générateur et discriminateur entraînés l'un contre l'autre. [Modélisation ▸ GAN](#dl-gan)
 
+## Gemini platform
+
+plateforme de modèles et d'agents de Google Cloud ; anciens noms : Gemini Enterprise Agent Platform (abrégé Agent Platform) et Vertex AI. [MemorIA ▸ GCP](#infra-cloud-gcp)
+
 ## IoU (Intersection over Union)
 
 recouvrement entre une zone prédite et la vraie : surface commune divisée par la surface réunie. [Modélisation ▸ Détection & segmentation](#dl-cnn-detection-segmentation)

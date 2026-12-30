@@ -28,7 +28,7 @@ entraîner, déployer et monitorer **vos** modèles.
 :::compare
 - **AI Training** : entraîne un modèle sur un ou plusieurs nœuds CPU/GPU (PyTorch, TensorFlow, Scikit-learn) — équivalent **partiel** (côté training) de la plateforme MLOps de GCP/AWS — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-training/)
 - **AI Deploy** : déploie un modèle en production avec un point d'accès API — équivalent **partiel** (côté hosting/serving) de la plateforme MLOps de GCP/AWS — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-deploy/)
-- **AI Notebooks** : notebooks Jupyter/VS Code managés, démarrage instantané — équivalent OVHcloud d'Agent Platform Workbench/SageMaker Studio — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-notebooks/)
+- **AI Notebooks** : notebooks Jupyter/VS Code managés, démarrage instantané — équivalent OVHcloud de Workbench de Gemini platform/SageMaker Studio — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-notebooks/)
 :::
 
 Compute :
@@ -42,7 +42,7 @@ Compute :
 > Pas d'accélérateur IA propriétaire chez OVHcloud (aucun équivalent au TPU/Trainium-Inferentia) — uniquement du GPU NVIDIA. Pas d'équivalent trouvé non plus pour un **Feature Store** managé (cf. Feast en open-source, [Feature Store](#mlops-feature-store), page MLOps, pour combler ce manque soi-même).
 
 :::compare
-- **Managed OpenSearch** : moteur vectoriel managé — équivalent OVHcloud de Vector Search/OpenSearch Service, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://docs.ovhcloud.com/en/guides/public-cloud/databases/opensearch-getting-started)
+- **Managed OpenSearch** : moteur vectoriel managé — équivalent OVHcloud de Vector search/OpenSearch Service, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://docs.ovhcloud.com/en/guides/public-cloud/databases/opensearch-getting-started)
 :::
 
 ---
@@ -52,7 +52,7 @@ partir d'un modèle/agent **déjà** construit plutôt que de zéro.
 :::
 
 :::compare
-- **AI Endpoints** : catalogue de plus de 20 modèles à poids ouverts managés, servis en serverless (Llama, Mistral, Qwen, Whisper, Olala d'OVHcloud, voix de synthèse...), complété par des modèles de partenaires — équivalent OVHcloud de Model Garden/Bedrock — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/)
+- **AI Endpoints** : catalogue de plus de 20 modèles à poids ouverts managés, servis en serverless (Llama, Mistral, Qwen, Whisper, Olala d'OVHcloud, voix de synthèse...), complété par des modèles de partenaires — équivalent OVHcloud de Model garden/Bedrock — [doc officielle](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/)
 :::
 
 > [!TIP]

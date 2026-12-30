@@ -42,7 +42,7 @@ partir d'un modèle **déjà** construit plutôt que de zéro.
 :::
 
 :::compare
-- **Generative APIs, serverless** : modèles à poids ouverts appelés par une API compatible OpenAI, payés à l'usage (Qwen, DeepSeek, GLM, Mistral, gpt-oss, Gemma...) — équivalent de Model Garden/Bedrock — [doc officielle](https://www.scaleway.com/en/docs/generative-apis/model-capabilities/supported-models/)
+- **Generative APIs, serverless** : modèles à poids ouverts appelés par une API compatible OpenAI, payés à l'usage (Qwen, DeepSeek, GLM, Mistral, gpt-oss, Gemma...) — équivalent de Model garden/Bedrock — [doc officielle](https://www.scaleway.com/en/docs/generative-apis/model-capabilities/supported-models/)
 - **Generative APIs, déploiement dédié** : le même type de modèle sur des GPU réservés ; l'import d'un modèle depuis Hugging Face est en bêta — équivalent **partiel** du serving d'une plateforme MLOps — [doc officielle](https://www.scaleway.com/en/docs/generative-apis/deployments/create-deployment/)
 :::
 
@@ -50,7 +50,7 @@ Pour un **RAG** :
 
 :::compare
 - **Embeddings** : modèles servis par Generative APIs (ex : Qwen3-Embedding) — [doc officielle](https://www.scaleway.com/en/docs/generative-apis/model-capabilities/query-embedding-models/)
-- **PostgreSQL managé + pgvector** : recherche par similarité dans la base relationnelle — équivalent **partiel** de Vector Search — [doc officielle](https://www.scaleway.com/en/docs/managed-databases-for-postgresql-and-mysql/reference-content/postgresql-extensions/)
+- **PostgreSQL managé + pgvector** : recherche par similarité dans la base relationnelle — équivalent **partiel** de Vector search — [doc officielle](https://www.scaleway.com/en/docs/managed-databases-for-postgresql-and-mysql/reference-content/postgresql-extensions/)
 :::
 
 > [!TIP]

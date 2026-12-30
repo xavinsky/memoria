@@ -26,7 +26,7 @@ entraîner, déployer et monitorer **vos** modèles.
 :::
 
 :::compare
-- **Amazon SageMaker AI** : plateforme managée qui centralise tout le cycle de vie ML — training, hosting/serving, Model Registry, pipelines — équivalent AWS de [Gemini Enterprise Agent Platform](#infra-cloud-gcp) ; anciennement « Amazon SageMaker », nom qui désigne maintenant l'environnement unifié (cf. ci-dessous) — [doc officielle](https://docs.aws.amazon.com/sagemaker/)
+- **Amazon SageMaker AI** : plateforme managée qui centralise tout le cycle de vie ML — training, hosting/serving, Model Registry, pipelines — équivalent AWS de [Gemini platform](#infra-cloud-gcp) ; anciennement « Amazon SageMaker », nom qui désigne maintenant l'environnement unifié (cf. ci-dessous) — [doc officielle](https://docs.aws.amazon.com/sagemaker/)
 - **Amazon SageMaker (Unified Studio)** : environnement de développement **unifié** qui regroupe Redshift/Athena/EMR/Glue/MWAA/Bedrock/SageMaker AI dans **une** seule interface — porte maintenant le nom "SageMaker" tout court ; pas d'équivalent GCP aussi intégré (le plus proche : BigQuery Studio, plus limité) — [doc officielle](https://docs.aws.amazon.com/sagemaker-unified-studio/latest/userguide/what-is-sagemaker-unified-studio.html)
 :::
 
@@ -42,8 +42,8 @@ Plusieurs niveaux d'accès au calcul GPU/accélérateur IA, du plus géré au pl
 > Trainium/Inferentia sont une alternative moins chère au GPU NVIDIA mais, comme le TPU chez GCP, avec un écosystème logiciel plus restreint (SDK **AWS Neuron** dédié).
 
 :::compare
-- **Amazon OpenSearch Service (moteur vectoriel)** : base vectorielle managée — équivalent AWS de Vector Search, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://docs.aws.amazon.com/opensearch-service/)
-- **SageMaker Feature Store** : feature store managé — équivalent AWS d'Agent Platform Feature Store/Feast (cf. [Feature Store](#mlops-feature-store), page MLOps) — [doc officielle](https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store.html)
+- **Amazon OpenSearch Service (moteur vectoriel)** : base vectorielle managée — équivalent AWS de Vector search, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://docs.aws.amazon.com/opensearch-service/)
+- **SageMaker Feature Store** : feature store managé — équivalent AWS de Feature store de Gemini platform/Feast (cf. [Feature Store](#mlops-feature-store), page MLOps) — [doc officielle](https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store.html)
 :::
 
 ---
@@ -53,11 +53,11 @@ partir d'un modèle/agent **déjà** construit plutôt que de zéro.
 :::
 
 :::compare
-- **Amazon Bedrock** : catalogue de modèles pré-entraînés managés (Anthropic Claude, Meta Llama, Mistral, Amazon Nova/Titan...) — équivalent AWS de Model Garden — [doc officielle](https://docs.aws.amazon.com/bedrock/)
+- **Amazon Bedrock** : catalogue de modèles pré-entraînés managés (Anthropic Claude, Meta Llama, Mistral, Amazon Nova/Titan...) — équivalent AWS de Model garden — [doc officielle](https://docs.aws.amazon.com/bedrock/)
 :::
 
 > [!TIP]
-> La construction d'agents passe par **[Amazon Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/)** (équivalent AWS d'Agent Studio/ADK) et le RAG managé par **[Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html)** — cf. [Agents LLM](#aieng-agents), page AI Engineering, pour le pattern générique.
+> La construction d'agents passe par **[Amazon Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/)** (équivalent AWS de Studio de Gemini platform/ADK) et le RAG managé par **[Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html)** — cf. [Agents LLM](#aieng-agents), page AI Engineering, pour le pattern générique.
 
 ---
 

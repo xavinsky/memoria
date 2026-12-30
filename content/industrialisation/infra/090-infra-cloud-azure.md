@@ -24,7 +24,7 @@ entraîner, déployer et monitorer **vos** modèles.
 :::
 
 :::compare
-- **Azure Machine Learning** : plateforme managée pour entraîner/déployer/monitorer **vos** modèles — training, hosting/serving, Model Registry, pipelines, notebooks intégrés (studio) — équivalent Azure de la partie "MLOps classique" de Gemini Enterprise Agent Platform/SageMaker AI — [doc officielle](https://learn.microsoft.com/en-us/azure/machine-learning/)
+- **Azure Machine Learning** : plateforme managée pour entraîner/déployer/monitorer **vos** modèles — training, hosting/serving, Model Registry, pipelines, notebooks intégrés (studio) — équivalent Azure de la partie "MLOps classique" de Gemini platform/SageMaker AI — [doc officielle](https://learn.microsoft.com/en-us/azure/machine-learning/)
 :::
 
 Compute :
@@ -38,8 +38,8 @@ Compute :
 > Côté location, Azure repose sur des GPU : NVIDIA surtout, et AMD (série [ND MI300X v5](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/ndmi300xv5-series)). Microsoft conçoit ses propres puces (**Maia**) pour ses services ; contrairement au TPU (GCP) ou à Trainium/Inferentia (AWS), elles ne se louent pas comme une série de VM (au 30 novembre 2026).
 
 :::compare
-- **Foundry IQ (Azure AI Search)** : moteur de recherche + base vectorielle managée — équivalent Azure de Vector Search/OpenSearch Service, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://learn.microsoft.com/en-us/azure/search/)
-- **Azure ML managed feature store** : feature store managé de la plateforme — équivalent Azure d'Agent Platform Feature Store/Feast (cf. [Feature Store](#mlops-feature-store), page MLOps) — [doc officielle](https://learn.microsoft.com/en-us/azure/machine-learning/concept-what-is-managed-feature-store)
+- **Foundry IQ (Azure AI Search)** : moteur de recherche + base vectorielle managée — équivalent Azure de Vector search/OpenSearch Service, pour un RAG (cf. [Vector Databases & recherche avancée](#aieng-rag-vectordb-strategies), page AI Engineering) — [doc officielle](https://learn.microsoft.com/en-us/azure/search/)
+- **Azure ML managed feature store** : feature store managé de la plateforme — équivalent Azure de Feature store de Gemini platform/Feast (cf. [Feature Store](#mlops-feature-store), page MLOps) — [doc officielle](https://learn.microsoft.com/en-us/azure/machine-learning/concept-what-is-managed-feature-store)
 :::
 
 ---
@@ -49,7 +49,7 @@ partir d'un modèle/agent **déjà** construit plutôt que de zéro.
 :::
 
 :::compare
-- **Microsoft Foundry** : plateforme pour **consommer** des modèles et construire des applications/agents — **Foundry Models** (catalogue de 10 000+ modèles : Azure OpenAI, Anthropic Claude, Meta, Mistral, Cohere...) + **Foundry Agent Service** (construction d'agents) — équivalent Azure de Model Garden/Bedrock **et** d'Agent Studio-ADK/Bedrock AgentCore réunis ; anciennement Azure AI Studio puis Azure AI Foundry — [doc officielle](https://learn.microsoft.com/en-us/azure/foundry/)
+- **Microsoft Foundry** : plateforme pour **consommer** des modèles et construire des applications/agents — **Foundry Models** (catalogue de 10 000+ modèles : Azure OpenAI, Anthropic Claude, Meta, Mistral, Cohere...) + **Foundry Agent Service** (construction d'agents) — équivalent Azure de Model garden/Bedrock **et** de Studio de Gemini platform/ADK/Bedrock AgentCore réunis ; anciennement Azure AI Studio puis Azure AI Foundry — [doc officielle](https://learn.microsoft.com/en-us/azure/foundry/)
 :::
 
 > [!TIP]
