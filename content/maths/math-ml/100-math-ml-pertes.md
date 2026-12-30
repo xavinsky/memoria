@@ -4,7 +4,7 @@ notations: true
 ---
 
 On cherche la constante $c$ qui minimise la perte sur $y_1, \dots, y_n$. Modèle :
-[Loss de régression](#ml-loss-regression).
+[Loss de régression](#ml-loss-functions).
 
 ## MSE : la moyenne
 
