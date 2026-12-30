@@ -1,0 +1,54 @@
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Réseau dense : 4 entrées, 5 neurones, 3 classes, avec le compte des paramètres">
+<line x1="120.0" y1="74.0" x2="360.0" y2="52.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="74.0" x2="360.0" y2="96.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="74.0" x2="360.0" y2="140.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="74.0" x2="360.0" y2="184.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="74.0" x2="360.0" y2="228.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="118.0" x2="360.0" y2="52.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="118.0" x2="360.0" y2="96.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="118.0" x2="360.0" y2="140.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="118.0" x2="360.0" y2="184.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="118.0" x2="360.0" y2="228.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="162.0" x2="360.0" y2="52.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="162.0" x2="360.0" y2="96.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="162.0" x2="360.0" y2="140.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="162.0" x2="360.0" y2="184.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="162.0" x2="360.0" y2="228.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="206.0" x2="360.0" y2="52.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="206.0" x2="360.0" y2="96.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="206.0" x2="360.0" y2="140.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="206.0" x2="360.0" y2="184.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="120.0" y1="206.0" x2="360.0" y2="228.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="360.0" y1="52.0" x2="600.0" y2="96.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="360.0" y1="52.0" x2="600.0" y2="140.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="360.0" y1="52.0" x2="600.0" y2="184.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="360.0" y1="96.0" x2="600.0" y2="96.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="360.0" y1="96.0" x2="600.0" y2="140.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="360.0" y1="96.0" x2="600.0" y2="184.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="360.0" y1="140.0" x2="600.0" y2="96.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="360.0" y1="140.0" x2="600.0" y2="140.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="360.0" y1="140.0" x2="600.0" y2="184.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="360.0" y1="184.0" x2="600.0" y2="96.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="360.0" y1="184.0" x2="600.0" y2="140.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="360.0" y1="184.0" x2="600.0" y2="184.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="360.0" y1="228.0" x2="600.0" y2="96.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="360.0" y1="228.0" x2="600.0" y2="140.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<line x1="360.0" y1="228.0" x2="600.0" y2="184.0" style="stroke:var(--line);stroke-width:1.2;opacity:1"/>
+<circle cx="120.0" cy="74.0" r="14" style="fill:var(--card);stroke:var(--sec1);stroke-width:2.2;fill-opacity:1"/>
+<circle cx="120.0" cy="118.0" r="14" style="fill:var(--card);stroke:var(--sec1);stroke-width:2.2;fill-opacity:1"/>
+<circle cx="120.0" cy="162.0" r="14" style="fill:var(--card);stroke:var(--sec1);stroke-width:2.2;fill-opacity:1"/>
+<circle cx="120.0" cy="206.0" r="14" style="fill:var(--card);stroke:var(--sec1);stroke-width:2.2;fill-opacity:1"/>
+<circle cx="360.0" cy="52.0" r="14" style="fill:var(--card);stroke:var(--accent);stroke-width:2.2;fill-opacity:1"/>
+<circle cx="360.0" cy="96.0" r="14" style="fill:var(--card);stroke:var(--accent);stroke-width:2.2;fill-opacity:1"/>
+<circle cx="360.0" cy="140.0" r="14" style="fill:var(--card);stroke:var(--accent);stroke-width:2.2;fill-opacity:1"/>
+<circle cx="360.0" cy="184.0" r="14" style="fill:var(--card);stroke:var(--accent);stroke-width:2.2;fill-opacity:1"/>
+<circle cx="360.0" cy="228.0" r="14" style="fill:var(--card);stroke:var(--accent);stroke-width:2.2;fill-opacity:1"/>
+<circle cx="600.0" cy="96.0" r="14" style="fill:var(--card);stroke:var(--sec3);stroke-width:2.2;fill-opacity:1"/>
+<circle cx="600.0" cy="140.0" r="14" style="fill:var(--card);stroke:var(--sec3);stroke-width:2.2;fill-opacity:1"/>
+<circle cx="600.0" cy="184.0" r="14" style="fill:var(--card);stroke:var(--sec3);stroke-width:2.2;fill-opacity:1"/>
+<text x="120" y="26" text-anchor="middle" style="fill:var(--sec1);font-size:13px;font-family:var(--font-body);font-weight:700">4 entrées</text>
+<text x="360" y="26" text-anchor="middle" style="fill:var(--accent);font-size:13px;font-family:var(--font-body);font-weight:700">5 neurones, relu</text>
+<text x="600" y="26" text-anchor="middle" style="fill:var(--sec3);font-size:13px;font-family:var(--font-body);font-weight:700">3 classes, softmax</text>
+<text x="240" y="272" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">4 × 5 + 5 = 25 paramètres</text>
+<text x="480" y="272" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">5 × 3 + 3 = 18 paramètres</text>
+</svg>

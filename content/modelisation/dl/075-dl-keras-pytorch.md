@@ -11,6 +11,21 @@ Les deux bibliothèques construisent les mêmes réseaux. La différence de fond
 4. **backward** : `loss.backward()` calcule les gradients (cf. [Rétropropagation](#dl-backpropagation))
 5. **step** : `optimizer.step()` met à jour les poids
 
+La même boucle en entier :
+
+```
+for epoch in range(10):
+    model.**train**()
+    for xb, yb in loader:              # un lot à la fois
+        optimizer.**zero_grad**()
+        loss = loss_fn(model(xb), yb)
+        loss.**backward**()
+        optimizer.**step**()
+    model.**eval**()
+    with torch.**inference_mode**():     # validation, sans gradient
+        val = loss_fn(model(x_val), y_val)
+```
+
 | Notion | Keras | PyTorch |
 |---|---|---|
 | Empiler des couches | `Sequential` | `nn.Sequential`, ou une classe `nn.Module` |

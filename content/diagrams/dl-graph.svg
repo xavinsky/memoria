@@ -1,0 +1,23 @@
+<svg viewBox="0 0 720 130" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Une fonction Keras devient un graphe de calcul">
+<rect x="17.0" y="30.0" width="116.0" height="40.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.8;fill-opacity:1"/>
+<text x="75" y="55" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">y_true, y_pred</text>
+<line x1="133.0" y1="50.0" x2="153.0" y2="50.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M159.0 50.0 L150.0 54.5 L150.0 45.5 Z" style="fill:var(--muted)"/>
+<rect x="159.0" y="30.0" width="116.0" height="40.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="217" y="55" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">soustraction</text>
+<line x1="275.0" y1="50.0" x2="295.0" y2="50.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M301.0 50.0 L292.0 54.5 L292.0 45.5 Z" style="fill:var(--muted)"/>
+<rect x="301.0" y="30.0" width="116.0" height="40.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="359" y="55" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">carré</text>
+<line x1="417.0" y1="50.0" x2="437.0" y2="50.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M443.0 50.0 L434.0 54.5 L434.0 45.5 Z" style="fill:var(--muted)"/>
+<rect x="443.0" y="30.0" width="116.0" height="40.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="501" y="55" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">moyenne</text>
+<line x1="559.0" y1="50.0" x2="579.0" y2="50.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M585.0 50.0 L576.0 54.5 L576.0 45.5 Z" style="fill:var(--muted)"/>
+<rect x="585.0" y="30.0" width="116.0" height="40.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:1.8;fill-opacity:1"/>
+<text x="643" y="55" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">perte</text>
+<line x1="640.0" y1="92.0" x2="96.0" y2="92.0" style="stroke:var(--sec3);stroke-width:2.2;opacity:1"/>
+<path d="M90.0 92.0 L99.0 87.5 L99.0 96.5 Z" style="fill:var(--sec3)"/>
+<text x="360" y="114" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">le gradient remonte le graphe : chaque opération doit être connue de TensorFlow</text>
+</svg>

@@ -1,6 +1,7 @@
 ---
 title: Construire l'architecture — règles de choix
 subgroup: Fondamentaux
+notations: true
 ---
 
 :::compare
@@ -15,6 +16,17 @@ subgroup: Fondamentaux
 | Régression (k valeurs) | k | linear |
 | Classification binaire | 1 | sigmoid |
 | Classification multi-classe (k classes) | k | softmax |
+
+![Compter les paramètres](../../diagrams/dl-param-count.svg)
+
+### Compter les paramètres d'une couche Dense
+
+```math
+n_{param} = n_{entrées} \times n_{neurones} + n_{neurones}
+```
+
+Un poids par liaison, un biais par neurone. Le [softmax](#math-ml-softmax) final transforme les 3 scores en 3
+probabilités de somme 1.
 
 > [!TIP]
 > `model.summary()` affiche le détail des couches et le nombre de paramètres entraînables par couche — utile pour vérifier une architecture avant de l'entraîner (cf. [syntaxe Sequential](#syn-dl-sequential)).

@@ -10,5 +10,10 @@ subsubgroup: Autoencoder
 - **Débruitage (Denoising)** : entraîner avec une entrée **bruitée** mais une target **propre** — le modèle apprend à retirer le bruit plutôt qu'à le reproduire
 :::
 
+![Débruiter](../../diagrams/dl-denoising.svg)
+
+**Détection d'anomalies** : entraîné sur des données normales, l'autoencodeur reconstruit mal ce qu'il n'a jamais vu. Une
+erreur de reconstruction élevée signale un cas suspect (cf. [Anomalies](#ml-anomaly-detection)).
+
 > [!WARNING]
 > Choisir la taille de l'espace latent est un compromis (méthode du coude, cf. [PCA](#ml-pca)) : trop petite → perte d'info excessive (reconstruction dégradée) ; trop grande (proche de la dimension d'origine) → aucune vraie compression, pas d'intérêt.

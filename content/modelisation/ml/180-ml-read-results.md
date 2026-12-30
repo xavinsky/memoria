@@ -14,6 +14,11 @@ Un score seul ne raconte jamais toute l'histoire (cf. [Error analysis](#ml-error
 - **Error Analysis** : repérer des schémas récurrents dans les erreurs individuelles (sous-groupes, classes, erreurs extrêmes) plutôt que de s'arrêter à un score agrégé
 :::
 
+![Trois formes de résidus](../../diagrams/ml-residuals.svg)
+
+Pour une régression, tracer l'erreur en fonction de la prédiction est le premier réflexe : toute forme visible est une
+information que le modèle n'a pas captée.
+
 **Partie spécifique — par famille de modèle**
 
 | Famille de modèle | Où regarder | Ce que ça révèle |

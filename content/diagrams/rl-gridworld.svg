@@ -1,0 +1,36 @@
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Environnement : une grille de 5 cases sur 5">
+<rect x="240.0" y="20.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="240.0" y="68.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="240.0" y="116.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="240.0" y="164.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="240.0" y="212.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="288.0" y="20.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="288.0" y="68.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="288.0" y="116.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="288.0" y="164.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="288.0" y="212.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="336.0" y="20.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="336.0" y="68.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="336.0" y="116.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="336.0" y="164.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="336.0" y="212.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="384.0" y="20.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="384.0" y="68.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="384.0" y="116.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="384.0" y="164.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="384.0" y="212.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="432.0" y="20.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="432.0" y="68.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="432.0" y="116.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="432.0" y="164.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<rect x="432.0" y="212.0" width="48.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<circle cx="264.0" cy="236.0" r="15" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="456.0" cy="44.0" r="15" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:0.7;fill-opacity:1"/>
+<line x1="280.0" y1="236.0" x2="302.0" y2="236.0" style="stroke:var(--accent);stroke-width:2.4;opacity:1"/>
+<path d="M308.0 236.0 L299.0 240.5 L299.0 231.5 Z" style="fill:var(--accent)"/>
+<line x1="264.0" y1="220.0" x2="264.0" y2="198.0" style="stroke:var(--accent);stroke-width:2.4;opacity:1"/>
+<path d="M264.0 192.0 L268.5 201.0 L259.5 201.0 Z" style="fill:var(--accent)"/>
+<text x="226" y="241" text-anchor="end" style="fill:var(--accent);font-size:13px;font-family:var(--font-body);font-weight:700">agent</text>
+<text x="494" y="49" text-anchor="start" style="fill:var(--sec3);font-size:13px;font-family:var(--font-body);font-weight:700">cible, +1</text>
+<text x="360" y="276" text-anchor="middle" style="fill:var(--muted);font-size:12.5px;font-family:var(--font-body)">Observation : les deux positions. Actions : haut, bas, gauche, droite.</text>
+</svg>
