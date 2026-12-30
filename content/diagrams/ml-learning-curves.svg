@@ -1,0 +1,24 @@
+<svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Courbes d’apprentissage : sous-apprentissage, surapprentissage, bon réglage">
+<text x="130" y="24" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Sous-apprentissage</text>
+<line x1="30.0" y1="190.0" x2="230.0" y2="190.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<line x1="30.0" y1="190.0" x2="30.0" y2="40.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<path d="M30.0 76.9 L50.0 88.3 L70.0 95.2 L90.0 99.4 L110.0 102.0 L130.0 103.5 L150.0 104.5 L170.0 105.0 L190.0 105.4 L210.0 105.6 L230.0 105.7" style="fill:none;stroke:var(--accent);stroke-width:2.4;fill-opacity:1"/>
+<path d="M30.0 146.5 L50.0 132.2 L70.0 123.6 L90.0 118.3 L110.0 115.2 L130.0 113.2 L150.0 112.1 L170.0 111.3 L190.0 110.9 L210.0 110.7 L230.0 110.5" style="fill:none;stroke:var(--sec3);stroke-width:2.4;fill-opacity:1"/>
+<text x="130" y="208" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">taille du train →</text>
+<text x="362" y="24" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Surapprentissage</text>
+<line x1="262.0" y1="190.0" x2="462.0" y2="190.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<line x1="262.0" y1="190.0" x2="262.0" y2="40.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<path d="M262.0 46.4 L282.0 47.1 L302.0 47.6 L322.0 48.0 L342.0 48.3 L362.0 48.5 L382.0 48.7 L402.0 48.8 L422.0 49.0 L442.0 49.0 L462.0 49.1" style="fill:none;stroke:var(--accent);stroke-width:2.4;fill-opacity:1"/>
+<path d="M262.0 137.8 L282.0 129.9 L302.0 123.5 L322.0 118.2 L342.0 113.8 L362.0 110.3 L382.0 107.4 L402.0 105.0 L422.0 103.1 L442.0 101.5 L462.0 100.2" style="fill:none;stroke:var(--sec3);stroke-width:2.4;fill-opacity:1"/>
+<text x="362" y="208" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">taille du train →</text>
+<text x="594" y="24" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Bon réglage</text>
+<line x1="494.0" y1="190.0" x2="694.0" y2="190.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<line x1="494.0" y1="190.0" x2="494.0" y2="40.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<path d="M494.0 47.9 L514.0 53.6 L534.0 57.1 L554.0 59.2 L574.0 60.4 L594.0 61.2 L614.0 61.7 L634.0 62.0 L654.0 62.1 L674.0 62.2 L694.0 62.3" style="fill:none;stroke:var(--accent);stroke-width:2.4;fill-opacity:1"/>
+<path d="M494.0 124.8 L514.0 101.9 L534.0 88.1 L554.0 79.7 L574.0 74.6 L594.0 71.5 L614.0 69.6 L634.0 68.5 L654.0 67.8 L674.0 67.4 L694.0 67.1" style="fill:none;stroke:var(--sec3);stroke-width:2.4;fill-opacity:1"/>
+<text x="594" y="208" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">taille du train →</text>
+<line x1="200.0" y1="232.0" x2="226.0" y2="232.0" style="stroke:var(--accent);stroke-width:3;opacity:1"/>
+<text x="232" y="237" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">score train</text>
+<line x1="420.0" y1="232.0" x2="446.0" y2="232.0" style="stroke:var(--sec3);stroke-width:3;opacity:1"/>
+<text x="452" y="237" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">score validation</text>
+</svg>

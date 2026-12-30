@@ -17,6 +17,21 @@ Descend itérativement la Loss Function en suivant la pente inverse de son gradi
 
 η (eta) = learning rate. La taille d'un pas vaut η × le gradient : grande là où la pente est forte, elle rétrécit près du minimum, où le gradient s'annule. Le coût de calcul d'un pas reste le même.
 
+![Trois taux d'apprentissage](../../diagrams/ml-learning-rate.svg)
+
+### Exemple
+
+$L(\beta) = (\beta - 3)^2$, de gradient $2(\beta - 3)$, avec $\beta = 0$ et $\eta = 0{,}1$ :
+
+| Pas | Gradient | Nouveau $\beta$ |
+|---|---|---|
+| 1 | −6 | 0,6 |
+| 2 | −4,8 | 1,08 |
+| 3 | −3,84 | 1,464 |
+
+Chaque pas réduit l'écart à 3 de 20 %. Pourquoi aller à l'opposé du gradient, et quand cela converge :
+[démonstration](#math-ml-gradient).
+
 :::compare
 - **η petit** : convergence stable mais lente — le nombre maximum d'itérations peut être atteint avant le minimum
 - **η grand** : convergence rapide — risque de ne jamais converger

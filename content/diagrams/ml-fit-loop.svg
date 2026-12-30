@@ -1,0 +1,24 @@
+<svg viewBox="0 0 720 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ce que fait fit : hypothèse, perte, solveur">
+<rect x="25.0" y="40.0" width="140.0" height="58.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.6;fill-opacity:1"/>
+<text x="95" y="60" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Données</text>
+<text x="95" y="78" text-anchor="middle" style="fill:var(--muted);font-size:11.5px;font-family:var(--font-body)">X et y</text>
+<line x1="166.0" y1="69.0" x2="194.0" y2="69.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M200.0 69.0 L191.0 73.5 L191.0 64.5 Z" style="fill:var(--muted)"/>
+<rect x="202.0" y="40.0" width="140.0" height="58.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.6;fill-opacity:1"/>
+<text x="272" y="60" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Hypothèse h</text>
+<text x="272" y="78" text-anchor="middle" style="fill:var(--muted);font-size:11.5px;font-family:var(--font-body)">ŷ = h(X, β)</text>
+<line x1="343.0" y1="69.0" x2="371.0" y2="69.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M377.0 69.0 L368.0 73.5 L368.0 64.5 Z" style="fill:var(--muted)"/>
+<rect x="379.0" y="40.0" width="140.0" height="58.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:1.6;fill-opacity:1"/>
+<text x="449" y="60" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Perte L</text>
+<text x="449" y="78" text-anchor="middle" style="fill:var(--muted);font-size:11.5px;font-family:var(--font-body)">écart entre ŷ et y</text>
+<line x1="520.0" y1="69.0" x2="548.0" y2="69.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M554.0 69.0 L545.0 73.5 L545.0 64.5 Z" style="fill:var(--muted)"/>
+<rect x="556.0" y="40.0" width="140.0" height="58.0" style="fill:var(--card);stroke:var(--sec4);stroke-width:1.6;fill-opacity:1"/>
+<text x="626" y="60" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Solveur</text>
+<text x="626" y="78" text-anchor="middle" style="fill:var(--muted);font-size:11.5px;font-family:var(--font-body)">cherche un meilleur β</text>
+<path d="M626.0 98.0 L626.0 124.0 L272.0 124.0 L272.0 102.0" style="fill:none;stroke:var(--sec4);stroke-width:2.2;fill-opacity:1"/>
+<line x1="272.0" y1="112.0" x2="272.0" y2="106.0" style="stroke:var(--sec4);stroke-width:2.2;opacity:1"/>
+<path d="M272.0 100.0 L276.5 109.0 L267.5 109.0 Z" style="fill:var(--sec4)"/>
+<text x="449" y="144" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">on recommence avec le nouveau β</text>
+</svg>
