@@ -58,3 +58,17 @@ part de chaque pénalité dans ElasticNet.
 | $\hat p$ | p chapeau | la probabilité prédite d'être dans la classe 1 ; la vraie classe $y$ vaut alors 0 ou 1 |
 | $\sigma$ | sigma | la sigmoïde, qui ramène tout nombre entre 0 et 1 |
 | $e$ | | la constante d'Euler, environ 2,718 (à ne pas confondre avec l'écart $e_i$) |
+
+### Modèles de machine learning
+
+| Symbole | Se lit | Ce que c'est |
+|---|---|---|
+| $I$ | | la matrice identité : des 1 sur la diagonale, des 0 ailleurs |
+| $w$, $b$ | | les poids et le biais d'une frontière $w^\top x + b$ (SVM, réseaux) : l'équivalent de $\beta$ et $\beta_0$ |
+| $\xi_i$ | ksi | l'écart toléré pour le point $i$ (SVM) |
+| $C$ | | le coût d'une erreur (SVM) ; l'inverse de la force de régularisation |
+| $\gamma$ | gamma | la portée d'un noyau |
+| $K(a,b)$ | | un noyau : une similarité entre deux points |
+| $\varphi$ | phi | une transformation des variables |
+| $k$ | | un nombre de classes, de voisins ou de groupes, selon la page |
+| $\mathbb{1}_{c}$ | indicatrice | vaut 1 si la condition $c$ est vraie, 0 sinon |

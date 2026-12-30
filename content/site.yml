@@ -43,6 +43,7 @@ pages:
     inference: Inférence statistique
     algebre: Algèbre linéaire
     math-regression: Régression
+    math-ml: Modèles de ML
     signal: Signal & Fourier
 - key: industrialisation
   label: Industrialisation

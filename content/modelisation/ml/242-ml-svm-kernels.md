@@ -2,28 +2,42 @@
 title: Astuce du noyau (kernel trick) — rendre les données linéairement séparables
 subgroup: Modèles
 subsubgroup: SVM & noyaux
+notations: true
 ---
 
-Si les classes ne sont pas linéairement séparables dans l'espace d'origine, une solution est d'ajouter des features transformées (ex: $Z = X^2+Y^2$) pour les rendre séparables dans un espace de dimension supérieure — une fonction de **feature mapping** φ.
+Quand aucune droite ne sépare les classes, on ajoute des variables calculées à partir des premières : les données
+deviennent séparables dans un espace plus grand.
 
-> [!WARNING]
-> Problème : cette transformation explicite augmente la dimensionnalité du problème, ce qui peut rendre l'entraînement d'un SVM très coûteux.
+![De l'anneau à la droite](../../diagrams/ml-kernel-trick.svg)
 
-**Le kernel trick** : au lieu de transformer explicitement chaque point, on calcule directement une **similarité** K(a,b) entre chaque paire de points — cette similarité simule le produit scalaire qu'on aurait obtenu dans l'espace transformé, sans jamais le calculer explicitement. Beaucoup plus efficace.
+Cette transformation s'appelle $\varphi$. La calculer explicitement peut être très coûteux.
 
-| Kernel | Formule | Usage |
-|---|---|---|
-| linear | K(a,b) = aᵀb | cas linéairement séparable (pas de feature mapping) |
-| poly (degré d) | K(a,b) = (aᵀb + c)ᵈ | frontières polynomiales — utilisable aussi en régression (SVR) |
-| rbf (gaussien) | K(a,b) = exp(−γ‖a−b‖²) | similarité qui décroît exponentiellement avec la distance — γ (gamma) = facteur de myopie, γ grand → overfitting |
-| sigmoid | \- | coefficient gamma également |
+**L'astuce du noyau** : le SVM n'utilise les données que par des produits scalaires entre paires de points. On remplace
+chacun par une **similarité** $K(a,b)$, qui vaut le produit scalaire dans l'espace transformé sans jamais le
+construire. [Démonstration](#math-ml-svm).
+
+| Noyau | $K(a,b)$ | Frontière | Réglages |
+|---|---|---|---|
+| linear | $a^\top b$ | droite | C |
+| poly | $(\gamma\, a^\top b + r)^d$ | courbe polynomiale | degré $d$, $\gamma$, $r$ |
+| rbf | $\exp(-\gamma \lVert a-b \rVert^2)$ | quelconque | $\gamma$ |
+| sigmoid | $\tanh(\gamma\, a^\top b + r)$ | peu utilisé | $\gamma$, $r$ |
+
+### Lire le noyau RBF
+
+Deux points identiques ont une similarité de 1, qui tombe vers 0 quand ils s'éloignent. Avec $\gamma = 1$ :
+
+| Distance | 0 | 1 | 2 |
+|---|---|---|---|
+| $K$ | 1 | 0,368 | 0,018 |
+
+$\gamma$ grand : chaque point n'influence que son voisinage immédiat, la frontière se tortille (overfitting).
+$\gamma$ petit : influence large, frontière lisse.
 
 ```
 SVC(**kernel**='rbf', C=1, gamma='scale')
 ```
 
 > [!TIP]
-> Chaque kernel correspond à un feature mapping φ implicite différent — `linear` = pas de mapping, `rbf` = un mapping de dimension infinie.
-
-> [!TIP]
-> **PolynomialFeatures** applique la même idée (ajouter des termes polynomiaux/croisés : a², b², a·b...) mais de façon **explicite** plutôt qu'implicite — utilisable avec n'importe quel modèle linéaire (LinearRegression, Ridge...), pas seulement un SVM ; combiner avec une régularisation (cf. [Régularisation](#ml-regularization)) pour éviter l'overfitting que ces termes supplémentaires peuvent causer.
+> **PolynomialFeatures** ajoute explicitement les termes $a^2$, $b^2$, $ab$ : c'est la même idée, utilisable avec tout
+> modèle linéaire, à associer à une [régularisation](#ml-regularization).

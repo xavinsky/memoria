@@ -7,31 +7,55 @@ notations: true
 
 [[P:Ridge]] · [[P:Lasso]] · [[P:ElasticNet]]
 
-Solution à l'overfitting (cf. [Bias/Variance tradeoff](#ml-bias-variance)) : ajoute à la Loss un terme de pénalité qui augmente avec les β, pour limiter la complexité du modèle sans changer les features utilisées.
+Un modèle qui a trop de liberté colle au bruit des données d'entraînement ([overfitting](#ml-bias-variance)). La
+régularisation lui fait **payer la taille de ses coefficients** : il n'en garde de grands que s'ils réduisent vraiment
+l'erreur.
 
 ```math
-Loss_{régularisée} = Loss(X,y,\beta) + Penalty(\beta)
+\underbrace{Loss(\beta)}_{\text{coller aux données}} \;+\; \alpha \times \underbrace{Penalty(\beta)}_{\text{rester sobre}}
 ```
 
-:::compare
-- {outer} **Ridge (L2)** : pénalité $\alpha\sum_j \beta_j^2$ — rétrécit les coefficients vers 0 sans jamais les annuler
-- {inner} **Lasso (L1)** : pénalité $\alpha\sum_j |\beta_j|$ — peut ramener des coefficients exactement à 0 → sélectionne les features automatiquement
-:::
+$\alpha$ règle le compromis : à 0, aucune pénalité ; très grand, tous les coefficients sont écrasés.
 
-```math
-ElasticNet: L = \|y-\hat y\|^2 + \alpha\big(\lambda|\beta| + (1-\lambda)\|\beta\|^2\big)
-```
+### Les trois pénalités
 
-**ElasticNet** : moyenne pondérée Ridge/Lasso — 2 hyperparamètres à tuner (α, λ = l1_ratio).
+| Modèle | Pénalité | Effet |
+|---|---|---|
+| **Ridge** (L2) | $\alpha \sum_j \beta_j^2$ | rétrécit les coefficients, sans les annuler |
+| **Lasso** (L1) | $\alpha \sum_j \lvert\beta_j\rvert$ | annule des coefficients : il sélectionne les variables |
+| **ElasticNet** | $\alpha \big(\lambda \sum_j \lvert\beta_j\rvert + (1-\lambda) \sum_j \beta_j^2\big)$ | les deux, dosés par $\lambda$ |
+
+### Pourquoi le Lasso annule des coefficients
+
+![Contraintes en disque et en losange](../../diagrams/ml-regularization-geometry.svg)
+
+Pénaliser revient à obliger les coefficients à rester dans une zone autour de 0. La solution est le premier point de la
+zone atteint par les lignes de même erreur. Le losange a des **coins sur les axes** : le contact s'y fait souvent, et un
+coefficient vaut alors exactement 0. Le disque n'a pas de coin.
+
+![Coefficients en fonction de alpha](../../diagrams/ml-regularization-paths.svg)
+
+### Un exemple à la main
+
+Une variable, sans constante : $x = (-2,-1,0,1,2)$ et $y = (-4,-3,1,2,4)$. On a $\sum x_i y_i = 21$ et
+$\sum x_i^2 = 10$.
+
+| Modèle | Coefficient | Avec $\alpha = 5$ |
+|---|---|---|
+| sans pénalité | $\dfrac{\sum x_i y_i}{\sum x_i^2}$ | 2,1 |
+| Ridge | $\dfrac{\sum x_i y_i}{\sum x_i^2 + \alpha}$ | $21/15 = 1{,}4$ |
+| Lasso | $\dfrac{\sum x_i y_i - \alpha/2}{\sum x_i^2}$, ramené à 0 s'il change de signe | $18{,}5/10 = 1{,}85$ ; nul dès $\alpha = 42$ |
+
+Ces formules sont démontrées dans [Ridge et Lasso](#math-ml-regularisation).
 
 > [!WARNING]
-> L'intercept β₀ n'est **jamais** régularisé — seuls β₁...βₚ (les coefficients associés à une feature) le sont. Toujours scaler les features avant de régulariser, pour pénaliser chaque βᵢ équitablement (cf. [Feature Scaling](#syn-ml-scaling), page Syntaxes).
-
-> [!TIP]
-> **α (alpha)** contrôle la force de la régularisation — α grand : modèle plus simple, ⤵ variance, ⤴ bias ; α → 0 : revient à une régression non régularisée.
-
-> [!TIP]
-> **Repère pratique** : Ridge quand on pense que tous les coefficients ont un impact ; Lasso comme outil de sélection de features (meilleure interprétabilité) ; la régularisation est presque toujours pertinente.
+> La constante $\beta_0$ n'est **jamais** régularisée. Il faut mettre les variables à la même échelle avant
+> ([Feature Scaling](#syn-ml-scaling)), sinon la pénalité frappe plus fort les variables exprimées en petites unités.
 
 > [!WARNING]
-> **`LogisticRegression` régularise par défaut** (pénalité L2, `C=1.0`, avec C = 1/α) : sans features mises à l'échelle, les coefficients sont pénalisés inégalement. `LinearRegression`, elle, n'a aucune pénalité.
+> **`LogisticRegression` régularise par défaut** (L2, `C=1.0`, avec C = 1/α). `LinearRegression` n'a aucune pénalité.
+> Scikit-learn divise l'erreur du Lasso par $2n$ : son `alpha` n'a pas la même échelle que ci-dessus.
+
+> [!TIP]
+> **Choisir** : Ridge quand toutes les variables comptent un peu ; Lasso pour en écarter et rester lisible ; ElasticNet
+> quand des variables sont corrélées entre elles. $\alpha$ se choisit par [validation croisée](#ml-cross-validation-concept).
