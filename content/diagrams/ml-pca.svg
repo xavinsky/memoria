@@ -1,0 +1,26 @@
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PCA : la première composante suit la plus grande dispersion">
+<line x1="52.0" y1="165.0" x2="468.0" y2="165.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<line x1="260.0" y1="301.0" x2="260.0" y2="29.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<text x="468" y="183" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">x₁</text>
+<text x="274" y="37" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">x₂</text>
+<line x1="89.9" y1="270.1" x2="430.1" y2="59.9" style="stroke:var(--accent);stroke-width:2.6;opacity:1"/>
+<line x1="293.6" y1="219.4" x2="226.4" y2="110.6" style="stroke:var(--sec4);stroke-width:2.2;opacity:1"/>
+<line x1="100.0" y1="245.0" x2="108.4" y2="258.7" style="stroke:var(--sec3);stroke-width:1.8;opacity:1"/>
+<circle cx="100.0" cy="245.0" r="6.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="108.4" cy="258.7" r="3.5" style="fill:var(--accent);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<line x1="180.0" y1="245.0" x2="166.3" y2="222.9" style="stroke:var(--sec3);stroke-width:1.8;opacity:1"/>
+<circle cx="180.0" cy="245.0" r="6.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="166.3" cy="222.9" r="3.5" style="fill:var(--accent);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<line x1="260.0" y1="165.0" x2="260.0" y2="165.0" style="stroke:var(--sec3);stroke-width:1.8;opacity:1"/>
+<circle cx="260.0" cy="165.0" r="6.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="260.0" cy="165.0" r="3.5" style="fill:var(--accent);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<line x1="340.0" y1="85.0" x2="353.7" y2="107.1" style="stroke:var(--sec3);stroke-width:1.8;opacity:1"/>
+<circle cx="340.0" cy="85.0" r="6.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="353.7" cy="107.1" r="3.5" style="fill:var(--accent);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<line x1="420.0" y1="85.0" x2="411.6" y2="71.3" style="stroke:var(--sec3);stroke-width:1.8;opacity:1"/>
+<circle cx="420.0" cy="85.0" r="6.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="411.6" cy="71.3" r="3.5" style="fill:var(--accent);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<text x="436.13" y="55.8538" text-anchor="start" style="fill:var(--accent);font-size:13px;font-family:var(--font-body);font-weight:700">PC1 : 97,9 %</text>
+<text x="220.353" y="104.558" text-anchor="end" style="fill:var(--sec4);font-size:13px;font-family:var(--font-body);font-weight:700">PC2 : 2,1 %</text>
+<text x="360" y="312" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Garder PC1 seule revient à projeter les points sur la droite bleue : on perd les traits orange.</text>
+</svg>

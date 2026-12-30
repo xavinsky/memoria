@@ -2,33 +2,55 @@
 title: K-Means — Clustering
 subgroup: Modèles
 subsubgroup: Clustering & anomalies
+notations: true
 ---
 
 [[P:KMeans]]
 
-**Clustering** = regrouper des observations similaires **sans** target connue (non-supervisé) — contrairement à la classification, les "classes" (clusters) ne sont pas données à l'avance, elles émergent des données.
+K-means range les points en **K groupes**, sans étiquettes : les groupes ne sont pas connus à l'avance. Chaque groupe
+est résumé par son centre (*centroïde*).
 
-> [!WARNING]
-> **Mettre les features à l'échelle** : tout repose sur des distances euclidiennes. Le résultat est un minimum **local** de l'inertie, qui dépend du départ (`n_init` relance plusieurs initialisations).
+![Les étapes de K-means](../../diagrams/ml-kmeans.svg)
 
-> [!TIP]
-> Fonctionne mieux sur des données déjà bien séparées géométriquement — appliquer une PCA en amont aide souvent (les distances euclidiennes sont plus fiables en dimension réduite, cf. [PCA](#ml-pca)).
+### L'algorithme
 
-1. Choisir le nombre de clusters K
-2. Initialiser K centroïdes (par défaut **k-means++** dans scikit-learn : des centroïdes de départ éloignés les uns des autres)
-3. Calculer la distance de chaque point à chaque centroïde
-4. Assigner chaque point au centroïde le plus proche (un cluster se forme)
-5. Recalculer chaque centroïde comme la moyenne des points de son cluster, puis répéter depuis l'étape 3
+1. Choisir K, et placer K centres de départ (**k-means++** : éloignés les uns des autres).
+2. Affecter chaque point au centre le plus proche.
+3. Déplacer chaque centre à la moyenne de ses points.
+4. Recommencer en 2 tant que des points changent de groupe.
 
-**Loss = inertia** — somme des distances au carré entre chaque point et le centroïde de son cluster (within-cluster sum of squares) ; `.fit()` cherche les centroïdes qui la minimisent, exactement comme `.fit()` minimise une Loss pour un modèle supervisé (cf. [Que fait .fit() ?](#ml-fit-hood)).
+### Ce qu'il minimise
 
 ```math
-inertia = \sum_{j=1}^{K}\sum_{x_i \in C_j} \lVert x_i - \mu_j \rVert^2
+inertie = \sum_{j=1}^{K}\sum_{x_i \in C_j} \lVert x_i - \mu_j \rVert^2
 ```
 
-**Choisir l'hyperparamètre K** — méthode du coude sur l'inertia (`.inertia_`) pour plusieurs valeurs de K, complétée par le **score de silhouette** (`silhouette_score`, entre −1 et 1, plus haut = clusters mieux séparés).
+$C_j$ est le groupe $j$, $\mu_j$ son centre. L'inertie baisse à chaque étape : [démonstration](#math-ml-kmeans).
+
+### Exemple
+
+Six nombres $\{1, 2, 3, 8, 9, 10\}$, $K = 2$, centres de départ 1 et 2.
+
+| Tour | Groupes | Nouveaux centres | Inertie |
+|---|---|---|---|
+| 1 | {1} et {2, 3, 8, 9, 10} | 1 et 6,4 | 53,2 |
+| 2 | {1, 2, 3} et {8, 9, 10} | 2 et 9 | 4 |
+| 3 | inchangés : arrêt | 2 et 9 | 4 |
+
+### Choisir K
+
+L'inertie baisse toujours quand K augmente : on cherche le **coude** de la courbe. Le **score de silhouette** complète :
+
+```math
+s_i = \frac{b_i - a_i}{\max(a_i,\, b_i)}
+```
+
+$a_i$ est la distance moyenne du point aux membres de son groupe, $b_i$ à ceux du groupe voisin le plus proche. Entre
+−1 et 1 ; près de 1, le point est bien placé (`silhouette_score`).
+
+> [!WARNING]
+> **Mettre les variables à l'échelle**. Le résultat est un minimum **local** qui dépend du départ : `n_init` relance
+> plusieurs fois. Les groupes trouvés sont à peu près sphériques.
 
 > [!TIP]
-> K-Means peut aussi **prédire** le cluster d'une nouvelle donnée (`.predict()`), contrairement à un clustering purement descriptif — utile pour classer un nouveau point selon les groupes déjà trouvés.
-
-**Cas d'usage** : segmentation client, exploration/visualisation de données, détection d'anomalies, classification semi-supervisée.
+> `.predict()` range un nouveau point dans les groupes trouvés. Usages : segmentation, exploration, pré-étiquetage.

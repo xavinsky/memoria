@@ -2,19 +2,53 @@
 title: Clustering hiérarchique — dendrogramme
 subgroup: Modèles
 subsubgroup: Clustering & anomalies
+notations: true
 ---
 
 [[NP:AgglomerativeClustering]]
 
-Alternative à K-Means qui ne demande pas de fixer K à l'avance : construit un **arbre** de fusions successives (bottom-up), qu'on peut ensuite "couper" à la hauteur voulue pour obtenir le nombre de clusters souhaité.
+Au lieu de fixer le nombre de groupes, on construit **l'arbre de toutes les fusions**, puis on le coupe à la hauteur
+voulue.
 
-1. Chaque observation démarre dans son **propre** cluster
-2. Fusionner les deux clusters les plus proches (selon un critère de linkage) en un seul
-3. Répéter jusqu'à ce qu'il ne reste qu'un seul cluster englobant tout
+![Dendrogramme](../../diagrams/ml-dendrogram.svg)
 
-**Linkage de Ward** (le plus courant) : fusionne à chaque étape les deux clusters dont la fusion minimise **l'augmentation** de la variance intra-cluster totale — même objectif que l'inertia de K-Means (cf. [K-Means](#ml-kmeans)), juste construit de façon ascendante/hiérarchique plutôt qu'itérative.
+### L'algorithme
 
-Le résultat se lit sur un **dendrogramme** : chaque fusion est une branche, sa hauteur = la distance à laquelle les deux clusters ont été unis. Couper l'arbre à une hauteur donnée (ligne horizontale) donne directement le nombre de clusters à cette hauteur — pas besoin de relancer l'algorithme pour tester un autre K, contrairement à K-Means.
+1. Chaque point est un groupe à lui seul.
+2. Fusionner les deux groupes les plus proches.
+3. Recommencer jusqu'à n'avoir qu'un groupe.
+
+### La distance entre deux groupes (*linkage*)
+
+| Linkage | Distance retenue |
+|---|---|
+| single | les deux points les plus proches |
+| complete | les deux points les plus éloignés |
+| average | la moyenne des distances |
+| **ward** | la hausse d'inertie que provoque la fusion |
+
+Pour Ward, la fusion des groupes $A$ et $B$, de tailles $n_A$, $n_B$ et de centres $\mu_A$, $\mu_B$, coûte :
+
+```math
+\Delta(A, B) = \frac{n_A\, n_B}{n_A + n_B} \lVert \mu_A - \mu_B \rVert^2
+```
+
+C'est exactement la hausse de l'inertie de [K-means](#ml-kmeans).
+
+### Exemple
+
+Les nombres $\{1, 2, 5, 6, 12\}$ :
+
+| Fusion | Coût $\Delta$ |
+|---|---|
+| 1 avec 2 | 0,5 |
+| 5 avec 6 | 0,5 |
+| {1, 2} avec {5, 6} | 16 (contre 28,2 pour {5, 6} avec 12) |
+| {1, 2, 5, 6} avec 12 | 57,8 |
+
+La somme des coûts, 74,8, est la somme des carrés des écarts à la moyenne générale. La grande marche entre 16 et 57,8
+suggère deux groupes.
 
 > [!WARNING]
-> Algorithme **glouton (greedy)** : une fusion faite tôt n'est jamais remise en cause ensuite — peut tomber dans un optimum local, contrairement à une exploration plus globale.
+> L'algorithme est **glouton** : une fusion n'est jamais défaite. Il garde en mémoire les distances entre tous les
+> points, ce qui le réserve aux jeux de taille modeste.

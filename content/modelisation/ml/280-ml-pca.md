@@ -2,27 +2,57 @@
 title: PCA — Réduction de dimension
 subgroup: Modèles
 subsubgroup: Réduction de dimension
+notations: true
 ---
 
 [[P:PCA]]
 
-**Principal Component Analysis** — cherche la meilleure combinaison linéaire des features existantes pour "résumer" le dataset dans moins de dimensions, un peu comme combiner $X_2+X_3$ pour éviter la multicolinéarité en régression (cf. [Multicolinéarité — VIF](#math-regression-multicollinearity)), mais en systématique et automatique.
+La **PCA** (analyse en composantes principales) résume beaucoup de variables par quelques-unes, les **composantes** :
+des mélanges des variables d'origine, choisis pour garder le plus de dispersion possible.
 
-> [!WARNING]
-> Les features doivent être **centrées-réduites** (StandardScaler) avant la PCA — sinon une feature à grande échelle domine artificiellement la variance. En interne, `PCA.transform()` ne fait que **centrer** (soustraire la moyenne), jamais réduire — d'où l'importance de scaler soi-même en amont.
-
-Elle se calcule par [SVD](#algebre-svd). Chaque **Principal Component (PC)** est une combinaison linéaire des features d'origine, orthogonale aux autres (0 multicolinéarité entre PCs), rangée par ordre décroissant de variance expliquée.
+![Les deux composantes d'un nuage](../../diagrams/ml-pca.svg)
 
 ```math
-Z_1 = a_{11}X_1 + a_{12}X_2 + a_{13}X_3
+Z_1 = a_{11}X_1 + a_{12}X_2 + \dots + a_{1p}X_p
 ```
 
+PC1 est la direction de plus grande variance ; PC2, la meilleure parmi les directions perpendiculaires ; et ainsi de
+suite. Les composantes sont non corrélées entre elles.
+
+### L'algorithme
+
+1. Centrer chaque variable, et la réduire si les unités diffèrent (`StandardScaler`).
+2. Calculer la matrice de covariance $\Sigma = X^\top X / (n-1)$.
+3. Trouver ses vecteurs propres, triés par valeur propre décroissante : ce sont les composantes.
+4. Projeter les points sur les $k$ premières.
+
+[Pourquoi les vecteurs propres](#math-ml-pca). En pratique, le calcul passe par la [SVD](#algebre-svd).
+
+### Exemple
+
+Cinq points centrés : $(-2,-1)$, $(-1,-1)$, $(0,0)$, $(1,1)$, $(2,1)$.
+
+```math
+\Sigma = \begin{pmatrix} 2{,}5 & 1{,}5 \\ 1{,}5 & 1 \end{pmatrix}
+\qquad \lambda_1 \approx 3{,}43 \qquad \lambda_2 \approx 0{,}07
+```
+
+PC1 $= (0{,}85 ; 0{,}53)$ porte $3{,}43 / 3{,}50 = 97{,}9\,\%$ de la variance : une seule coordonnée suffit presque à
+décrire chaque point.
+
+### Choisir le nombre de composantes
+
+`pca.explained_variance_ratio_` donne la part de chacune ; `PCA(n_components=0.95)` garde de quoi couvrir 95 %.
+
+> [!WARNING]
+> `PCA` **centre** les données mais ne les réduit pas : sans mise à l'échelle, la variable aux plus grands nombres
+> devient à elle seule la première composante.
+
 :::compare
-- **Pourquoi réduire les dimensions** : compresser les données, accélérer et simplifier l'entraînement, réduire l'overfitting (curse of dimensionality), faciliter la visualisation (projeter en 2-3 dimensions)
-- **Coût** : perte d'interprétabilité — chaque PC est un mélange de features d'origine, plus de sens métier direct ; perte d'information si k < nombre de features initial
+- **Gains** : données compressées, entraînement plus rapide, moins d'overfitting, visualisation en 2D
+- **Coûts** : composantes difficiles à interpréter, information perdue, structures **linéaires** seulement
 :::
 
-**Choisir k (nombre de PCs gardés)** — méthode du coude sur la variance expliquée cumulée : `pca.explained_variance_ratio_` puis chercher le point d'inflexion (au-delà, chaque PC supplémentaire apporte peu). Plus direct : fixer la part de variance à conserver, `PCA(n_components=0.95)`.
-
 > [!TIP]
-> **Limite** : la PCA capture uniquement des structures **linéaires** — sur des données en "manifold" (courbées), elle peut mal fonctionner ; alternatives non-linéaires : t-SNE et UMAP (visualisation), Kernel PCA (même principe que le [kernel trick des SVM](#ml-svm-kernels)).
+> Pour des structures courbes : [t-SNE et UMAP](#ml-tsne-umap) (visualisation) ou Kernel PCA
+> ([noyaux](#ml-svm-kernels)).

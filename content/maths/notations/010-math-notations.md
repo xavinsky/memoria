@@ -77,3 +77,7 @@ part de chaque pénalité dans ElasticNet.
 | $F_m$, $h_m$ | | le modèle après $m$ étapes, l'arbre ajouté à l'étape $m$ |
 | $\rho$ | rhô | un coefficient de corrélation |
 | $r_i$ | | un résidu (arbres, boosting) ; une récompense ou une note selon la page |
+| $\mu_j$ | mu | un centre ou une moyenne |
+| $C_j$, $\lvert C_j \rvert$ | | le groupe $j$, son nombre de points |
+| $\Sigma$ | Sigma | la matrice de covariance (à ne pas confondre avec le signe de somme $\sum$) |
+| $\lambda$ | lambda | une valeur propre (PCA), un multiplicateur de Lagrange, un dosage selon la page |

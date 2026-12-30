@@ -1,0 +1,34 @@
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DBSCAN : points centraux, points frontière et bruit">
+<circle cx="150.0" cy="130.0" r="7" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="178.0" cy="118.0" r="7" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="172.0" cy="150.0" r="7" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="200.0" cy="138.0" r="7" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="196.0" cy="165.0" r="7" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="222.0" cy="152.0" r="7" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="172" cy="150" r="46" style="fill:none;stroke:var(--accent);stroke-width:1.6;stroke-dasharray:5 4"/>
+<text x="172" y="214" text-anchor="middle" style="fill:var(--accent);font-size:11.5px;font-family:var(--font-body)">rayon eps : au moins min_samples points</text>
+<circle cx="262.0" cy="158.0" r="7" style="fill:var(--sec4);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="120.0" cy="112.0" r="7" style="fill:var(--sec4);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="262" cy="158" r="46" style="fill:none;stroke:var(--muted);stroke-width:1.2;stroke-dasharray:3 4"/>
+<circle cx="460.0" cy="90.0" r="7" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="484.0" cy="112.0" r="7" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="470.0" cy="136.0" r="7" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="496.0" cy="140.0" r="7" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="510.0" cy="118.0" r="7" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="488.0" cy="160.0" r="7" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="520.0" cy="164.0" r="7" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="350.0" cy="60.0" r="7" style="fill:var(--muted);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<text x="350" y="47" text-anchor="middle" style="fill:var(--ink);font-size:11.5px;font-family:var(--font-body)">bruit</text>
+<circle cx="600.0" cy="220.0" r="7" style="fill:var(--muted);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<text x="600" y="207" text-anchor="middle" style="fill:var(--ink);font-size:11.5px;font-family:var(--font-body)">bruit</text>
+<circle cx="90.0" cy="250.0" r="7" style="fill:var(--muted);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<text x="90" y="237" text-anchor="middle" style="fill:var(--ink);font-size:11.5px;font-family:var(--font-body)">bruit</text>
+<text x="175" y="80" text-anchor="middle" style="fill:var(--sec1);font-size:13px;font-family:var(--font-body);font-weight:700">groupe 1</text>
+<text x="490" y="66" text-anchor="middle" style="fill:var(--sec2);font-size:13px;font-family:var(--font-body);font-weight:700">groupe 2</text>
+<circle cx="140.0" cy="278.0" r="7" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<text x="154" y="282" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">central</text>
+<circle cx="290.0" cy="278.0" r="7" style="fill:var(--sec4);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<text x="304" y="282" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">frontière : près d’un central</text>
+<circle cx="540.0" cy="278.0" r="7" style="fill:var(--muted);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<text x="554" y="282" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">bruit</text>
+</svg>
