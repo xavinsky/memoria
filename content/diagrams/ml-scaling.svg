@@ -1,0 +1,32 @@
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trois mises à l’échelle en présence d’une valeur extrême">
+<text x="120" y="26" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">valeur</text>
+<text x="270" y="26" text-anchor="middle" style="fill:var(--accent);font-size:13px;font-family:var(--font-body);font-weight:700">StandardScaler</text>
+<text x="430" y="26" text-anchor="middle" style="fill:var(--sec1);font-size:13px;font-family:var(--font-body);font-weight:700">MinMaxScaler</text>
+<text x="590" y="26" text-anchor="middle" style="fill:var(--sec3);font-size:13px;font-family:var(--font-body);font-weight:700">RobustScaler</text>
+<rect x="60.0" y="40.0" width="600.0" height="32.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="120" y="61" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">1</text>
+<text x="270" y="61" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">-0,54</text>
+<text x="430" y="61" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0,00</text>
+<text x="590" y="61" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">-1,00</text>
+<rect x="60.0" y="74.0" width="600.0" height="32.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="120" y="95" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">2</text>
+<text x="270" y="95" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">-0,51</text>
+<text x="430" y="95" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0,01</text>
+<text x="590" y="95" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">-0,50</text>
+<rect x="60.0" y="108.0" width="600.0" height="32.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="120" y="129" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">3</text>
+<text x="270" y="129" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">-0,49</text>
+<text x="430" y="129" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0,02</text>
+<text x="590" y="129" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0,00</text>
+<rect x="60.0" y="142.0" width="600.0" height="32.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="120" y="163" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">4</text>
+<text x="270" y="163" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">-0,46</text>
+<text x="430" y="163" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0,03</text>
+<text x="590" y="163" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">0,50</text>
+<rect x="60.0" y="176.0" width="600.0" height="32.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.14"/>
+<text x="120" y="197" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">100</text>
+<text x="270" y="197" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">2,00</text>
+<text x="430" y="197" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">1,00</text>
+<text x="590" y="197" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body)">48,50</text>
+<text x="360" y="238" text-anchor="middle" style="fill:var(--muted);font-size:12.5px;font-family:var(--font-body)">Avec 100 dans la colonne, seul RobustScaler garde 1 à 4 bien séparés.</text>
+</svg>

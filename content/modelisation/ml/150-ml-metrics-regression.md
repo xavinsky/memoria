@@ -36,5 +36,19 @@ ME = \max_i |y_i-\hat y_i|
 R^2 = 1 - \dfrac{\sum_i (y_i-\hat y_i)^2}{\sum_i (y_i-\bar y)^2}
 ```
 
+### Exemple
+
+Quatre valeurs réelles 3, 5, 7, 9 (moyenne 6), prédites 2, 5, 8, 12. Les erreurs $y - \hat y$ valent 1, 0, −1, −3.
+
+| Métrique | Calcul | Valeur |
+|---|---|---|
+| MSE | $(1 + 0 + 1 + 9) / 4$ | 2,75 |
+| RMSE | $\sqrt{2{,}75}$ | 1,66 |
+| MAE | $(1 + 0 + 1 + 3) / 4$ | 1,25 |
+| Max Error | | 3 |
+| R² | $1 - 11 / 20$ | 0,45 |
+
+Pourquoi R² compare le modèle à la moyenne : [démonstration](#math-regression-ols-theorie-r2).
+
 > [!TIP]
 > Implémentation Sklearn de chacune (cf. page Syntaxes ▸ [Métriques de régression](#syn-ml-metrics-regression)).

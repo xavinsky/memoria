@@ -1,0 +1,43 @@
+<svg viewBox="0 0 720 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Les heures placées sur un cercle">
+<circle cx="360.0" cy="165.0" r="110" style="fill:none;stroke:var(--line);stroke-width:2;fill-opacity:1"/>
+<circle cx="360.0" cy="55.0" r="6" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:0.7;fill-opacity:1"/>
+<text x="360" y="36" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body);font-weight:700">0 h</text>
+<circle cx="388.5" cy="58.7" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="415.0" cy="69.7" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="437.8" cy="87.2" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<text x="454.752" y="75.2477" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">3 h</text>
+<circle cx="455.3" cy="110.0" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="466.3" cy="136.5" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="470.0" cy="165.0" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<text x="494" y="170" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">6 h</text>
+<circle cx="466.3" cy="193.5" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="455.3" cy="220.0" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="437.8" cy="242.8" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<text x="454.752" y="264.752" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">9 h</text>
+<circle cx="415.0" cy="260.3" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="388.5" cy="271.3" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="360.0" cy="275.0" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<text x="360" y="304" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">12 h</text>
+<circle cx="331.5" cy="271.3" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="305.0" cy="260.3" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="282.2" cy="242.8" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<text x="265.248" y="264.752" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">15 h</text>
+<circle cx="264.7" cy="220.0" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="253.7" cy="193.5" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="250.0" cy="165.0" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<text x="226" y="170" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">18 h</text>
+<circle cx="253.7" cy="136.5" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="264.7" cy="110.0" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="282.2" cy="87.2" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<text x="265.248" y="75.2477" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">21 h</text>
+<circle cx="305.0" cy="69.7" r="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="331.5" cy="58.7" r="6" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:0.7;fill-opacity:1"/>
+<text x="325.318" y="40.5659" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body);font-weight:700">23 h</text>
+<line x1="360.0" y1="165.0" x2="360.0" y2="68.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M360.0 62.0 L364.5 71.0 L355.5 71.0 Z" style="fill:var(--muted)"/>
+<line x1="360.0" y1="165.0" x2="457.0" y2="165.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M463.0 165.0 L454.0 169.5 L454.0 160.5 Z" style="fill:var(--muted)"/>
+<text x="350" y="100" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">cos</text>
+<text x="428" y="182" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">sin</text>
+<text x="360" y="322" text-anchor="middle" style="fill:var(--muted);font-size:12.5px;font-family:var(--font-body)">23 h et 0 h sont voisins sur le cercle, comme dans la journée.</text>
+</svg>

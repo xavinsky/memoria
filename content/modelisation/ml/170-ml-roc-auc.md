@@ -1,6 +1,7 @@
 ---
 title: ROC-AUC
 subgroup: Métriques
+notations: true
 ---
 
 **Courbe ROC** — trace le compromis TPR (recall) vs FPR pour **tous** les seuils de décision possibles, pas un seul comme Accuracy/Precision/Recall/F1.
@@ -8,6 +9,17 @@ subgroup: Métriques
 ```math
 TPR = recall = \dfrac{TP}{TP+FN} \qquad FPR = \dfrac{FP}{FP+TN}
 ```
+
+![Une courbe ROC](../../diagrams/ml-roc-curve.svg)
+
+### Comment la courbe se construit
+
+1. Classer les cas du score le plus haut au plus bas.
+2. Baisser le seuil d'un cas à la fois.
+3. Un vrai positif fait monter d'un cran, un négatif fait avancer vers la droite.
+
+Ici, avec 4 positifs (scores 0,9 ; 0,8 ; 0,6 ; 0,4) et 4 négatifs (0,7 ; 0,5 ; 0,3 ; 0,1), l'aire vaut 0,81. C'est aussi
+la part des paires (positif, négatif) bien ordonnées : 13 sur 16 ([démonstration](#math-ml-auc)).
 
 **AUC (Area Under Curve)** — aire sous la courbe ROC, ∈ [0,1] (0.5 = aléatoire, 1 = parfait) : mesure la capacité du modèle à distinguer les deux classes sur tous les seuils à la fois, sans dépendre d'un seuil choisi ; bonne métrique générale pour comparer des modèles entre eux.
 

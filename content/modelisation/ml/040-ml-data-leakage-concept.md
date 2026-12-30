@@ -5,6 +5,11 @@ subgroup: Data Preparation
 
 **Définition** — information du test set (ou du futur) qui fuite dans l'entraînement, faussant l'évaluation à la hausse.
 
+![Fuite et séparation correcte](../../diagrams/ml-data-leakage.svg)
+
+**Exemple** : la moyenne apprise sur toutes les données contient déjà celle du test. Le score mesuré est alors meilleur
+que celui qu'on obtiendra sur des données nouvelles.
+
 :::compare
 - **Doublons** : partagés entre train et test
 - **Scaler / encoder** : fit sur tout le dataset avant le split

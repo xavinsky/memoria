@@ -1,0 +1,19 @@
+<svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Matrice de confusion sur 1 000 cas">
+<text x="430" y="24" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">prédit positif</text>
+<text x="580" y="24" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">prédit négatif</text>
+<text x="348" y="82" text-anchor="end" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">réel positif (50)</text>
+<text x="348" y="162" text-anchor="end" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">réel négatif (950)</text>
+<rect x="360.0" y="38.0" width="140.0" height="70.0" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1.5;fill-opacity:0.22"/>
+<text x="430" y="68" text-anchor="middle" style="fill:var(--sec1);font-size:13px;font-family:var(--font-body);font-weight:700">TP</text>
+<text x="430" y="94" text-anchor="middle" style="fill:var(--ink);font-size:20px;font-family:var(--font-body);font-weight:700">40</text>
+<rect x="510.0" y="38.0" width="140.0" height="70.0" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:1.5;fill-opacity:0.22"/>
+<text x="580" y="68" text-anchor="middle" style="fill:var(--sec3);font-size:13px;font-family:var(--font-body);font-weight:700">FN</text>
+<text x="580" y="94" text-anchor="middle" style="fill:var(--ink);font-size:20px;font-family:var(--font-body);font-weight:700">10</text>
+<rect x="360.0" y="118.0" width="140.0" height="70.0" style="fill:var(--sec3);stroke:var(--sec3);stroke-width:1.5;fill-opacity:0.22"/>
+<text x="430" y="148" text-anchor="middle" style="fill:var(--sec3);font-size:13px;font-family:var(--font-body);font-weight:700">FP</text>
+<text x="430" y="174" text-anchor="middle" style="fill:var(--ink);font-size:20px;font-family:var(--font-body);font-weight:700">30</text>
+<rect x="510.0" y="118.0" width="140.0" height="70.0" style="fill:var(--sec1);stroke:var(--sec1);stroke-width:1.5;fill-opacity:0.22"/>
+<text x="580" y="148" text-anchor="middle" style="fill:var(--sec1);font-size:13px;font-family:var(--font-body);font-weight:700">TN</text>
+<text x="580" y="174" text-anchor="middle" style="fill:var(--ink);font-size:20px;font-family:var(--font-body);font-weight:700">920</text>
+<text x="360" y="228" text-anchor="middle" style="fill:var(--muted);font-size:12.5px;font-family:var(--font-body)">Recall : la ligne du haut. Precision : la colonne de gauche.</text>
+</svg>

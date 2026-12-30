@@ -1,0 +1,24 @@
+<svg viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fuite de données : ajuster le scaler avant ou après la séparation">
+<text x="360" y="22" text-anchor="middle" style="fill:var(--sec3);font-size:13px;font-family:var(--font-body);font-weight:700">Fuite : le test influence l’entraînement</text>
+<rect x="50.0" y="36.0" width="180.0" height="40.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:1.8;fill-opacity:1"/>
+<text x="140" y="61" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">toutes les données</text>
+<line x1="230.0" y1="56.0" x2="262.0" y2="56.0" style="stroke:var(--sec3);stroke-width:1.4;opacity:1"/>
+<path d="M268.0 56.0 L259.0 60.5 L259.0 51.5 Z" style="fill:var(--sec3)"/>
+<rect x="270.0" y="36.0" width="180.0" height="40.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:1.8;fill-opacity:1"/>
+<text x="360" y="61" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">fit du scaler</text>
+<line x1="450.0" y1="56.0" x2="482.0" y2="56.0" style="stroke:var(--sec3);stroke-width:1.4;opacity:1"/>
+<path d="M488.0 56.0 L479.0 60.5 L479.0 51.5 Z" style="fill:var(--sec3)"/>
+<rect x="490.0" y="36.0" width="180.0" height="40.0" style="fill:var(--card);stroke:var(--sec3);stroke-width:1.8;fill-opacity:1"/>
+<text x="580" y="61" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">séparer train / test</text>
+<text x="360" y="130" text-anchor="middle" style="fill:var(--sec1);font-size:13px;font-family:var(--font-body);font-weight:700">Correct : le test reste inconnu</text>
+<rect x="50.0" y="144.0" width="180.0" height="40.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.8;fill-opacity:1"/>
+<text x="140" y="169" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">toutes les données</text>
+<line x1="230.0" y1="164.0" x2="262.0" y2="164.0" style="stroke:var(--sec1);stroke-width:1.4;opacity:1"/>
+<path d="M268.0 164.0 L259.0 168.5 L259.0 159.5 Z" style="fill:var(--sec1)"/>
+<rect x="270.0" y="144.0" width="180.0" height="40.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.8;fill-opacity:1"/>
+<text x="360" y="169" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">séparer train / test</text>
+<line x1="450.0" y1="164.0" x2="482.0" y2="164.0" style="stroke:var(--sec1);stroke-width:1.4;opacity:1"/>
+<path d="M488.0 164.0 L479.0 168.5 L479.0 159.5 Z" style="fill:var(--sec1)"/>
+<rect x="490.0" y="144.0" width="180.0" height="40.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.8;fill-opacity:1"/>
+<text x="580" y="169" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">fit du scaler sur train</text>
+</svg>

@@ -6,6 +6,11 @@ subsubgroup: RNN
 
 Par défaut, une couche RNN ne renvoie que l'état interne du **dernier** pas de temps ($y = h_n$) — un seul vecteur par séquence, quelle que soit sa longueur.
 
+![Les deux sorties](../../diagrams/dl-rnn-return-sequences.svg)
+
+Avec 8 séquences de 10 pas, 3 variables et une couche de 32 unités : la sortie a la forme `(8, 32)` par défaut, et
+`(8, 10, 32)` avec `return_sequences=True`.
+
 > [!WARNING]
 > Ce vecteur de sortie n'est **pas** directement la prédiction — c'est un résumé de taille $n_h$, passé ensuite à une couche Dense pour produire la vraie prédiction.
 

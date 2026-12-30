@@ -11,5 +11,7 @@ Les modèles Sklearn ne travaillent qu'avec des nombres — toute variable caté
 - **LabelEncoder** : réservé à l'encodage de la **target** en classification — pas des features. Souvent inutile : la plupart des modèles Sklearn acceptent une target texte directement.
 :::
 
+![Ordinal et one-hot](../../diagrams/ml-encoding.svg)
+
 > [!TIP]
 > **Repère rapide** : y a-t-il un ordre naturel entre les catégories ? Oui → OrdinalEncoder. Non → OneHotEncoder (cf. [Encoding](#syn-ml-encoding), page Syntaxes, pour la syntaxe).

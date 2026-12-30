@@ -1,0 +1,53 @@
+<svg viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Encodage ordinal et encodage one-hot">
+<text x="150" y="24" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Ordinal : il y a un ordre</text>
+<rect x="40.0" y="38.0" width="110.0" height="30.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.25"/>
+<text x="95" y="58" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body);font-weight:700">taille</text>
+<rect x="150.0" y="38.0" width="110.0" height="30.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.25"/>
+<text x="205" y="58" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body);font-weight:700">code</text>
+<rect x="40.0" y="68.0" width="110.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="95" y="88" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">petit</text>
+<rect x="150.0" y="68.0" width="110.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="205" y="88" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">0</text>
+<rect x="40.0" y="98.0" width="110.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="95" y="118" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">moyen</text>
+<rect x="150.0" y="98.0" width="110.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="205" y="118" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">1</text>
+<rect x="40.0" y="128.0" width="110.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="95" y="148" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">grand</text>
+<rect x="150.0" y="128.0" width="110.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="205" y="148" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">2</text>
+<text x="518" y="24" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">One-hot : pas d’ordre</text>
+<rect x="350.0" y="38.0" width="84.0" height="30.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.25"/>
+<text x="392" y="58" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body);font-weight:700">ville</text>
+<rect x="434.0" y="38.0" width="84.0" height="30.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.25"/>
+<text x="476" y="58" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body);font-weight:700">Lyon</text>
+<rect x="518.0" y="38.0" width="84.0" height="30.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.25"/>
+<text x="560" y="58" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body);font-weight:700">Metz</text>
+<rect x="602.0" y="38.0" width="84.0" height="30.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.25"/>
+<text x="644" y="58" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body);font-weight:700">Nice</text>
+<rect x="350.0" y="68.0" width="84.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="392" y="88" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">Lyon</text>
+<rect x="434.0" y="68.0" width="84.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="476" y="88" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">1</text>
+<rect x="518.0" y="68.0" width="84.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="560" y="88" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">0</text>
+<rect x="602.0" y="68.0" width="84.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="644" y="88" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">0</text>
+<rect x="350.0" y="98.0" width="84.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="392" y="118" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">Metz</text>
+<rect x="434.0" y="98.0" width="84.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="476" y="118" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">0</text>
+<rect x="518.0" y="98.0" width="84.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="560" y="118" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">1</text>
+<rect x="602.0" y="98.0" width="84.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="644" y="118" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">0</text>
+<rect x="350.0" y="128.0" width="84.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="392" y="148" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">Nice</text>
+<rect x="434.0" y="128.0" width="84.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="476" y="148" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">0</text>
+<rect x="518.0" y="128.0" width="84.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="560" y="148" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">0</text>
+<rect x="602.0" y="128.0" width="84.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1.4;fill-opacity:1"/>
+<text x="644" y="148" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body)">1</text>
+<text x="360" y="200" text-anchor="middle" style="fill:var(--muted);font-size:12.5px;font-family:var(--font-body)">Une colonne par catégorie évite d’inventer « Nice > Lyon ».</text>
+</svg>

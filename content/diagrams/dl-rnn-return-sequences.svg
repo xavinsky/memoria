@@ -1,0 +1,86 @@
+<svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sortie d’une couche récurrente avec ou sans return_sequences">
+<text x="185" y="24" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">return_sequences=False</text>
+<circle cx="70.0" cy="200.0" r="15" style="fill:var(--card);stroke:var(--sec1);stroke-width:2;fill-opacity:1"/>
+<text x="70" y="205" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">x1</text>
+<line x1="70.0" y1="184.0" x2="70.0" y2="152.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M70.0 146.0 L74.5 155.0 L65.5 155.0 Z" style="fill:var(--muted)"/>
+<rect x="46.0" y="112.0" width="48.0" height="32.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="70" y="133" text-anchor="middle" style="fill:var(--ink);font-size:11.5px;font-family:var(--font-body)">RNN</text>
+<line x1="94.0" y1="128.0" x2="114.0" y2="128.0" style="stroke:var(--accent);stroke-width:1.4;opacity:1"/>
+<path d="M120.0 128.0 L111.0 132.5 L111.0 123.5 Z" style="fill:var(--accent)"/>
+<circle cx="146.0" cy="200.0" r="15" style="fill:var(--card);stroke:var(--sec1);stroke-width:2;fill-opacity:1"/>
+<text x="146" y="205" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">x2</text>
+<line x1="146.0" y1="184.0" x2="146.0" y2="152.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M146.0 146.0 L150.5 155.0 L141.5 155.0 Z" style="fill:var(--muted)"/>
+<rect x="122.0" y="112.0" width="48.0" height="32.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="146" y="133" text-anchor="middle" style="fill:var(--ink);font-size:11.5px;font-family:var(--font-body)">RNN</text>
+<line x1="170.0" y1="128.0" x2="190.0" y2="128.0" style="stroke:var(--accent);stroke-width:1.4;opacity:1"/>
+<path d="M196.0 128.0 L187.0 132.5 L187.0 123.5 Z" style="fill:var(--accent)"/>
+<circle cx="222.0" cy="200.0" r="15" style="fill:var(--card);stroke:var(--sec1);stroke-width:2;fill-opacity:1"/>
+<text x="222" y="205" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">x3</text>
+<line x1="222.0" y1="184.0" x2="222.0" y2="152.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M222.0 146.0 L226.5 155.0 L217.5 155.0 Z" style="fill:var(--muted)"/>
+<rect x="198.0" y="112.0" width="48.0" height="32.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="222" y="133" text-anchor="middle" style="fill:var(--ink);font-size:11.5px;font-family:var(--font-body)">RNN</text>
+<line x1="246.0" y1="128.0" x2="266.0" y2="128.0" style="stroke:var(--accent);stroke-width:1.4;opacity:1"/>
+<path d="M272.0 128.0 L263.0 132.5 L263.0 123.5 Z" style="fill:var(--accent)"/>
+<circle cx="298.0" cy="200.0" r="15" style="fill:var(--card);stroke:var(--sec1);stroke-width:2;fill-opacity:1"/>
+<text x="298" y="205" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">x4</text>
+<line x1="298.0" y1="184.0" x2="298.0" y2="152.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M298.0 146.0 L302.5 155.0 L293.5 155.0 Z" style="fill:var(--muted)"/>
+<rect x="274.0" y="112.0" width="48.0" height="32.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="298" y="133" text-anchor="middle" style="fill:var(--ink);font-size:11.5px;font-family:var(--font-body)">RNN</text>
+<line x1="298.0" y1="112.0" x2="298.0" y2="84.0" style="stroke:var(--sec3);stroke-width:2.2;opacity:1"/>
+<path d="M298.0 78.0 L302.5 87.0 L293.5 87.0 Z" style="fill:var(--sec3)"/>
+<circle cx="298.0" cy="60.0" r="15" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="298" y="65" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">h4</text>
+<text x="185" y="240" text-anchor="middle" style="fill:var(--muted);font-size:12.5px;font-family:var(--font-body)">seulement le dernier état</text>
+<text x="535" y="24" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">return_sequences=True</text>
+<circle cx="420.0" cy="200.0" r="15" style="fill:var(--card);stroke:var(--sec1);stroke-width:2;fill-opacity:1"/>
+<text x="420" y="205" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">x1</text>
+<line x1="420.0" y1="184.0" x2="420.0" y2="152.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M420.0 146.0 L424.5 155.0 L415.5 155.0 Z" style="fill:var(--muted)"/>
+<rect x="396.0" y="112.0" width="48.0" height="32.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="420" y="133" text-anchor="middle" style="fill:var(--ink);font-size:11.5px;font-family:var(--font-body)">RNN</text>
+<line x1="444.0" y1="128.0" x2="464.0" y2="128.0" style="stroke:var(--accent);stroke-width:1.4;opacity:1"/>
+<path d="M470.0 128.0 L461.0 132.5 L461.0 123.5 Z" style="fill:var(--accent)"/>
+<line x1="420.0" y1="112.0" x2="420.0" y2="84.0" style="stroke:var(--sec3);stroke-width:2.2;opacity:1"/>
+<path d="M420.0 78.0 L424.5 87.0 L415.5 87.0 Z" style="fill:var(--sec3)"/>
+<circle cx="420.0" cy="60.0" r="15" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="420" y="65" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">h1</text>
+<circle cx="496.0" cy="200.0" r="15" style="fill:var(--card);stroke:var(--sec1);stroke-width:2;fill-opacity:1"/>
+<text x="496" y="205" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">x2</text>
+<line x1="496.0" y1="184.0" x2="496.0" y2="152.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M496.0 146.0 L500.5 155.0 L491.5 155.0 Z" style="fill:var(--muted)"/>
+<rect x="472.0" y="112.0" width="48.0" height="32.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="496" y="133" text-anchor="middle" style="fill:var(--ink);font-size:11.5px;font-family:var(--font-body)">RNN</text>
+<line x1="520.0" y1="128.0" x2="540.0" y2="128.0" style="stroke:var(--accent);stroke-width:1.4;opacity:1"/>
+<path d="M546.0 128.0 L537.0 132.5 L537.0 123.5 Z" style="fill:var(--accent)"/>
+<line x1="496.0" y1="112.0" x2="496.0" y2="84.0" style="stroke:var(--sec3);stroke-width:2.2;opacity:1"/>
+<path d="M496.0 78.0 L500.5 87.0 L491.5 87.0 Z" style="fill:var(--sec3)"/>
+<circle cx="496.0" cy="60.0" r="15" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="496" y="65" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">h2</text>
+<circle cx="572.0" cy="200.0" r="15" style="fill:var(--card);stroke:var(--sec1);stroke-width:2;fill-opacity:1"/>
+<text x="572" y="205" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">x3</text>
+<line x1="572.0" y1="184.0" x2="572.0" y2="152.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M572.0 146.0 L576.5 155.0 L567.5 155.0 Z" style="fill:var(--muted)"/>
+<rect x="548.0" y="112.0" width="48.0" height="32.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="572" y="133" text-anchor="middle" style="fill:var(--ink);font-size:11.5px;font-family:var(--font-body)">RNN</text>
+<line x1="596.0" y1="128.0" x2="616.0" y2="128.0" style="stroke:var(--accent);stroke-width:1.4;opacity:1"/>
+<path d="M622.0 128.0 L613.0 132.5 L613.0 123.5 Z" style="fill:var(--accent)"/>
+<line x1="572.0" y1="112.0" x2="572.0" y2="84.0" style="stroke:var(--sec3);stroke-width:2.2;opacity:1"/>
+<path d="M572.0 78.0 L576.5 87.0 L567.5 87.0 Z" style="fill:var(--sec3)"/>
+<circle cx="572.0" cy="60.0" r="15" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="572" y="65" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">h3</text>
+<circle cx="648.0" cy="200.0" r="15" style="fill:var(--card);stroke:var(--sec1);stroke-width:2;fill-opacity:1"/>
+<text x="648" y="205" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">x4</text>
+<line x1="648.0" y1="184.0" x2="648.0" y2="152.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M648.0 146.0 L652.5 155.0 L643.5 155.0 Z" style="fill:var(--muted)"/>
+<rect x="624.0" y="112.0" width="48.0" height="32.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.8;fill-opacity:1"/>
+<text x="648" y="133" text-anchor="middle" style="fill:var(--ink);font-size:11.5px;font-family:var(--font-body)">RNN</text>
+<line x1="648.0" y1="112.0" x2="648.0" y2="84.0" style="stroke:var(--sec3);stroke-width:2.2;opacity:1"/>
+<path d="M648.0 78.0 L652.5 87.0 L643.5 87.0 Z" style="fill:var(--sec3)"/>
+<circle cx="648.0" cy="60.0" r="15" style="fill:var(--card);stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<text x="648" y="65" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">h4</text>
+<text x="535" y="240" text-anchor="middle" style="fill:var(--muted);font-size:12.5px;font-family:var(--font-body)">une sortie par pas</text>
+</svg>
