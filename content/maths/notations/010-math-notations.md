@@ -135,3 +135,13 @@ part de chaque pénalité dans ElasticNet.
 | $\phi$ | phi | un coefficient de moyenne mobile |
 | $tf$, $idf$, $df$ | | fréquence d'un mot dans un document, rareté dans le corpus, nombre de documents qui le contiennent |
 | $\theta_d$, $\varphi_t$ | | en LDA : les thèmes d'un document, les mots d'un thème |
+
+### Entraînement et test
+
+| Symbole | Se lit | Ce que c'est |
+|---|---|---|
+| $\eta$ | êta | le taux d'apprentissage : la taille des pas |
+| $\nabla L$ | gradient de L | le vecteur des dérivées de la perte |
+| $\lVert v \rVert$ | norme | la longueur d'un vecteur |
+| $K$, $s_k$ | | le nombre de plis d'une validation croisée, le score du pli $k$ |
+| $\sigma^2$ | sigma carré | la variance du bruit des données |

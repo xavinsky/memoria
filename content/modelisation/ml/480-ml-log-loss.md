@@ -8,6 +8,16 @@ notations: true
 LogLoss = -\dfrac1n\sum_i y_i\log(\hat y_i) + (1-y_i)\log(1-\hat y_i)
 ```
 
+![La perte selon la probabilité](../../diagrams/ml-logloss-curve.svg)
+
+$y_i$ vaut 0 ou 1 et $\hat y_i$ est la probabilité prédite de la classe 1. Un seul des deux termes compte à chaque ligne.
+
+| Vraie classe | $\hat y$ | Perte de la ligne |
+|---|---|---|
+| 1 | 0,9 | $-\ln 0{,}9 = 0{,}11$ |
+| 1 | 0,5 | $-\ln 0{,}5 = 0{,}69$ |
+| 0 | 0,95 | $-\ln 0{,}05 = 3{,}0$ |
+
 ```
 SGDClassifier(loss='**log_loss**')
 ```

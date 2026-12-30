@@ -28,6 +28,10 @@ Trouver les meilleurs **hyperparamètres** (ex: alpha) — à ne pas confondre a
 - **Successive halving (HalvingGridSearchCV, expérimental)** : évalue beaucoup de combinaisons avec peu de données, puis ne garde que les meilleures avec davantage
 :::
 
+![Grid et random search](../../diagrams/ml-search.svg)
+
+Une grille de 3 hyperparamètres à 5 valeurs demande $5^3 = 125$ combinaisons, soit 625 entraînements avec 5 plis.
+
 > [!TIP]
 > Démarrer par une recherche large (coarse grain, ex: `scipy.stats.loguniform` pour balayer plusieurs ordres de grandeur), puis affiner autour de la meilleure zone trouvée.
 

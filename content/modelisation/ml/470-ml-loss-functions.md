@@ -16,6 +16,11 @@ L_2 = MSE = \dfrac1n\sum_i (\hat y_i - y_i)^2 \qquad L_1 = MAE = \dfrac1n\sum_i 
 - **MAE (L1)** : moins sensible aux outliers, mais nécessite un learning rate qui décroît à chaque epoch pour bien converger (pente constante même près du minimum)
 :::
 
+![Les trois pertes](../../diagrams/ml-losses.svg)
+
+**Exemple** : pour les cibles 1, 2, 3, 4, 100, la meilleure prédiction constante est 22 en MSE (la moyenne) et 3 en MAE
+(la médiane) : [démonstration](#math-ml-pertes).
+
 > [!TIP]
 > `SGDRegressor` n'a pas de `loss='mae'` directement — `loss='epsilon_insensitive', epsilon=0` revient exactement à une MAE (cette loss ignore les erreurs sous `epsilon`, donc avec `epsilon=0` toute erreur compte, en valeur absolue).
 

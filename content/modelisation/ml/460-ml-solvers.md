@@ -9,6 +9,16 @@ subgroup: Entraînement (fit)
 - **Stochastic Gradient Descent (SGD)** : mini-batch de taille 1 — moins stable (la loss ne décroît pas à chaque étape) mais beaucoup plus rapide sur les gros datasets (n à 6 chiffres ou plus), permet de sortir d'un minimum local
 :::
 
+![Les trois trajectoires](../../diagrams/ml-gd-variants.svg)
+
+Une **epoch** est un passage sur toutes les lignes. Avec 10 000 lignes et des lots de 16, elle compte 625 mises à jour,
+contre une seule en batch.
+
+1. Mélanger les lignes.
+2. Prendre le lot suivant, calculer le gradient sur lui seul.
+3. Faire un pas.
+4. Quand toutes les lignes ont servi, recommencer une epoch.
+
 ```
 from sklearn.linear_model import SGDRegressor, SGDClassifier
 model = **SGDRegressor**(loss='squared_error')

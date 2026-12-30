@@ -1,6 +1,7 @@
 ---
 title: Explicabilité — importance, PDP, SHAP, LIME
 subgroup: Model Tuning
+notations: true
 ---
 
 **Expliquer** un modèle : dire quelles variables pèsent sur ses prédictions, en général (**global**) ou pour une observation donnée (**local**).
@@ -18,6 +19,11 @@ SHAP est additif : la prédiction est la valeur de base plus la somme des contri
 ```math
 f(x) = E[f(X)] + \sum_i \phi_i(x)
 ```
+
+$f(x)$ est la prédiction pour l'observation $x$ et $E[f(X)]$ la prédiction moyenne.
+
+**Exemple** : un prix moyen prédit de 200, une maison prédite à 260. SHAP peut répartir l'écart de 60 ainsi : surface
+$+50$, quartier $+25$, âge $-15$.
 
 > [!WARNING]
 > Mesurer l'importance sur un jeu **de validation**, pas d'entraînement. Des variables **corrélées** se partagent (ou se masquent) l'importance.

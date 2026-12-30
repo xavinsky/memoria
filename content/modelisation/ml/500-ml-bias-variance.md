@@ -1,12 +1,21 @@
 ---
 title: Compromis biais / variance & courbes d'apprentissage
 subgroup: Test
+notations: true
 ---
 
 :::compare
 - **Bias (underfitting)** : le modèle est trop simple pour capter les patterns des données — scores train **et** test bas
 - **Variance (overfitting)** : le modèle capte le bruit en plus du signal — score train haut, score test bas
 :::
+
+L'erreur attendue sur une donnée nouvelle se découpe en trois ([démonstration](#math-ml-biais-variance)) :
+
+```math
+\text{erreur} = \text{biais}^2 + \text{variance} + \sigma^2
+```
+
+$\sigma^2$ est le bruit des données, qu'aucun modèle n'enlève.
 
 > [!TIP]
 > **No Free Lunch Theorem** : aucun modèle n'est optimal pour tous les problèmes — le choix dépend des hypothèses faites sur les données.
@@ -18,6 +27,8 @@ subgroup: Test
 | Low bias, low variance (idéal) | élevé | élevé, proche du train |
 | High bias (underfitting) | bas | bas |
 | High variance (overfitting) | élevé | nettement plus bas que train |
+
+![Trois formes de courbes](../../diagrams/ml-learning-curves.svg)
 
 ```
 from sklearn.model_selection import learning_curve
