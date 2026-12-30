@@ -72,3 +72,8 @@ part de chaque pénalité dans ElasticNet.
 | $\varphi$ | phi | une transformation des variables |
 | $k$ | | un nombre de classes, de voisins ou de groupes, selon la page |
 | $\mathbb{1}_{c}$ | indicatrice | vaut 1 si la condition $c$ est vraie, 0 sinon |
+| $p_c$ | | la proportion (ou probabilité) de la classe $c$ |
+| $B$, $M$ | | le nombre de modèles d'un ensemble, d'étapes de boosting |
+| $F_m$, $h_m$ | | le modèle après $m$ étapes, l'arbre ajouté à l'étape $m$ |
+| $\rho$ | rhô | un coefficient de corrélation |
+| $r_i$ | | un résidu (arbres, boosting) ; une récompense ou une note selon la page |

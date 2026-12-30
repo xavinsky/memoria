@@ -2,43 +2,61 @@
 title: Méthodes d'ensemble — bagging, boosting, stacking
 subgroup: Modèles
 subsubgroup: Arbres & ensembles
+notations: true
 ---
 
 [[NP:RandomForestClassifier]] · [[NP:RandomForestRegressor]] · [[NP:BaggingClassifier]] · [[NP:AdaBoostClassifier]] · [[NP:GradientBoostingClassifier]] · [[NP:XGBRegressor]] · [[NP:VotingClassifier]] · [[NP:StackingClassifier]]
 
-**Ensemble learning** = combiner plusieurs modèles de base (souvent des arbres de décision) pour obtenir une prédiction plus robuste qu'un seul modèle.
+Un **ensemble** combine plusieurs modèles (souvent des arbres) pour faire mieux qu'un seul.
 
-:::compare
-- **Bagging (Bootstrap Aggregating) — parallèle** : entraîne plusieurs "weak learners" **en parallèle**, chacun sur un échantillon bootstrap (tirage aléatoire **avec** remise) du dataset, puis moyenne (régression) ou vote (classification) leurs prédictions. Réduit la **variance**. **Random Forest** = bagging d'arbres de décision.
-- **Boosting — séquentiel** : entraîne les weak learners **en séquence**, chacun corrigeant les erreurs du précédent (plus de poids sur les observations mal prédites) ; les meilleurs weak learners pèsent plus dans le vote final. Réduit le **biais**.
-- **Stacking** : entraîne des modèles **différents** (KNN, LogReg, arbre...) qui capturent chacun une structure différente des données, puis agrège leurs prédictions — par simple vote/moyenne (Voting) ou en entraînant un modèle final sur leurs prédictions (Stacking à proprement parler).
-:::
+![Bagging et boosting](../../diagrams/ml-ensembles.svg)
 
-**Bootstrapping** — les échantillons d'entraînement de chaque weak learner sont tirés aléatoirement **avec** remise dans le dataset d'origine. **Random Forest** ajoute le point clé : à **chaque coupure**, seul un sous-ensemble de features tiré au hasard est examiné (`max_features`), ce qui décorrèle les arbres.
+| | Bagging | Boosting | Stacking |
+|---|---|---|---|
+| Construction | en parallèle | en série | modèles différents, puis un arbitre |
+| Réduit surtout | la variance | le biais | selon les modèles |
+| Exemple | Random Forest | Gradient Boosting, XGBoost | `StackingClassifier` |
+
+## Bagging et Random Forest
+
+1. Tirer $B$ échantillons **avec remise** dans les données (*bootstrap*), chacun de la taille du jeu.
+2. Entraîner un arbre profond sur chacun.
+3. Prédire par la moyenne (régression) ou le vote (classification).
+
+Chaque tirage laisse de côté environ **37 %** des points, qui servent à évaluer l'arbre sans jeu de test (*out-of-bag*).
+La **Random Forest** ajoute une règle : à chaque coupure, seul un sous-ensemble de variables tiré au hasard est examiné
+(`max_features`). Les arbres se ressemblent moins, et leur moyenne en profite : [démonstration](#math-ml-ensembles).
+
+## Boosting
+
+**AdaBoost** augmente le poids des points mal classés avant d'entraîner le modèle suivant. **Gradient Boosting** entraîne
+chaque arbre sur les erreurs restantes :
+
+1. Partir d'une prédiction constante $F_0$ (la moyenne).
+2. Calculer les résidus $r_i = y_i - F_{m-1}(x_i)$.
+3. Entraîner un petit arbre $h_m$ à prédire ces résidus.
+4. Ajouter une fraction de sa réponse : $F_m = F_{m-1} + \eta\, h_m$.
+5. Recommencer $M$ fois, ou jusqu'à ce que l'erreur de validation remonte (*early stopping*).
+
+### Exemple
+
+Quatre points de valeurs $(1, 2, 6, 7)$, $\eta = 0{,}5$, des arbres à une seule coupure.
+
+![Trois étapes de gradient boosting](../../diagrams/ml-boosting-steps.svg)
+
+| Étape | Résidus | Réponse de l'arbre | Prédiction |
+|---|---|---|---|
+| 0 | | | 4 ; 4 ; 4 ; 4 |
+| 1 | −3 ; −2 ; 2 ; 3 | −2,5 à gauche, +2,5 à droite | 2,75 ; 2,75 ; 5,25 ; 5,25 |
+| 2 | −1,75 ; −0,75 ; 0,75 ; 1,75 | −1,25 à gauche, +1,25 à droite | 2,125 ; 2,125 ; 5,875 ; 5,875 |
 
 > [!TIP]
-> Le bagging s'applique à **n'importe quel** modèle (`BaggingClassifier`/`BaggingRegressor` avec n'importe quel estimator, pas seulement des arbres) — Random Forest n'est qu'un cas particulier optimisé pour les arbres.
-
-**AdaBoost** — repondère les observations mal classées à chaque itération pour que le weak learner suivant s'y concentre davantage.
-
-**Gradient Boosting** — au lieu de repondérer, chaque arbre apprend à prédire le **gradient négatif** de la loss pour l'ensemble déjà construit (avec la MSE : le résidu) ; la prédiction finale = prédiction initiale + somme des arbres, chacun pondéré par le **learning rate** η (*shrinkage*). Généralement plus performant qu'AdaBoost.
-
-```math
-D(x) = d_0 + \eta \, \big( d_{tree\,1}(x) + d_{tree\,2}(x) + ... + d_{tree\,n}(x) \big)
-```
-
-> [!TIP]
-> **XGBoost** — implémentation dédiée et très optimisée du gradient boosting : approximation au second ordre de la loss, régularisation des feuilles, gestion native des valeurs manquantes, recherche des seuils par histogramme ; early stopping via un jeu de validation dédié.
-
-> [!TIP]
-> **Gradient boosting par histogrammes** : **LightGBM**, **CatBoost** et `HistGradientBoostingClassifier` / `Regressor` (scikit-learn) regroupent les valeurs en classes pour chercher les coupures, ce qui les rend rapides sur de gros volumes ; ils acceptent les valeurs manquantes (et, pour les trois, les variables catégorielles). Avec XGBoost, ce sont les choix forts sur données tabulaires.
-
-:::compare
-- **Avantages Bagging** : réduit la variance/overfitting, applicable à n'importe quel modèle
-- **Inconvénients Bagging** : structure complexe, entraînement plus long, ignore la performance individuelle de chaque sous-modèle
-- **Avantages Boosting** : les sous-modèles forts pèsent plus dans la décision finale, réduit le biais
-- **Inconvénients Boosting** : arbres construits l'un après l'autre (seule la construction de chaque arbre se parallélise), overfit facilement, sensible aux outliers (temps passé à essayer de bien les prédire)
-:::
+> **XGBoost**, **LightGBM**, **CatBoost** et `HistGradientBoosting*` sont des versions rapides et régularisées, qui
+> acceptent les valeurs manquantes : les choix forts sur données tabulaires.
 
 > [!WARNING]
-> Les modèles à base d'arbres (Random Forest, Gradient Boosting, XGBoost...) coupent sur des **seuils** (ordre, pas magnitude) — pas besoin de scaling, **sauf** si on les combine à une PCA en amont (qui a besoin de features scalées) ou dans une pipeline où on veut pouvoir switcher facilement entre modèles.
+> Le boosting **overfit** si on ajoute trop d'arbres, et s'acharne sur les points aberrants. Le bagging, lui, ne se
+> dégrade pas quand on ajoute des arbres.
+
+> [!TIP]
+> Les arbres coupent sur des seuils : pas besoin de mise à l'échelle.

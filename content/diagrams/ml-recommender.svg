@@ -1,0 +1,41 @@
+<svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Filtrage collaboratif : deux films notés de la même façon sont voisins">
+<text x="230" y="22" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Notes (lignes : utilisateurs, colonnes : films)</text>
+<text x="170" y="50" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Film A</text>
+<text x="260" y="50" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Film B</text>
+<text x="350" y="50" text-anchor="middle" style="fill:var(--ink);font-size:12.5px;font-family:var(--font-body);font-weight:700">Film C</text>
+<text x="95" y="82" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Utilisateur 1</text>
+<rect x="130.0" y="62.0" width="80.0" height="30.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.12"/>
+<text x="170" y="82" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">5</text>
+<rect x="220.0" y="62.0" width="80.0" height="30.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.12"/>
+<text x="260" y="82" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">4</text>
+<rect x="310.0" y="62.0" width="80.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="350" y="82" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">·</text>
+<text x="95" y="116" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Utilisateur 2</text>
+<rect x="130.0" y="96.0" width="80.0" height="30.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.12"/>
+<text x="170" y="116" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">4</text>
+<rect x="220.0" y="96.0" width="80.0" height="30.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.12"/>
+<text x="260" y="116" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">5</text>
+<rect x="310.0" y="96.0" width="80.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="350" y="116" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">1</text>
+<text x="95" y="150" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Utilisateur 3</text>
+<rect x="130.0" y="130.0" width="80.0" height="30.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.12"/>
+<text x="170" y="150" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">1</text>
+<rect x="220.0" y="130.0" width="80.0" height="30.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.12"/>
+<text x="260" y="150" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">·</text>
+<rect x="310.0" y="130.0" width="80.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="350" y="150" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">5</text>
+<text x="95" y="184" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Utilisateur 4</text>
+<rect x="130.0" y="164.0" width="80.0" height="30.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.12"/>
+<text x="170" y="184" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">5</text>
+<rect x="220.0" y="164.0" width="80.0" height="30.0" style="fill:var(--accent);stroke:var(--line);stroke-width:1;fill-opacity:0.12"/>
+<text x="260" y="184" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">4</text>
+<rect x="310.0" y="164.0" width="80.0" height="30.0" style="fill:var(--card);stroke:var(--line);stroke-width:1;fill-opacity:1"/>
+<text x="350" y="184" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-family:var(--font-body)">2</text>
+<line x1="420.0" y1="130.0" x2="474.0" y2="130.0" style="stroke:var(--muted);stroke-width:2;opacity:1"/>
+<path d="M480.0 130.0 L471.0 134.5 L471.0 125.5 Z" style="fill:var(--muted)"/>
+<rect x="490.0" y="84.0" width="220.0" height="68.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.6;fill-opacity:1"/>
+<text x="600" y="104" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Films A et B voisins</text>
+<text x="600" y="122" text-anchor="middle" style="fill:var(--muted);font-size:11.5px;font-family:var(--font-body)">mêmes personnes, mêmes goûts :</text>
+<text x="600" y="138" text-anchor="middle" style="fill:var(--muted);font-size:11.5px;font-family:var(--font-body)">qui aime A se voit proposer B</text>
+<text x="360" y="232" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">· : note absente, à ne pas compter comme un zéro</text>
+</svg>

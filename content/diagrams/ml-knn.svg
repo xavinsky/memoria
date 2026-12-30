@@ -1,0 +1,21 @@
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Les 3 ou les 7 plus proches voisins donnent des réponses différentes">
+<circle cx="360" cy="165" r="64" style="fill:none;stroke:var(--accent);stroke-width:2"/>
+<circle cx="360" cy="165" r="132" style="fill:none;stroke:var(--accent);stroke-width:2;stroke-dasharray:6 5"/>
+<circle cx="390.0" cy="145.0" r="7" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="322.0" cy="189.0" r="7" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="368.0" cy="217.0" r="7" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="270.0" cy="115.0" r="7" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="430.0" cy="245.0" r="7" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="300.0" cy="265.0" r="7" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="465.0" cy="135.0" r="7" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="550.0" cy="85.0" r="7" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="160.0" cy="205.0" r="7" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="540.0" cy="255.0" r="7" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="190.0" cy="75.0" r="7" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="360.0" cy="165.0" r="9" style="fill:var(--ink);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<text x="374" y="169" text-anchor="start" style="fill:var(--ink);font-size:16px;font-family:var(--font-body);font-weight:700">?</text>
+<text x="430" y="119" text-anchor="start" style="fill:var(--accent);font-size:12.5px;font-family:var(--font-body);font-weight:700">K = 3 : classe B</text>
+<text x="356" y="25" text-anchor="middle" style="fill:var(--accent);font-size:12.5px;font-family:var(--font-body);font-weight:700">K = 7 : classe A</text>
+<text x="100" y="310" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">turquoise : classe A</text>
+<text x="620" y="310" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">vert : classe B</text>
+</svg>

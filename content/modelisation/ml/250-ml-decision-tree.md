@@ -2,40 +2,69 @@
 title: Arbre de décision — Gini & croissance
 subgroup: Modèles
 subsubgroup: Arbres & ensembles
+notations: true
 ---
 
 [[NP:DecisionTreeClassifier]] · [[NP:DecisionTreeRegressor]]
 
-Modèle hiérarchique — sépare les données par une suite de décisions binaires (feature, seuil), utilisable en classification comme en régression, capture des relations non-linéaires.
+Un arbre pose une suite de **questions oui/non** sur les variables (« la surface est-elle inférieure à 50 ? ») et donne
+une réponse au bout de chaque chemin. Il sert en classification comme en régression et capte des relations non
+linéaires.
+
+![Un arbre et le découpage qu'il produit](../../diagrams/ml-tree.svg)
+
+Chaque question est une coupure droite, parallèle à un axe. Une **feuille** prédit la classe majoritaire de ses points
+(ou leur moyenne en régression).
+
+### Mesurer le désordre d'un nœud
 
 ```math
-\text{Gini}(node) = 1 - \sum_i p_i^2
+Gini = 1 - \sum_{c} p_c^2
+\qquad\qquad
+Entropie = -\sum_{c} p_c \log_2 p_c
 ```
 
-**Gini Index** — mesure l'impureté d'un nœud (entre 0 et 1, plus bas = mieux) ; $p_i$ = proportion d'observations de la classe $i$ dans ce nœud. Un nœud pur (une seule classe) a un Gini de 0.
+$p_c$ est la proportion de la classe $c$ dans le nœud. Les deux valent 0 pour un nœud **pur** (une seule classe) et
+sont maximales quand les classes sont à parts égales. [D'où viennent ces formules](#math-ml-impurete).
 
-1. Partir du nœud racine (tout le dataset)
-2. Essayer toutes les combinaisons (feature, seuil) possibles, chacune séparant le dataset en 2 nœuds enfants
-3. Pour chaque combinaison, calculer le Gini moyen pondéré des 2 enfants
-4. Garder la combinaison qui minimise ce Gini pondéré (nœuds enfants les plus "purs")
-5. Répéter récursivement sur chaque nouveau nœud, jusqu'à ce qu'aucune coupure n'améliore plus l'impureté
+### Choisir une coupure : un exemple
 
-> [!TIP]
-> **Entropie** (`criterion="entropy"`) : autre mesure d'impureté, $-\sum_i p_i \log_2 p_i$, qui donne en général des arbres proches de ceux du Gini.
+Un nœud contient 6 points A et 4 points B. Une question les sépare en (5 A, 0 B) et (1 A, 4 B).
 
-> [!TIP]
-> **Arbre de régression** : même principe mais avec la SSR (somme des carrés des résidus) à la place du Gini — le seuil retenu minimise la SSR pondérée des deux côtés.
+| Nœud | Gini | Entropie |
+|---|---|---|
+| départ : 6 A, 4 B | $1 - 0{,}6^2 - 0{,}4^2 = 0{,}48$ | 0,971 |
+| gauche : 5 A | 0 | 0 |
+| droite : 1 A, 4 B | $1 - 0{,}2^2 - 0{,}8^2 = 0{,}32$ | 0,722 |
+| moyenne des deux (5 et 5 points) | 0,16 | 0,361 |
+| **gain** | **0,32** | **0,610** |
+
+L'algorithme calcule ce gain pour toutes les coupures possibles et garde la meilleure.
+
+### L'algorithme
+
+1. Partir de la racine, avec tous les points.
+2. Pour chaque variable et chaque seuil possible, couper le nœud en deux et calculer l'impureté moyenne des enfants,
+   pondérée par leur nombre de points.
+3. Garder la coupure au plus grand gain.
+4. Recommencer sur chaque enfant.
+5. S'arrêter quand le nœud est pur ou qu'une limite est atteinte (profondeur, nombre de points).
+
+Il est **glouton** : il choisit la meilleure coupure du moment, sans revenir en arrière. En régression, l'impureté est
+remplacée par la somme des carrés des écarts à la moyenne du nœud.
 
 > [!WARNING]
-> **Sans limite, un arbre overfit quasi toujours** (pousse jusqu'à isoler chaque point) — se règle avec `max_depth` (profondeur max), `min_samples_split` (nombre min d'observations pour couper un nœud), `min_samples_leaf` (nombre min d'observations pour être une feuille).
+> **Sans limite, un arbre apprend les données par cœur.** Régler `max_depth`, `min_samples_split` ou
+> `min_samples_leaf`.
 
 :::compare
-- **Avantages** : pas de scaling nécessaire, robuste aux outliers des features (la cible d'un arbre de régression y reste sensible), interprétable (visualisable), capture le non-linéaire, donne `feature_importances_` (basée sur la baisse d'impureté apportée par chaque feature)
-- **Inconvénients** : haute variance (un petit changement dans les données change beaucoup la structure de l'arbre), entraînement lent si profondeur importante, coupures toujours "orthogonales" aux axes des features (une PCA en amont peut aider à réorienter les données)
+- **Avantages** : pas de mise à l'échelle, lisible, capte le non linéaire, donne `feature_importances_`
+- **Limites** : instable (quelques points changent l'arbre), coupures parallèles aux axes, pas d'extrapolation
 :::
 
 > [!WARNING]
-> `feature_importances_` **favorise les features continues ou à forte cardinalité**, qui offrent plus de seuils possibles. Pour comparer des features, préférer `permutation_importance` sur un jeu de validation.
+> `feature_importances_` **favorise les variables à nombreuses valeurs**, qui offrent plus de seuils. Préférer
+> `permutation_importance` sur un jeu de validation.
 
 > [!TIP]
-> `predict_proba()` d'un arbre n'est **pas** une vraie probabilité calibrée — c'est juste la proportion de chaque classe dans la feuille atteinte (contrairement à une régression logistique).
+> `predict_proba()` donne la proportion des classes dans la feuille, pas une probabilité calibrée.

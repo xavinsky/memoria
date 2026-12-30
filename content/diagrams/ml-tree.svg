@@ -1,0 +1,52 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Un arbre de décision et le découpage du plan qu’il produit">
+<text x="175" y="22" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">L’arbre : une suite de questions</text>
+<text x="545" y="22" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Le plan : découpé en rectangles</text>
+<line x1="175.0" y1="90.0" x2="94.9" y2="146.5" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M90.0 150.0 L94.8 141.1 L99.9 148.5 Z" style="fill:var(--muted)"/>
+<line x1="175.0" y1="90.0" x2="255.1" y2="146.5" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M260.0 150.0 L250.1 148.5 L255.2 141.1 Z" style="fill:var(--muted)"/>
+<line x1="260.0" y1="196.0" x2="209.3" y2="245.8" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M205.0 250.0 L208.3 240.5 L214.6 246.9 Z" style="fill:var(--muted)"/>
+<line x1="260.0" y1="196.0" x2="310.7" y2="245.8" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M315.0 250.0 L305.4 246.9 L311.7 240.5 Z" style="fill:var(--muted)"/>
+<rect x="115.0" y="44.0" width="120.0" height="46.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.6;fill-opacity:1"/>
+<text x="175" y="64" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">x₁ &lt; 4 ?</text>
+<rect x="45.0" y="150.0" width="90.0" height="46.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.6;fill-opacity:1"/>
+<text x="90" y="170" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">classe A</text>
+<rect x="210.0" y="150.0" width="100.0" height="46.0" style="fill:var(--card);stroke:var(--accent);stroke-width:1.6;fill-opacity:1"/>
+<text x="260" y="170" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">x₂ &lt; 3 ?</text>
+<rect x="160.0" y="250.0" width="90.0" height="46.0" style="fill:var(--card);stroke:var(--sec2);stroke-width:1.6;fill-opacity:1"/>
+<text x="205" y="270" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">classe B</text>
+<rect x="275.0" y="250.0" width="80.0" height="46.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:1.6;fill-opacity:1"/>
+<text x="315" y="270" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">classe A</text>
+<text x="112" y="116" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">oui</text>
+<text x="240" y="116" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">non</text>
+<text x="212" y="224" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">oui</text>
+<text x="310" y="224" text-anchor="middle" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">non</text>
+<rect x="400.0" y="62.0" width="120.0" height="238.0" style="fill:var(--sec1);stroke:none;stroke-width:0;fill-opacity:0.13"/>
+<rect x="520.0" y="198.0" width="180.0" height="102.0" style="fill:var(--sec2);stroke:none;stroke-width:0;fill-opacity:0.13"/>
+<rect x="520.0" y="62.0" width="180.0" height="136.0" style="fill:var(--sec1);stroke:none;stroke-width:0;fill-opacity:0.13"/>
+<line x1="400.0" y1="300.0" x2="700.0" y2="300.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<line x1="400.0" y1="300.0" x2="400.0" y2="62.0" style="stroke:var(--muted);stroke-width:1.2;opacity:1"/>
+<line x1="520.0" y1="300.0" x2="520.0" y2="62.0" style="stroke:var(--accent);stroke-width:2.2;opacity:1"/>
+<line x1="520.0" y1="198.0" x2="700.0" y2="198.0" style="stroke:var(--accent);stroke-width:2.2;opacity:1"/>
+<circle cx="430.0" cy="266.0" r="5.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="460.0" cy="164.0" r="5.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="445.0" cy="113.0" r="5.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="490.0" cy="215.0" r="5.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="478.0" cy="96.0" r="5.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="550.0" cy="130.0" r="5.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="595.0" cy="157.2" r="5.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="640.0" cy="96.0" r="5.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="670.0" cy="147.0" r="5.5" style="fill:var(--sec1);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="550.0" cy="266.0" r="5.5" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="580.0" cy="225.2" r="5.5" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="625.0" cy="259.2" r="5.5" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="670.0" cy="232.0" r="5.5" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<circle cx="649.0" cy="279.6" r="5.5" style="fill:var(--sec2);stroke:var(--ink);stroke-width:0.7;fill-opacity:1"/>
+<text x="700" y="316" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">x₁</text>
+<text x="394" y="66" text-anchor="end" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">x₂</text>
+<text x="520" y="316" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">4</text>
+<text x="708" y="202" text-anchor="middle" style="fill:var(--muted);font-size:11px;font-family:var(--font-body)">3</text>
+<text x="545" y="330" text-anchor="middle" style="fill:var(--muted);font-size:12px;font-family:var(--font-body)">Classe A en turquoise, classe B en vert</text>
+</svg>
