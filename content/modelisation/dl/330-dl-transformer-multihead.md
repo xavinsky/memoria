@@ -14,9 +14,9 @@ d_{head} = d_{model} / n_{heads}
 ```
 
 ```math
-\text{MultiHead}(X) = \text{Concat}(t\hat{e}te_1, \dots, t\hat{e}te_h)\, W_O
+\text{MultiHead}(X) = \text{Concat}(\text{tête}_1, \dots, \text{tête}_h)\, W_O
 \qquad
-t\hat{e}te_i = \text{Attention}(XW_Q^i,\, XW_K^i,\, XW_V^i)
+\text{tête}_i = \text{Attention}(XW_Q^i,\, XW_K^i,\, XW_V^i)
 ```
 
 1. Projeter chaque token en $h$ jeux de query, key, value, de taille $d_{head}$.
