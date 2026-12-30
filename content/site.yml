@@ -45,6 +45,7 @@ pages:
     math-regression: Régression
     math-ml: Modèles de ML
     math-dl: Réseaux de neurones
+    math-rl: Renforcement
     signal: Signal & Fourier
 - key: industrialisation
   label: Industrialisation

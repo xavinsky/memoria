@@ -1,0 +1,42 @@
+<svg viewBox="0 0 720 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Un bloc Transformer : attention puis réseau, chacun avec un raccourci">
+<text x="360" y="430" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">embeddings + position</text>
+<line x1="360.0" y1="414.0" x2="360.0" y2="396.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M360.0 390.0 L364.5 399.0 L355.5 399.0 Z" style="fill:var(--muted)"/>
+<rect x="230.0" y="342.0" width="260.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:2;fill-opacity:1"/>
+<text x="360" y="363" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Normalisation</text>
+<text x="360" y="381" text-anchor="middle" style="fill:var(--muted);font-size:11.5px;font-family:var(--font-body)">LayerNorm ou RMSNorm</text>
+<line x1="360.0" y1="342.0" x2="360.0" y2="328.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M360.0 322.0 L364.5 331.0 L355.5 331.0 Z" style="fill:var(--muted)"/>
+<rect x="230.0" y="274.0" width="260.0" height="48.0" style="fill:var(--card);stroke:var(--accent);stroke-width:2;fill-opacity:1"/>
+<text x="360" y="295" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Attention multi-têtes</text>
+<text x="360" y="313" text-anchor="middle" style="fill:var(--muted);font-size:11.5px;font-family:var(--font-body)">les tokens échangent de l’information</text>
+<line x1="360.0" y1="274.0" x2="360.0" y2="258.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M360.0 252.0 L364.5 261.0 L355.5 261.0 Z" style="fill:var(--muted)"/>
+<circle cx="360.0" cy="238.0" r="14" style="fill:var(--card);stroke:var(--sec3);stroke-width:2.2;fill-opacity:1"/>
+<text x="360" y="244" text-anchor="middle" style="fill:var(--sec3);font-size:18px;font-family:var(--font-body);font-weight:700">+</text>
+<path d="M360.0 406.0 L180.0 406.0 L180.0 238.0 L330.0 238.0" style="fill:none;stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<line x1="326.0" y1="238.0" x2="340.0" y2="238.0" style="stroke:var(--sec3);stroke-width:2;opacity:1"/>
+<path d="M346.0 238.0 L337.0 242.5 L337.0 233.5 Z" style="fill:var(--sec3)"/>
+<line x1="360.0" y1="224.0" x2="360.0" y2="214.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M360.0 208.0 L364.5 217.0 L355.5 217.0 Z" style="fill:var(--muted)"/>
+<rect x="230.0" y="160.0" width="260.0" height="48.0" style="fill:var(--card);stroke:var(--line);stroke-width:2;fill-opacity:1"/>
+<text x="360" y="181" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Normalisation</text>
+<text x="360" y="199" text-anchor="middle" style="fill:var(--muted);font-size:11.5px;font-family:var(--font-body)"></text>
+<line x1="360.0" y1="160.0" x2="360.0" y2="146.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M360.0 140.0 L364.5 149.0 L355.5 149.0 Z" style="fill:var(--muted)"/>
+<rect x="230.0" y="92.0" width="260.0" height="48.0" style="fill:var(--card);stroke:var(--sec1);stroke-width:2;fill-opacity:1"/>
+<text x="360" y="113" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-family:var(--font-body);font-weight:700">Feed-Forward</text>
+<text x="360" y="131" text-anchor="middle" style="fill:var(--muted);font-size:11.5px;font-family:var(--font-body)">chaque token est transformé à part</text>
+<line x1="360.0" y1="92.0" x2="360.0" y2="76.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M360.0 70.0 L364.5 79.0 L355.5 79.0 Z" style="fill:var(--muted)"/>
+<circle cx="360.0" cy="56.0" r="14" style="fill:var(--card);stroke:var(--sec3);stroke-width:2.2;fill-opacity:1"/>
+<text x="360" y="62" text-anchor="middle" style="fill:var(--sec3);font-size:18px;font-family:var(--font-body);font-weight:700">+</text>
+<path d="M360.0 216.0 L540.0 216.0 L540.0 56.0 L390.0 56.0" style="fill:none;stroke:var(--sec3);stroke-width:2;fill-opacity:1"/>
+<line x1="394.0" y1="56.0" x2="380.0" y2="56.0" style="stroke:var(--sec3);stroke-width:2;opacity:1"/>
+<path d="M374.0 56.0 L383.0 51.5 L383.0 60.5 Z" style="fill:var(--sec3)"/>
+<line x1="360.0" y1="42.0" x2="360.0" y2="24.0" style="stroke:var(--muted);stroke-width:1.4;opacity:1"/>
+<path d="M360.0 18.0 L364.5 27.0 L355.5 27.0 Z" style="fill:var(--muted)"/>
+<text x="410" y="24" text-anchor="start" style="fill:var(--ink);font-size:12px;font-family:var(--font-body)">bloc suivant</text>
+<text x="150" y="320" text-anchor="end" style="fill:var(--sec3);font-size:12px;font-family:var(--font-body);font-weight:700">raccourci</text>
+<text x="570" y="136" text-anchor="start" style="fill:var(--sec3);font-size:12px;font-family:var(--font-body);font-weight:700">raccourci</text>
+</svg>

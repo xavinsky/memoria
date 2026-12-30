@@ -100,3 +100,25 @@ part de chaque pénalité dans ElasticNet.
 | $q$, $k$, $v$ | query, key, value | les trois vecteurs d'un token pour l'attention |
 | $d_k$, $d_{model}$ | | la taille des keys d'une tête, celle des vecteurs du modèle |
 | $E[\cdot]$, $Var$ | | l'espérance (moyenne théorique) et la variance |
+
+### Modèles génératifs
+
+| Symbole | Se lit | Ce que c'est |
+|---|---|---|
+| $z$ | | le code latent d'un autoencodeur, le bruit d'entrée d'un GAN, une somme pondérée selon la page |
+| $\mathcal N(\mu, \sigma^2)$ | | la loi normale de moyenne $\mu$ et de variance $\sigma^2$ |
+| $\beta_t$, $\alpha_t$, $\bar\alpha_t$ | | en diffusion : la dose de bruit du pas $t$, $1 - \beta_t$, et le produit des $\alpha$ |
+| $D$, $G$ | | le discriminateur et le générateur d'un GAN |
+
+### Reinforcement learning
+
+| Symbole | Se lit | Ce que c'est |
+|---|---|---|
+| $s$, $a$, $r$, $s'$ | | un état, une action, une récompense, l'état suivant |
+| $\pi(a \mid s)$ | pi | la politique : la probabilité de l'action $a$ dans l'état $s$ |
+| $G_t$ | | le retour : la somme actualisée des récompenses après l'instant $t$ |
+| $\gamma$ | gamma | le facteur d'actualisation, entre 0 et 1 |
+| $V(s)$, $Q(s,a)$ | | la valeur d'un état, d'une action dans un état |
+| $\varepsilon$ | epsilon | la probabilité d'explorer |
+| $\theta^-$ | | les poids du réseau cible |
+| $A_t$ | | l'avantage : ce que l'action a apporté de plus que prévu |

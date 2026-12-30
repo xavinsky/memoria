@@ -1,6 +1,7 @@
 ---
 title: Deep Q-Network (DQN) — dépasser la Q-table
 subgroup: Reinforcement Learning
+notations: true
 ---
 
 Le **DQN** remplace la Q-table par un **réseau de neurones** : au lieu de stocker une valeur Q par paire (état, action) dans un tableau, le réseau prend un état en entrée et prédit directement les Q-values de toutes les actions possibles — exactement comme un CNN peut estimer un état à partir d'une image brute (cf. [Convolution](#dl-cnn-convolution)).
@@ -9,6 +10,22 @@ Le **DQN** remplace la Q-table par un **réseau de neurones** : au lieu de stock
 - **Q-Learning (table)** : traite chaque état séparément — ingérable pour de grands espaces d'états (ex: pixels)
 - **DQN (réseau de neurones)** : généralise entre états similaires — passe à l'échelle sur des environnements complexes (jeux vidéo, robotique)
 :::
+
+![Le fonctionnement d'un DQN](../../diagrams/rl-dqn.svg)
+
+La perte rapproche la valeur prédite de la cible, calculée avec une copie figée des poids, $\theta^-$ :
+
+```math
+L(\theta) = E\Big[\big(r + \gamma \max_{a'} Q_{\theta^-}(s', a') - Q_\theta(s,a)\big)^2\Big]
+```
+
+### L'algorithme
+
+1. Choisir une action par ε-greedy à partir de $Q_\theta(s, \cdot)$, l'exécuter.
+2. Ranger $(s, a, r, s')$ dans la mémoire (*experience replay*).
+3. Tirer un lot au hasard dans la mémoire : des exemples moins corrélés.
+4. Calculer les cibles avec le **réseau cible**, puis corriger $\theta$ par [descente de gradient](#dl-training-loss-optim).
+5. De temps en temps, recopier $\theta$ dans $\theta^-$.
 
 > [!TIP]
 > Au-delà du DQN, d'autres familles d'algorithmes existent (Policy Gradient, PPO, A2C...) — cf. bibliothèques Gymnasium (environnements) et Stable Baselines3 (algorithmes), page Syntaxes.

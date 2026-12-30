@@ -10,6 +10,14 @@ subsubgroup: Transformers
 - **Encoder-Decoder (ex: T5)** : combine les deux — pour les tâches séquence→séquence (traduction, résumé, question-réponse)
 :::
 
+```
+Encoder-only     [ le ] [ chat ] [ MASK ]      chaque token voit à gauche et à droite → comprendre
+Decoder-only     [ le ] [ chat ] → ?           chaque token voit à gauche seulement   → écrire
+Encoder-Decoder  phrase source → encodeur ⇒ décodeur → phrase produite               → transformer
+```
+
+L'entraînement suit la forme : BERT devine des mots **masqués**, GPT devine le mot **suivant**.
+
 Pour réutiliser un modèle encoder-only déjà entraîné (ex: BERT) sur une nouvelle tâche : ajouter une "tête" de classification par-dessus ses embeddings de sortie — même logique que le Transfer Learning en CNN (cf. [Transfer Learning](#dl-cnn-transfer-learning)) — soit en gelant l'encodeur, soit en le ré-entraînant aussi.
 
 > [!TIP]
