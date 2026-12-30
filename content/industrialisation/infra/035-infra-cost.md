@@ -1,6 +1,7 @@
 ---
 title: Coût d'un projet IA
 subgroup: Matériel
+notations: true
 ---
 
 Trois postes : **construire** (données, entraînement ou réglage), **servir** (inférence), **tenir en vie** (évaluation, surveillance, reprises). Le deuxième croît avec l'usage, le troisième se paie surtout en temps humain.
@@ -23,6 +24,20 @@ On paie le GPU **qu'il travaille ou non** : prix horaire × heures allumées (ou
 - **VRAM** : poids + KV-cache de toutes les requêtes simultanées ([Configuration hardware](#infra-hardware-gpu)) ; elle fixe le GPU minimal
 - **Débit** : tokens par seconde **au pic**, pas en moyenne (50 millions de tokens de sortie par mois font 19 tokens/s en moyenne seulement) ; il fixe le nombre de GPU ([Servir un modèle](#mlops-model-serving))
 :::
+
+![Point d’équilibre](../../diagrams/infra-cost-breakeven.svg)
+
+### Où est l'équilibre
+
+Avec les prix fictifs ci-dessus, une requête par API coûte 0,0085 USD. Le GPU à 1 460 USD par mois devient moins cher à
+partir de :
+
+```math
+N^* = \frac{\text{coût fixe}}{\text{coût par requête}} = \frac{1460}{0{,}0085} \approx 172\,000
+```
+
+Sous réserve que ce GPU **tienne le débit** au pic et que le modèle auto-hébergé passe la même évaluation. Ajouter le
+temps d'exploitation, souvent le poste oublié.
 
 ## Entraînement et réglage
 

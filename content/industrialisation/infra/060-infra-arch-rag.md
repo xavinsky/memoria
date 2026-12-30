@@ -7,6 +7,17 @@ Exemple d'architecture **locale** pour du RAG — deux flux distincts partagent 
 
 ![](../../diagrams/infra-arch-rag-1.svg)
 
+### Les deux flux
+
+| Étape | Indexation (hors ligne) | Requête (à la demande) |
+|---|---|---|
+| Entrée | documents | question de l'utilisateur |
+| Transformation | découpage, embedding | embedding, recherche, reranking |
+| Base vectorielle | écriture | lecture, filtrée selon les droits |
+| Sortie | index à jour | réponse avec ses sources |
+
+L'index doit suivre les documents : mises à jour, suppressions et droits d'accès.
+
 > [!TIP]
 > Le Moteur d'inférence reçoit la question + le contexte récupéré (cf. [Pipeline RAG](#aieng-rag-pipeline)) — la réponse générée revient ensuite au Client (flux retour non représenté sur le schéma).
 
